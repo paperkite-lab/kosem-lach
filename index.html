@@ -180,6 +180,27 @@ html[data-theme="dark"] {
   @media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .theme-btn .i-sun { display: inline; } html:not([data-theme="light"]) .theme-btn .i-moon { display: none; } }
   .nav__actions { display: flex; align-items: center; gap: var(--s-3); }
   @media (max-width: 1023px) { html .nav .nav__actions { display: flex !important; margin-inline-start: auto; } html .nav .nav__actions .btn { display: none !important; } html .nav .nav__actions > .theme-btn { display: inline-grid !important; } }
+  /* reader vote */
+  .vote > li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: var(--s-3) var(--s-5); align-items: center; }
+  .vote .vt small { display: block; color: var(--muted); font-size: var(--t-small); margin-top: 2px; }
+  .vote .vb { display: flex; gap: var(--s-2); align-items: center; justify-content: flex-end; flex-wrap: wrap; }
+  .vbtn { min-height: 40px; padding: 0 var(--s-4); border-radius: var(--r-btn); border: 1px solid var(--line); background: transparent; color: var(--ink); font: 500 var(--t-small) var(--font-text); cursor: pointer; }
+  .vbtn:hover { border-color: var(--line-strong); }
+  .vbtn:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .vbtn[disabled] { opacity: .55; cursor: default; }
+  .vres { display: grid; gap: 6px; width: 100%; }
+  .vres .bar { height: 6px; }
+  .vres .bar i { background: var(--c-good); }
+  .vres .bar .crit { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--ink); border-radius: 1px; }
+  .vres p { margin: 0; font-size: var(--t-small); color: var(--muted); display: flex; justify-content: space-between; gap: var(--s-3); flex-wrap: wrap; }
+  .vres p b { color: var(--ink); font-weight: 600; }
+  .vcount { font-size: 12px; color: var(--muted); margin-inline-start: var(--s-2); }
+  .vote-note { color: var(--muted); font-size: var(--t-small); }
+  .vlegend { display: flex; gap: var(--s-4); flex-wrap: wrap; font-size: 12px; color: var(--muted); margin: 0; }
+  .vlegend i { display: inline-block; vertical-align: middle; margin-inline-end: 6px; }
+  .vlegend .k1 { width: 14px; height: 6px; border-radius: 3px; background: var(--c-good); }
+  .vlegend .k2 { width: 2px; height: 12px; background: var(--ink); }
+  @media (max-width: 639px) { .vote > li { grid-template-columns: minmax(0, 1fr); } .vote .vb { justify-content: flex-start; } }
   /* start here */
   .start-block .cast { grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); }
   .start-more { max-width: 44rem; margin-top: var(--s-5) !important; }
@@ -396,6 +417,18 @@ html[data-theme="dark"] {
         </div>
       </div>
       <ul class="rows meter span-7" id="mlist"></ul>
+    </div>
+  </section>
+
+  <section class="section fit" data-view="home" id="vote" aria-labelledby="vote-h">
+    <div class="wrap grid">
+      <div class="span-5">
+        <div class="section-head">
+          <h2 id="vote-h">ומה אתם חושבים? <span class="muted">הצביעו, ותראו איך הצביעו שאר הקוראים לצד הערכת המבקרים.</span></h2>
+          <p class="vote-note">ההצבעה אנונימית ולא דורשת חשבון. קול אחד לכל פריט.</p>
+        </div>
+      </div>
+      <ul class="rows vote span-7" id="vlist" aria-live="polite"></ul>
     </div>
   </section>
 
@@ -857,6 +890,35 @@ document.addEventListener("change",e=>{if(e.target.classList&&e.target.classList
 document.addEventListener("click",e=>{const b=e.target.closest("[data-watch]");if(!b)return;const k=b.closest("details")?.dataset.k;
  setWatched(Math.max(watched,+b.dataset.watch));
  if(k){const d=[...document.querySelectorAll("details[data-k]")].find(x=>x.dataset.k===k);if(d){d.open=true;d.querySelector("summary").focus()}}});
+
+/* reader vote: anonymous counters on a free counting service, one vote per item per browser */
+const AB="https://abacus.jasoncameron.dev",ABNS="kosem-lach-hbo";
+const vhash=s=>{let h=0;for(const c of String(s))h=(h*31+c.codePointAt(0))>>>0;return h.toString(36)};
+let myVotes={};try{myVotes=JSON.parse(localStorage.getItem("hp-votes")||"{}")||{}}catch(e){}
+const vCounts={};
+const vItems=()=>{const a=airedN(),eps=EPISODES.filter(e=>e.n<=a).reverse().map(e=>({k:"e"+e.n,t:"פרק "+e.n+(e.t?": "+e.t:""),v:e.v}));
+ return eps.concat(METER.map(m=>({k:"m"+vhash(m.t),t:m.t,v:m.v})))};
+const abGet=async k=>{try{const r=await fetch(AB+"/get/"+ABNS+"/"+k);if(r.status===404)return 0;if(!r.ok)throw 0;const j=await r.json();return +j.value||0}catch(e){return null}};
+const vRow=it=>{const mine=myVotes[it.k],c=vCounts[it.k],tot=c?c.up+c.down:0;
+ const crit=typeof it.v==="number"?`המבקרים: ${it.v} מתוך 100`:"עוד אין הערכת מבקרים";
+ let right;
+ if(mine&&c){const pct=tot?Math.round(c.up*100/tot):0;
+  right=`<div class="vres"><span class="bar" role="img" aria-label="${pct} אחוז מהקוראים אהבו${typeof it.v==="number"?", המבקרים "+it.v+" מתוך 100":""}"><i style="width:${pct?Math.max(3,pct):0}%"></i>${typeof it.v==="number"?`<span class="crit" style="right:calc(${Math.min(100,it.v)}% - 1px)"></span>`:""}</span><p><span><b>${pct}%</b> מהקוראים אהבו</span><span>${tot===1?"קול אחד":tot+" קולות"} · הצבעת "${mine==="up"?"אהבתי":"לא אהבתי"}"</span></p></div>`}
+ else right=`<button class="vbtn" type="button" data-vote="up" data-k="${esc(it.k)}">אהבתי</button><button class="vbtn" type="button" data-vote="down" data-k="${esc(it.k)}">לא אהבתי</button>${c&&tot?`<span class="vcount">${tot===1?"הצביע קורא אחד":tot+" הצביעו"}</span>`:""}`;
+ return `<li data-k="${esc(it.k)}"><div class="vt"><span class="rows__name">${esc(it.t)}</span><small>${esc(crit)}</small></div><div class="vb">${right}</div></li>`};
+const drawVotes=()=>{const items=vItems();$("vlist").innerHTML=items.map(vRow).join("")+`<li class="vfoot"><p class="vlegend"><span><i class="k1"></i>הקוראים</span><span><i class="k2"></i>המבקרים</span></p></li>`};
+let vLoaded=false;
+const loadVotes=async()=>{if(vLoaded)return;vLoaded=true;const items=vItems();
+ await Promise.all(items.map(async it=>{const[u,d]=await Promise.all([abGet(it.k+"-up"),abGet(it.k+"-down")]);if(u!=null&&d!=null)vCounts[it.k]={up:u,down:d}}));
+ drawVotes()};
+$("vlist").addEventListener("click",async e=>{const b=e.target.closest("[data-vote]");if(!b)return;const k=b.dataset.k,v=b.dataset.vote;if(myVotes[k])return;
+ b.closest(".vb").querySelectorAll("button").forEach(x=>x.disabled=true);
+ try{const r=await fetch(AB+"/hit/"+ABNS+"/"+k+"-"+v);if(!r.ok)throw 0;const j=await r.json();
+  const c=vCounts[k]||{up:0,down:0};c[v]=+j.value||c[v]+1;vCounts[k]=c;myVotes[k]=v;try{localStorage.setItem("hp-votes",JSON.stringify(myVotes))}catch(e){}
+  drawVotes();const li=[...$("vlist").children].find(x=>x.dataset.k===k);if(li)li.querySelector(".vres")?.setAttribute("tabindex","-1")}
+ catch(err){b.closest(".vb").querySelectorAll("button").forEach(x=>x.disabled=false);const s=document.createElement("span");s.className="vcount";s.textContent="ההצבעה לא נשמרה. אפשר לנסות שוב.";b.closest(".vb").appendChild(s)}});
+drawVotes();
+if("IntersectionObserver" in window){const io=new IntersectionObserver(en=>{if(en.some(x=>x.isIntersecting)){io.disconnect();loadVotes()}},{rootMargin:"300px"});io.observe($("vote"))}else loadVotes();
 
 /* reviews: one collapsible row each */
 const chev='<svg class="chev" viewBox="0 0 18 18" aria-hidden="true"><path d="M4 7l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
