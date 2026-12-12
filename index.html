@@ -897,7 +897,7 @@ const vhash=s=>{let h=0;for(const c of String(s))h=(h*31+c.codePointAt(0))>>>0;r
 let myVotes={};try{myVotes=JSON.parse(localStorage.getItem("hp-votes")||"{}")||{}}catch(e){}
 const vCounts={};
 const vItems=()=>{const a=airedN(),eps=EPISODES.filter(e=>e.n<=a).reverse().map(e=>({k:"e"+e.n,t:"פרק "+e.n+(e.t?": "+e.t:""),v:e.v}));
- return eps.concat(METER.map(m=>({k:"m"+vhash(m.t),t:m.t,v:m.v})))};
+ return eps.concat(METER.map(m=>({k:"m"+vhash(m.d||m.t),t:m.t,v:m.v})))};
 const abGet=async k=>{try{const r=await fetch(AB+"/get/"+ABNS+"/"+k);if(r.status===404)return 0;if(!r.ok)throw 0;const j=await r.json();return +j.value||0}catch(e){return null}};
 const vRow=it=>{const mine=myVotes[it.k],c=vCounts[it.k],tot=c?c.up+c.down:0;
  const crit=typeof it.v==="number"?`המבקרים: ${it.v} מתוך 100`:"עוד אין הערכת מבקרים";
