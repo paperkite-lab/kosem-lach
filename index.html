@@ -197,6 +197,8 @@ html[data-theme="dark"] {
   .vcount { font-size: 12px; color: var(--muted); margin-inline-start: var(--s-2); }
   .vlink { display: inline-block; margin-top: 4px; font-size: var(--t-small); color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
   .vlink::after { content: " \2197"; }
+  .soon-tag { display: block; width: max-content; margin-top: 4px; font-size: 12px; line-height: 1; padding: 4px 8px; border-radius: 999px; border: 1px solid var(--accent); color: var(--ink); }
+  .is-soon .rows__name { opacity: .8; }
   .vote-note { color: var(--muted); font-size: var(--t-small); }
   .vlegend { display: flex; gap: var(--s-4); flex-wrap: wrap; font-size: 12px; color: var(--muted); margin: 0; }
   .vlegend i { display: inline-block; vertical-align: middle; margin-inline-end: 6px; }
@@ -977,7 +979,8 @@ addEventListener("resize",reChart);addEventListener("hashchange",()=>setTimeout(
 
 /* cast, timeline, sources */
 $("cgrid").innerHTML=CAST.map(([r,w,p])=>`<div><span class="role">${esc(r)}</span><span class="who">${esc(w)}</span><p>${esc(p)}</p></div>`).join("");
-$("tl").innerHTML=[...TIMELINE].reverse().map(([d,p])=>`<li><span class="rows__value">${esc(d)}</span><span class="rows__name" style="font-weight:400">${esc(p)}</span></li>`).join("");
+const tlSoon=d=>{const m=/^(\d{1,2})\.(\d{1,2})\.(\d{4})$/.exec(d);if(!m)return false;const ymd=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jerusalem"}).format(new Date());const t=`${m[3]}-${m[2].padStart(2,"0")}-${m[1].padStart(2,"0")}`;return t>ymd};
+$("tl").innerHTML=[...TIMELINE].reverse().map(([d,p])=>`<li${tlSoon(d)?' class="is-soon"':''}><span class="rows__value">${esc(d)}${tlSoon(d)?'<span class="soon-tag">בקרוב</span>':''}</span><span class="rows__name" style="font-weight:400">${esc(p)}</span></li>`).join("");
 $("ups").innerHTML=UPDATES.map(([d,p])=>`<li><span class="rows__value">${esc(d)}</span><span class="rows__name" style="font-weight:400">${esc(p)}</span></li>`).join("");
 $("srcs").innerHTML=SOURCES.map(([l,u])=>`<li><a class="link" href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a></li>`).join("");
 
