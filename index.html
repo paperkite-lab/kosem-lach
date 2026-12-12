@@ -9,7 +9,9 @@
 <meta name="description" content="כל הביקורות על סדרת הארי פוטר של HBO לפני הבכורה ב-25.12: טריילרים, ליהוקים, מוזיקה והמחלוקת סביב רולינג. מתעדכן כמה פעמים ביום.">
 <meta name="site-kind" content="gaming">
 <meta name="page-type" content="software">
-<meta name="theme-color" content="#0a0a0a">
+<meta name="theme-color" content="#edf0f3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
+<script>try{var t=localStorage.getItem("hp-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/icon-180.png">
 <meta property="og:type" content="website">
@@ -31,10 +33,13 @@
 <link rel="stylesheet" href="assets/layout/layout.css">
 <style>
 :root {
-  --p-bg: #0a0a0a; --p-surface: #151515; --p-ink: #efefef; --p-muted: #8c8c8c;
-  --p-accent: #b11226; --p-accent-ink: #ffffff; --p-action: #b11226; --p-action-ink: #ffffff;
-  --p-inv-bg: #efefef; --p-inv-surface: #dcdcdc; --p-inv-ink: #0a0a0a; --p-inv-muted: #565656;
-  --p-inv-accent: #b11226; --p-inv-accent-ink: #ffffff; --p-inv-action: #b11226; --p-inv-action-ink: #ffffff;
+  --p-bg: #edf0f3; --p-surface: #ffffff; --p-ink: #1b2128; --p-muted: #56606b;
+  --p-accent: #c4861c; --p-accent-ink: #1b1408; --p-action: #e2a53c; --p-action-ink: #1b1408;
+  --p-inv-bg: #1b2128; --p-inv-surface: #252c35; --p-inv-ink: #eef0f2; --p-inv-muted: #a9b1ba;
+  --p-inv-accent: #e2a53c; --p-inv-accent-ink: #1b1408; --p-inv-action: #e2a53c; --p-inv-action-ink: #1b1408;
+  --c-good: #2f8a52; --c-bad: #c23b4a; --c-mix: #c4861c; --c-sec: #9a6410; --c-ph: #6b7480; --c-hover: #000;
+  --c-shadow: rgba(27,33,40,.28); --c-overlay: rgba(16,20,26,.6); --c-fade: 14, 19, 24; --c-fade-a: .92;
+  color-scheme: light;
   --font-display: "Archivo", "Noto Sans Hebrew", system-ui, sans-serif;
   --font-text: "Archivo", "Noto Sans Hebrew", system-ui, sans-serif;
   --font-mono: "Martian Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
@@ -43,6 +48,27 @@
   --display-tracking-xl: -0.035em;
   --display-stretch: 110%;
   --ly-scale: 0.9;
+}
+/* dark: by the device setting, or by the reader's own choice */
+html[data-theme="dark"] {
+  --p-bg: #0a0a0a; --p-surface: #151515; --p-ink: #efefef; --p-muted: #8c8c8c;
+  --p-accent: #b11226; --p-accent-ink: #ffffff; --p-action: #b11226; --p-action-ink: #ffffff;
+  --p-inv-bg: #efefef; --p-inv-surface: #dcdcdc; --p-inv-ink: #0a0a0a; --p-inv-muted: #565656;
+  --p-inv-accent: #b11226; --p-inv-accent-ink: #ffffff; --p-inv-action: #b11226; --p-inv-action-ink: #ffffff;
+  --c-good: #8fc29b; --c-bad: #e3707e; --c-mix: #d6b46a; --c-sec: #f0606f; --c-ph: #9a9a9a; --c-hover: #fff;
+  --c-shadow: rgba(0,0,0,.5); --c-overlay: rgba(0,0,0,.72); --c-fade: 10, 10, 10; --c-fade-a: 1;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme="light"]) {
+  --p-bg: #0a0a0a; --p-surface: #151515; --p-ink: #efefef; --p-muted: #8c8c8c;
+  --p-accent: #b11226; --p-accent-ink: #ffffff; --p-action: #b11226; --p-action-ink: #ffffff;
+  --p-inv-bg: #efefef; --p-inv-surface: #dcdcdc; --p-inv-ink: #0a0a0a; --p-inv-muted: #565656;
+  --p-inv-accent: #b11226; --p-inv-accent-ink: #ffffff; --p-inv-action: #b11226; --p-inv-action-ink: #ffffff;
+  --c-good: #8fc29b; --c-bad: #e3707e; --c-mix: #d6b46a; --c-sec: #f0606f; --c-ph: #9a9a9a; --c-hover: #fff;
+  --c-shadow: rgba(0,0,0,.5); --c-overlay: rgba(0,0,0,.72); --c-fade: 10, 10, 10; --c-fade-a: 1;
+  color-scheme: dark;
+  }
 }
 </style>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
@@ -57,7 +83,7 @@
   @media (hover: hover) and (pointer: fine) { html[dir="rtl"]:not([data-motion="off"]) .link:hover::after { transform: translateX(-3px); } }
   .rows__value { text-align: left; }
   .rows > li:last-child { padding-bottom: var(--s-4); }
-  .mark--initial { background: var(--accent); color: #fff; }
+  .mark--initial { background: var(--accent); color: var(--accent-ink); }
   .footer__lede { line-height: 1.55; }
   .muted-p { color: var(--muted); margin: 0; }
 
@@ -73,7 +99,7 @@
   .cd { display: flex; gap: var(--s-4); direction: ltr; justify-content: flex-end; margin-top: var(--s-6); }
   .cd div { display: grid; justify-items: center; min-width: 3.2ch; }
   .cd b { font: 500 clamp(30px, 3.4vw, 44px)/1 var(--font-mono); font-variant-numeric: tabular-nums; color: var(--ink); }
-  .cd b.sec { color: #f0606f; }
+  .cd b.sec { color: var(--c-sec); }
   .cd-cap { margin: var(--s-6) 0 0; font-size: var(--t-small); color: var(--muted); text-align: right; }
   .cd-cap + .cd { margin-top: var(--s-2); }
   .cd span { font-size: var(--t-small); color: var(--muted); margin-top: var(--s-2); }
@@ -101,7 +127,7 @@
   .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
   .search { flex: 1 1 220px; max-width: 320px; margin-inline-start: auto; }
   .search input { width: 100%; min-height: 44px; border-radius: var(--r-btn); border: 1px solid var(--line); background: var(--surface); color: var(--ink); font: 16px var(--font-text); padding: 0 var(--s-4); }
-  .search input::placeholder { color: #9a9a9a; opacity: 1; }
+  .search input::placeholder { color: var(--c-ph); opacity: 1; }
 
   /* collapsible review rows */
   .acc { border-top: 1px solid var(--line); }
@@ -109,9 +135,9 @@
   .acc summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: var(--s-3); align-items: center; padding: var(--s-4) var(--s-1); min-height: 56px; }
   .acc summary::-webkit-details-marker { display: none; }
   .acc summary:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; border-radius: 6px; }
-  .acc summary:hover .t { color: #fff; }
+  .acc summary:hover .t { color: var(--c-hover); }
   .acc .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--muted); }
-  .acc .dot--good { background: #8fc29b; } .acc .dot--bad { background: #e3707e; } .acc .dot--mix { background: #d6b46a; }
+  .acc .dot--good { background: var(--c-good); } .acc .dot--bad { background: var(--c-bad); } .acc .dot--mix { background: var(--c-mix); }
   .acc .t { font-weight: 500; font-size: var(--t-body); }
   .acc .t small { display: block; font-weight: 400; color: var(--muted); font-size: var(--t-small); margin-top: 2px; }
   .acc .d { color: var(--muted); font-size: var(--t-small); white-space: nowrap; }
@@ -136,14 +162,24 @@
   .srcs { columns: 2 280px; column-gap: var(--s-7); list-style: none; margin: 0; padding: 0; }
   .srcs li { break-inside: avoid; padding: var(--s-2) 0; border-bottom: 1px solid var(--line); }
 
-  #fab.fab { position: fixed !important; right: auto; left: max(16px, env(safe-area-inset-left)); bottom: max(18px, env(safe-area-inset-bottom)); z-index: 60; box-shadow: 0 10px 30px rgba(0,0,0,.5); }
-  .sheet { position: fixed; inset: 0; z-index: 70; display: none; place-items: center; background: rgba(0,0,0,.72); padding: 16px; }
+  #fab.fab { position: fixed !important; right: auto; left: max(16px, env(safe-area-inset-left)); bottom: max(18px, env(safe-area-inset-bottom)); z-index: 60; box-shadow: 0 10px 30px var(--c-shadow); }
+  .sheet { position: fixed; inset: 0; z-index: 70; display: none; place-items: center; background: var(--c-overlay); padding: 16px; }
   .sheet.open { display: grid; }
   .sheet__box { width: min(560px, 100%); max-height: 90vh; overflow: auto; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-lg); padding: var(--s-6); display: grid; gap: var(--s-4); }
   .sheet__head { display: flex; justify-content: space-between; align-items: center; gap: var(--s-4); }
   .sheet__head h2 { font-size: var(--t-h3); margin: 0; }
   .sheet pre { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; font: 15px/1.6 var(--font-text); background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: var(--s-4); }
   .x { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: transparent; color: var(--ink); font-size: 22px; cursor: pointer; flex: none; }
+  /* theme switch */
+  .theme-btn { width: 44px; height: 44px; display: inline-grid; place-items: center; border-radius: 50%; border: 1px solid var(--line); background: transparent; color: var(--ink); cursor: pointer; flex: none; }
+  .theme-btn:hover { border-color: var(--line-strong); }
+  .theme-btn:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .theme-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+  .theme-btn .i-sun { display: none; }
+  html[data-theme="dark"] .theme-btn .i-sun { display: inline; } html[data-theme="dark"] .theme-btn .i-moon { display: none; }
+  @media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .theme-btn .i-sun { display: inline; } html:not([data-theme="light"]) .theme-btn .i-moon { display: none; } }
+  .nav__actions { display: flex; align-items: center; gap: var(--s-3); }
+  @media (max-width: 1023px) { html .nav .nav__actions { display: flex !important; margin-inline-start: auto; } html .nav .nav__actions .btn { display: none !important; } html .nav .nav__actions > .theme-btn { display: inline-grid !important; } }
   /* start here */
   .start-block .cast { grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); }
   .start-more { max-width: 44rem; margin-top: var(--s-5) !important; }
@@ -159,7 +195,7 @@
   .faq p { margin: 0; color: var(--muted); }
   .start-next { margin-top: clamp(40px, 6vw, 72px); display: flex; flex-wrap: wrap; gap: var(--s-3); align-items: center; }
   /* new since last visit, calendar, glossary, spoiler gate, book changes, season chart */
-  .nw { display: inline-block; margin-inline-start: 8px; padding: 1px 8px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 12px; font-weight: 600; line-height: 1.6; vertical-align: 2px; }
+  .nw { display: inline-block; margin-inline-start: 8px; padding: 1px 8px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-size: 12px; font-weight: 600; line-height: 1.6; vertical-align: 2px; }
   .since { margin: 0; font-size: var(--t-small); color: var(--muted); }
   .since a { color: var(--ink); text-underline-offset: 3px; }
   .news li { align-items: baseline; }
@@ -226,7 +262,7 @@
   .scene__copy h1 { color: #fbf7ee; font-size: clamp(32px, 4.6vw, 68px); line-height: 1.04; max-width: 16ch; margin: 0; text-wrap: balance; text-shadow: 0 2px 24px rgba(0,0,0,.35); }
   .scene__lead { color: rgba(251, 247, 238, .88); font-size: clamp(15px, 1.25vw, 18px); line-height: 1.55; max-width: 34rem; margin: 12px 0 20px; }
   .scene__bottom { position: absolute; inset: auto 0 0 0; z-index: 2; padding: 34vh 0 clamp(22px, 4.5vh, 44px);
-    background: linear-gradient(to top, #0a0a0a 0%, rgba(10, 10, 10, .86) 22%, rgba(10, 10, 10, .62) 48%, rgba(10, 10, 10, .22) 76%, rgba(10, 10, 10, 0) 100%); color: #f6f1e6; }
+    background: linear-gradient(to top, rgba(var(--c-fade), var(--c-fade-a)) 0%, rgba(var(--c-fade), .84) 22%, rgba(var(--c-fade), .58) 48%, rgba(var(--c-fade), .2) 76%, rgba(var(--c-fade), 0) 100%); color: #f6f1e6; }
   .scene__row { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
   .scene .cd b { color: #f8f3e8; }
   .scene .cd b.sec { color: #f4c873; }
@@ -273,6 +309,7 @@
       <div class="nav__item ep-link" hidden><a class="nav__link" data-v="episodes" href="#episodes">פרקים</a></div>
     </nav>
     <div class="nav__actions">
+      <button class="theme-btn" type="button" data-theme-toggle aria-label="מעבר למצב כהה"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-moon" d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/><g class="i-sun"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg></button>
       <a class="btn btn--secondary" href="https://help.hbomax.com/Answer/Detail/000002823" target="_blank" rel="noopener">הסדרה ב-HBO Max</a>
     </div>
   </div>
@@ -421,7 +458,7 @@
         <label class="search"><span class="sr-only">חיפוש בביקורות</span><input id="q" type="search" placeholder="חיפוש: סנייפ, צימר, פיבס" autocomplete="off"></label>
       </div>
       <label class="watch ep-only" hidden>בלי ספוילרים: צפיתי עד <select class="wsel" aria-label="עד איזה פרק צפית"></select></label>
-      <p class="legend"><span><i style="background:#8fc29b"></i>התקבל בחיוב</span><span><i style="background:#d6b46a"></i>מעורב</span><span><i style="background:#e3707e"></i>שלילי ברובו</span><span><i style="background:var(--muted)"></i>מידע</span></p>
+      <p class="legend"><span><i style="background:var(--c-good)"></i>התקבל בחיוב</span><span><i style="background:var(--c-mix)"></i>מעורב</span><span><i style="background:var(--c-bad)"></i>שלילי ברובו</span><span><i style="background:var(--muted)"></i>מידע</span></p>
       <div class="acc" id="list"></div>
     </div>
   </section>
@@ -928,6 +965,12 @@ const shareImage=async()=>{const W=1080,H=1350,c=document.createElement("canvas"
  mb.onclick=()=>save(mb,"kosem-lach-update.png",shareImage,t=>{$("copyMsg").textContent=t})})();
 
 show(location.hash.slice(1)||"home",false);
+
+/* light / dark switch: follows the device until the reader picks one */
+const isDark=()=>{const t=document.documentElement.dataset.theme;return t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches};
+const syncThemeBtn=()=>document.querySelectorAll("[data-theme-toggle]").forEach(b=>b.setAttribute("aria-label",isDark()?"מעבר למצב בהיר":"מעבר למצב כהה"));
+document.querySelectorAll("[data-theme-toggle]").forEach(b=>b.onclick=()=>{const t=isDark()?"light":"dark";document.documentElement.dataset.theme=t;try{localStorage.setItem("hp-theme",t)}catch(e){}syncThemeBtn();if($("chart")&&!$("chart").hidden)drawChart()});
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change",syncThemeBtn);syncThemeBtn();
 }
 </script>
 <script type="module" src="assets/system.js"></script>
