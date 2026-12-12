@@ -199,6 +199,24 @@ html[data-theme="dark"] {
   .vlink::after { content: " \2197"; }
   .soon-tag { display: block; width: max-content; margin-top: 4px; font-size: 12px; line-height: 1; padding: 4px 8px; border-radius: 999px; border: 1px solid var(--accent); color: var(--ink); }
   .is-soon .rows__name { opacity: .8; }
+  .owl { display: flex; align-items: stretch; height: 38px; background: #161a20; color: #fbf7ee; font-size: 14px; position: sticky; top: var(--owl-top, 60px); z-index: 39; margin-bottom: -38px; }
+  .owl__tag { flex: none; display: flex; align-items: center; padding: 0 12px; background: #e2a53c; color: #2b1d04; font-weight: 600; white-space: nowrap; }
+  .owl__view { flex: 1; overflow: hidden; display: flex; align-items: center; mask-image: linear-gradient(to left, transparent 0, #000 24px, #000 calc(100% - 24px), transparent 100%); -webkit-mask-image: linear-gradient(to left, transparent 0, #000 24px, #000 calc(100% - 24px), transparent 100%); }
+  .owl__track { display: flex; width: max-content; animation: owl var(--owl-dur, 60s) linear infinite; }
+  .owl:hover .owl__track, .owl:focus-within .owl__track, .owl.is-paused .owl__track { animation-play-state: paused; }
+  @keyframes owl { to { transform: translateX(50%); } }
+  .owl__track a { color: inherit; text-decoration: none; white-space: nowrap; padding: 0 22px; display: inline-flex; gap: 8px; align-items: center; }
+  .owl__track a:hover span:last-child { text-decoration: underline; text-decoration-color: #e2a53c; text-underline-offset: 4px; }
+  .owl__track a:focus-visible { outline: 2px solid #f4c873; outline-offset: -2px; border-radius: 3px; }
+  .owl__track b { color: #f4c873; font-weight: 500; font-variant-numeric: tabular-nums; }
+  .owl__track a::before { content: "✦"; color: #e2a53c; font-size: 11px; margin-inline-end: 14px; }
+  .owl__pause { flex: none; width: 40px; display: grid; place-items: center; background: none; border: 0; color: #fbf7ee; cursor: pointer; border-inline-start: 1px solid rgba(255,255,255,.14); }
+  .owl__pause svg { width: 14px; height: 14px; } .owl__pause .i-play { display: none; }
+  .owl.is-paused .owl__pause .i-pause { display: none; } .owl.is-paused .owl__pause .i-play { display: block; }
+  .owl__pause:focus-visible { outline: 2px solid #f4c873; outline-offset: -3px; }
+  @media (prefers-reduced-motion: reduce) { .owl__track { animation: none; } .owl__view { overflow-x: auto; scrollbar-width: none; mask-image: none; -webkit-mask-image: none; } .owl__pause { display: none; } }
+  details.flash > summary { animation: flash 1.6s ease-out 1; }
+  @keyframes flash { 0%, 40% { background: color-mix(in srgb, var(--accent) 22%, transparent); } 100% { background: transparent; } }
   .vote-note { color: var(--muted); font-size: var(--t-small); }
   .vlegend { display: flex; gap: var(--s-4); flex-wrap: wrap; font-size: 12px; color: var(--muted); margin: 0; }
   .vlegend i { display: inline-block; vertical-align: middle; margin-inline-end: 6px; }
@@ -343,6 +361,11 @@ html[data-theme="dark"] {
 <nav class="tabs-strip" aria-label="עמודים">
   <a data-v="home" href="#home">סקירה</a><a data-v="start" href="#start">מתחילים כאן</a><a data-v="reviews" href="#reviews">ביקורות</a><a data-v="cast" href="#cast">ליהוקים</a><a data-v="timeline" href="#timeline">ציר זמן ומקורות</a><a class="ep-link" data-v="episodes" href="#episodes" hidden>פרקים</a><a href="https://help.hbomax.com/Answer/Detail/000002823" target="_blank" rel="noopener">HBO Max ↗</a>
 </nav>
+<div class="owl" id="owl" role="region" aria-label="דואר ינשופים: העדכונים האחרונים">
+  <span class="owl__tag" aria-hidden="true">דואר ינשופים</span>
+  <div class="owl__view"><div class="owl__track" id="owlTrack"></div></div>
+  <button class="owl__pause" id="owlPause" type="button" aria-label="עצירת הפס" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path class="i-pause" d="M5 3v10M11 3v10" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="i-play" d="M5 3l8 5-8 5z" fill="currentColor"/></svg></button>
+</div>
 
 <main id="main">
   <!-- ===== view: home ===== -->
@@ -404,8 +427,8 @@ html[data-theme="dark"] {
         </div>
       </div>
       <aside class="news span-5" aria-labelledby="news-h">
-        <h3 id="news-h">מה חדש ומה הלאה</h3>
-        <p class="today"><b id="updDate"></b> <span id="updText"></span></p>
+        <h3 id="news-h">מה הלאה</h3>
+        <p class="today" hidden><b id="updDate"></b> <span id="updText"></span></p>
         <ul id="nextList"></ul>
         <p class="since" id="since" hidden></p>
         <button class="linkbtn" id="icsBtn" type="button" hidden>כל הפרקים ליומן שלך (קובץ)</button>
@@ -527,10 +550,6 @@ html[data-theme="dark"] {
         <div class="section-head"><h2 id="tl-h">ציר הזמן. <span class="muted">מההכרזה ועד הבכורה.</span></h2></div>
         <ol class="rows" id="tl"></ol>
       </div>
-      <div class="span-5">
-        <div class="section-head"><h2 style="font-size: var(--t-h3)">עדכונים קודמים</h2></div>
-        <ul class="rows" id="ups"></ul>
-      </div>
     </div>
   </section>
   <section class="section fit" data-view="timeline" id="sources" aria-labelledby="src-h" hidden>
@@ -574,6 +593,17 @@ html[data-theme="dark"] {
 {
 /* ===== DATA – the daily update edits only this block ===== */
 const UPDATED = "11.12.2026, 21:25";
+/* TICKER: "דואר ינשופים" – the running news bar under the menu, newest first, 5–8 lines.
+   d: "D.M"; t: one precise, self-contained Hebrew sentence (who + what, no vague teasers); go: the exact t of the ITEMS row it opens. */
+const TICKER = [
+ {d:"11.12",t:"ג'יי קיי רולינג לא תגיע להקרנת הבכורה החגיגית בלונדון ב-16.12, אבל בירכה את הצוות",go:"רולינג לא תגיע לבכורה בלונדון"},
+ {d:"8.12",t:"הטריילר האחרון יצא: פיבס, פלאפי, ולראשונה גם וולדמורט – אבל רואים רק את ידו",go:"הטריילר האחרון: פיבס, פלאפי והצצה לוולדמורט"},
+ {d:"7.12",t:"הבמאי מרק מיילוד: לתפקיד וולדמורט הבוגר עוד לא נבחר שחקן",go:"וולדמורט: עוד לא פנו לאף שחקן"},
+ {d:"7.12",t:"ראש HBO, קייסי בלויס: המבקרים לא יקבלו פרקים לפני השידור",go:"מה HBO מבטיחה"},
+ {d:"3.12",t:"כריס קולומבוס, במאי שני הסרטים הראשונים: עמדותיה של רולינג הכתימו את מורשת הסרטים",go:"קולומבוס, גרדינר והוויכוח שלא נגמר"},
+ {d:"16.11",t:"נשמעה לראשונה המוזיקה שהנס צימר כתב לסדרה",go:"הנס צימר מול ג'ון וויליאמס"},
+ {d:"14.11",t:"HBO פרסמה את הקליפ הראשון מהסדרה: סעודת פתיחת השנה באולם הגדול",go:"הקליפ הראשון: סעודת פתיחת השנה"}
+];
 const UPDATES = [
  ["11.12.2026","רולינג לא תגיע להקרנת הבכורה החגיגית בלונדון (16.12), אבל בירכה את הצוות. גם: מרק מיילוד על וולדמורט, וכריס קולומבוס ופרנצ'סקה גרדינר על רולינג."],
  ["10.12.2026","האתר עלה לאוויר. הטריילר האחרון (8.12) עדיין בשיחה: פיבס זוכה לשבחים, וסנייפ של פאפא אסיידו שוב מושווה לאלן ריקמן, סנייפ של הסרטים."],
@@ -948,6 +978,26 @@ $("topics").onclick=e=>{const b=e.target.closest("[data-t]");if(!b)return;topic=
 $("q").oninput=e=>{q=e.target.value;drawList()};
 drawWatch();drawChips();drawList();
 
+/* owl post: running news bar; each line opens its review row */
+{const owl=$("owl"),tr=$("owlTrack"),items=TICKER.filter(x=>x&&x.t);
+ if(!items.length)owl.hidden=true;else{
+ const one=items.map((x,i)=>`<a href="#reviews" data-go="${i}"><b>${esc(x.d)}</b><span>${esc(x.t)}</span></a>`).join("");
+ tr.innerHTML=one+one.replace(/<a /g,'<a aria-hidden="true" tabindex="-1" ');
+ const speed=()=>{const w=tr.scrollWidth/2;tr.style.setProperty("--owl-dur",Math.max(20,Math.round(w/55))+"s")};
+ requestAnimationFrame(speed);addEventListener("resize",speed);
+ const place=()=>{let t=0;for(const el of [document.querySelector("header.nav"),document.querySelector(".tabs-strip")]){if(!el)continue;const cs=getComputedStyle(el);if(cs.display==="none"||!/fixed|sticky/.test(cs.position))continue;t=Math.max(t,el.getBoundingClientRect().bottom)}owl.style.setProperty("--owl-top",Math.max(0,Math.round(t))+"px")};
+ let pq=0;const qp=()=>{if(!pq)pq=requestAnimationFrame(()=>{pq=0;place()})};place();addEventListener("resize",qp);addEventListener("scroll",qp,{passive:true});
+ let paused=false;try{paused=localStorage.getItem("hp-owl")==="p"}catch(e){}
+ const setP=v=>{paused=v;owl.classList.toggle("is-paused",v);$("owlPause").setAttribute("aria-pressed",v);$("owlPause").setAttribute("aria-label",v?"הפעלת הפס":"עצירת הפס");try{localStorage.setItem("hp-owl",v?"p":"")}catch(e){}};
+ setP(paused);$("owlPause").onclick=()=>setP(!paused);
+ tr.onclick=e=>{const a=e.target.closest("[data-go]");if(!a)return;e.preventDefault();
+  const x=items[+a.dataset.go];topic="הכל";q="";$("q").value="";drawChips();drawList();
+  if(location.hash!=="#reviews")location.hash="reviews";
+  setTimeout(()=>{const d=[...document.querySelectorAll("#list details")].find(el=>el.dataset.k==="r:"+x.go);
+   if(!d)return;d.open=true;d.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+   d.classList.remove("flash");void d.offsetWidth;d.classList.add("flash");d.querySelector("summary").focus({preventScroll:true})},80)};
+ }}
+
 /* episodes */
 document.querySelectorAll(".ep-link").forEach(a=>a.hidden=!live);
 $("eps").innerHTML=EPISODES.map(e=>barRow("פרק "+e.n+(e.t?": "+e.t:""),e.v??null,e.v==null?"אחרי השידור · "+e.air:e.air)).join("");
@@ -981,7 +1031,7 @@ addEventListener("resize",reChart);addEventListener("hashchange",()=>setTimeout(
 $("cgrid").innerHTML=CAST.map(([r,w,p])=>`<div><span class="role">${esc(r)}</span><span class="who">${esc(w)}</span><p>${esc(p)}</p></div>`).join("");
 const tlSoon=d=>{const m=/^(\d{1,2})\.(\d{1,2})\.(\d{4})$/.exec(d);if(!m)return false;const ymd=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jerusalem"}).format(new Date());const t=`${m[3]}-${m[2].padStart(2,"0")}-${m[1].padStart(2,"0")}`;return t>ymd};
 $("tl").innerHTML=[...TIMELINE].reverse().map(([d,p])=>`<li${tlSoon(d)?' class="is-soon"':''}><span class="rows__value">${esc(d)}${tlSoon(d)?'<span class="soon-tag">בקרוב</span>':''}</span><span class="rows__name" style="font-weight:400">${esc(p)}</span></li>`).join("");
-$("ups").innerHTML=UPDATES.map(([d,p])=>`<li><span class="rows__value">${esc(d)}</span><span class="rows__name" style="font-weight:400">${esc(p)}</span></li>`).join("");
+if($("ups"))$("ups").innerHTML=UPDATES.map(([d,p])=>`<li><span class="rows__value">${esc(d)}</span><span class="rows__name" style="font-weight:400">${esc(p)}</span></li>`).join("");
 $("srcs").innerHTML=SOURCES.map(([l,u])=>`<li><a class="link" href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a></li>`).join("");
 
 /* share */
