@@ -199,7 +199,7 @@ html[data-theme="dark"] {
   .vlink::after { content: " \2197"; }
   .soon-tag { display: block; width: max-content; margin-top: 4px; font-size: 12px; line-height: 1; padding: 4px 8px; border-radius: 999px; border: 1px solid var(--accent); color: var(--ink); }
   .is-soon .rows__name { opacity: .8; }
-  .owl { display: flex; align-items: stretch; height: 38px; background: #161a20; color: #fbf7ee; font-size: 14px; position: sticky; top: var(--owl-top, 60px); z-index: 39; margin-bottom: -38px; }
+  .owl { display: flex; align-items: stretch; height: 38px; background: #161a20; color: #fbf7ee; font-size: 14px; position: sticky; top: var(--owl-top, 60px); z-index: 39; }
   .owl__tag { flex: none; display: flex; align-items: center; padding: 0 12px; background: #e2a53c; color: #2b1d04; font-weight: 600; white-space: nowrap; }
   .owl__view { flex: 1; overflow: hidden; display: flex; align-items: center; mask-image: linear-gradient(to left, transparent 0, #000 24px, #000 calc(100% - 24px), transparent 100%); -webkit-mask-image: linear-gradient(to left, transparent 0, #000 24px, #000 calc(100% - 24px), transparent 100%); }
   .owl__track { display: flex; width: max-content; animation: owl var(--owl-dur, 60s) linear infinite; }
@@ -282,7 +282,7 @@ html[data-theme="dark"] {
 <body>
 <style id="scene-css">
   .scene { position: relative; height: max(540px, calc(100svh - var(--nav-h, 64px))); overflow: hidden; background: #c9d6e3; color: #172033; isolation: isolate; }
-  html main > section.scene { min-height: 0 !important; padding: 0 !important; height: max(540px, calc(100svh - var(--nav-h, 64px))) !important; }
+  html main > section.scene { min-height: 0 !important; padding: 0 !important; height: max(540px, calc(100svh - var(--nav-h, 64px) - 38px)) !important; }
   .scene__stage { position: absolute; inset: 0; container-type: size; }
   .scene__img { --ar: 1.3913; --iw: max(114cqw, calc(114cqh * var(--ar))); --fx: .44; --fy: .64;
     position: absolute; width: var(--iw); aspect-ratio: 2016 / 1449;
@@ -322,7 +322,7 @@ html[data-theme="dark"] {
   .scene { touch-action: pan-y; }
   .scene__motion:focus-visible, .scene__cta:focus-visible { outline: 2px solid #f4c873; outline-offset: 3px; }
   @media (max-width: 760px) {
-    html main > section.scene { height: max(560px, calc(100svh - var(--nav-h, 56px) - 58px)) !important; }
+    html main > section.scene { height: max(560px, calc(100svh - var(--nav-h, 56px) - 58px - 38px)) !important; }
     .scene__img { --fx: .43; --fy: .7; --iw: max(114cqw, calc(108cqh * var(--ar))); }
     .scene__row { flex-direction: column; align-items: stretch; gap: 14px; }
     .scene__bottom { padding-top: 24vh; }
