@@ -977,7 +977,7 @@ addEventListener("resize",reChart);addEventListener("hashchange",()=>setTimeout(
 
 /* cast, timeline, sources */
 $("cgrid").innerHTML=CAST.map(([r,w,p])=>`<div><span class="role">${esc(r)}</span><span class="who">${esc(w)}</span><p>${esc(p)}</p></div>`).join("");
-$("tl").innerHTML=TIMELINE.map(([d,p])=>`<li><span class="rows__value">${esc(d)}</span><span class="rows__name" style="font-weight:400">${esc(p)}</span></li>`).join("");
+$("tl").innerHTML=[...TIMELINE].reverse().map(([d,p])=>`<li><span class="rows__value">${esc(d)}</span><span class="rows__name" style="font-weight:400">${esc(p)}</span></li>`).join("");
 $("ups").innerHTML=UPDATES.map(([d,p])=>`<li><span class="rows__value">${esc(d)}</span><span class="rows__name" style="font-weight:400">${esc(p)}</span></li>`).join("");
 $("srcs").innerHTML=SOURCES.map(([l,u])=>`<li><a class="link" href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a></li>`).join("");
 
