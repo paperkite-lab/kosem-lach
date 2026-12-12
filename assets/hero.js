@@ -73,17 +73,25 @@ if (scene) {
     const needsAsk = D && typeof D.requestPermission === "function";
     if (D && touch && !needsAsk && !still.matches) addEventListener("deviceorientation", onTilt);
     if (btn && D && touch && (needsAsk || still.matches)) {
-      btn.hidden = false;
-      let busy = false;
-      const enable = async () => {
-        if (busy) return; busy = true;
+      let remembered = false;
+      try { remembered = localStorage.getItem("hp-motion") === "on"; } catch (e) {}
+      btn.hidden = remembered;
+      let busy = false, on = false;
+      const enable = async (quiet) => {
+        if (busy || on) return; busy = true;
         let ok = true;
         if (needsAsk) { try { ok = (await D.requestPermission()) === "granted"; } catch (e) { ok = false; } }
         if (ok) {
+          on = true;
           addEventListener("deviceorientation", onTilt);
           force = true; start();
           btn.hidden = true;
-          scene.removeEventListener("click", sceneTap);
+          try { localStorage.setItem("hp-motion", "on"); } catch (e) {}
+          detach();
+        } else if (quiet === true) {
+          // the browser forgot the earlier approval: show the button again
+          try { localStorage.removeItem("hp-motion"); } catch (e) {}
+          btn.hidden = false;
         } else {
           btn.textContent = "הדפדפן לא אישר גישה לתנועת הטלפון";
           setTimeout(() => { btn.hidden = true; }, 3500);
@@ -91,8 +99,20 @@ if (scene) {
         busy = false;
       };
       const sceneTap = (e) => { if (!e.target.closest("a, button")) enable(); };
-      btn.addEventListener("click", enable);
+      // the reader already approved once: renew it silently on the first touch anywhere
+      // (iOS needs a tap to ask, but answers at once, without a prompt, once allowed)
+      const anyTouch = () => enable(true);
+      const detach = () => {
+        scene.removeEventListener("click", sceneTap);
+        removeEventListener("touchend", anyTouch, true);
+        removeEventListener("click", anyTouch, true);
+      };
+      btn.addEventListener("click", () => enable());
       scene.addEventListener("click", sceneTap);
+      if (remembered) {
+        addEventListener("touchend", anyTouch, { capture: true, passive: true });
+        addEventListener("click", anyTouch, true);
+      }
     }
     new IntersectionObserver((es) => { visible = es[0].isIntersecting; if (visible) start(); }, { threshold: 0 }).observe(scene);
     document.addEventListener("visibilitychange", () => { visible = !document.hidden; if (visible) start(); });
