@@ -58,44 +58,46 @@ if (scene) {
     }
     raf = requestAnimationFrame(frame);
   }
-  const start = () => { if (!raf && visible && !still.matches) raf = requestAnimationFrame(frame); };
-
-  function hint() {
-    const h = document.getElementById("dragHint");
-    if (!h) return;
-    h.hidden = false;
-    setTimeout(() => h.classList.add("out"), 3200);
-    setTimeout(() => { h.hidden = true; }, 4200);
-  }
+  let force = false; // the reader turned motion on by hand (overrides the reduced-motion setting)
+  const allowed = () => force || !still.matches;
+  const start = () => { if (!raf && visible && allowed()) raf = requestAnimationFrame(frame); };
+  let wired = false;
   function wireMotion() {
-    if (still.matches) return;
+    if (wired) return; wired = true;
     addEventListener("pointermove", (e) => { if (e.pointerType === "mouse") onMove(e); }, { passive: true });
     addEventListener("scroll", onScroll, { passive: true });
     onScroll();
     const D = window.DeviceOrientationEvent;
-    const coarse = matchMedia("(pointer: coarse)").matches;
-    if (D && coarse) {
-      if (typeof D.requestPermission === "function") {
-        const btn = document.getElementById("motionBtn");
-        if (btn) {
-          btn.hidden = false;
-          btn.addEventListener("click", async () => {
-            let ok = false;
-            try { ok = (await D.requestPermission()) === "granted"; } catch (e) { ok = false; }
-            if (ok) addEventListener("deviceorientation", onTilt);
-            btn.hidden = true;
-            
-          });
+    const touch = matchMedia("(pointer: coarse)").matches || navigator.maxTouchPoints > 0;
+    const btn = document.getElementById("motionBtn");
+    const needsAsk = D && typeof D.requestPermission === "function";
+    if (D && touch && !needsAsk && !still.matches) addEventListener("deviceorientation", onTilt);
+    if (btn && D && touch && (needsAsk || still.matches)) {
+      btn.hidden = false;
+      let busy = false;
+      const enable = async () => {
+        if (busy) return; busy = true;
+        let ok = true;
+        if (needsAsk) { try { ok = (await D.requestPermission()) === "granted"; } catch (e) { ok = false; } }
+        if (ok) {
+          addEventListener("deviceorientation", onTilt);
+          force = true; start();
+          btn.hidden = true;
+          scene.removeEventListener("click", sceneTap);
+        } else {
+          btn.textContent = "הדפדפן לא אישר גישה לתנועת הטלפון";
+          setTimeout(() => { btn.hidden = true; }, 3500);
         }
-      } else {
-        addEventListener("deviceorientation", onTilt);
-      }
-
+        busy = false;
+      };
+      const sceneTap = (e) => { if (!e.target.closest("a, button")) enable(); };
+      btn.addEventListener("click", enable);
+      scene.addEventListener("click", sceneTap);
     }
     new IntersectionObserver((es) => { visible = es[0].isIntersecting; if (visible) start(); }, { threshold: 0 }).observe(scene);
     document.addEventListener("visibilitychange", () => { visible = !document.hidden; if (visible) start(); });
     start();
   }
   wireMotion();
-  still.addEventListener?.("change", () => { if (still.matches) L.forEach((l) => (l.el.style.transform = "")); else wireMotion(); });
+  still.addEventListener?.("change", () => { if (still.matches && !force) L.forEach((l) => (l.el.style.transform = "")); else start(); });
 }

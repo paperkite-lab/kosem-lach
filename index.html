@@ -195,6 +195,8 @@ html[data-theme="dark"] {
   .vres p { margin: 0; font-size: var(--t-small); color: var(--muted); display: flex; justify-content: space-between; gap: var(--s-3); flex-wrap: wrap; }
   .vres p b { color: var(--ink); font-weight: 600; }
   .vcount { font-size: 12px; color: var(--muted); margin-inline-start: var(--s-2); }
+  .vlink { display: inline-block; margin-top: 4px; font-size: var(--t-small); color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
+  .vlink::after { content: " \2197"; }
   .vote-note { color: var(--muted); font-size: var(--t-small); }
   .vlegend { display: flex; gap: var(--s-4); flex-wrap: wrap; font-size: 12px; color: var(--muted); margin: 0; }
   .vlegend i { display: inline-block; vertical-align: middle; margin-inline-end: 6px; }
@@ -291,9 +293,10 @@ html[data-theme="dark"] {
   .scene .cd-cap { margin-top: 0; }
   .scene__cta { display: inline-flex; }
   .scene__start { display: inline-block; margin-inline-start: 20px; color: #fbf7ee; font-size: 15px; text-decoration: underline; text-decoration-color: rgba(244, 200, 115, .8); text-underline-offset: 5px; }
+  .scene:has(#motionBtn:not([hidden])) .scene__bottom { padding-bottom: 70px; }
   .scene__start:hover { text-decoration-color: #f4c873; }
   .scene__start:focus-visible { outline: 2px solid #f4c873; outline-offset: 3px; border-radius: 3px; }
-  .scene__motion { position: absolute; top: 14px; left: 14px; z-index: 3; font: inherit; font-size: 13px; color: #fbf7ee; background: rgba(12, 16, 24, .55); border: 1px solid rgba(255, 255, 255, .3); border-radius: 999px; padding: 7px 14px; cursor: pointer; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+  .scene__motion { position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); white-space: nowrap; z-index: 3; font: inherit; font-size: 13px; color: #fbf7ee; background: rgba(12, 16, 24, .55); border: 1px solid rgba(255, 255, 255, .3); border-radius: 999px; padding: 7px 14px; cursor: pointer; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
   .scene__hint { position: absolute; top: 14px; left: 50%; translate: -50% 0; z-index: 3; margin: 0; font-size: 13px; color: #fbf7ee; background: rgba(12, 16, 24, .55); border-radius: 999px; padding: 7px 14px; white-space: nowrap; transition: opacity .8s; pointer-events: none; }
   .scene__hint.out { opacity: 0; }
   .scene { touch-action: pan-y; }
@@ -363,7 +366,7 @@ html[data-theme="dark"] {
         </div>
       </div>
     </div>
-    <button class="scene__motion" id="motionBtn" type="button" hidden>להזיז את הטירה עם הטלפון</button>
+    <button class="scene__motion" id="motionBtn" type="button" hidden>להפעיל תנועה: הטו את הטלפון</button>
     <p class="scene__hint" id="dragHint" hidden>אפשר לגרור את האצבע על התמונה</p>
     <div class="scene__bottom">
       <div class="wrap scene__row">
@@ -424,8 +427,8 @@ html[data-theme="dark"] {
     <div class="wrap grid">
       <div class="span-5">
         <div class="section-head">
-          <h2 id="vote-h">ומה אתם חושבים? <span class="muted">הצביעו, ותראו איך הצביעו שאר הקוראים לצד הערכת המבקרים.</span></h2>
-          <p class="vote-note">ההצבעה אנונימית ולא דורשת חשבון. קול אחד לכל פריט.</p>
+          <h2 id="vote-h">ביקורת הגולשים. <span class="muted">צפו, הצביעו, ותראו איך הצביעו שאר הגולשים לצד הערכת המבקרים.</span></h2>
+          <p class="vote-note">ההצבעה אנונימית ולא דורשת חשבון. קול אחד לכל פריט. ליד כל פריט יש קישור לסרטון או לכתבה עליו.</p>
         </div>
       </div>
       <ul class="rows vote span-7" id="vlist" aria-live="polite"></ul>
@@ -575,11 +578,11 @@ const UPDATES = [
  ["7.12.2026","ראש HBO, קייסי בלויס, הודיע שהמבקרים לא יקבלו פרקים לפני השידור. ארבעת הפרקים הראשונים כבר הוקרנו לעיתונאים, ולדבריו התגובות היו \"מאוד, מאוד, מאוד חיוביות\"."]
 ];
 const METER = [
- {t:"קליפ הסעודה",d:"14.11",v:20},
- {t:"טעימה מהמוזיקה",d:"16.11",v:40},
- {t:"הטיזר הראשון",d:"25.3",v:50},
- {t:"הטריילר השני",d:"2.9",v:60},
- {t:"הטריילר האחרון",d:"8.12",v:74}
+ {t:"קליפ הסעודה",d:"14.11",v:20,u:"https://www.tvinsider.com/1303798/harry-potter-and-the-philosophers-stone-hogwarts-feast-sneak-peek-hbo/"},
+ {t:"טעימה מהמוזיקה",d:"16.11",v:40,u:"https://fictionhorizon.com/hans-zimmers-harry-potter-score-gets-its-first-taste-in-hbos-great-hall-clip/"},
+ {t:"הטיזר הראשון",d:"25.3",v:50,u:"https://www.gamesradar.com/entertainment/fantasy-shows/harry-potter-hbo-tv-teaser-trailer/"},
+ {t:"הטריילר השני",d:"2.9",v:60,u:"https://www.nbcwashington.com/entertainment/entertainment-news/harry-potter-show-new-trailer-hbo-max/4149257/"},
+ {t:"הטריילר האחרון",d:"8.12",v:74,u:"https://comicbookmovie.com/fantasy/harry-potter/harry-potter-and-the-philosophers-stone-final-trailer-teases-voldemort-fluffy-and-new-storylines-a231403"}
 ];
 const EPISODES = [
  /* n, Israel air date, v (0-100 editorial verdict, null until reviews), title, sum, pro, con, src, book (what differs from the book; optional) */
@@ -672,17 +675,17 @@ const ITEMS = [
   pro:"היו שתיארו את המוזיקה בקליפ הסעודה כמשעשעת וגחמנית, וכתבו שאם מישהו יכול להביא צליל חדש לעולם הזה, זה צימר.",
   con:"רבים השוו אותה לרעה לג'ון וויליאמס, מלחין שלושת הסרטים הראשונים. לטענתם, בלי נעימת הדוויג חסר הסימן המזוהה ביותר עם העולם הזה.",
   src:[["Variety","https://au.variety.com/?p=40502"],["tbreak","https://tbreak.com/hans-zimmer-harry-potter-score-fan-reaction/"]]},
- {tp:"ליהוקים",d:"מרץ 2026",s:"bad",t:"סנייפ: פאפא אסיידו והאיומים",
+ {tp:"ליהוקים",d:"מרץ 2026",s:"bad",vote:"פאפא אסיידו בתור סנייפ",t:"סנייפ: פאפא אסיידו והאיומים",
   sum:"אסיידו סיפר לסאנדיי טיימס שהוא מקבל איומי רצח מאז שלוהק, באפריל 2025. לדבריו, ההתעללות רק \"מתדלקת\" אותו.",
   pro:"ג'ייסון אייזקס, לוציוס מאלפוי בסרטים, כינה את הביקורת גזענית. רבים הזכירו שאסיידו הוא שחקן מוערך, שבלט בסדרה I May Destroy You.",
   con:"חלק מהמעריצים טוענים שהליהוק לא מתאים לתיאור בספר. מאז הטריילר האחרון הוויכוח עבר בעיקר להשוואות עם אלן ריקמן, סנייפ של הסרטים.",
   src:[["Hollywood Reporter","https://www.hollywoodreporter.com/tv/tv-news/paapa-essiedu-harry-potter-snape-racist-death-threats-1236543710/"],["NME","https://www.nme.com/news/tv/jason-isaacs-calls-out-racist-critics-of-snape-casting-in-new-harry-potter-tv-series-3876792"]]},
- {tp:"ליהוקים",d:"מאי 2025",s:"mix",t:"השלישייה: מקלפלין, סטנטון וסטאוט",
+ {tp:"ליהוקים",d:"מאי 2025",s:"mix",vote:"השלישייה: הארי, רון והרמיוני החדשים",t:"השלישייה: מקלפלין, סטנטון וסטאוט",
   sum:"שלושת השחקנים נבחרו מתוך יותר מ-30 אלף מועמדים. ארבלה סטנטון הגיעה מתפקיד מטילדה במחזמר \"מטילדה\" בלונדון.",
   pro:"קלטת האודישן של סטנטון זכתה לשבחים, ותמונת הארי הראשונה התקבלה בחום. מעריצים רבים קראו להגן על הילדים מפני הטרלות.",
   con:"סטנטון הותקפה בהטרלות גזעניות, ו-HBO נאלצה לחסום את התגובות בפוסט ההכרזה.",
   src:[["Inside the Magic","https://insidethemagic.net/2025/05/racist-trolls-force-hbo-to-block-harry-potter-comments-ks1/"],["Slashfilm","https://www.slashfilm.com/1874968/harry-potter-fans-arabella-stanton-perfect-hermione-acting-clip"]]},
- {tp:"ליהוקים",d:"אוגוסט 2026",s:"mix",t:"לוקהארט: ניקולס הולט עזב, קיט הרינגטון נכנס",
+ {tp:"ליהוקים",d:"אוגוסט 2026",s:"mix",vote:"קיט הרינגטון בתור לוקהארט",t:"לוקהארט: ניקולס הולט עזב, קיט הרינגטון נכנס",
   sum:"הולט לוהק בעונה 2 לתפקיד גילדרוי לוקהארט, המורה הרברבן מהספר השני, וספג ביקורת על שהצטרף לפרויקט של רולינג. לפי אתר החדשות Deadline, כעבור שבועיים הוא עזב בגלל לוחות זמנים. במקומו נכנס קיט הרינגטון, ג'ון סנואו מ'משחקי הכס', שכבר קרא את לוקהארט בספרי השמע.",
   pro:"מעריצים רבים שמחו על הבחירה בהרינגטון.",
   con:"ההחלפה נתפסה כעוד טלטלה בהפקה, ולפי אתר הבידור RealityTea הביקורת על הולט נמשכה גם אחרי שעזב.",
@@ -896,17 +899,18 @@ const AB="https://abacus.jasoncameron.dev",ABNS="kosem-lach-hbo";
 const vhash=s=>{let h=0;for(const c of String(s))h=(h*31+c.codePointAt(0))>>>0;return h.toString(36)};
 let myVotes={};try{myVotes=JSON.parse(localStorage.getItem("hp-votes")||"{}")||{}}catch(e){}
 const vCounts={};
-const vItems=()=>{const a=airedN(),eps=EPISODES.filter(e=>e.n<=a).reverse().map(e=>({k:"e"+e.n,t:"פרק "+e.n+(e.t?": "+e.t:""),v:e.v}));
- return eps.concat(METER.map(m=>({k:"m"+vhash(m.d||m.t),t:m.t,v:m.v})))};
+const vItems=()=>{const a=airedN(),eps=EPISODES.filter(e=>e.n<=a).reverse().map(e=>({k:"e"+e.n,t:"פרק "+e.n+(e.t?": "+e.t:""),v:e.v,u:(e.src&&e.src[0]&&e.src[0][1])||""}));
+ return eps.concat(METER.map(m=>({k:"m"+vhash(m.d||m.t),t:m.t,v:m.v,u:m.u||""})),ITEMS.filter(i=>i.vote).map(i=>({k:"i"+vhash(i.vote),t:i.vote,tp:i.tp,u:(i.src&&i.src[0]&&i.src[0][1])||""})))};
 const abGet=async k=>{try{const r=await fetch(AB+"/get/"+ABNS+"/"+k);if(r.status===404)return 0;if(!r.ok)throw 0;const j=await r.json();return +j.value||0}catch(e){return null}};
 const vRow=it=>{const mine=myVotes[it.k],c=vCounts[it.k],tot=c?c.up+c.down:0;
- const crit=typeof it.v==="number"?`המבקרים: ${it.v} מתוך 100`:"עוד אין הערכת מבקרים";
+ const crit=typeof it.v==="number"?`המבקרים: ${it.v} מתוך 100`:it.tp?it.tp:"עוד אין הערכת מבקרים";
  let right;
  if(mine&&c){const pct=tot?Math.round(c.up*100/tot):0;
-  right=`<div class="vres"><span class="bar" role="img" aria-label="${pct} אחוז מהקוראים אהבו${typeof it.v==="number"?", המבקרים "+it.v+" מתוך 100":""}"><i style="width:${pct?Math.max(3,pct):0}%"></i>${typeof it.v==="number"?`<span class="crit" style="right:calc(${Math.min(100,it.v)}% - 1px)"></span>`:""}</span><p><span><b>${pct}%</b> מהקוראים אהבו</span><span>${tot===1?"קול אחד":tot+" קולות"} · הצבעת "${mine==="up"?"אהבתי":"לא אהבתי"}"</span></p></div>`}
- else right=`<button class="vbtn" type="button" data-vote="up" data-k="${esc(it.k)}">אהבתי</button><button class="vbtn" type="button" data-vote="down" data-k="${esc(it.k)}">לא אהבתי</button>${c&&tot?`<span class="vcount">${tot===1?"הצביע קורא אחד":tot+" הצביעו"}</span>`:""}`;
- return `<li data-k="${esc(it.k)}"><div class="vt"><span class="rows__name">${esc(it.t)}</span><small>${esc(crit)}</small></div><div class="vb">${right}</div></li>`};
-const drawVotes=()=>{const items=vItems();$("vlist").innerHTML=items.map(vRow).join("")+`<li class="vfoot"><p class="vlegend"><span><i class="k1"></i>הקוראים</span><span><i class="k2"></i>המבקרים</span></p></li>`};
+  right=`<div class="vres"><span class="bar" role="img" aria-label="${pct} אחוז מהגולשים אהבו${typeof it.v==="number"?", המבקרים "+it.v+" מתוך 100":""}"><i style="width:${pct?Math.max(3,pct):0}%"></i>${typeof it.v==="number"?`<span class="crit" style="right:calc(${Math.min(100,it.v)}% - 1px)"></span>`:""}</span><p><span><b>${pct}%</b> מהגולשים אהבו</span><span>${tot===1?"קול אחד":tot+" קולות"} · הצבעת "${mine==="up"?"אהבתי":"לא אהבתי"}"</span></p></div>`}
+ else right=`<button class="vbtn" type="button" data-vote="up" data-k="${esc(it.k)}">אהבתי</button><button class="vbtn" type="button" data-vote="down" data-k="${esc(it.k)}">לא אהבתי</button>${c&&tot?`<span class="vcount">${tot===1?"הצביע גולש אחד":tot+" הצביעו"}</span>`:""}`;
+ const link=/^https:\/\//.test(it.u)?`<a class="vlink" href="${esc(it.u)}" target="_blank" rel="noopener">${it.k[0]==="e"?"לביקורות על הפרק":it.k[0]==="i"?"לכתבה":"לצפייה ולכתבה"}</a>`:"";
+ return `<li data-k="${esc(it.k)}"><div class="vt"><span class="rows__name">${esc(it.t)}</span><small>${esc(crit)}</small>${link}</div><div class="vb">${right}</div></li>`};
+const drawVotes=()=>{const items=vItems();$("vlist").innerHTML=items.map(vRow).join("")+`<li class="vfoot"><p class="vlegend"><span><i class="k1"></i>הגולשים</span><span><i class="k2"></i>המבקרים</span></p></li>`};
 let vLoaded=false;
 const loadVotes=async()=>{if(vLoaded)return;vLoaded=true;const items=vItems();
  await Promise.all(items.map(async it=>{const[u,d]=await Promise.all([abGet(it.k+"-up"),abGet(it.k+"-down")]);if(u!=null&&d!=null)vCounts[it.k]={up:u,down:d}}));
@@ -1015,7 +1019,7 @@ const shareImage=async()=>{const W=1080,H=1350,c=document.createElement("canvas"
 (async()=>{let dl=null;try{dl=window.claude&&window.claude.use?await window.claude.use("downloads"):null}catch(e){}
  const plainSave=async({filename,data})=>{
   const f=new File([data],filename,{type:data.type||"application/octet-stream"});
-  if(/\.png$/.test(filename)&&navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f],title:"קוסם לך?"});return}catch(e){if(e&&e.name==="AbortError")throw e}}
+  if(/\.png$/.test(filename)&&navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f],title:"קוסם לך?",text:"קוסם לך? כל הביקורות על הארי פוטר של HBO, במקום אחד:\n"+SITE_URL});return}catch(e){if(e&&e.name==="AbortError")throw e}}
   const u=URL.createObjectURL(f),a=document.createElement("a");a.href=u;a.download=filename;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),4000)};
  const saver=dl?(o=>dl.save(o)):plainSave;
  const save=async(btn,filename,make,done)=>{const was=btn.textContent;btn.disabled=true;
