@@ -1,4 +1,4 @@
-// Layered castle scene: depth parallax from pointer, device tilt and scroll, with a gentle idle drift.
+// Layered castle scene. Phone: depth parallax from tilt with a gentle idle drift. Computer: still picture, candles bob; both ease away on scroll.
 const scene = document.getElementById("scene");
 if (scene) {
   const q = (s) => scene.querySelector(s);
@@ -41,10 +41,13 @@ if (scene) {
   const onUp = () => { drag = null; };
   const onScroll = () => { sp = clamp(scrollY / Math.max(1, scene.offsetHeight), 0, 1); };
 
+  // computer (no touch): the picture holds still; only the candles bob (CSS) and the scene eases away on scroll
+  const desk = !(matchMedia("(pointer: coarse)").matches || navigator.maxTouchPoints > 0);
   function frame(t) {
     raf = 0;
     if (!visible) return;
-    if (t - lastInput > 2600) { // idle: drift like air moving
+    if (desk) { tx = 0; ty = 0; }
+    else if (t - lastInput > 2600) { // idle: drift like air moving
       tx = Math.sin(t / 3900) * 0.55 + Math.sin(t / 1700) * 0.08; ty = Math.sin(t / 5100) * 0.34;
     }
     cx += (tx - cx) * 0.06; cy += (ty - cy) * 0.06; csp += (sp - csp) * 0.18;
@@ -64,7 +67,6 @@ if (scene) {
   let wired = false;
   function wireMotion() {
     if (wired) return; wired = true;
-    addEventListener("pointermove", (e) => { if (e.pointerType === "mouse") onMove(e); }, { passive: true });
     addEventListener("scroll", onScroll, { passive: true });
     onScroll();
     const D = window.DeviceOrientationEvent;
