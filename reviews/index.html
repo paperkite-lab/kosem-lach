@@ -73,6 +73,7 @@ html[data-theme="dark"] {
   }
 }
 </style>
+<script>(function(){var d=document.documentElement,w=0;function f(){if(innerWidth===w)return;w=innerWidth;d.classList.toggle("short-vp",innerHeight<=700)}f();addEventListener("resize",f)})()</script>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <!-- page CSS: views, right-to-left fixes, countdown, meter, collapsible reviews, share sheet -->
 <style>
@@ -353,16 +354,17 @@ html[data-theme="dark"] {
     .scene__motion { bottom: auto; top: 64px; left: 14px; transform: none; width: 40px; height: 40px; padding: 0; border-radius: 50%; font-size: 0; display: grid; place-items: center; }
     .scene__motion[hidden] { display: none; }
   }
-  @media (max-width: 760px) and (max-height: 700px) {
-    .scene__row { gap: 8px; }
-    .scene .cd b { font-size: 26px; }
-    .scene__lead { font-size: 14px; line-height: 1.45; }
-    .scene__motion::before { content: ""; width: 18px; height: 18px; background: currentColor; -webkit-mask: var(--tilt-ic) center / contain no-repeat; mask: var(--tilt-ic) center / contain no-repeat; }
-    .scene__lead { font-size: 15px; margin-bottom: 0; }
-    .scene__cta { display: flex; justify-content: center; order: 3; margin-top: 4px; }
-    .scene__start { order: 4; text-align: center; margin: 0; }
-    .scene__copy { display: contents; }
-    .scene .cd { justify-content: flex-start; }
+  /* short phones: decided once by a script (html.short-vp), not by max-height, so the browser bar sliding while scrolling can't reorder the hero */
+  @media (max-width: 760px) {
+    html.short-vp .scene__row { gap: 8px; }
+    html.short-vp .scene .cd b { font-size: 26px; }
+    html.short-vp .scene__lead { font-size: 14px; line-height: 1.45; }
+    html.short-vp .scene__motion::before { content: ""; width: 18px; height: 18px; background: currentColor; -webkit-mask: var(--tilt-ic) center / contain no-repeat; mask: var(--tilt-ic) center / contain no-repeat; }
+    html.short-vp .scene__lead { font-size: 15px; margin-bottom: 0; }
+    html.short-vp .scene__cta { display: flex; justify-content: center; order: 3; margin-top: 4px; }
+    html.short-vp .scene__start { order: 4; text-align: center; margin: 0; }
+    html.short-vp .scene__copy { display: contents; }
+    html.short-vp .scene .cd { justify-content: flex-start; }
   }
   @media (prefers-reduced-motion: reduce) {
     .cdl, .cdl .fl, .cdl::before { animation: none; }
