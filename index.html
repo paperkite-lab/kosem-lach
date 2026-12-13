@@ -293,6 +293,12 @@ html[data-theme="dark"] {
   .scene .ly { object-fit: cover; user-select: none; -webkit-user-drag: none; }
   .cdl { position: absolute; left: var(--x); top: var(--y); width: var(--w); animation: bob var(--t) ease-in-out var(--d) infinite; }
   .cdl img { display: block; width: 100%; height: auto; }
+  /* wide screens crop the top of the picture: bring the candles down into the visible sky, keep them above the headline */
+  @media (min-width: 900px) {
+    .cdls { top: calc((var(--iw) / var(--ar) - 100cqh) * var(--fy) + 80px); }
+    .cdl { top: calc(var(--y) * .6); }
+    .cdls--near .cdl:nth-child(2) { display: none; }
+  }
   .cdl .fl { position: absolute; inset: 0; transform-origin: 49% var(--o); animation: flick 2.3s steps(1, end) var(--d) infinite, sway 3.1s ease-in-out var(--d) infinite alternate; mix-blend-mode: screen; }
   .cdl::before { content: ""; position: absolute; left: 49%; top: var(--o); width: 360%; aspect-ratio: 1; translate: -50% -58%; border-radius: 50%;
     background: radial-gradient(closest-side, rgba(255, 196, 110, .42), rgba(255, 170, 80, .12) 55%, transparent); mix-blend-mode: screen; animation: glow 2.9s ease-in-out var(--d) infinite alternate; pointer-events: none; }
@@ -1173,6 +1179,6 @@ matchMedia("(prefers-color-scheme: dark)").addEventListener("change",syncThemeBt
 <script type="module" src="assets/system.js"></script>
 <script type="module" src="assets/motion/motion.js"></script>
 <script type="module" src="assets/layout/layout.js"></script>
-<script type="module" src="assets/hero.js"></script>
+<script type="module" src="assets/hero.js?v=3"></script>
 </body>
 </html>
