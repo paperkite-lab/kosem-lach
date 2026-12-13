@@ -607,13 +607,13 @@ html[data-theme="dark"] {
   </div>
 </footer>
 
-<button class="btn btn--primary fab" id="fab" type="button" aria-haspopup="dialog">שיתוף העדכון</button>
+<button class="btn btn--primary fab" id="fab" type="button" aria-haspopup="dialog">שיתוף האתר</button>
 <div class="sheet" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgT">
   <div class="sheet__box">
-    <div class="sheet__head"><h2 id="dlgT">לשתף את העדכון של היום</h2><button class="x" id="xbtn" type="button" aria-label="סגירה">×</button></div>
-    <p class="muted-p">סיכום קצר לוואטסאפ, עם העדכון האחרון, הזמן שנשאר עד הבכורה וקישור לאתר.</p>
+    <div class="sheet__head"><h2 id="dlgT">לשתף את האתר</h2><button class="x" id="xbtn" type="button" aria-label="סגירה">×</button></div>
+    <p class="muted-p">הודעה קצרה לוואטסאפ עם קישור לאתר. היא נשארת נכונה גם למי שיקרא אותה בעוד כמה ימים.</p>
     <pre id="shareText"></pre>
-    <div class="btn-row"><a class="btn btn--primary" id="waBtn" href="https://wa.me/" target="_blank" rel="noopener">שליחה בוואטסאפ</a><button class="btn btn--secondary" id="copyBtn" type="button">העתקת הסיכום</button><button class="btn btn--secondary" id="imgBtn" type="button" hidden>תמונה לשיתוף</button></div>
+    <div class="btn-row"><a class="btn btn--primary" id="waBtn" href="https://wa.me/" target="_blank" rel="noopener">שליחה בוואטסאפ</a><button class="btn btn--secondary" id="copyBtn" type="button">העתקת ההודעה</button><button class="btn btn--secondary" id="imgBtn" type="button" hidden>תמונה לשיתוף</button></div>
     <p class="t-small muted-p" id="copyMsg" role="status">הקישור פתוח לכל מי שמקבל אותו, גם בלי חשבון.</p>
   </div>
 </div>
@@ -1153,14 +1153,21 @@ $("srcs").innerHTML=SOURCES.map(([l,u])=>`<li><a class="link" href="${esc(u)}" t
 
 /* share */
 const fab=$("fab"),dlg=$("dlg");
-const shareText=()=>{const now=Date.now(),n=EV.find(e=>e.ts>now);
- const when=!n?"כל שמונת הפרקים כבר זמינים ב-HBO Max.":n.premiere?(dayDiff(now,n.ts)>=1?`עוד ${days(dayDiff(now,n.ts))} לבכורה: יום שישי, 25.12, ב-10:00 לפי שעון ישראל, ב-HBO Max.`:"הבכורה היום ב-10:00 לפי שעון ישראל, ב-HBO Max."):`${n.t} עולה ${rel(n.ts,now)} לפי שעון ישראל, ב-HBO Max.`;
- return `קוסם לך? הארי פוטר של HBO – עדכון ${UPDATED}\n\n${UPDATES[0][1]}\n\n${when}\n\nכל הביקורות והתגובות, במקום אחד:\n${SITE_URL}`};
+/* WhatsApp text: no relative times or update stamps, so it stays true whenever it is read */
+const shareText=()=>{const now=Date.now(),dm=ts=>{const p=new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Jerusalem",day:"numeric",month:"numeric"}).formatToParts(new Date(ts));return +p.find(x=>x.type==="day").value+"."+(+p.find(x=>x.type==="month").value)};
+ const wd=ts=>new Intl.DateTimeFormat("he-IL",{timeZone:"Asia/Jerusalem",weekday:"long"}).format(new Date(ts));
+ const eps=EV.filter(e=>e.ep),last=eps.filter(e=>e.ts<=now).pop(),head="קוסם לך? כל מה שצריך לדעת על הארי פוטר של HBO, בעברית 🪄";
+ if(!last)return `${head}\n\nהבכורה: יום שישי, 25.12, ב-10:00 ב-HBO Max.\nאחר כך פרק חדש בכל יום שני.\n\nהחדשות, הביקורות והליהוקים במקום אחד:\n${SITE_URL}`;
+ const n=Math.max(...eps.filter(e=>e.ts<=now).map(e=>e.ep)),all=n>=EPISODES.length;
+ const line=last.premiere?`שני הפרקים הראשונים עלו ב-${dm(last.ts)} ב-HBO Max.`:`פרק ${n} עלה ב-${dm(last.ts)} ב-HBO Max.`;
+ const nx=eps.find(e=>e.ts>now),hm=ts=>new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Jerusalem",hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date(ts));
+ const nextLine=nx?`\nהפרק הבא, פרק ${nx.ep}, עולה ב${wd(nx.ts)}, ${dm(nx.ts)}, ב-${hm(nx.ts)} לפי שעון ישראל.`:"";
+ return `${head}\n\n${line}${all?" העונה הראשונה הסתיימה.":""}${nextLine}\n\nמה המבקרים והצופים אמרו על הפרקים, בלי ספוילרים:\n${SITE_URL}`};
 const openD=()=>{const t=shareText();$("shareText").textContent=t;$("waBtn").href="https://wa.me/?text="+encodeURIComponent(t);dlg.classList.add("open");$("xbtn").focus()};
 const closeD=()=>{dlg.classList.remove("open");fab.focus()};
 fab.onclick=openD;$("xbtn").onclick=closeD;dlg.onclick=e=>{if(e.target===dlg)closeD()};
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&dlg.classList.contains("open"))closeD()});
-$("copyBtn").onclick=async()=>{try{await navigator.clipboard.writeText(shareText());$("copyMsg").textContent="הסיכום הועתק"}catch(e){const r=document.createRange();r.selectNodeContents($("shareText"));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);$("copyMsg").textContent="הטקסט מסומן. אפשר להעתיק אותו ידנית."}};
+$("copyBtn").onclick=async()=>{try{await navigator.clipboard.writeText(shareText());$("copyMsg").textContent="ההודעה הועתקה"}catch(e){const r=document.createRange();r.selectNodeContents($("shareText"));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);$("copyMsg").textContent="הטקסט מסומן. אפשר להעתיק אותו ידנית."}};
 addEventListener("scroll",()=>{const v=location.hash.slice(1)||document.documentElement.dataset.view0||"home";fab.style.visibility=((v==="home")&&scrollY<innerHeight*.5)?"hidden":"visible"},{passive:true});
 
 /* files to save: the season in a calendar file, and the update as a picture. Shown only where the viewer allows saving files. */
