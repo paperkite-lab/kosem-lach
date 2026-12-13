@@ -116,6 +116,7 @@ def main():
     store["seen"] = (store["seen"] + [x["link"] for x in fresh])[-1500:]
     store["drafts"] = store["drafts"][-200:]
     store["updated"] = stamp
+    os.makedirs(os.path.dirname(DRAFTS), exist_ok=True)
     with open(DRAFTS, "w", encoding="utf-8") as f:
         json.dump(store, f, ensure_ascii=False, indent=1)
     print("drafts added:", added)
