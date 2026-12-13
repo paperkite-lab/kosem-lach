@@ -913,7 +913,8 @@ const rel=(ts,now)=>{const dd=dayDiff(now,ts);
  if(dd<7)return "יום "+wd(ts)+", "+hm(ts);
  return dm(ts)};
 const state=now=>{
- const next=EV.find(e=>e.ts>now),past=EV.filter(e=>e.ts<=now).pop();
+ /* headline follows the episode schedule only (events with ep); other dated events show in "מה הלאה" */
+ const EPS=EV.filter(e=>e.ep),next=EPS.find(e=>e.ts>now),past=EPS.filter(e=>e.ts<=now).pop();
  const aired=past?past.ep:0;
  let h,p;
  const pd=dayDiff(now,premiere.ts);
@@ -936,12 +937,14 @@ const state=now=>{
  if(HEADLINE&&HEADLINE.d===ilDate(now)){h=HEADLINE.h||h;p=HEADLINE.p||p}
  return{h,p,next}};
 let cdTarget=null;
+const premAt=now=>{const e=EV.find(e=>e.premiere);return e&&e.ts>now?e:null};
 const render=()=>{const now=Date.now(),s=state(now);
  if($("hero-h").textContent!==s.h)$("hero-h").textContent=s.h;
  if($("heroLead").textContent!==s.p)$("heroLead").textContent=s.p;
- cdTarget=s.next?s.next.ts:null;
- $("cd").hidden=$("cdCap").hidden=!s.next;
- if(s.next){const cap=s.next.premiere?"עד הבכורה":"עד "+s.next.t;$("cdCap").textContent=cap;$("cd").setAttribute("aria-label","ספירה לאחור "+cap)}
+ /* the countdown runs only to the series premiere; other events appear in "מה הלאה" */
+ const prem=premAt(now);cdTarget=prem?prem.ts:null;
+ $("cd").hidden=$("cdCap").hidden=!prem;
+ if(prem){$("cdCap").textContent="עד הבכורה";$("cd").setAttribute("aria-label","ספירה לאחור עד הבכורה")}
  const up=EV.filter(e=>e.ts>now).slice(0,3).map(e=>[e.t,rel(e.ts,now)]);
  const upEv=EV.filter(e=>e.ts>now).slice(0,3);
  const rows=SOON.map(([t,w])=>[t,w,null]).concat(upEv.map(e=>[e.t,rel(e.ts,now),e])).slice(0,4);
@@ -1123,7 +1126,7 @@ addEventListener("scroll",()=>{const v=location.hash.slice(1)||"home";fab.style.
 
 /* files to save: the season in a calendar file, and the update as a picture. Shown only where the viewer allows saving files. */
 const icsFile=()=>{const L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//kosem-lach//he","CALSCALE:GREGORIAN"];
- EV.filter(e=>e.ts>Date.now()).forEach((e,i)=>{L.push("BEGIN:VEVENT","UID:hp-hbo-"+e.at.replace(/\W/g,"")+"@kosem-lach","DTSTAMP:"+icsT(Date.now()),"DTSTART:"+icsT(e.ts),"DTEND:"+icsT(e.ts+3600e3*(e.premiere?2:1)),"SUMMARY:הארי פוטר של HBO: "+e.t,"DESCRIPTION:עולה ב-HBO Max. כל הביקורות: "+SITE_URL,"END:VEVENT")});
+ EV.filter(e=>e.ep&&e.ts>Date.now()).forEach((e,i)=>{L.push("BEGIN:VEVENT","UID:hp-hbo-"+e.at.replace(/\W/g,"")+"@kosem-lach","DTSTAMP:"+icsT(Date.now()),"DTSTART:"+icsT(e.ts),"DTEND:"+icsT(e.ts+3600e3*(e.premiere?2:1)),"SUMMARY:הארי פוטר של HBO: "+e.t,"DESCRIPTION:עולה ב-HBO Max. כל הביקורות: "+SITE_URL,"END:VEVENT")});
  L.push("END:VCALENDAR");return L.join("\r\n")};
 const wrapLines=(ctx,text,maxW)=>{const words=String(text).split(/\s+/),out=[];let line="";
  for(const w of words){const t=line?line+" "+w:w;if(ctx.measureText(t).width>maxW&&line){out.push(line);line=w}else line=t}
@@ -1138,8 +1141,8 @@ const shareImage=async()=>{const W=1080,H=1350,c=document.createElement("canvas"
  const F='"Noto Sans Hebrew", "Archivo", sans-serif',now=Date.now(),s=state(now);x.direction="rtl";x.textAlign="right";x.textBaseline="alphabetic";
  let y=640;x.fillStyle="#f4c873";x.font="600 34px "+F;x.fillText("קוסם לך?",W-72,y);y+=86;
  x.fillStyle="#fbf7ee";x.font="600 64px "+F;wrapLines(x,s.h,W-144).slice(0,3).forEach(l=>{x.fillText(l,W-72,y);y+=78});
- if(s.next){const sec=Math.max(0,Math.floor((s.next.ts-now)/1000)),dd=Math.floor(sec/86400),hh=Math.floor(sec%86400/3600);
-  y+=18;x.fillStyle="#f4c873";x.font="500 38px "+F;x.fillText((s.next.premiere?"עד הבכורה: ":"עד "+s.next.t+": ")+(dd?days(dd)+" ו-":"")+hh+" שעות",W-72,y);y+=40}
+ const prem=premAt(now);if(prem){const sec=Math.max(0,Math.floor((prem.ts-now)/1000)),dd=Math.floor(sec/86400),hh=Math.floor(sec%86400/3600);
+  y+=18;x.fillStyle="#f4c873";x.font="500 38px "+F;x.fillText("עד הבכורה: "+(dd?days(dd)+" ו-":"")+hh+" שעות",W-72,y);y+=40}
  y+=34;x.fillStyle="rgba(251,247,238,.86)";x.font="400 34px "+F;wrapLines(x,UPDATES[0][1],W-144).slice(0,5).forEach(l=>{x.fillText(l,W-72,y);y+=50});
  x.fillStyle="rgba(251,247,238,.6)";x.font="400 26px "+F;x.fillText("כל הביקורות על הסדרה, במקום אחד · עודכן "+UPDATED,W-72,H-92);
  x.font="400 20px "+F;x.fillText("צילום: Jules Marvin Eguilos, דרך Unsplash",W-72,H-54);
