@@ -219,6 +219,13 @@ html[data-theme="dark"] {
   @media (prefers-reduced-motion: reduce) { .owl__track { animation: none; } .owl__view { overflow-x: auto; scrollbar-width: none; mask-image: none; -webkit-mask-image: none; } .owl__pause { display: none; } }
   details.flash > summary { animation: flash 1.6s ease-out 1; }
   @keyframes flash { 0%, 40% { background: color-mix(in srgb, var(--accent) 22%, transparent); } 100% { background: transparent; } }
+  .pk { display: inline-flex; align-items: center; gap: 6px; color: inherit; text-decoration: none; white-space: nowrap; }
+  .pk svg { width: 20px; height: 20px; flex: none; transition: transform .3s ease; }
+  .pk bdi { font-weight: 500; color: var(--ink); }
+  .pk:hover bdi { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
+  .pk:hover svg { transform: rotate(-8deg) translateY(-1px); }
+  html[data-theme="dark"] .pk svg circle { fill: #2b313b; }
+  @media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .pk svg circle { fill: #2b313b; } }
   .vote-note { color: var(--muted); font-size: var(--t-small); }
   .vlegend { display: flex; gap: var(--s-4); flex-wrap: wrap; font-size: 12px; color: var(--muted); margin: 0; }
   .vlegend i { display: inline-block; vertical-align: middle; margin-inline-end: 6px; }
@@ -581,6 +588,7 @@ html[data-theme="dark"] {
       <div class="footer__legal">
         <span>האתר מתעדכן כמה פעמים ביום עד סוף העונה</span>
         <span class="credits">צילום: Jules Marvin Eguilos, דרך Unsplash</span>
+        <a class="pk" href="https://github.com/paperkite-lab" target="_blank" rel="noopener">נבנה ב-<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="28" cy="36" r="24" fill="#1a1d23"/><g transform="rotate(32 38 22)"><path d="M38 0 L51 17 L38 38 Z" fill="#f4c873"/><path d="M38 0 L25 17 L38 38 Z" fill="#e2a53c"/></g><path d="M27 39 Q19 46 23 51 T11 60" fill="none" stroke="#f4c873" stroke-width="3.6" stroke-linecap="round"/></svg><bdi>paperkite.lab</bdi></a>
       </div>
     </div>
   </div>
