@@ -4,11 +4,8 @@
 <meta charset="utf-8">
 <style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>קוסם לך? – הביקורות על הארי פוטר של HBO</title>
-<meta name="claude:search" content="קוסם לך? אתר מעריצים בעברית שמרכז את הביקורות והתגובות לסדרת הארי פוטר של HBO, מהטריילר הראשון ועד הפרק האחרון. עמוד סקירה קצר עם ספירה לאחור, שורה תחתונה ומד אווירה, ועמודים נפרדים לביקורות מקופלות, ליהוקים, ציר זמן ומקורות. שחור וארגמן עם צילום נוף הררי. דומה לאתר פרימיירה של סדרה או למגזין טלוויזיה.">
+<title>הארי פוטר של HBO: ביקורות, ליהוקים ומתי עולה כל פרק | קוסם לך?</title>
 <meta name="description" content="כל מה שצריך לדעת על סדרת הארי פוטר של HBO, שעולה ב-25.12: טריילרים, ליהוקים, מוזיקה והמחלוקת סביב רולינג. מתעדכן כמה פעמים ביום.">
-<meta name="site-kind" content="gaming">
-<meta name="page-type" content="software">
 <meta name="theme-color" content="#edf0f3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
 <script>try{var t=localStorage.getItem("hp-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
@@ -20,6 +17,8 @@
 <meta property="og:title" content="קוסם לך? כל מה שצריך לדעת על הארי פוטר של HBO">
 <meta property="og:description" content="מה כותבים על הסדרה, בעד ונגד, במקום אחד. מתעדכן כמה פעמים ביום.">
 <meta property="og:url" content="https://paperkite-lab.github.io/kosem-lach/">
+<link rel="canonical" href="https://paperkite-lab.github.io/kosem-lach/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"קוסם לך?","url":"https://paperkite-lab.github.io/kosem-lach/","inLanguage":"he","description":"אתר מעריצים בעברית שמרכז את הביקורות והתגובות לסדרת הארי פוטר של HBO.","publisher":{"@type":"Organization","name":"paperkite.lab","url":"https://github.com/paperkite-lab"}},{"@type":"TVSeries","name":"הארי פוטר","alternateName":["Harry Potter","Harry Potter and the Philosopher's Stone (HBO)"],"startDate":"2026-12-25","numberOfEpisodes":8,"productionCompany":{"@type":"Organization","name":"HBO"},"inLanguage":"en"}]}</script>
 <meta property="og:image" content="https://paperkite-lab.github.io/kosem-lach/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -1139,7 +1138,7 @@ const closeD=()=>{dlg.classList.remove("open");fab.focus()};
 fab.onclick=openD;$("xbtn").onclick=closeD;dlg.onclick=e=>{if(e.target===dlg)closeD()};
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&dlg.classList.contains("open"))closeD()});
 $("copyBtn").onclick=async()=>{try{await navigator.clipboard.writeText(shareText());$("copyMsg").textContent="הסיכום הועתק"}catch(e){const r=document.createRange();r.selectNodeContents($("shareText"));const sel=getSelection();sel.removeAllRanges();sel.addRange(r);$("copyMsg").textContent="הטקסט מסומן. אפשר להעתיק אותו ידנית."}};
-addEventListener("scroll",()=>{const v=location.hash.slice(1)||"home";fab.style.visibility=((v==="home")&&scrollY<innerHeight*.5)?"hidden":"visible"},{passive:true});
+addEventListener("scroll",()=>{const v=location.hash.slice(1)||document.documentElement.dataset.view0||"home";fab.style.visibility=((v==="home")&&scrollY<innerHeight*.5)?"hidden":"visible"},{passive:true});
 
 /* files to save: the season in a calendar file, and the update as a picture. Shown only where the viewer allows saving files. */
 const icsFile=()=>{const L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//kosem-lach//he","CALSCALE:GREGORIAN"];
@@ -1178,7 +1177,7 @@ const shareImage=async()=>{const W=1080,H=1350,c=document.createElement("canvas"
  const mb=$("imgBtn");mb.hidden=false;
  mb.onclick=()=>save(mb,"kosem-lach-update.png",shareImage,t=>{$("copyMsg").textContent=t})})();
 
-show(location.hash.slice(1)||"home",false);
+show(location.hash.slice(1)||document.documentElement.dataset.view0||"home",false);
 
 /* light / dark switch: follows the device until the reader picks one */
 const isDark=()=>{const t=document.documentElement.dataset.theme;return t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches};
