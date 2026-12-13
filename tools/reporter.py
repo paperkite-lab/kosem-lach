@@ -10,7 +10,7 @@ from email.utils import parsedate_to_datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DRAFTS = os.path.join(ROOT, "data", "drafts.json")
 KEY = os.environ.get("GEMINI_API_KEY", "")
-MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
+MODELS = [m for m in os.environ.get("GEMINI_MODEL", "gemini-flash-latest,gemini-flash-lite-latest,gemini-2.5-flash").split(",") if m]
 QUERIES = [
     ("HBO Harry Potter series", "en-US", "US", "US:en"),
     ("Harry Potter HBO episode", "en-US", "US", "US:en"),
@@ -20,9 +20,9 @@ QUERIES = [
 MAX_AGE = timedelta(hours=48)
 UA = {"User-Agent": "Mozilla/5.0 (kosem-lach news reporter)"}
 
-def fetch(url, data=None, headers=None):
+def fetch(url, data=None, headers=None, timeout=40):
     req = urllib.request.Request(url, data=data, headers={**UA, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=40) as r:
+    with urllib.request.urlopen(req, timeout=timeout) as r:
         return r.read()
 
 def news():
@@ -76,14 +76,16 @@ def gemini(items):
             ensure_ascii=False)}]}],
         "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3},
     }).encode()
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
-    for attempt in range(3):
+    for attempt in range(4):
+        model = MODELS[attempt % len(MODELS)]
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
-            r = json.loads(fetch(url, body, {"Content-Type": "application/json", "x-goog-api-key": KEY}))
+            r = json.loads(fetch(url, body, {"Content-Type": "application/json", "x-goog-api-key": KEY}, timeout=150))
             text = r["candidates"][0]["content"]["parts"][0]["text"]
+            print("answered by", model)
             return json.loads(text)
         except Exception as e:
-            print("gemini attempt", attempt + 1, "failed:", str(e)[:200]); time.sleep(20)
+            print("gemini", model, "failed:", str(e)[:200]); time.sleep(15)
     return None
 
 def main():
