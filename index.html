@@ -1022,6 +1022,18 @@ document.addEventListener("click",e=>{const b=e.target.closest("[data-watch]");i
 
 /* reader vote: anonymous counters on a free counting service, one vote per item per browser */
 const AB="https://abacus.jasoncameron.dev",ABNS="kosem-lach-hbo";
+/* visit counter (not shown on the page): visits = one per browser session, visitors = first visit from this browser,
+   day-YYYYMMDD = visits per Israeli day, from-<source> = where the visit came from */
+{const hit=k=>{try{fetch(AB+"/hit/"+ABNS+"/"+k,{keepalive:true}).catch(()=>{})}catch(e){}};
+ let fresh=true;try{fresh=!sessionStorage.getItem("hp-v");sessionStorage.setItem("hp-v","1")}catch(e){}
+ if(fresh&&!/^(localhost|127\.)/.test(location.hostname)&&!navigator.webdriver){
+  hit("visits");
+  try{if(!localStorage.getItem("hp-u")){localStorage.setItem("hp-u","1");hit("visitors")}}catch(e){}
+  const day=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jerusalem"}).format(new Date()).replace(/-/g,"");hit("day-"+day);
+  const r=document.referrer,ua=navigator.userAgent;
+  const src=/WhatsApp/i.test(ua)?"whatsapp":/FBAN|FBAV|Instagram/i.test(ua)?"facebook":!r?"direct":/google\./.test(r)?"google":/facebook\.|fb\./.test(r)?"facebook":/whatsapp/.test(r)?"whatsapp":/t\.co|twitter|x\.com/.test(r)?"x":/reddit/.test(r)?"reddit":"other";
+  hit("from-"+src);
+ }}
 const vhash=s=>{let h=0;for(const c of String(s))h=(h*31+c.codePointAt(0))>>>0;return h.toString(36)};
 let myVotes={};try{myVotes=JSON.parse(localStorage.getItem("hp-votes")||"{}")||{}}catch(e){}
 const vCounts={};
