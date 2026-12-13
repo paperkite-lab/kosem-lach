@@ -592,7 +592,7 @@ html[data-theme="dark"] {
 <script>
 {
 /* ===== DATA – the daily update edits only this block ===== */
-const UPDATED = "13.12.2026, 07:56";
+const UPDATED = "13.12.2026, 08:02";
 /* TICKER: "דואר ינשופים" – the running news bar under the menu, newest first, 5–8 lines.
    d: "D.M"; t: one precise, self-contained Hebrew sentence (who + what, no vague teasers); go: the exact t of the ITEMS row it opens. */
 const TICKER = [
@@ -673,7 +673,9 @@ const GLOSS = {
  "שרביט הבכור":"שרביט אגדי ורב עוצמה שנמצא בידי דמבלדור.",
  "ארתור וויזלי":"אביו של רון, עובד במשרד הקסמים שמוקסם מחפצים של אנשים רגילים.",
  "מירטל המייבבת":"רוח רפאים של תלמידה שגרה בשירותי הבנות בהוגוורטס.",
- "קולין קריבי":"תלמיד צעיר שמעריץ את הארי ומצלם אותו בלי הפסקה."
+ "קולין קריבי":"תלמיד צעיר שמעריץ את הארי ומצלם אותו בלי הפסקה.",
+ "הקונדסאים":"חבורת החברים של ג'יימס פוטר, אביו של הארי, בימי לימודיהם בהוגוורטס.",
+ "ראלף פיינס":"השחקן שגילם את וולדמורט בסרטים."
 };
 /* ITEMS may carry ep:N (a review of episode N). Such rows stay hidden behind the "no spoilers" switch until the reader marks episode N as watched. */
 const TOPICS = ["הכול","טריילרים וקליפים","ליהוקים","היוצרים וההבטחות","מוזיקה","מחלוקת רולינג","שינויים מהספר","בתקשורת בישראל"];
@@ -708,6 +710,11 @@ const ITEMS = [
   pro:"פיבס הפך לנושא השיחה המרכזי, והתגובות אליו נלהבות. באתר המעריצים Winter is Coming כתבו שהטריילר הרגיע חלק מהחששות, וערוצי יוטיוב של מעריצים, כמו Brett's Thoughts, כינו אותו מדהים.",
   con:"ההשוואות לסרט הגיעו מיד: האגריד מגושם יותר, הוגוורטס צבועה בגוונים קרים, ולסנייפ חסרה השלווה הקפואה של אלן ריקמן, שגילם אותו בסרטים. אחרים שאלו למה עיבוד שהובטח כנאמן לספר מוסיף סיפורים שאין בו.",
   src:[["TheWrap","https://thewrap.com/creative-content/tv-shows/harry-potter-hbo-final-trailer"],["Winter is Coming","https://winteriscoming.net/final-harry-potter-trailer-eases-concerns"],["Martin Cid","https://www.martincid.com/tv-shows/harry-potter-hbo-final-trailer-voldemort-peeves/"]]},
+ {tp:"היוצרים וההבטחות",d:"7.12.2026",s:"info",t:"גרדינר: הייתי שמחה לעבד את הקונדסאים",
+  sum:"בראיון להוליווד ריפורטר נשאלה פרנצ'סקה גרדינר, המפיקה הראשית, על סדרה נפרדת על הקונדסאים. היא ענתה: \"הייתי שמחה לעבד את הקונדסאים\", ואמרה שתקפוץ על ההזדמנות.",
+  pro:"מעריצים מבקשים כבר שנים סיפור על הדור של הוריו של הארי.",
+  con:"זו רק משאלה, לא הודעה. לפי Just Jared, קייסי בלויס, ראש HBO, אמר במרץ שהרשת מתמקדת בעיבוד הספרים עצמם ולא בסדרות נלוות.",
+  src:[["Just Jared","https://www.justjared.com/2026/12/07/harry-potter-tv-series-voldemort-casting-update-marauders-spinoff/"],["Yahoo","https://www.yahoo.com/entertainment/tv/articles/harry-potter-tv-series-director-163900705.html"]]},
  {tp:"היוצרים וההבטחות",d:"7.12.2026",s:"info",t:"כבר מתכננים את עונה 3",
   sum:"טובי בריטון, המעצב האמנותי של הסדרה, סיפר לעיתונאים בסיור על הסט באולפני ליבסדן שהוא כבר התחיל להכין רשימות של תפאורות לעונה 3. עונה 2, לפי הספר השני, מצולמת עכשיו. לפי Deadline, אם הקצב יישמר, עונה 3 תתחיל להצטלם בשנה הבאה.",
   pro:"בריטון סיפר שבתפאורת הפאב \"הקלחת הרותחת\" כבר הוסיפו גרם מדרגות שרומז לעלילה עתידית.",
@@ -715,8 +722,8 @@ const ITEMS = [
   src:[["Deadline (דרך Yahoo)","https://www.yahoo.com/entertainment/tv/articles/harry-potter-series-art-director-200000229.html"],["mxdwn","https://television.mxdwn.com/news/harry-potter-art-director-says-plans-are-being-made-for-season-three/"]]},
  {tp:"ליהוקים",d:"7.12.2026",s:"info",t:"וולדמורט הבוגר: עוד לא נבחר שחקן",
   sum:"בראיון להוליווד ריפורטר אמר הבמאי מרק מיילוד שכשהעיתון ביקר בסט, באוקטובר, עוד לא פנו לאף שחקן לתפקיד וולדמורט הבוגר, אפילו לא בשיחה לא רשמית. התפקיד היחיד שלוהק עד עכשיו הוא טום רידל, וולדמורט בצעירותו: בילי באראט יגלם אותו בעונה 2.",
-  pro:"",con:"השמועות על הזמרת והשחקנית סינתיה אריבו ועל דניאל רדקליף, הארי של הסרטים, ממשיכות להסתובב ברשת, אבל אף אחת מהן לא אושרה.",
-  src:[["Collider","https://collider.com/hbo-harry-potter-series-voldemort-casting-update-december-2026/"],["FandomWire – בילי באראט","https://fandomwire.com/harry-potter-officially-casts-its-lord-voldemort-for-season-2/"]]},
+  pro:"",con:"השמועות על הזמרת והשחקנית סינתיה אריבו ועל דניאל רדקליף, הארי של הסרטים, ממשיכות להסתובב ברשת, אבל אף אחת מהן לא אושרה. גם השמועה הוויראלית על רוברט פטינסון לא אושרה: לפי אתר Cosmic Book News, היא התחילה בבדיחה של ראלף פיינס, וולדמורט של הסרטים, בנובמבר.",
+  src:[["Collider","https://collider.com/hbo-harry-potter-series-voldemort-casting-update-december-2026/"],["FandomWire – בילי באראט","https://fandomwire.com/harry-potter-officially-casts-its-lord-voldemort-for-season-2/"],["Cosmic Book News – שמועת פטינסון","https://cosmicbook.news/pattinson-voldemort"]]},
  {tp:"טריילרים וקליפים",d:"1–25.12.2026",s:"info",t:"25 ימים של הוגוורטס: ספירה לאחור עד הבכורה",
   sum:"HBO Max השיקה ב-1.12 קמפיין עולמי בשם \"25 ימים של הוגוורטס\": בכל יום עד הבכורה ב-25.12 מתפרסמת הפתעה חדשה, כמו הצצות לסדרה, חוויות אינטראקטיביות באפליקציה ואירועים למעריצים. את ההפתעות היומיות מפרסמים בחשבון האינסטגרם הרשמי @harrypotter. הקמפיין נפתח בחנות הארי פוטר בניו יורק.",
   pro:"לפי האתרים BroadwayWorld ו-ComingSoon, יש אירועים לקהל בארצות הברית, בבריטניה, בגרמניה, בצרפת, באיטליה, בברזיל, במקסיקו, באוסטרליה ובמדינות באסיה.",
