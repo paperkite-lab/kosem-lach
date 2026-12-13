@@ -205,7 +205,9 @@ html[data-theme="dark"] {
   .owl__tag { flex: none; display: flex; align-items: center; padding: 0 12px; background: #e2a53c; color: #2b1d04; font-weight: 600; white-space: nowrap; }
   .owl__view { flex: 1; overflow: hidden; display: flex; align-items: center; mask-image: linear-gradient(to left, transparent 0, #000 24px, #000 calc(100% - 24px), transparent 100%); -webkit-mask-image: linear-gradient(to left, transparent 0, #000 24px, #000 calc(100% - 24px), transparent 100%); }
   .owl__track { display: flex; width: max-content; animation: owl var(--owl-dur, 60s) linear infinite; }
-  .owl:hover .owl__track, .owl:focus-within .owl__track, .owl.is-paused .owl__track { animation-play-state: paused; }
+  /* pause on mouse hover and keyboard focus only: on phones a tap leaves :hover and :focus stuck, which froze the bar */
+  .owl.is-paused .owl__track, .owl:has(a:focus-visible) .owl__track { animation-play-state: paused; }
+  @media (hover: hover) and (pointer: fine) { .owl:hover .owl__track { animation-play-state: paused; } }
   @keyframes owl { to { transform: translateX(50%); } }
   .owl__track a { color: inherit; text-decoration: none; white-space: nowrap; padding: 0 22px; display: inline-flex; gap: 8px; align-items: center; }
   .owl__track a:hover span:last-child { text-decoration: underline; text-decoration-color: #e2a53c; text-underline-offset: 4px; }
