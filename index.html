@@ -334,6 +334,26 @@ html[data-theme="dark"] {
   .scene:has(#motionBtn:not([hidden])) .scene__bottom { padding-bottom: 70px; }
   .scene__start:hover { text-decoration-color: #f4c873; }
   .scene__start:focus-visible { outline: 2px solid #f4c873; outline-offset: 3px; border-radius: 3px; }
+
+  /* news-style hero: kicker with the update time, a headline that follows the main story, and "עוד חדשות" */
+  .scene__kick { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 0 0 12px; font-size: 13px; color: rgba(251, 247, 238, .82); letter-spacing: .01em; }
+  .scene__upd { display: inline-flex; align-items: center; gap: 7px; padding: 3px 10px 3px 11px; border-radius: 999px; border: 1px solid rgba(244, 200, 115, .55); background: rgba(12, 16, 24, .32); color: #f4c873; font-weight: 500; }
+  .scene__upd::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: #f4c873; box-shadow: 0 0 0 3px rgba(244, 200, 115, .18); }
+  .scene__side { display: grid; gap: 18px; justify-items: end; align-content: end; }
+  .latest h2 { margin: 0 0 4px; font: 600 15px/1.3 var(--font-text); color: var(--ink); }
+  .latest__list { list-style: none; margin: 0; padding: 0; }
+  .latest__list li + li { border-top: 1px solid var(--line); }
+  .latest__list a { display: grid; grid-template-columns: 3.4em minmax(0, 1fr); gap: 10px; padding: 11px 0; color: var(--ink); text-decoration: none; font-size: 15px; line-height: 1.4; }
+  .latest__list time { font: 500 12px/1.9 var(--font-mono); color: var(--accent); font-variant-numeric: tabular-nums; }
+  .latest__list a:hover span { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+  .latest__list a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+  .latest--hero { width: min(25rem, 34vw); background: color-mix(in srgb, var(--surface) 93%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-radius: var(--r-lg); padding: 16px 20px 6px; }
+  .latest--hero[hidden], .latest-sec[hidden] { display: none; }
+  html main > section.section.fit.latest-sec { padding-block: 20px 0; }
+  .latest-sec .latest { max-width: 44rem; }
+  @media (min-width: 1024px) { html main > section.latest-sec { display: none !important; } }
+  @media (max-width: 1023px) { .latest--hero { display: none; } }
+  @media (max-width: 760px) { .scene__kick { font-size: 12px; margin-bottom: 8px; } .scene__side { justify-items: stretch; } }
   .scene__motion { position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); white-space: nowrap; z-index: 3; font: inherit; font-size: 13px; color: #fbf7ee; background: rgba(12, 16, 24, .55); border: 1px solid rgba(255, 255, 255, .3); border-radius: 999px; padding: 7px 14px; cursor: pointer; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
   .scene__hint { position: absolute; top: 14px; left: 50%; translate: -50% 0; z-index: 3; margin: 0; font-size: 13px; color: #fbf7ee; background: rgba(12, 16, 24, .55); border-radius: 999px; padding: 7px 14px; white-space: nowrap; transition: opacity .8s; pointer-events: none; }
   .scene__hint.out { opacity: 0; }
@@ -426,11 +446,13 @@ html[data-theme="dark"] {
     <div class="scene__bottom">
       <div class="wrap scene__row">
         <div class="scene__copy">
+          <p class="scene__kick"><span class="scene__upd" id="heroUpd" hidden></span><span>הארי פוטר של HBO</span></p>
           <h1 id="hero-h">הארי פוטר של HBO: כל מה שצריך לדעת, מהטריילר הראשון ועד הפרק האחרון</h1>
           <p class="scene__lead" id="heroLead">שמונה פרקים, ושני הפרקים הראשונים עולים ביום שישי, 25.12, ב-10:00. כאן מרוכז כל מה שנכתב על הסדרה, בעד ונגד, ומתעדכן כמה פעמים ביום.</p>
-          <a class="btn btn--primary scene__cta" href="#reviews">לכל הביקורות</a>
+          <a class="btn btn--primary scene__cta" id="heroCta" href="#reviews">לכל הביקורות</a>
           <a class="scene__start" href="#start">פעם ראשונה בעולם של הארי פוטר? מתחילים כאן</a>
         </div>
+        <div class="scene__side">
         <div class="scene__count">
           <p class="cd-cap" id="cdCap">עד הבכורה</p>
           <div class="cd" id="cd" aria-label="ספירה לאחור לבכורה">
@@ -440,6 +462,20 @@ html[data-theme="dark"] {
             <div><b id="cdS" class="sec">–</b><span>שניות</span></div>
           </div>
         </div>
+        <aside class="latest latest--hero" aria-labelledby="latest-h1">
+          <h2 id="latest-h1">עוד חדשות</h2>
+          <ol class="latest__list" data-latest></ol>
+        </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section fit latest-sec" data-view="home" id="latest" aria-labelledby="latest-h2">
+    <div class="wrap">
+      <div class="latest">
+        <h2 id="latest-h2">עוד חדשות</h2>
+        <ol class="latest__list" data-latest></ol>
       </div>
     </div>
   </section>
@@ -448,7 +484,7 @@ html[data-theme="dark"] {
     <div class="wrap grid">
       <div class="span-7">
         <div class="section-head">
-          <h2 id="verdict-h">השורה התחתונה על הסדרה, נכון להיום. <span class="muted">המעריצים חלוקים, אבל הטריילר האחרון שיפר את התמונה.</span></h2>
+          <h2 id="verdict-h">השורה התחתונה על הסדרה, נכון ל-<span id="verdictAt">היום</span>. <span class="muted">המעריצים חלוקים, אבל הטריילר האחרון שיפר את התמונה.</span></h2>
         </div>
         <div class="verdict-list">
           <div><h3>מה אוהבים</h3><p>פרטים מהספר שהסרטים השמיטו, כמו פיבס, רוח הרפאים השובבה של הטירה. דמבלדור של ג'ון לית'גו, האגריד של ניק פרוסט, וילדים שבאמת נראים בני 11.</p></div>
@@ -974,13 +1010,32 @@ const state=now=>{
   else if(sd===1&&!past.premiere){h=past.t+" עלה אתמול: מה אומרים עליו";p="מבקרים וצופים מגיבים לפרק החדש. כאן מרוכזות כל הביקורות, פרק אחרי פרק."+nextLine}
   else{h="הארי פוטר של HBO: הביקורות פרק אחרי פרק";p=aired+" מתוך 8 פרקים כבר שודרו."+nextLine}
  }
- if(HEADLINE&&HEADLINE.d===ilDate(now)){h=HEADLINE.h||h;p=HEADLINE.p||p}
- return{h,p,next}};
+ /* news headline: the schedule headlines above win on premiere/episode days, unless the editor set HEADLINE today.
+    Otherwise the editor's HEADLINE stays until replaced; with none, the newest non-spoiler story leads. */
+ let go=null;
+ const sp=past?((next&&dayDiff(now,next.ts)<=1&&hr(next.ts)<6&&hr(now)>=17)||dayDiff(past.ts,now)<=1):pd<=1;
+ const HL=HEADLINE&&HEADLINE.h?HEADLINE:null;
+ if(HL&&(HL.d===ilDate(now)||!sp)){h=HL.h;p=HL.p||p;go=HL.go||null}
+ else if(!sp){const it=newsItems()[0];if(it){h=it.t;p=firstSent(it.sum)||p;go=it.t}}
+ return{h,p,next,go}};
+const newsItems=()=>ITEMS.filter(x=>x&&x.t&&!x.ep);
+const firstSent=s=>{s=String(s||"").trim();if(!s)return"";const m=s.match(/^.{40,}?[.!?](?=\s|$)/);let o=m?m[0]:s;
+ if(o.length>190){o=o.slice(0,185);o=o.slice(0,o.lastIndexOf(" "))+"…"}return o};
+const itemDay=d=>{const m=String(d||"").match(/(\d{1,2})\.(\d{1,2})(?:\.\d{4})?\s*$/);return m?+m[1]+"."+ +m[2]:""};
+const updLabel=now=>{const m=String(UPDATED||"").match(/^(\d{1,2})\.(\d{1,2})\.(\d{4}),\s*(\d{1,2}:\d{2})/);if(!m)return"";
+ const d=+m[1]+"."+ +m[2]+"."+m[3];if(d===ilDate(now))return"עודכן היום ב-"+m[4];
+ if(d===ilDate(now-864e5))return"עודכן אתמול ב-"+m[4];return"עודכן ב-"+ +m[1]+"."+ +m[2]};
 let cdTarget=null;
 const premAt=now=>{const e=EV.find(e=>e.premiere);return e&&e.ts>now?e:null};
 const render=()=>{const now=Date.now(),s=state(now);
  if($("hero-h").textContent!==s.h)$("hero-h").textContent=s.h;
  if($("heroLead").textContent!==s.p)$("heroLead").textContent=s.p;
+ const ul=updLabel(now);$("heroUpd").textContent=ul;$("heroUpd").hidden=!ul;
+ const cta=$("heroCta");if(s.go){cta.textContent="לכתבה המלאה";cta.dataset.open=s.go}else{cta.textContent="לכל הביקורות";delete cta.dataset.open}
+ {const m=String(UPDATED||"").match(/^(\d{1,2})\.(\d{1,2})\./);if(m)$("verdictAt").textContent=+m[1]+"."+ +m[2]}
+ const more=newsItems().filter(x=>x.t!==s.go).slice(0,3);
+ const html=more.map(x=>`<li><a href="#reviews" data-open="${esc(x.t)}"><time>${esc(itemDay(x.d))}</time><span>${esc(x.t)}</span></a></li>`).join("");
+ document.querySelectorAll("[data-latest]").forEach(el=>{if(el.innerHTML!==html)el.innerHTML=html;el.closest(".latest-sec,.latest--hero").hidden=!more.length});
  /* the countdown runs only to the series premiere; other events appear in "מה הלאה" */
  const prem=premAt(now);cdTarget=prem?prem.ts:null;
  $("cd").hidden=$("cdCap").hidden=!prem;
@@ -1108,6 +1163,13 @@ $("topics").onclick=e=>{const b=e.target.closest("[data-t]");if(!b)return;topic=
 $("q").oninput=e=>{q=e.target.value;drawList()};
 drawWatch();drawChips();drawList();
 
+/* open one review row by its exact title (used by the news bar, the headline button and "עוד חדשות") */
+function openItem(go){topic="הכול";q="";$("q").value="";drawChips();drawList();
+ if(location.hash!=="#reviews")location.hash="reviews";
+ setTimeout(()=>{const d=[...document.querySelectorAll("#list details")].find(el=>el.dataset.k==="r:"+go);
+  if(!d)return;d.open=true;d.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+  d.classList.remove("flash");void d.offsetWidth;d.classList.add("flash");d.querySelector("summary").focus({preventScroll:true})},80)}
+document.addEventListener("click",e=>{const a=e.target.closest("a[data-open]");if(!a)return;e.preventDefault();openItem(a.dataset.open)});
 /* owl post: running news bar; each line opens its review row */
 {const owl=$("owl"),tr=$("owlTrack"),items=TICKER.filter(x=>x&&x.t);
  if(!items.length)owl.hidden=true;else{
@@ -1120,12 +1182,7 @@ drawWatch();drawChips();drawList();
  let paused=false;try{paused=localStorage.getItem("hp-owl")==="p"}catch(e){}
  const setP=v=>{paused=v;owl.classList.toggle("is-paused",v);$("owlPause").setAttribute("aria-pressed",v);$("owlPause").setAttribute("aria-label",v?"הפעלת הפס":"עצירת הפס");try{localStorage.setItem("hp-owl",v?"p":"")}catch(e){}};
  setP(paused);$("owlPause").onclick=()=>setP(!paused);
- tr.onclick=e=>{const a=e.target.closest("[data-go]");if(!a)return;e.preventDefault();
-  const x=items[+a.dataset.go];topic="הכול";q="";$("q").value="";drawChips();drawList();
-  if(location.hash!=="#reviews")location.hash="reviews";
-  setTimeout(()=>{const d=[...document.querySelectorAll("#list details")].find(el=>el.dataset.k==="r:"+x.go);
-   if(!d)return;d.open=true;d.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
-   d.classList.remove("flash");void d.offsetWidth;d.classList.add("flash");d.querySelector("summary").focus({preventScroll:true})},80)};
+ tr.onclick=e=>{const a=e.target.closest("[data-go]");if(!a)return;e.preventDefault();openItem(items[+a.dataset.go].go)};
  }}
 
 /* episodes */
