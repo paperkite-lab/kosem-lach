@@ -349,6 +349,8 @@ html[data-theme="dark"] {
   .latest__list a:hover span { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
   .latest__list a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
   .latest--hero { width: min(25rem, 34vw); background: color-mix(in srgb, var(--surface) 93%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-radius: var(--r-lg); padding: 16px 20px 6px; }
+  .latest__list li.is-lead a { font: 600 17px/1.35 var(--font-text); padding-top: 8px; }
+  .latest__list li.is-lead time { line-height: 2.1; }
   .latest--hero[hidden], .latest-sec[hidden] { display: none; }
   html main > section.section.fit.latest-sec { padding-block: 20px 0; }
   .latest-sec .latest { max-width: 44rem; }
@@ -464,7 +466,7 @@ html[data-theme="dark"] {
           </div>
         </div>
         <aside class="latest latest--hero" aria-labelledby="latest-h1">
-          <h2 id="latest-h1">עוד חדשות</h2>
+          <h2 id="latest-h1">החדשות האחרונות</h2>
           <ol class="latest__list" data-latest></ol>
         </aside>
         </div>
@@ -475,7 +477,7 @@ html[data-theme="dark"] {
   <section class="section fit latest-sec" data-view="home" id="latest" aria-labelledby="latest-h2">
     <div class="wrap">
       <div class="latest">
-        <h2 id="latest-h2">עוד חדשות</h2>
+        <h2 id="latest-h2">החדשות האחרונות</h2>
         <ol class="latest__list" data-latest></ol>
       </div>
     </div>
@@ -1013,12 +1015,15 @@ const state=now=>{
  }
  /* news headline: the schedule headlines above win on premiere/episode days, unless the editor set HEADLINE today.
     Otherwise the editor's HEADLINE stays until replaced; with none, the newest non-spoiler story leads. */
- let go=null;
+ let go=null;const h0=h,p0=p;
  const sp=past?((next&&dayDiff(now,next.ts)<=1&&hr(next.ts)<6&&hr(now)>=17)||dayDiff(past.ts,now)<=1):pd<=1;
  const HL=HEADLINE&&HEADLINE.h?HEADLINE:null;
  if(HL&&(HL.d===ilDate(now)||!sp)){h=HL.h;p=HL.p||p;go=HL.go||null}
  else if(!sp){const it=newsItems()[0];if(it){h=it.t;p=firstSent(it.sum)||p;go=it.t}}
+ if(HERO_MODE==="site")return{h:h0,p:p0,next,go:null,lead:go?{h,go}:null};
  return{h,p,next,go}};
+/* "site": the hero keeps the series headline and the main story leads the "עוד חדשות" list; "news": the main story is the hero headline */
+const HERO_MODE="site";
 const newsItems=()=>ITEMS.filter(x=>x&&x.t&&!x.ep);
 const firstSent=s=>{s=String(s||"").trim();if(!s)return"";const m=s.match(/^.{40,}?[.!?](?=\s|$)/);let o=m?m[0]:s;
  if(o.length>190){o=o.slice(0,185);o=o.slice(0,o.lastIndexOf(" "))+"…"}return o};
@@ -1034,9 +1039,10 @@ const render=()=>{const now=Date.now(),s=state(now);
  const ul=updLabel(now);$("heroUpd").textContent=ul;$("heroUpd").hidden=!ul;
  const cta=$("heroCta");if(s.go){cta.textContent="לכתבה המלאה";cta.dataset.open=s.go}else{cta.textContent="לכל הביקורות";delete cta.dataset.open}
  {const m=String(UPDATED||"").match(/^(\d{1,2})\.(\d{1,2})\./);if(m)$("verdictAt").textContent=+m[1]+"."+ +m[2]}
- const more=newsItems().filter(x=>x.t!==s.go).slice(0,3);
- const html=more.map(x=>`<li><a href="#reviews" data-open="${esc(x.t)}"><time>${esc(itemDay(x.d))}</time><span>${esc(x.t)}</span></a></li>`).join("");
- document.querySelectorAll("[data-latest]").forEach(el=>{if(el.innerHTML!==html)el.innerHTML=html;el.closest(".latest-sec,.latest--hero").hidden=!more.length});
+ const more=newsItems().filter(x=>x.t!==s.go&&!(s.lead&&x.t===s.lead.go)).slice(0,3);
+ const leadIt=s.lead?ITEMS.find(x=>x.t===s.lead.go):null;
+ const html=(s.lead?`<li class="is-lead"><a href="#reviews" data-open="${esc(s.lead.go)}"><time>${esc(itemDay(leadIt?leadIt.d:""))}</time><span>${esc(s.lead.h)}</span></a></li>`:"")+more.map(x=>`<li><a href="#reviews" data-open="${esc(x.t)}"><time>${esc(itemDay(x.d))}</time><span>${esc(x.t)}</span></a></li>`).join("");
+ document.querySelectorAll("[data-latest]").forEach(el=>{if(el.innerHTML!==html)el.innerHTML=html;el.closest(".latest-sec,.latest--hero").hidden=!(more.length||s.lead)});
  /* the countdown runs only to the series premiere; other events appear in "מה הלאה" */
  const prem=premAt(now);cdTarget=prem?prem.ts:null;
  $("cd").hidden=$("cdCap").hidden=!prem;
