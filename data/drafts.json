@@ -223,12 +223,13 @@
    "source_url": "https://deadline.com",
    "published": "2026-12-14T09:03:00+00:00",
    "found": "2026-12-14T14:37+00:00",
-   "status": "new",
+   "status": "used",
    "importance": 2,
    "topic": "ליהוק",
    "ticker": "בל פאולי חושפת: פטוניה דרסלי תציג רגשות מורכבים כלפי הארי",
    "summary": "השחקנית בל פאולי התייחסה לתפקידה כפטוניה דרסלי בעיבוד החדש של HBO. לדבריה, הסדרה תציג רובד נסתר של חיבה מצד הדמות כלפי הקוסם הצעיר.",
-   "needs_check": "לוודא את הציטוט המדויק של בל פאולי וההקשר של דבריה לגבי פטוניה דרסלי"
+   "needs_check": "לוודא את הציטוט המדויק של בל פאולי וההקשר של דבריה לגבי פטוניה דרסלי",
+   "note": "אומת מול ראיון GamesRadar; ממתין לאישור בעל האתר"
   },
   {
    "title": "JK Rowling shares verdict on new Harry Potter series",
@@ -237,12 +238,13 @@
    "source_url": "https://www.independent.co.uk",
    "published": "2026-12-14T08:10:00+00:00",
    "found": "2026-12-14T14:37+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 2,
    "topic": "ביקורות",
    "ticker": "ג'יי קיי רולינג משתפת את דעתה על סדרת הארי פוטר החדשה",
    "summary": "מחברת הספרים ג'יי קיי רולינג חלקה את התרשמותה מהעיבוד הטלוויזיוני החדש של HBO. תגובתה מספקת הצצה ראשונה לדעתה על הפרויקט המתגבש.",
-   "needs_check": "לאמת מה בדיוק אמרה רולינג והאם התייחסה לפרקים ספציפיים או לעונה כולה"
+   "needs_check": "לאמת מה בדיוק אמרה רולינג והאם התייחסה לפרקים ספציפיים או לעונה כולה",
+   "note": "האתר כבר מציין שרולינג מרוצה מאוד מהסדרה"
   },
   {
    "title": "Harry Potter Showrunner Officially Tells Critics HBO Series Is 'For Everyone'",
@@ -251,12 +253,13 @@
    "source_url": "https://www.polygon.com",
    "published": "2026-12-14T01:01:00+00:00",
    "found": "2026-12-14T14:37+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 2,
    "topic": "אחר",
    "ticker": "שואוראנר הסדרה למבקרים: העיבוד של HBO מיועד לכולם",
    "summary": "היוצר והשואוראנר של סדרת הארי פוטר הגיב למבקרים והצהיר רשמית כי ההפקה פונה לכלל הקהלים. ההצהרה מגיעה כחלק מקידום הפרויקט לקראת עלייתו.",
-   "needs_check": "לאמת את זהות השואוראנר המצוטט וההקשר שבו נאמרה ההצהרה"
+   "needs_check": "לאמת את זהות השואוראנר המצוטט וההקשר שבו נאמרה ההצהרה",
+   "note": "כבר באתר"
   },
   {
    "title": "J.K. Rowling reveals why she will skip Harry Potter series premiere",
@@ -265,12 +268,13 @@
    "source_url": "https://qazinform.com",
    "published": "2026-12-14T09:56:54+00:00",
    "found": "2026-12-14T14:37+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 1,
    "topic": "אחר",
    "ticker": "ג'יי קיי רולינג חושפת מדוע תיעדר מפרמיירת הסדרה",
    "summary": "הסופרת ג'יי קיי רולינג הסבירה את הסיבה לכך שלא תשתתף באירוע הבכורה של העיבוד הטלוויזיוני מבית HBO. היעדרותה עוררה עניין רב בקרב התקשורת והמעריצים.",
-   "needs_check": "לוודא את מקור הדברים ואת הסיבה המדויקת שמסרה רולינג"
+   "needs_check": "לוודא את מקור הדברים ואת הסיבה המדויקת שמסרה רולינג",
+   "note": "כבר באתר"
   },
   {
    "title": "J.K. Rowling skips Harry Potter series premiere: ‘Red carpets aren’t my favourite haunts’",
@@ -279,12 +283,13 @@
    "source_url": "https://openthemagazine.com",
    "published": "2026-12-14T06:04:43+00:00",
    "found": "2026-12-14T14:37+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 1,
    "topic": "אחר",
    "ticker": "רולינג מוותרת על הבכורה: \"שטיחים אדומים אינם המקום החביב עליי\"",
    "summary": "ג'יי קיי רולינג אישרה כי לא תגיע לפרמיירת הסדרה של HBO, והסבירה כי אינה חובבת אירועי שטיח אדום. דבריה שופכים אור על החלטתה לוותר על החגיגות.",
-   "needs_check": "לאמת את הציטוט המדויק לגבי השטיחים האדומים"
+   "needs_check": "לאמת את הציטוט המדויק לגבי השטיחים האדומים",
+   "note": "כבר באתר"
   },
   {
    "title": "HBO Unveils Final Trailer for New ‘Harry Potter’ Series, Bringing Fans One Step Closer to Hogwarts",
@@ -293,12 +298,13 @@
    "source_url": "https://www.egypttoday.com",
    "published": "2026-12-14T03:30:00+00:00",
    "found": "2026-12-14T14:37+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 3,
    "topic": "טריילרים",
    "ticker": "רשמי: HBO שחררה את הטריילר הסופי לסדרת הארי פוטר החדשה",
    "summary": "רשת HBO חשפה את הטריילר הרשמי והסופי לסדרה המצופה, לקראת עלייתה למסכים. הקדימון מעניק מבט מעמיק על חזרתו של עולם הקוסמים ועל הוגוורטס.",
-   "needs_check": "לוודא האם אכן שוחרר טריילר רשמי בערוצי HBO או שמדובר בטיזר/דיווח לא מדויק"
+   "needs_check": "לוודא האם אכן שוחרר טריילר רשמי בערוצי HBO או שמדובר בטיזר/דיווח לא מדויק",
+   "note": "כבר באתר"
   },
   {
    "title": "'Harry Potter' Reboot Actor Confirms Major Change to a Hated Villain",
@@ -321,12 +327,13 @@
    "source_url": "https://www.tatlerasia.com",
    "published": "2026-12-14T02:32:45+00:00",
    "found": "2026-12-14T14:37+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 2,
    "topic": "ליהוק",
    "ticker": "מבט על צוות השחקנים: כל הליהוקים שאושרו לסדרה של HBO",
    "summary": "סקירה מקיפה של רשימת השחקנים שכבר לוהקו רשמית לעיבוד הטלוויזיוני של הארי פוטר. הכתבה מרכזת את כל השמות המאושרים של הדמויות המרכזיות.",
-   "needs_check": "לוודא שכל השחקנים ברשימה אכן הוכרזו רשמית על ידי HBO"
+   "needs_check": "לוודא שכל השחקנים ברשימה אכן הוכרזו רשמית על ידי HBO",
+   "note": "רשימת ליהוק, אין חדש"
   },
   {
    "title": "Harry Potter Season 1's “Immersive” Quidditch Story Arc Hyped By Director",
@@ -349,12 +356,13 @@
    "source_url": "https://en.vijesti.me",
    "published": "2026-12-14T11:53:03+00:00",
    "found": "2026-12-14T14:37+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 1,
    "topic": "אחר",
    "ticker": "ג'יי קיי רולינג לא תגיע לפרמיירה הלונדונית של הסדרה",
    "summary": "דיווחים מאשרים כי הסופרת ג'יי קיי רולינג תיעדר מאירוע הבכורה שייערך בלונדון לסדרת הטלוויזיה החדשה. היעדרותה ממשיכה להעסיק את מדורי הבידור.",
-   "needs_check": "לאמת את המועד והמיקום של פרמיירת הסדרה בלונדון"
+   "needs_check": "לאמת את המועד והמיקום של פרמיירת הסדרה בלונדון",
+   "note": "כבר באתר"
   },
   {
    "title": "JK Rowling delivers her thoughts on new Harry Potter TV series",
@@ -363,12 +371,13 @@
    "source_url": "https://www.independent.co.uk",
    "published": "2026-12-14T08:57:00+00:00",
    "found": "2026-12-14T14:37+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 2,
    "topic": "ביקורות",
    "ticker": "ג'יי קיי רולינג מביעה את רשמיה מהסדרה החדשה של HBO",
    "summary": "רולינג פרסמה את מחשבותיה על הפקת סדרת הטלוויזיה של הארי פוטר. התבטאותה זוכה לתשומת לב רבה לנוכח מעורבותה כמפיקה בפועל.",
-   "needs_check": "לוודא באילו ערוצים פרסמה רולינג את דבריה ותוכנם המדויק"
+   "needs_check": "לוודא באילו ערוצים פרסמה רולינג את דבריה ותוכנם המדויק",
+   "note": "האתר כבר מציין שרולינג מרוצה מאוד מהסדרה"
   },
   {
    "title": "Harry Potter Returns on Christmas Day, and a New Generation Is Going to Hogwarts",
@@ -377,12 +386,13 @@
    "source_url": "https://vocal.media",
    "published": "2026-12-14T08:55:43+00:00",
    "found": "2026-12-14T14:37+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 2,
    "topic": "תאריכים",
    "ticker": "הארי פוטר חוזר בחג המולד: דור חדש עולה על הרכבת להוגוורטס",
    "summary": "הסדרה החדשה של HBO צפויה לחזור למסכים ביום חג המולד ולהציג את עולם הקוסמים לקהל צעיר ורענן. הדיווח מדגיש את פניית הפרויקט לדור הבא של הצופים.",
-   "needs_check": "לאמת את מועד השידור המתוכנן המופיע בדיווח"
+   "needs_check": "לאמת את מועד השידור המתוכנן המופיע בדיווח",
+   "note": "כבר באתר"
   },
   {
    "title": "New ‘Harry Potter’ reboot stars defend series ahead of release amid backlash over JK Rowling’s views",
@@ -391,12 +401,13 @@
    "source_url": "https://www.foxnews.com",
    "published": "2026-12-14T00:29:59+00:00",
    "found": "2026-12-14T14:37+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 2,
    "topic": "ליהוק",
    "ticker": "כוכבי הסדרה החדשה מגנים על הפרויקט ברקע הסערות סביב רולינג",
    "summary": "שחקנים מהאתחול הטלוויזיוני של הארי פוטר התייצבו להגנת הסדרה לקראת צאתה, לנוכח הביקורת הציבורית על עמדותיה של ג'יי קיי רולינג. הכוכבים הביעו תמיכה ביצירה המשותפת.",
-   "needs_check": "לאמת אילו שחקנים מהקאסט התראיינו ומה הציטוטים המדויקים שלהם"
+   "needs_check": "לאמת אילו שחקנים מהקאסט התראיינו ומה הציטוטים המדויקים שלהם",
+   "note": "לפי הכותרת: חזרה על עמדות סביב רולינג"
   },
   {
    "title": "ITV blasted by Harry Potter TV series boss for ‘suspicious’ Christmas TV schedule",
@@ -419,12 +430,13 @@
    "source_url": "https://digg.com",
    "published": "2026-12-14T11:01:56+00:00",
    "found": "2026-12-14T14:37+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 1,
    "topic": "אחר",
    "ticker": "רולינג שלחה ברכות לצוות, אך לא תשתתף במסיבת הבכורה של HBO",
    "summary": "הסופרת בירכה את צוות ההפקה לקראת ההשקה, אך על פי דיווחים בחרה שלא לקחת חלק במסיבת הבכורה הרשמית. היעדרה ממשיך לעורר דיונים בתקשורת.",
-   "needs_check": "לאמת את המקורות המדווחים על מכתב הברכה וההיעדרות מהמסיבה"
+   "needs_check": "לאמת את המקורות המדווחים על מכתב הברכה וההיעדרות מהמסיבה",
+   "note": "כבר באתר"
   },
   {
    "title": "Viral post claims Harry Potter makers nervous over new Snape: Paapa Essiedu’s scenes trimmed?",
@@ -433,12 +445,13 @@
    "source_url": "https://www.indulgexpress.com",
    "published": "2026-12-14T12:31:41+00:00",
    "found": "2026-12-14T14:37+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 2,
    "topic": "פרקים",
    "ticker": "שמועות ברשת: האם קוצצו סצנות של פאפא אסיידו כסנייפ בסדרה?",
    "summary": "פוסט ויראלי טוען כי יוצרי הסדרה קיצצו סצנות בהשתתפות פאפא אסיידו בתפקיד פרופסור סנייפ עקב חששות בהפקה. נכון לעכשיו מדובר בשמועות רשת לא מאומתות.",
-   "needs_check": "לאמת האם יש מקור רשמי לטענות על קיצוץ הסצנות או שמדובר בשמועת רשת בלבד"
+   "needs_check": "לאמת האם יש מקור רשמי לטענות על קיצוץ הסצנות או שמדובר בשמועת רשת בלבד",
+   "note": "שמועה ברשת בלי מקור"
   },
   {
    "title": "‘Harry Potter’ Actor Dominic McLaughlin Says Daniel Radcliffe Told Him to “Be Nice to the Crew”",
@@ -447,12 +460,13 @@
    "source_url": "https://www.hollywoodreporter.com",
    "published": "2026-12-12T21:44:33+00:00",
    "found": "2026-12-14T14:37+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 2,
    "topic": "ליהוק",
    "ticker": "דומיניק מקלפלין חושף את הטיפ שקיבל מדניאל רדקליף",
    "summary": "השחקן דומיניק מקלפלין מהסדרה החדשה סיפר כי דניאל רדקליף ייעץ לו בראש ובראשונה להתייחס בכבוד לאנשי הצוות. מדובר במחווה של תמיכה בין כוכבי המותג.",
-   "needs_check": "לאמת את זהות תפקידו של דומיניק מקלפלין בסדרה ואת נסיבות המפגש עם רדקליף"
+   "needs_check": "לאמת את זהות תפקידו של דומיניק מקלפלין בסדרה ואת נסיבות המפגש עם רדקליף",
+   "note": "פרט שולי מסבב הראיונות"
   },
   {
    "title": "JK Rowling reveals why she won’t attend HBO’s ‘Harry Potter’ premiere",
@@ -461,12 +475,13 @@
    "source_url": "https://english.publictv.in",
    "published": "2026-12-14T09:13:13+00:00",
    "found": "2026-12-14T14:37+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 1,
    "topic": "אחר",
    "ticker": "רולינג מנמקת: זו הסיבה שלא אגיע להשקת הסדרה של HBO",
    "summary": "הסופרת שיתפה את שיקוליה בנוגע להחלטה לוותר על השתתפות בפרמיירת הסדרה החדשה. דבריה מספקים הבהרה רשמית לצעד שננקט.",
-   "needs_check": "לוודא את מקור ההצהרה והתאמתה לדיווחים האחרים בנושא"
+   "needs_check": "לוודא את מקור ההצהרה והתאמתה לדיווחים האחרים בנושא",
+   "note": "כבר באתר"
   }
  ],
  "updated": "2026-12-14T14:37+00:00"
