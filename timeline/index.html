@@ -1048,8 +1048,8 @@ const ageDays=(d,now)=>{const m=String(d||"").match(/(\d{1,2})\.(\d{1,2})\.(\d{4
  return Math.floor((now-Date.UTC(+m[3],+m[2]-1,+m[1]))/864e5)};
 const itemDay=d=>{const m=String(d||"").match(/(\d{1,2})\.(\d{1,2})(?:\.\d{4})?\s*$/);return m?+m[1]+"."+ +m[2]:""};
 const updLabel=now=>{const m=String(UPDATED||"").match(/^(\d{1,2})\.(\d{1,2})\.(\d{4}),\s*(\d{1,2}:\d{2})/);if(!m)return"";
- const d=+m[1]+"."+ +m[2]+"."+m[3];if(d===ilDate(now))return"עודכן היום ב-"+m[4];
- if(d===ilDate(now-864e5))return"עודכן אתמול ב-"+m[4];return"עודכן ב-"+ +m[1]+"."+ +m[2]};
+ const d=+m[1]+"."+ +m[2]+"."+m[3];if(d===ilDate(now))return"מעודכן עד "+m[4];
+ if(d===ilDate(now-864e5))return"מעודכן עד אתמול, "+m[4];return"מעודכן עד "+ +m[1]+"."+ +m[2]};
 let cdTarget=null;
 const premAt=now=>{const e=EV.find(e=>e.premiere);return e&&e.ts>now?e:null};
 const render=()=>{const now=Date.now(),s=state(now);
