@@ -353,8 +353,23 @@ html[data-theme="dark"] {
   .latest--hero[hidden], .latest-sec[hidden] { display: none; }
   html main > section.section.fit.latest-sec { padding-block: 20px 0; }
   .latest-sec .latest { max-width: 44rem; }
-  @media (min-width: 1024px) { html main > section.latest-sec { display: none !important; } }
-  @media (max-width: 1023px) { .latest--hero { display: none; } }
+  /* lead story under the image: the site's headline stays fixed, the news gets its own big headline here */
+  html main > section.section.fit.latest-sec { padding-block: clamp(28px, 5vw, 56px) 0; }
+  .latest-sec .latest { max-width: none; }
+  .ln { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: start; background: var(--surface); border-radius: var(--r-lg); padding: clamp(22px, 3.4vw, 44px); }
+  .ln__kick { display: flex; gap: 12px; align-items: baseline; margin: 0 0 10px; font: 600 13px/1.3 var(--font-text); color: var(--accent); }
+  .ln__kick time { font: 500 12px/1 var(--font-mono); color: var(--muted); }
+  .ln__h { margin: 0 0 12px; font: 500 clamp(28px, 3.6vw, 46px)/1.12 var(--font-display); letter-spacing: -.01em; color: var(--ink); text-wrap: balance; }
+  .ln__p { margin: 0 0 16px; max-width: 38rem; font-size: 17px; line-height: 1.6; color: var(--muted); }
+  .ln__more { display: inline-flex; gap: 6px; font-weight: 600; color: var(--ink); text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+  .ln__more:hover { color: var(--accent); }
+  .ln__side { border-inline-start: 1px solid var(--line); padding-inline-start: clamp(20px, 3vw, 36px); }
+  .ln__side h3 { margin: 0 0 4px; font: 600 15px/1.3 var(--font-text); color: var(--ink); }
+  .ln__lead[hidden], .ln__side[hidden] { display: none; }
+  html main > section.latest-sec > .wrap.ln { display: grid; }
+  .ln:has(> .ln__lead[hidden]) { grid-template-columns: 1fr; }
+  .ln:has(> .ln__lead[hidden]) .ln__side { border: 0; padding: 0; }
+  @media (max-width: 860px) { .ln { grid-template-columns: 1fr; } .ln__side { border-inline-start: 0; padding-inline-start: 0; border-top: 1px solid var(--line); padding-top: 18px; } }
   @media (max-width: 760px) { .scene__kick { font-size: 12px; margin-bottom: 8px; } .scene__side { justify-items: stretch; } }
   .scene__motion { position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); white-space: nowrap; z-index: 3; font: inherit; font-size: 13px; color: #fbf7ee; background: rgba(12, 16, 24, .55); border: 1px solid rgba(255, 255, 255, .3); border-radius: 999px; padding: 7px 14px; cursor: pointer; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
   .scene__hint { position: absolute; top: 14px; left: 50%; translate: -50% 0; z-index: 3; margin: 0; font-size: 13px; color: #fbf7ee; background: rgba(12, 16, 24, .55); border-radius: 999px; padding: 7px 14px; white-space: nowrap; transition: opacity .8s; pointer-events: none; }
@@ -464,19 +479,21 @@ html[data-theme="dark"] {
             <div><b id="cdS" class="sec">–</b><span>שניות</span></div>
           </div>
         </div>
-        <aside class="latest latest--hero" aria-labelledby="latest-h1">
-          <h2 id="latest-h1">החדשות האחרונות</h2>
-          <ol class="latest__list" data-latest></ol>
-        </aside>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section fit latest-sec" data-view="home" id="latest" aria-labelledby="latest-h2">
-    <div class="wrap">
-      <div class="latest">
-        <h2 id="latest-h2">החדשות האחרונות</h2>
+  <section class="section fit latest-sec" data-view="home" id="latest" aria-labelledby="leadH">
+    <div class="wrap ln">
+      <article class="ln__lead" id="lnLead">
+        <p class="ln__kick"><span>החדשות האחרונות</span><time id="leadDay"></time></p>
+        <h2 class="ln__h" id="leadH"></h2>
+        <p class="ln__p" id="leadP"></p>
+        <a class="ln__more" id="leadGo" href="#reviews">לכתבה המלאה <span aria-hidden="true">←</span></a>
+      </article>
+      <div class="latest ln__side">
+        <h3>עוד חדשות</h3>
         <ol class="latest__list" data-latest></ol>
       </div>
     </div>
@@ -1019,13 +1036,15 @@ const state=now=>{
  const HL=HEADLINE&&HEADLINE.h?HEADLINE:null;
  if(HL&&(HL.d===ilDate(now)||!sp)){h=HL.h;p=HL.p||p;go=HL.go||null}
  else if(!sp){const it=newsItems()[0];if(it){h=it.t;p=firstSent(it.sum)||p;go=it.t}}
- if(HERO_MODE==="site")return{h:h0,p:p0,next,go:null,lead:go?{h,go}:null};
+ if(HERO_MODE==="site")return{h:h0,p:p0,next,go:null,lead:go?{h,p,go}:null};
  return{h,p,next,go}};
 /* "site": the hero keeps the series headline and the main story leads the "עוד חדשות" list; "news": the main story is the hero headline */
 const HERO_MODE="site";
 const newsItems=()=>ITEMS.filter(x=>x&&x.t&&!x.ep);
 const firstSent=s=>{s=String(s||"").trim();if(!s)return"";const m=s.match(/^.{40,}?[.!?](?=\s|$)/);let o=m?m[0]:s;
  if(o.length>190){o=o.slice(0,185);o=o.slice(0,o.lastIndexOf(" "))+"…"}return o};
+const ageDays=(d,now)=>{const m=String(d||"").match(/(\d{1,2})\.(\d{1,2})\.(\d{4})\s*$/);if(!m)return 0;
+ return Math.floor((now-Date.UTC(+m[3],+m[2]-1,+m[1]))/864e5)};
 const itemDay=d=>{const m=String(d||"").match(/(\d{1,2})\.(\d{1,2})(?:\.\d{4})?\s*$/);return m?+m[1]+"."+ +m[2]:""};
 const updLabel=now=>{const m=String(UPDATED||"").match(/^(\d{1,2})\.(\d{1,2})\.(\d{4}),\s*(\d{1,2}:\d{2})/);if(!m)return"";
  const d=+m[1]+"."+ +m[2]+"."+m[3];if(d===ilDate(now))return"עודכן היום ב-"+m[4];
@@ -1040,8 +1059,18 @@ const render=()=>{const now=Date.now(),s=state(now);
  {const m=String(UPDATED||"").match(/^(\d{1,2})\.(\d{1,2})\./);if(m)$("verdictAt").textContent=+m[1]+"."+ +m[2]}
  const more=newsItems().filter(x=>x.t!==s.go&&!(s.lead&&x.t===s.lead.go)).slice(0,3);
  const leadIt=s.lead?ITEMS.find(x=>x.t===s.lead.go):null;
- const html=(s.lead?`<li class="is-lead"><a href="#reviews" data-open="${esc(s.lead.go)}"><time>${esc(itemDay(leadIt?leadIt.d:""))}</time><span>${esc(s.lead.h)}</span></a></li>`:"")+more.map(x=>`<li><a href="#reviews" data-open="${esc(x.t)}"><time>${esc(itemDay(x.d))}</time><span>${esc(x.t)}</span></a></li>`).join("");
- document.querySelectorAll("[data-latest]").forEach(el=>{if(el.innerHTML!==html)el.innerHTML=html;el.closest(".latest-sec,.latest--hero").hidden=!(more.length||s.lead)});
+ /* a lead story older than 4 days drops back into the list instead of staying big */
+ const leadAge=leadIt?ageDays(leadIt.d,now):0, bigLead=s.lead&&leadAge<=4;
+ if(s.lead&&!bigLead){more.unshift(leadIt);more.length=Math.min(more.length,4)}
+ if(bigLead){$("leadH").textContent=s.lead.h;$("leadP").textContent=s.lead.p;$("leadGo").dataset.open=s.lead.go;$("leadDay").textContent=leadIt?itemDay(leadIt.d):""}
+ $("lnLead").hidden=!bigLead;
+ /* before the premiere the news comes first under the image; from the premiere on, "השורה התחתונה" (is it good?) leads and the news follows */
+ {const L=$("latest"),V=$("verdict"),after=now>=premiere.ts;
+  if(after&&L.nextElementSibling===V)V.after(L);else if(!after&&V.nextElementSibling===L)V.before(L);
+  L.querySelector(".ln__kick span").textContent=after?"בינתיים בחדשות":"החדשות האחרונות"}
+ const html=more.map(x=>`<li><a href="#reviews" data-open="${esc(x.t)}"><time>${esc(itemDay(x.d))}</time><span>${esc(x.t)}</span></a></li>`).join("");
+ document.querySelectorAll("[data-latest]").forEach(el=>{if(el.innerHTML!==html)el.innerHTML=html;el.closest(".ln__side").hidden=!more.length});
+ $("latest").hidden=!(more.length||s.lead);
  /* the countdown runs only to the series premiere; other events appear in "מה הלאה" */
  const prem=premAt(now);cdTarget=prem?prem.ts:null;
  $("cd").hidden=$("cdCap").hidden=!prem;
