@@ -518,12 +518,13 @@
    "source_url": "https://www.today.com",
    "published": "2026-12-14T17:59:37+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 2,
    "topic": "ליהוק",
    "ticker": "כוכבי סדרת הארי פוטר החדשה התראיינו לראשונה בטלוויזיה בשידור חי",
    "summary": "השחקנים הצעירים שנבחרו להוביל את סדרת הטלוויזיה של HBO הופיעו בריאיון חי ראשון. המעריצים זכו להצצה ראשונה לדינמיקה ביניהם.",
-   "needs_check": "זהות השחקנים שהשתתפו בריאיון ותוכן הדברים שנאמרו"
+   "needs_check": "זהות השחקנים שהשתתפו בריאיון ותוכן הדברים שנאמרו",
+   "note": "ריאיון TODAY והמענה לרדקליף: המקור הראשוני לא נפתח ואין שני אתרים אמינים"
   },
   {
    "title": "Harry Potter Series: Release Date, Schedule and Start Time",
@@ -532,12 +533,13 @@
    "source_url": "https://adigitalboom.com",
    "published": "2026-12-15T09:51:38+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 2,
    "topic": "תאריכים",
    "ticker": "פורסמו תאריך העלייה, לוח השידורים ושעות הבכורה של סדרת הארי פוטר",
    "summary": "מידע חדש מפרט את מועדי שידור הפרקים ושעת הבכורה של העיבוד הטלוויזיוני החדש. הנתונים מאפשרים למעריצים להיערך לקראת ההשקה.",
-   "needs_check": "האם לוח השידורים והשעות רשמיים ומטעם HBO"
+   "needs_check": "האם לוח השידורים והשעות רשמיים ומטעם HBO",
+   "note": "מדריך צפייה/ליהוק או קידום, אין חדש"
   },
   {
    "title": "HBO's Harry Potter Series' Major Changes To Book Character Officially Unveiled",
@@ -546,12 +548,13 @@
    "source_url": "https://screenrant.com",
    "published": "2026-12-14T17:49:08+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 3,
    "topic": "אחר",
    "ticker": "סדרת HBO חושפת שינויים משמעותיים בדמות מוכרת מהספרים",
    "summary": "הפקת הסדרה הציגה באופן רשמי עדכונים ושינויים מהותיים שנעשו באחת הדמויות המקוריות. מדובר בהתאמה מחודשת של חומר המקור למסך הקטן.",
-   "needs_check": "באיזו דמות מדובר ומה בדיוק השינויים שהוכרזו רשמית"
+   "needs_check": "באיזו דמות מדובר ומה בדיוק השינויים שהוכרזו רשמית",
+   "note": "כותרת עמומה, בלי טענה ברורה לאימות"
   },
   {
    "title": "HBO’s Rumored Harry Potter Spinoff Series Clarified By Showrunner Ahead Of Premiere",
@@ -560,12 +563,13 @@
    "source_url": "https://www.imdb.com",
    "published": "2026-12-15T09:09:09+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 2,
    "topic": "אחר",
    "ticker": "השואוראנר של סדרת הארי פוטר מבהיר את השמועות על סדרת ספין-אוף",
    "summary": "יוצר הסדרה התייחס לדיווחים על פרויקט המשך נלווה והעמיד דברים על דיוקם לקראת הבכורה. ההבהרה שמה קץ לחלק מההשערות ברשת.",
-   "needs_check": "מהי עמדת השואוראנר והאם בוטל או אושר פרויקט כלשהו"
+   "needs_check": "מהי עמדת השואוראנר והאם בוטל או אושר פרויקט כלשהו",
+   "note": "גרדינר על הקונדסאים כבר באתר"
   },
   {
    "title": "How to Watch HARRY POTTER AND THE PHILOSOPHER'S STONE on HBO and HBO Max: Premiere Time and Episode Schedule",
@@ -574,12 +578,13 @@
    "source_url": "https://www.broadwayworld.com",
    "published": "2026-12-15T10:46:39+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 2,
    "topic": "פרקים",
    "ticker": "מדריך צפייה: זמני הבכורה ולוח הפרקים של עונת 'אבן החכמים' ב-HBO",
    "summary": "פורסם מדריך צפייה המפרט את מועדי שידור הפרקים לעונה הראשונה בשירותי HBO ו-HBO Max. המידע מסייע לתכנון המעקב אחר העונה.",
-   "needs_check": "דיוק תאריכי שידור הפרקים והשעות בפלטפורמות השונות"
+   "needs_check": "דיוק תאריכי שידור הפרקים והשעות בפלטפורמות השונות",
+   "note": "מדריך צפייה/ליהוק או קידום, אין חדש"
   },
   {
    "title": "Petunia and Vernon Dursley are unambiguous villains in Harry Potter's life, but HBO's series seeks to give the duo a slightly fairer hearing. \n\nRead more below.",
@@ -588,12 +593,13 @@
    "source_url": "https://www.facebook.com",
    "published": "2026-12-15T00:58:45+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 2,
    "topic": "אחר",
    "ticker": "בסדרת HBO מתכננים להציג את פטוניה וורנון דרסלי באור מאוזן יותר",
    "summary": "העיבוד הטלוויזיוני צפוי להעניק לדודים דרסלי נקודת מבט הוגנת ומורכבת יותר מאשר הנבלים המוחלטים שבספרים. הדבר מעיד על העמקה בדמויות המשנה.",
-   "needs_check": "האם מדובר בציטוט רשמי של צוות ההפקה או בפרשנות"
+   "needs_check": "האם מדובר בציטוט רשמי של צוות ההפקה או בפרשנות",
+   "note": "פטוניה כבר באתר"
   },
   {
    "title": "The full cast of the new Harry Potter HBO series - and when it releases in the UK",
@@ -602,12 +608,13 @@
    "source_url": "https://uk.news.yahoo.com",
    "published": "2026-12-15T09:35:49+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 2,
    "topic": "ליהוק",
    "ticker": "הצוות המלא של סדרת הארי פוטר ומועד עלייתה בבריטניה",
    "summary": "פורסמה רשימת השחקנים המלאה של סדרת HBO לצד תאריך השידור המיועד לצופים בבריטניה. הדיווח מאגד את כל הליהוקים שנחשפו עד כה.",
-   "needs_check": "האם הרשימה כוללת שמות חדשים שטרם הוכרזו ולוודא תאריך מדויק"
+   "needs_check": "האם הרשימה כוללת שמות חדשים שטרם הוכרזו ולוודא תאריך מדויק",
+   "note": "מדריך צפייה/ליהוק או קידום, אין חדש"
   },
   {
    "title": "Daniel Radcliffe Wrote the New ‘Harry Potter’ Star a Letter. What He Wrote Back",
@@ -616,12 +623,13 @@
    "source_url": "https://www.today.com",
    "published": "2026-12-14T21:06:38+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 2,
    "topic": "ליהוק",
    "ticker": "דניאל רדקליף שלח מכתב לכוכב הארי פוטר החדש – וקיבל תשובה",
    "summary": "השחקן המקורי גילה כי פנה במכתב אישי לממשיך דרכו בתפקיד הארי פוטר ב-HBO, וחשף את התגובה שקיבל. מחווה מרגשת המקשרת בין הדורות.",
-   "needs_check": "תוכן המכתבים וזהות השחקן החדש המוזכר"
+   "needs_check": "תוכן המכתבים וזהות השחקן החדש המוזכר",
+   "note": "ריאיון TODAY והמענה לרדקליף: המקור הראשוני לא נפתח ואין שני אתרים אמינים"
   },
   {
    "title": "Nick Frost as Hagrid in the New Harry Potter Series: Personal Experiences and an Emotional New Story",
@@ -630,12 +638,13 @@
    "source_url": "https://karlobag.eu",
    "published": "2026-12-14T19:34:42+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 3,
    "topic": "ליהוק",
    "ticker": "ניק פרוסט בתפקיד האגריד בסדרה החדשה: סיפור רגשי וחוויות אישיות",
    "summary": "דיווח על גילום דמותו של רובאוס האגריד בידי ניק פרוסט, שצפוי להביא זווית אישית ורגשית לתפקיד האהוב. מדובר בליהוק בולט לאחת הדמויות המרכזיות.",
-   "needs_check": "אימות רשמי של הליהוק מול HBO והקשר הציטוטים של פרוסט"
+   "needs_check": "אימות רשמי של הליהוק מול HBO והקשר הציטוטים של פרוסט",
+   "note": "מיחזור, אין פרט חדש"
   },
   {
    "title": "Full cast of the new Harry Potter HBO series - and when it releases in the UK",
@@ -644,12 +653,13 @@
    "source_url": "https://www.stowmarketmercury.co.uk",
    "published": "2026-12-15T09:35:49+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 2,
    "topic": "ליהוק",
    "ticker": "רשימת הליהוק המלאה ומועד השידור בבריטניה לסדרת הארי פוטר",
    "summary": "סיכום של צוות השחקנים של הפקת HBO ופרטים על מועד הפצת הסדרה לצופים בממלכה המאוחדת.",
-   "needs_check": "בדיקת כפילות מול דיווחים קודמים ואימות שמות השחקנים"
+   "needs_check": "בדיקת כפילות מול דיווחים קודמים ואימות שמות השחקנים",
+   "note": "מדריך צפייה/ליהוק או קידום, אין חדש"
   },
   {
    "title": "HBO’s New Harry Potter Trio Gives Their First Live Interview Together on ‘Today’",
@@ -658,12 +668,13 @@
    "source_url": "https://mugglenet.com",
    "published": "2026-12-15T04:24:05+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 2,
    "topic": "ליהוק",
    "ticker": "השלישייה המובילה של סדרת הארי פוטר התראיינה יחד בתוכנית 'טודיי'",
    "summary": "שלושת השחקנים הראשיים המגלמים את הארי, רון והרמיוני העניקו ריאיון משותף ראשון בשידור חי. המפגש סיפק הצצה ראשונה לכימיה בין הכוכבים.",
-   "needs_check": "שמות חברי השלישייה ודגשים מרכזיים מהריאיון"
+   "needs_check": "שמות חברי השלישייה ודגשים מרכזיים מהריאיון",
+   "note": "ריאיון TODAY והמענה לרדקליף: המקור הראשוני לא נפתח ואין שני אתרים אמינים"
   },
   {
    "title": "JK Rowling to miss Harry Potter series premiere in London",
@@ -672,12 +683,13 @@
    "source_url": "https://www.dailyvoa.com",
    "published": "2026-12-15T09:31:40+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 1,
    "topic": "אחר",
    "ticker": "ג'יי קיי רולינג תיעדר מאירוע הבכורה של סדרת הארי פוטר בלונדון",
    "summary": "מחברת הספרים לא תשתתף בהקרנת הבכורה החגיגית של הסדרה שתתקיים בלונדון. היעדרותה מעוררת עניין תקשורתי סביב הפרויקט.",
-   "needs_check": "אימות הסיבה הרשמית להיעדרות והאם אושר על ידי נציגיה"
+   "needs_check": "אימות הסיבה הרשמית להיעדרות והאם אושר על ידי נציגיה",
+   "note": "ההיעדרות וההסבר של רולינג כבר באתר"
   },
   {
    "title": "‘Harry Potter’ Boss Opens Up on Scrapped Crime Spin-Off",
@@ -686,12 +698,13 @@
    "source_url": "https://collider.com",
    "published": "2026-12-14T18:15:12+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 2,
    "topic": "אחר",
    "ticker": "בכירי הפקת הארי פוטר חושפים פרטים על ספין-אוף פשע שנגנז",
    "summary": "גורם בהפקת הזיכיון שיתף מידע על רעיון לסדרת בת העוסקת בעולם הפשע של עולם הקסמים שבוטלה בסופו של דבר. הריאיון שופך אור על התוכניות שנבחנו.",
-   "needs_check": "מיהו הבכיר שהתראיין ובאילו שלבים נגנז הפרויקט"
+   "needs_check": "מיהו הבכיר שהתראיין ובאילו שלבים נגנז הפרויקט",
+   "note": "לא על סדרת HBO הנוכחית"
   },
   {
    "title": "Hogwarts and all: Inside the high-stakes reboot of Harry Potter",
@@ -700,12 +713,13 @@
    "source_url": "https://www.smh.com.au",
    "published": "2026-12-15T00:00:00+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 2,
    "topic": "צילומים",
    "ticker": "מבט מבפנים על ההפקה עתירת התקציב של אתחול הארי פוטר ב-HBO",
    "summary": "כתבת עומק סוקרת את העבודה מאחורי הקלעים ואת ההימור הגדול של האולפנים על הסדרה החדשה. הדיווח מתמקד באתגרי ההפקה והציפיות.",
-   "needs_check": "פרטים על אתרי צילום, תקציבים או עדויות מתוך הסט"
+   "needs_check": "פרטים על אתרי צילום, תקציבים או עדויות מתוך הסט",
+   "note": "כתבת רקע"
   },
   {
    "title": "J K Rowling To Miss Harry Potter Series Premiere",
@@ -714,12 +728,13 @@
    "source_url": "https://www.rediff.com",
    "published": "2026-12-15T01:39:41+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 1,
    "topic": "אחר",
    "ticker": "דיווח: ג'יי קיי רולינג לא תנכח בפרמיירת סדרת הארי פוטר",
    "summary": "הסופרת לא תגיע לאירוע הבכורה הרשמי של סדרת הטלוויזיה. הידיעה מצטרפת לדיווחים קודמים בנושא היעדרותה מהשטיח האדום.",
-   "needs_check": "הצלבה עם מקורות נוספים בנוגע לסיבת ההיעדרות"
+   "needs_check": "הצלבה עם מקורות נוספים בנוגע לסיבת ההיעדרות",
+   "note": "ההיעדרות וההסבר של רולינג כבר באתר"
   },
   {
    "title": "Harry Potter Star Confirms Humanizing Major Villain in New HBO Adaptation",
@@ -728,12 +743,13 @@
    "source_url": "https://www.cbr.com",
    "published": "2026-12-14T20:42:22+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 2,
    "topic": "ליהוק",
    "ticker": "שחקן מסדרת הארי פוטר מאשר: נציג נבל מרכזי באופן אנושי ומורכב",
    "summary": "אחד מכוכבי העיבוד של HBO אישר כי הסדרה תעניק עומק אנושי לאחת מדמויות הנבל המוכרות. המהלך מסמן גישה בוגרת יותר לפיתוח הדמויות.",
-   "needs_check": "באיזה שחקן מדובר ואיזו דמות נבל תוצג באור שונה"
+   "needs_check": "באיזה שחקן מדובר ואיזו דמות נבל תוצג באור שונה",
+   "note": "העמקת דמויות כבר מכוסה"
   },
   {
    "title": "HBO Harry Potter Series Cast, Release Date & Episode Schedule (Dec. 2026): Where to Watch",
@@ -742,12 +758,13 @@
    "source_url": "https://theoptimist.news",
    "published": "2026-12-14T16:58:40+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 2,
    "topic": "תאריכים",
    "ticker": "מדריך לסדרת HBO: ליהוקים, תאריכי בכורה בדצמבר 2026 ואיפה לצפות",
    "summary": "סקירה מקיפה המרכזת את פרטי הליהוק, לוח שידורי הפרקים הצפוי בסוף 2026 וערוצי הצפייה הזמינים. המדריך מרכז את המידע הנחוץ לצופים.",
-   "needs_check": "אימות תאריכי השידור המדויקים המופיעים בכתבה"
+   "needs_check": "אימות תאריכי השידור המדויקים המופיעים בכתבה",
+   "note": "מדריך צפייה/ליהוק או קידום, אין חדש"
   },
   {
    "title": "Harry Potter’s Potential Dumbledore Recasting Addressed By HBO Star Pointing To Original Movie Actor’s Death",
@@ -756,12 +773,13 @@
    "source_url": "https://screenrant.com",
    "published": "2026-12-14T15:17:11+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 2,
    "topic": "ליהוק",
    "ticker": "שחקן מסדרת HBO מתייחס לליהוק דמבלדור ומזכיר את מות השחקן המקורי",
    "summary": "אחד ממשתתפי הסדרה דיבר על האתגר בליהוק מחדש של אלבוס דמבלדור, תוך התייחסות למותם של השחקנים שגילמו אותו בעבר. הנושא ממשיך להעסיק את המעריצים.",
-   "needs_check": "זהות השחקן שהתבטא והאם הוכרז שחקן חדש לתפקיד"
+   "needs_check": "זהות השחקן שהתבטא והאם הוכרז שחקן חדש לתפקיד",
+   "note": "כותרת קליקבייט"
   },
   {
    "title": "JK Rowling to skip Harry Potter world premiere in London for ‘family stuff’",
@@ -770,12 +788,13 @@
    "source_url": "https://www.standard.co.uk",
    "published": "2026-12-15T10:20:02+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 1,
    "topic": "אחר",
    "ticker": "רולינג תוותר על הבכורה העולמית בלונדון בשל עניינים משפחתיים",
    "summary": "ג'יי קיי רולינג הסבירה כי תיעדר מאירוע הפתיחה החגיגי של סדרת הטלוויזיה בעקבות התחייבויות משפחתיות. ההודעה מבהירה את הרקע להיעדרותה.",
-   "needs_check": "אימות ההצהרה הרשמית של רולינג או נציגיה לתקשורת"
+   "needs_check": "אימות ההצהרה הרשמית של רולינג או נציגיה לתקשורת",
+   "note": "ההיעדרות וההסבר של רולינג כבר באתר"
   },
   {
    "title": "J.K. Rowling reveals why she will skip Harry Potter series premiere",
@@ -784,12 +803,13 @@
    "source_url": "https://qazinform.com",
    "published": "2026-12-14T09:56:56+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "dup",
    "importance": 1,
    "topic": "אחר",
    "ticker": "ג'יי קיי רולינג חשפה את הסיבה להיעדרותה מפרמיירת הסדרה",
    "summary": "יוצרת ספרי הארי פוטר הסבירה מדוע לא תיקח חלק בהקרנת הבכורה של העיבוד החדש. הדברים מספקים מענה לשאלות שעלו סביב הנושא.",
-   "needs_check": "בדיקת הציטוט המדויק שבו הסבירה את היעדרותה"
+   "needs_check": "בדיקת הציטוט המדויק שבו הסבירה את היעדרותה",
+   "note": "ההיעדרות וההסבר של רולינג כבר באתר"
   },
   {
    "title": "What’s Coming To HBO Max In December 2026",
@@ -798,12 +818,13 @@
    "source_url": "https://whatsondisneyplus.com",
    "published": "2026-12-14T15:50:02+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 1,
    "topic": "תאריכים",
    "ticker": "התכנים שעולים ב-HBO Max בדצמבר 2026 לקראת הגעת הארי פוטר",
    "summary": "רשימת התכנים המיועדים לשידור בדצמבר 2026 בפלטפורמת הסטרימינג, הכוללת את השקת הסדרה המצופה. הרשימה ממחישה את ההיערכות לקראת מועד העלייה.",
-   "needs_check": "האם מדובר בלוח הפצה רשמי או בהערכה מוקדמת"
+   "needs_check": "האם מדובר בלוח הפצה רשמי או בהערכה מוקדמת",
+   "note": "מדריך צפייה/ליהוק או קידום, אין חדש"
   },
   {
    "title": "It’s Almost Time to Board the Train Back to Hogwarts With HBO’s Harry Potter",
@@ -812,12 +833,13 @@
    "source_url": "https://www.bsckids.com",
    "published": "2026-12-14T17:26:15+00:00",
    "found": "2026-12-15T12:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "importance": 1,
    "topic": "אחר",
    "ticker": "הציפייה גוברת: מתקרב המועד לחזרה להוגוורטס בסדרת HBO החדשה",
    "summary": "כתבת קידום כללית המבטאת את ההתרגשות בקרב קהל היעד לקראת השקת הסדרה של הארי פוטר. הכתבה אינה כוללת פרטי הפקה חדשים.",
-   "needs_check": "בדיקה אם יש בתוכן פרטים חדשים מעבר לטקסט שיווקי"
+   "needs_check": "בדיקה אם יש בתוכן פרטים חדשים מעבר לטקסט שיווקי",
+   "note": "מדריך צפייה/ליהוק או קידום, אין חדש"
   }
  ],
  "updated": "2026-12-15T12:10+00:00"
