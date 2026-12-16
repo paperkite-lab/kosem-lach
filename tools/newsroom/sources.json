@@ -1,0 +1,45 @@
+{
+ "_note": "רשימת המעקב של מערכת החדשות. הסורקים קוראים רק מכאן. שינוי ברשימה = שינוי בקובץ הזה בלבד.",
+ "google_news": [
+  ["HBO Harry Potter series", "en-US", "US", "US:en"],
+  ["Harry Potter HBO cast", "en-GB", "GB", "GB:en"],
+  ["Harry Potter HBO episode review", "en-US", "US", "US:en"],
+  ["\"Harry Potter\" HBO Rowling", "en-GB", "GB", "GB:en"],
+  ["הארי פוטר HBO", "he", "IL", "IL:he"],
+  ["הארי פוטר סדרה", "he", "IL", "IL:he"],
+  ["פוטרקאסט", "he", "IL", "IL:he"]
+ ],
+ "feeds": [
+  ["Variety", "https://variety.com/feed/"],
+  ["Deadline", "https://deadline.com/feed/"],
+  ["The Hollywood Reporter", "https://www.hollywoodreporter.com/feed/"],
+  ["TheWrap", "https://www.thewrap.com/feed/"],
+  ["IndieWire", "https://www.indiewire.com/feed/"],
+  ["Collider", "https://collider.com/feed/"],
+  ["Screen Rant", "https://screenrant.com/feed/"],
+  ["Entertainment Weekly", "https://ew.com/feed/"],
+  ["BBC Entertainment", "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"],
+  ["The Guardian TV", "https://www.theguardian.com/tv-and-radio/rss"],
+  ["Radio Times", "https://www.radiotimes.com/feed/"],
+  ["MuggleNet", "https://www.mugglenet.com/feed/"],
+  ["The Leaky Cauldron", "https://www.the-leaky-cauldron.org/feed/"],
+  ["Wizarding World", "https://www.wizardingworld.com/rss/news"]
+ ],
+ "youtube": [
+  ["HBO", "@HBO"],
+  ["HBO Max", "@hbomax"],
+  ["Harry Potter", "@harrypotter"],
+  ["Wizarding World", "@WizardingWorld"],
+  ["The Tonight Show", "@fallontonight"],
+  ["The Graham Norton Show", "@TheGrahamNortonShow"],
+  ["Jimmy Kimmel Live", "@JimmyKimmelLive"]
+ ],
+ "keywords": ["harry potter", "hogwarts", "voldemort", "dumbledore", "snape", "hagrid",
+  "dominic mclaughlin", "arabella stanton", "alastair stout", "paapa essiedu", "john lithgow",
+  "janet mcteer", "nick frost", "francesca gardiner", "mark mylod", "rowling", "wizarding world",
+  "הארי פוטר", "הוגוורטס", "וולדמורט", "פוטרקאסט"],
+ "instagram": {
+  "_note": "דורש חשבון Apify ומפתח APIFY_TOKEN בהגדרות המאגר. בלי מפתח השלב הזה מדולג.",
+  "accounts": ["harrypotter", "hbomax", "hbo", "wizardingworld", "potterkast"]
+ }
+}

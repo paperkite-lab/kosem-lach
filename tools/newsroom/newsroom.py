@@ -1,0 +1,430 @@
+#!/usr/bin/env python3
+"""מערכת החדשות של "קוסם לך?".
+
+שלושה תפקידים בריצה אחת, מהזול ליקר:
+1. סורקים (בלי בינה מלאכותית): גוגל חדשות, הזנות של אתרי חדשות, ערוצי יוטיוב,
+   ואינסטגרם (רק אם יש מפתח APIFY_TOKEN). מכל כתבה נשלפים גם פוסטים מוטמעים
+   (X, אינסטגרם, טיקטוק, יוטיוב) עם שם החשבון — אלה מקור ראשוני.
+2. דסק הקליטה (ג'מיני קל): ציון חדש/חשוב/מעניין, רמה, ומחזורים.
+3. כתב (ג'מיני): טיוטה בעברית רק לידיעות שעברו את הדסק.
+
+הפלט: data/desk.json. את הכותרת הראשית ואת הפרסום מחליט העורך (Claude) ובעל האתר.
+הרצה ללא בינה מלאכותית (לבדיקה): python3 tools/newsroom/newsroom.py --no-ai
+"""
+import html as H, json, os, re, sys, time, urllib.parse, urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+HERE = os.path.dirname(os.path.abspath(__file__))
+DESK = os.path.join(ROOT, "data", "desk.json")
+STATE = os.path.join(ROOT, "data", "newsroom_state.json")
+SOURCES = json.load(open(os.path.join(HERE, "sources.json"), encoding="utf-8"))
+KEY = os.environ.get("GEMINI_API_KEY", "")
+APIFY = os.environ.get("APIFY_TOKEN", "")
+DESK_MODELS = ["gemini-flash-lite-latest", "gemini-flash-latest"]
+WRITER_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
+MAX_AGE = timedelta(hours=48)
+MAX_ARTICLES = 25
+UA = {"User-Agent": "Mozilla/5.0 (compatible; kosem-lach-newsroom/2.0; +https://paperkite-lab.github.io/kosem-lach/)"}
+NOW = datetime.now(timezone.utc)
+KW = [k.lower() for k in SOURCES["keywords"]]
+ATOM = "{http://www.w3.org/2005/Atom}"
+
+
+def log(*a):
+    print(*a, flush=True)
+
+
+def fetch(url, data=None, headers=None, timeout=30):
+    req = urllib.request.Request(url, data=data, headers={**UA, **(headers or {})})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def load(path, default):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    except (FileNotFoundError, ValueError):
+        return default
+
+
+def save(path, obj):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(obj, f, ensure_ascii=False, indent=1)
+
+
+def text_of(s):
+    s = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", s or "", flags=re.S | re.I)
+    return re.sub(r"\s+", " ", H.unescape(re.sub(r"<[^>]+>", " ", s))).strip()
+
+
+def relevant(*parts):
+    t = " ".join(p or "" for p in parts).lower()
+    return any(k in t for k in KW)
+
+
+def when_of(s):
+    if not s:
+        return None
+    try:
+        d = parsedate_to_datetime(s)
+    except Exception:
+        try:
+            d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except Exception:
+            return None
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
+def key_of(title):
+    return re.sub(r"\W+", "", (title or "").lower())[:80]
+
+
+# ---------- 1. הסורקים ----------
+
+def google_news():
+    out = []
+    for q, hl, gl, ceid in SOURCES["google_news"]:
+        url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+            {"q": q + " when:2d", "hl": hl, "gl": gl, "ceid": ceid})
+        try:
+            root = ET.fromstring(fetch(url))
+        except Exception as e:
+            log("google news failed:", q, e); continue
+        for it in root.iter("item"):
+            src = it.find("source")
+            name = src.text.strip() if src is not None and src.text else ""
+            title = (it.findtext("title") or "").strip()
+            if name:
+                title = re.sub(r"\s+-\s+" + re.escape(name) + r"$", "", title)
+            out.append({"title": title, "link": (it.findtext("link") or "").strip(), "source": name,
+                        "source_home": src.get("url", "") if src is not None else "",
+                        "published": it.findtext("pubDate"), "via": "גוגל חדשות"})
+    return out
+
+
+def feeds():
+    out = []
+    for name, url in SOURCES["feeds"]:
+        try:
+            root = ET.fromstring(fetch(url))
+        except Exception as e:
+            log("feed failed:", name, str(e)[:120]); continue
+        items = list(root.iter("item")) or list(root.iter(ATOM + "entry"))
+        n = 0
+        for it in items:
+            title = text_of(it.findtext("title") or it.findtext(ATOM + "title"))
+            link = (it.findtext("link") or "").strip()
+            if not link:
+                l = it.find(ATOM + "link")
+                link = l.get("href", "") if l is not None else ""
+            desc = text_of(it.findtext("description") or it.findtext(ATOM + "summary") or "")
+            cats = " ".join(c.text or "" for c in it.findall("category"))
+            if not relevant(title, desc, cats):
+                continue
+            n += 1
+            out.append({"title": title, "link": link, "source": name, "teaser": desc[:400],
+                        "published": it.findtext("pubDate") or it.findtext(ATOM + "updated")
+                        or it.findtext(ATOM + "published"), "via": "הזנת האתר"})
+        log(f"feed {name}: {len(items)} items, {n} relevant")
+    return out
+
+
+def youtube(state):
+    ids, out = state.setdefault("yt_ids", {}), []
+    for name, handle in SOURCES["youtube"]:
+        cid = ids.get(handle)
+        if not cid:
+            try:
+                page = fetch("https://www.youtube.com/" + handle, headers={"Accept-Language": "en"}).decode("utf-8", "ignore")
+                m = re.search(r'"(?:channelId|externalId)":"(UC[\w-]{22})"', page)
+                cid = ids[handle] = m.group(1) if m else ""
+            except Exception as e:
+                log("youtube handle failed:", handle, str(e)[:100]); continue
+        if not cid:
+            continue
+        try:
+            root = ET.fromstring(fetch("https://www.youtube.com/feeds/videos.xml?channel_id=" + cid))
+        except Exception as e:
+            log("youtube feed failed:", handle, str(e)[:100]); continue
+        hp_channel = handle.lower() in ("@harrypotter", "@wizardingworld")
+        for e in root.iter(ATOM + "entry"):
+            title = e.findtext(ATOM + "title") or ""
+            desc = ""
+            for d in e.iter("{http://search.yahoo.com/mrss/}description"):
+                desc = d.text or ""
+            if not hp_channel and not relevant(title, desc):
+                continue
+            l = e.find(ATOM + "link")
+            out.append({"title": title, "link": l.get("href", "") if l is not None else "",
+                        "source": name + " (יוטיוב)", "teaser": desc[:400],
+                        "published": e.findtext(ATOM + "published"), "via": "יוטיוב", "primary": True})
+    return out
+
+
+def instagram():
+    if not APIFY:
+        log("instagram: אין APIFY_TOKEN, מדלג"); return []
+    accts = SOURCES["instagram"]["accounts"]
+    body = json.dumps({"directUrls": [f"https://www.instagram.com/{a}/" for a in accts],
+                       "resultsType": "posts", "resultsLimit": 3, "onlyPostsNewerThan": "2 days"}).encode()
+    try:
+        rows = json.loads(fetch("https://api.apify.com/v2/acts/apify~instagram-scraper/run-sync-get-dataset-items?token="
+                                + APIFY, body, {"Content-Type": "application/json"}, timeout=280))
+    except Exception as e:
+        log("instagram failed:", str(e)[:150]); return []
+    out = []
+    for r in rows:
+        cap = (r.get("caption") or "").strip()
+        user = r.get("ownerUsername") or ""
+        out.append({"title": (cap.split("\n")[0] or "פוסט חדש")[:160], "link": r.get("url", ""),
+                    "source": "@" + user + " (אינסטגרם)", "teaser": cap[:600],
+                    "published": r.get("timestamp"), "via": "אינסטגרם", "primary": True,
+                    "stats": {"likes": r.get("likesCount"), "comments": r.get("commentsCount"),
+                              "views": r.get("videoViewCount")}})
+    return out
+
+
+EMBED_PATTERNS = [
+    ("X", r"https?://(?:www\.|mobile\.)?(?:twitter|x)\.com/(\w{1,15})/status(?:es)?/(\d{6,25})"),
+    ("אינסטגרם", r"https?://(?:www\.)?instagram\.com/(?:[\w.]+/)?(?:p|reel|tv)/([\w-]{5,})"),
+    ("טיקטוק", r"https?://(?:www\.)?tiktok\.com/@([\w.]+)/video/(\d+)"),
+    ("יוטיוב", r"https?://(?:www\.)?youtube(?:-nocookie)?\.com/embed/([\w-]{11})"),
+    ("בלוסקיי", r"https?://bsky\.app/profile/([\w.:-]+)/post/(\w+)"),
+]
+
+
+def embeds(page):
+    """פוסטים מוטמעים בכתבה. החיפוש רק בתוך בלוקי הטמעה (blockquote/iframe) כדי לא לתפוס
+    קישורים כלליים של האתר עצמו בתחתית העמוד."""
+    found, seen = [], set()
+    blocks = re.findall(r"<blockquote[^>]*(?:twitter-tweet|instagram-media|tiktok-embed|bluesky-embed)[^>]*>.*?</blockquote>",
+                        page, flags=re.S | re.I)
+    blocks += re.findall(r"<iframe[^>]+src=\"[^\"]*(?:youtube|twitter|x\.com|instagram|tiktok)[^\"]*\"[^>]*>", page, flags=re.I)
+    blocks += re.findall(r"data-(?:tweet-id|instgrm-permalink|embed-url|url)=\"[^\"]+\"", page, flags=re.I)
+    for b in blocks:
+        for plat, pat in EMBED_PATTERNS:
+            for m in re.finditer(pat, b):
+                url = m.group(0)
+                k = (plat, m.groups()[-1])
+                if k in seen:
+                    continue
+                seen.add(k)
+                e = {"platform": plat, "url": url, "text": text_of(b)[:500]}
+                if plat in ("X", "טיקטוק", "בלוסקיי"):
+                    e["account"] = "@" + m.group(1)
+                if plat == "אינסטגרם":
+                    h = re.search(r"\(@([\w.]+)\)|shared by .*?@([\w.]+)", text_of(b))
+                    if h:
+                        e["account"] = "@" + (h.group(1) or h.group(2))
+                if plat == "X" and "account" in e:
+                    m2 = re.search(r"&mdash;\s*([^(<]+)\(@", b) or re.search(r"—\s*([^(]+)\(@", text_of(b))
+                    if m2:
+                        e["name"] = m2.group(1).strip()
+                found.append(e)
+    for e in found:
+        if e["platform"] == "X" and len(e.get("text", "")) < 20:
+            try:
+                o = json.loads(fetch("https://publish.twitter.com/oembed?omit_script=1&url=" + urllib.parse.quote(e["url"]), timeout=15))
+                e["name"] = o.get("author_name", e.get("name", ""))
+                e["text"] = text_of(o.get("html", ""))[:500]
+            except Exception:
+                pass
+    return found
+
+
+def read_article(item):
+    """שולף טקסט ופוסטים מוטמעים. קישורי גוגל חדשות מוצפנים ולא נפתחים ישירות — מדלגים."""
+    if "news.google.com" in item["link"] or item.get("via") in ("יוטיוב", "אינסטגרם"):
+        return
+    try:
+        page = fetch(item["link"], timeout=25).decode("utf-8", "ignore")
+    except Exception as e:
+        log("article failed:", item["source"], str(e)[:80]); return
+    paras = [text_of(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", page, flags=re.S | re.I)]
+    body = " ".join(p for p in paras if len(p) > 40)
+    item["excerpt"] = body[:3000]
+    em = embeds(page)
+    if em:
+        item["embeds"] = em
+        item["primary"] = True
+
+
+def collect(state):
+    raw = feeds() + youtube(state) + instagram() + google_news()
+    seen_links, seen_keys = set(state.get("seen_links", [])), set(state.get("seen_keys", []))
+    fresh, keys = [], set()
+    for x in raw:
+        d = when_of(x.get("published"))
+        if not x["title"] or not x["link"] or (d and NOW - d > MAX_AGE):
+            continue
+        k = key_of(x["title"])
+        if x["link"] in seen_links or k in seen_keys or k in keys:
+            continue
+        keys.add(k)
+        x["published"] = d.isoformat(timespec="minutes") if d else ""
+        fresh.append(x)
+    for x in [y for y in fresh if y["via"] == "הזנת האתר"][:MAX_ARTICLES]:
+        read_article(x)
+    log(f"collected {len(raw)} raw, {len(fresh)} new")
+    return fresh
+
+
+# ---------- 2+3. דסק וכתב (ג'מיני) ----------
+
+def gemini(models, prompt):
+    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
+                       "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}).encode()
+    for attempt in range(4):
+        model = models[attempt % len(models)]
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        try:
+            r = json.loads(fetch(url, body, {"Content-Type": "application/json", "x-goog-api-key": KEY}, timeout=150))
+            log("answered by", model)
+            return json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
+        except Exception as e:
+            log("gemini", model, "failed:", str(e)[:200]); time.sleep(10)
+    return None
+
+
+def site_titles():
+    try:
+        s = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+    except FileNotFoundError:
+        return []
+    t = re.findall(r'\bt:"([^"]{8,200})"', s)
+    return t[:80]
+
+
+DESK_PROMPT = """אתה דסק הקליטה של מערכת חדשות בעברית לאתר מעריצים ישראלי על סדרת הארי פוטר של HBO.
+האתר מסקר את הסדרה כולה, כל העונות, ולא רק את העונה הראשונה (בכורה 25.12.2026), וגם את עולם הארי פוטר בישראל
+(קהילות מעריצים, פוטרקאסט, אירועים, דיבוב). אתה לא כותב ולא מחליט על כותרת ראשית — אתה ממיין ומדרג בשביל העורך.
+
+לכל מועמד תן ציון 0-2 לכל אחד משלושה:
+- "new" (חדש): לא מופיע ברשימת "כבר באתר" למטה, ולא סיפור ישן שחוזר לסבב (ראיון ישן, מכתב שכבר דווח). אם זה סיפור ישן — 0.
+- "important" (חשוב): משנה משהו לצופה או לסדרה: ליהוק (ליהוק שקובע את הסדרה כולה, כמו וולדמורט הבוגר או דמות ראשית בכל עונה = 2),
+  מועדים ודרכי צפייה, טריילר, ביקורות וציונים, החלטות של HBO (עונות, תקציב), שינוי מהספרים, הצהרה רשמית.
+- "interesting" (מעניין): מפתיע, מרגש, מאחורי הקלעים, שיחת מעריצים, פוסט של רולינג/יוצר/שחקן, זווית ישראלית.
+
+כלל: ידיעה ראויה רק אם לפחות שניים מהשלושה גדולים מ-0.
+"level" אחד מ:
+ "קריטי" — ידיעה בעלת ערך עליון לסדרה (ליהוק קובע-סדרה, טריילר ראשי, מועד שידור שהשתנה, ביקורות ראשונות, חידוש/ביטול).
+ "כותרת" — ראויה לכותרת ראשית ביום רגיל (חדש+חשוב, או פוסט משמעותי של רולינג/יוצר/שחקן).
+ "ידיעה" — ראויה לרשימת החדשות.
+ "דואר" — שורה קצרה בפס המתגלגל בלבד (טרי וקשור לסדרה, אבל קטן).
+ "לא" — לא נכנס (לא קשור לסדרה של HBO או לעולם הארי פוטר בישראל, ממוחזר, שמועה בלי מקור, משחקים/פארקים/סחורה בלי חדשות).
+"cluster": מזהה קצר באנגלית לאותו סיפור, כך שכמה כתבות על אותו אירוע יקבלו אותו מזהה.
+"spoiler": true אם יש פרטי עלילה מעבר לספר הראשון.
+"why": משפט אחד בעברית — למה הרמה הזאת.
+החזר JSON בלבד: רשימה של {"i","new","important","interesting","level","cluster","spoiler","why"}.
+
+כבר באתר (כותרות אחרונות):
+{SITE}
+
+מועמדים:
+{ITEMS}
+"""
+
+WRITER_PROMPT = """אתה כתב באתר מעריצים ישראלי על סדרת הארי פוטר של HBO. כתוב טיוטות בעברית טבעית וקולחת, כמו כתב ולא כמו תרגום.
+כללים: רק עובדות שמופיעות בחומר שלפניך — בלי להמציא ובלי להשלים מהזיכרון. אל תעתיק משפטים — נסח מחדש.
+ציטוט קצר מותר רק אם הוא מופיע בחומר, עד 12 מילים, ורק כשהניסוח עצמו חשוב. שמות שחקנים בעברית.
+בלי ספוילרים מעבר לספר הראשון. אם המקור הוא פוסט מוטמע או פוסט ברשת — ציין את שם החשבון.
+אם אין מקור ראשוני (הודעה רשמית, דברי האדם עצמו, פוסט שלו) — הוסף "לפי דיווח ב-<שם האתר>".
+לכל ידיעה החזר: {"cluster", "title": כותרת עד 70 תווים, "sum": 3-5 משפטים, "ticker": שורה עד 90 תווים,
+"primary": קישור המקור הראשוני אם יש (אחרת ""), "check": מה העורך חייב לאמת לפני פרסום}.
+החזר JSON בלבד: רשימה.
+
+חומר:
+{ITEMS}
+"""
+
+
+def desk_and_write(fresh):
+    site = "\n".join("- " + t for t in site_titles())
+    brief = [{"i": n, "title": x["title"], "source": x["source"], "via": x["via"],
+              "teaser": (x.get("teaser") or x.get("excerpt") or "")[:300],
+              "embeds": [f'{e["platform"]} {e.get("account", "")}' for e in x.get("embeds", [])]}
+             for n, x in enumerate(fresh[:40])]
+    verdicts = gemini(DESK_MODELS, DESK_PROMPT.replace("{SITE}", site).replace("{ITEMS}", json.dumps(brief, ensure_ascii=False)))
+    if verdicts is None:
+        return None
+    for v in verdicts:
+        try:
+            fresh[int(v["i"])]["desk"] = {k: v.get(k) for k in ("new", "important", "interesting", "level", "cluster", "spoiler", "why")}
+        except Exception:
+            pass
+    groups = {}
+    for x in fresh:
+        d = x.get("desk") or {}
+        if d.get("level") in ("קריטי", "כותרת", "ידיעה", "דואר"):
+            groups.setdefault(d.get("cluster") or key_of(x["title"]), []).append(x)
+    if not groups:
+        return []
+    material = []
+    for c, xs in groups.items():
+        material.append({"cluster": c, "level": xs[0]["desk"]["level"], "sources": [
+            {"source": x["source"], "link": x["link"], "title": x["title"],
+             "text": (x.get("excerpt") or x.get("teaser") or "")[:1800], "embeds": x.get("embeds", [])} for x in xs[:4]]})
+    drafts = gemini(WRITER_MODELS, WRITER_PROMPT.replace("{ITEMS}", json.dumps(material, ensure_ascii=False))) or []
+    by = {d.get("cluster"): d for d in drafts if isinstance(d, dict)}
+    out = []
+    for c, xs in groups.items():
+        lead = max(xs, key=lambda x: (x["desk"].get("important") or 0) + (x["desk"].get("interesting") or 0))
+        out.append({"cluster": c, "found": NOW.isoformat(timespec="minutes"), "status": "new",
+                    "level": lead["desk"]["level"], "scores": {k: lead["desk"].get(k) for k in ("new", "important", "interesting")},
+                    "why": lead["desk"].get("why", ""), "spoiler": bool(lead["desk"].get("spoiler")),
+                    "draft": by.get(c, {}),
+                    "sources": [{"name": x["source"], "url": x["link"], "title": x["title"], "published": x["published"],
+                                 "via": x["via"], "primary": bool(x.get("primary")), "stats": x.get("stats")} for x in xs],
+                    "embeds": [e for x in xs for e in x.get("embeds", [])]})
+    return out
+
+
+def main():
+    no_ai = "--no-ai" in sys.argv
+    state = load(STATE, {})
+    fresh = collect(state)
+    for x in fresh[:60]:
+        em = "; ".join(f'{e["platform"]} {e.get("account", "")} {e["url"]}' for e in x.get("embeds", []))
+        log(f'- [{x["via"]}] {x["source"]}: {x["title"][:110]}' + (f"  ⟵ מוטמע: {em}" if em else ""))
+    if no_ai:
+        save(STATE, state)
+        return
+    if not KEY:
+        sys.exit("GEMINI_API_KEY חסר")
+    desk = load(DESK, {"stories": [], "dropped": []})
+    if fresh:
+        stories = desk_and_write(fresh)
+        if stories is None:
+            save(STATE, state)
+            sys.exit("ג'מיני לא ענה, ננסה בריצה הבאה")
+        old = {s["cluster"]: s for s in desk["stories"]}
+        for s in stories:
+            if s["cluster"] in old and old[s["cluster"]]["status"] == "new":
+                o = old[s["cluster"]]
+                o["sources"] += [x for x in s["sources"] if x["url"] not in {y["url"] for y in o["sources"]}]
+                o["embeds"] += s["embeds"]
+                o["updated"] = s["found"]
+            else:
+                desk["stories"].append(s)
+        desk["dropped"] = (desk.get("dropped", []) + [
+            {"title": x["title"], "source": x["source"], "why": (x.get("desk") or {}).get("why", "")}
+            for x in fresh if (x.get("desk") or {}).get("level") in (None, "לא")])[-60:]
+        log("stories:", len(stories))
+    desk["stories"] = desk["stories"][-150:]
+    desk["updated"] = NOW.isoformat(timespec="minutes")
+    state["seen_links"] = (state.get("seen_links", []) + [x["link"] for x in fresh])[-3000:]
+    state["seen_keys"] = (state.get("seen_keys", []) + [key_of(x["title"]) for x in fresh])[-3000:]
+    save(DESK, desk)
+    save(STATE, state)
+    crit = [s for s in desk["stories"] if s["status"] == "new" and s["level"] == "קריטי" and s["found"] == desk["updated"]]
+    if crit:
+        log("CRITICAL:", "; ".join(s["draft"].get("title", s["cluster"]) for s in crit))
+
+
+if __name__ == "__main__":
+    main()

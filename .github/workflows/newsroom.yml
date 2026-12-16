@@ -1,0 +1,34 @@
+name: מערכת החדשות
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+    inputs:
+      no_ai:
+        description: "רק סורקים, בלי ג'מיני (בדיקה)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: newsroom
+jobs:
+  newsroom:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: סורקים, דסק וכתב
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+        run: python3 tools/newsroom/newsroom.py ${{ inputs.no_ai && '--no-ai' || '' }}
+      - name: שמירה
+        if: ${{ !inputs.no_ai }}
+        run: |
+          git config user.name "kosem-lach-newsroom"
+          git config user.email "paperkite-lab@users.noreply.github.com"
+          git add data/desk.json data/newsroom_state.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -q -m "מערכת החדשות: עדכון הדסק [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin main && exit 0; sleep 5; done
+          exit 1
