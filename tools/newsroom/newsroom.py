@@ -169,6 +169,9 @@ def youtube(state):
 def instagram():
     if not APIFY:
         log("instagram: אין APIFY_TOKEN, מדלג"); return []
+    # המסלול החינמי של Apify הוא 5 דולר בחודש: אינסטגרם נסרק רק 3 פעמים ביום (או בהרצה ידנית)
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and NOW.hour not in (5, 13, 19):
+        return []
     accts = SOURCES["instagram"]["accounts"]
     body = json.dumps({"directUrls": [f"https://www.instagram.com/{a}/" for a in accts],
                        "resultsType": "posts", "resultsLimit": 3, "onlyPostsNewerThan": "2 days"}).encode()
@@ -181,6 +184,10 @@ def instagram():
     for r in rows:
         cap = (r.get("caption") or "").strip()
         user = r.get("ownerUsername") or ""
+        if not user or not r.get("url"):
+            continue
+        if user.lower() not in ("harrypotter", "wizardingworld", "potterkast") and not relevant(cap):
+            continue
         out.append({"title": (cap.split("\n")[0] or "פוסט חדש")[:160], "link": r.get("url", ""),
                     "source": "@" + user + " (אינסטגרם)", "teaser": cap[:600],
                     "published": r.get("timestamp"), "via": "אינסטגרם", "primary": True,
