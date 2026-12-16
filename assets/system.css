@@ -1334,7 +1334,7 @@ main > .photo-band--hero:first-child > .photo-band__text { padding-top: calc(var
 .bm__t { font-size: 1.18em; white-space: nowrap; }
 .nav__logo .bm__u { width: 100%; height: 0.36em; margin-top: 0.06em; overflow: visible; }
 .bm__u path { fill: none; stroke: var(--accent); stroke-width: 2.4; stroke-linecap: round; vector-effect: non-scaling-stroke; }
-.nav__logo .bm__s { position: absolute; right: 0; bottom: 0.26em; width: 0.42em; height: 0.42em; fill: var(--accent); }
+.nav__logo .bm__s { position: absolute; right: 0; top: 1.08em; width: 0.42em; height: 0.42em; fill: var(--accent); }
 header.nav .brandmark .bm__t { animation: bmT .65s .15s cubic-bezier(.3,.7,.2,1) both; }
 header.nav .brandmark .bm__u path { stroke-dasharray: 100; animation: bmU .5s .7s cubic-bezier(.4,0,.2,1) both; }
 header.nav .brandmark .bm__s { animation: bmS .4s 1.12s cubic-bezier(.3,1.6,.5,1) both; }
@@ -1342,3 +1342,15 @@ header.nav .brandmark .bm__s { animation: bmS .4s 1.12s cubic-bezier(.3,1.6,.5,1
 @keyframes bmU { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
 @keyframes bmS { 0% { transform: scale(0) rotate(-40deg); } 60% { transform: scale(1.35) rotate(-10deg); } 100% { transform: scale(1) rotate(0); } }
 @media (prefers-reduced-motion: reduce) { header.nav .brandmark .bm__t, header.nav .brandmark .bm__u path, header.nav .brandmark .bm__s { animation: none; } }
+
+/* twinkling sparks */
+.nav__logo.brandmark { align-self: center; height: auto; }
+.nav__logo .bm__s--2 { right: 0.02em; top: 0.6em; bottom: auto; width: 0.27em; height: 0.27em; fill: #ecb64a; }
+.nav__logo .bm__s--3 { right: -0.24em; top: 0.3em; bottom: auto; width: 0.2em; height: 0.2em; fill: #b8791a; }
+.nav__logo .bm__s--4 { right: -0.2em; top: 1.5em; bottom: auto; width: 0.17em; height: 0.17em; fill: #f2c35e; }
+header.nav .brandmark .bm__s { transform-origin: 50% 50%; animation: bmS .4s 1.12s cubic-bezier(.3,1.6,.5,1) both, bmTw 2.8s 1.7s ease-in-out infinite; }
+header.nav .brandmark .bm__s--2 { animation: bmS .35s 1.3s cubic-bezier(.3,1.6,.5,1) both, bmTw 2.1s 1.9s ease-in-out infinite; }
+header.nav .brandmark .bm__s--3 { animation: bmS .35s 1.42s cubic-bezier(.3,1.6,.5,1) both, bmTw 3.3s 2.3s ease-in-out infinite; }
+header.nav .brandmark .bm__s--4 { animation: bmS .35s 1.5s cubic-bezier(.3,1.6,.5,1) both, bmTw 2.5s 2.8s ease-in-out infinite; }
+@keyframes bmTw { 0%, 100% { opacity: 1; transform: scale(1) rotate(0); } 45% { opacity: .3; transform: scale(.55) rotate(25deg); } 60% { opacity: 1; transform: scale(1.12) rotate(0); } }
+@media (prefers-reduced-motion: reduce) { header.nav .brandmark [class*="bm__s"] { animation: none; } }
