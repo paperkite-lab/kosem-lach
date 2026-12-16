@@ -428,7 +428,17 @@ def desk_and_write(fresh):
     return out
 
 
+def shabbat():
+    """שבת: מיום שישי 14:30 עד מוצאי שבת 19:00 שעון ישראל, המערכת לא פועלת בכלל."""
+    from zoneinfo import ZoneInfo
+    il = datetime.now(ZoneInfo("Asia/Jerusalem"))
+    return (il.weekday() == 4 and (il.hour, il.minute) >= (14, 30)) or (il.weekday() == 5 and il.hour < 19)
+
+
 def main():
+    if shabbat():
+        log("שבת — המערכת לא פועלת")
+        return
     no_ai = "--no-ai" in sys.argv
     state = load(STATE, {})
     fresh = collect(state)
