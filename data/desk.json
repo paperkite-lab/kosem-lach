@@ -1,0 +1,850 @@
+{
+ "stories": [
+  {
+   "cluster": "hbo-budget-gamble",
+   "found": "2026-12-16T07:16+00:00",
+   "status": "new",
+   "level": "קריטי",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "כתבת עומק ראשית מטעם Variety על ההימור הענק של HBO ותקציב הסדרה.",
+   "spoiler": false,
+   "draft": {},
+   "sources": [
+    {
+     "name": "Variety",
+     "url": "https://variety.com/2026/tv/features/harry-potter-series-hbo-10-year-plan-jk-rowling-controversy-1236974336/",
+     "title": "‘Harry Potter’ Flies Again: Inside HBO’s Biggest Gamble Yet on a 10-Year Series Starring J.K. Rowling’s Boy Wizard as Controversy Swirls",
+     "published": "2026-12-15T16:00+00:00",
+     "via": "הזנת האתר",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-series-success-odds-jk-rowling-transphobic-rhetoric-analysis/",
+     "title": "HBO’s ‘Harry Potter’ Bet: Can a $200 Million Series Overcome the J.K. Rowling Backlash? | Analysis",
+     "published": "2026-12-15T14:00+00:00",
+     "via": "הזנת האתר",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "NDTV Profit",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMmduOHd2ZlJkenFTOEZBZF9uRWxvSEt2U3hZVXo2Vlk0ZDZPWXlFR3FRanVmeE5oZk0xTXViSmZObVo5dzZWS1UzbV9KMGpBSjAweU1rOTR3dk5NRjFXelFpZm5lN04tM2lmTlJfenFNaVY0RFc5UTFrTnplUWtZb0JGSi1sbmVWNm9wYzlzak9zUXlpTVZjZi15U0ZONDdVVlg0eHRrbXN5Rk8tdWZpYmFIQUQtOGJXSjVlMmhYM0NvM01Vbm1kZEpoOFc4WjQ4S1dacUpGSkQxT0E4WkxYU2R6YU81dw?oc=5",
+     "title": "Harry Potter Series Cost $25 Million-Per-Episode, To Be Released In 110 Territories Worldwide On Christmas Day",
+     "published": "2026-12-16T05:46+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Calgary Herald",
+     "url": "https://calgaryherald.com/news/hbo-harry-potter-tv-series-release-controversy/",
+     "title": "HBO's Harry Potter TV series release not without controversy by fans and J.K. Rowling, say U of C experts",
+     "published": "2026-12-15T21:48+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "IGN",
+     "url": "https://me.ign.com/en/harry-potter-the-series/250621/hbos-harry-potter-reportedly-cost-a-whopping-200-million-for-its-first-season-alone",
+     "title": "HBO's Harry Potter Reportedly Cost a Whopping $200 Million for Its First Season Alone",
+     "published": "2026-12-15T22:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Air Mail",
+     "url": "https://airmail.news/arts-intel/events/harry-potter",
+     "title": "A New \"Harry Potter\" Arrives on HBO",
+     "published": "2026-12-15T20:30+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "The Hustle",
+     "url": "https://thehustle.co/news/the-magical-moneymaking-world-of-harry-potter",
+     "title": "The magical, moneymaking world of Harry Potter",
+     "published": "2026-12-15T23:43+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "premiere-safety",
+   "found": "2026-12-16T07:16+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 1
+   },
+   "why": "הנחיה רשמית של HBO למעריצים להתרחק מאירוע הפרימיירה בלונדון.",
+   "spoiler": false,
+   "draft": {},
+   "sources": [
+    {
+     "name": "Deadline",
+     "url": "https://deadline.com/2026/12/harry-potter-premiere-hbo-urges-fans-to-stay-away-1237250918/",
+     "title": "‘Harry Potter’ Premiere: HBO Urges Fans To Stay Away From London Event",
+     "published": "2026-12-15T18:35+00:00",
+     "via": "הזנת האתר",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "trio-talkshows",
+   "found": "2026-12-16T07:16+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "ראיון נוסף של השלישייה על האהבה הוותיקה שלהם לספרים.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "trio-talkshows",
+    "title": "הכוכבים החדשים של הארי פוטר מתכוננים לעליית הסדרה",
+    "sum": "לקראת עליית סדרת הפנטזיה החדשה של HBO, שלושת השחקנים הצעירים התארחו בתוכניות אירוח וסיפרו על ההתרגשות. השחקן המגלם את רון ויזלי הודה שלא סיים לקרוא את כל הספרים ואף לא הורשה לצפות בסרטים המתקדמים בגיל צעיר. השחקנית המגלמת את הרמיוני ציינה כי כבר הספיקה לדבב את דמותה בספרי שמע לפני שקיבלה את התפקיד. הסדרה עצמה צפויה לעלות למסכים ביום חג המולד.",
+    "ticker": "השחקנים הצעירים של HBO נחשפים בתוכניות האירוח לקראת הבכורה",
+    "primary": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-cast-hbo-dominic-mclaughlin-arabella-stanton-alastair-stout-tonight-show/",
+    "check": "לאמת את גיל השחקנים ופרטים מדויקים מתוך הראיונות בתוכניות האירוח."
+   },
+   "sources": [
+    {
+     "name": "TheWrap",
+     "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-cast-hbo-dominic-mclaughlin-arabella-stanton-alastair-stout-tonight-show/",
+     "title": "‘Harry Potter’ Stars Prove Their Lifelong Fandom of the Franchise Ahead of HBO Series Premiere",
+     "published": "2026-12-15T15:00+00:00",
+     "via": "הזנת האתר",
+     "primary": true,
+     "stats": null
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/harry-potter-alastair-stout-ron-weasley-hbo-b3103510.html",
+     "title": "New Ron Weasley actor makes confession about Harry Potter book series",
+     "published": "2026-12-16T05:28+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Parade Magazine",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMmoxRFVqVUlIUGQ0X1FEeVM4M1gySVF3LVM3cGdOSG9GMG9ib0Z0ZUFXanpqRTBma1oydVNKV05uTlRJVnJQQW1qYmN3ZU1BQzB3dG9BZzJIWmhlUjNmQnpreG1jajI5MmhxdFUzZ1ZVcFEwenp0M21YTzItVUQ4ODZ4bTVkT29lay10eC12T2VvMXF3OGFKNktIZHp1RG9qTm9Xam9ZV0RDSFR0Rk9mQjlwWmYzeUtyMzJCQW85US1iRndhU2NWRnln?oc=5",
+     "title": "HBO’s New 'Harry Potter' Star Was Just 5 When He Posed for a Photo That Foreshadowed His Future Role",
+     "published": "2026-12-15T17:30+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "יוטיוב",
+     "url": "https://www.youtube.com/embed/AncTVl1Rsd8",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "cluster": "archival-photos",
+   "found": "2026-12-16T07:16+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "חשיפת תמונות נדירות מאחורי הקלעים של הסרטים המקוריים מעל 20 שנה אחרי.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "archival-photos",
+    "title": "ארכיון צילומים נדירים חושף את מאחורי הקלעים של סרטי פוטר",
+    "sum": "יוצר סרטוני הסיורים האינטראקטיביים המקוריים של DVD הסרטים פרסם אוסף של כ-60 תמונות תיעודיות מאחורי הקלעים. הצילומים, שנוצרו באולפני ליבסדן בתחילת שנות ה-2000, מציגים את עיצוב הסטים המקוריים ומגוון אביזרים מקרוב. האוסף המלא הוצג באתר האינטרנט של היוצר לצד ספר חדש שמסכם את העבודה על הסיורים האינטראקטיביים.",
+    "ticker": "תמונות נדירות משנת 2001 חושפות את סודות מאחורי הקלעים של הסרטים",
+    "primary": "https://mugglenet.com/2026/12/rare-harry-potter-behind-the-scenes-photos/",
+    "check": "לוודא את שם היוצר ושם הספר החדש המצורף לארכיון התמונות."
+   },
+   "sources": [
+    {
+     "name": "MuggleNet",
+     "url": "https://mugglenet.com/2026/12/rare-harry-potter-behind-the-scenes-photos/",
+     "title": "A Treasure Trove of Unseen Harry Potter Photos Has Been Revealed More Than 20 Years Later",
+     "published": "2026-12-15T22:11+00:00",
+     "via": "הזנת האתר",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "secret-wizards",
+   "found": "2026-12-16T07:16+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "חשיפה מפתיעה במיוחד על שילובם של דייוויד בואי ודולי פרטון כקוסמים סודיים בסדרה.",
+   "spoiler": false,
+   "draft": {},
+   "sources": [
+    {
+     "name": "Consequence of Sound",
+     "url": "https://consequence.net/2026/12/harry-potter-hbo-david-bowie-dolly-parton-prince-wizards/",
+     "title": "David Bowie, Dolly Parton, and Prince Are Apparently Wizards in HBO’s Harry Potter Series",
+     "published": "2026-12-15T19:59+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "book-changes",
+   "found": "2026-12-16T07:16+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "סקירה מקיפה של השינויים הבולטים וההבדלים לעומת הספרים בסדרה החדשה.",
+   "spoiler": true,
+   "draft": {},
+   "sources": [
+    {
+     "name": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/article/peeves-pop-stars-and-a-dumbledore-mystery-whats-different-in-hbos-harry-potter-212653770.html",
+     "title": "Peeves, pop stars and a Dumbledore mystery: What's different in HBO's 'Harry Potter'?",
+     "published": "2026-12-15T21:26+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "ScreenRant",
+     "url": "https://screenrant.com/hbo-harry-potter-series-petunia-dursley-bel-powley-character-changes/",
+     "title": "HBO's Harry Potter Series' Major Changes To Book Character Officially Unveiled",
+     "published": "2026-12-14T17:49+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "seasons-planning",
+   "found": "2026-12-16T07:16+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 1
+   },
+   "why": "הצהרה רשמית של הנהלת HBO על האפשרות למספר עונות לכל ספר.",
+   "spoiler": false,
+   "draft": {},
+   "sources": [
+    {
+     "name": "IGN",
+     "url": "https://www.ign.com/articles/hbos-harry-potter-series-could-repeat-one-of-the-films-most-controversial-gimmicks",
+     "title": "HBO's Harry Potter Series Could Do More Than One Season for Each Book If Deemed Necessary, Says HBO Boss",
+     "published": "2026-12-15T21:54+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Comic Book Resources",
+     "url": "https://www.cbr.com/harry-potter-10-year-plan-split-books-seasons/",
+     "title": "Harry Potter's 10-Year Plan and Split Books Seasons Get Enthusiastic Response from HBO",
+     "published": "2026-12-16T01:20+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "ScreenRant",
+     "url": "https://screenrant.com/harry-potter-season-3-future-plans-hbo-report/",
+     "title": "Harry Potter Season 3 & Beyond Plans Get Bold Update In New HBO Report",
+     "published": "2026-12-15T17:15+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "nineties-setting",
+   "found": "2026-12-16T07:16+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "החלטה יצירתית דרמטית של HBO לעגן את הסדרה בחוזקה באווירת שנות ה-90.",
+   "spoiler": false,
+   "draft": {},
+   "sources": [
+    {
+     "name": "MovieWeb",
+     "url": "https://movieweb.com/harry-potter-hbo-realism/",
+     "title": "HBO's 'Harry Potter' Breaks Away From Movies in Game-Changing '90s Setting Twist",
+     "published": "2026-12-15T21:16+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "spinoffs",
+   "found": "2026-12-16T07:16+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 1
+   },
+   "why": "הבהרות רשמיות מצד השואווראנר לגבי שמועות על סדרת־ספין-אוף עתידית.",
+   "spoiler": false,
+   "draft": {},
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "url": "https://screenrant.com/harry-potter-hbo-marauders-spinoff-rumors-clarified-francesca-gardiner/",
+     "title": "HBO’s Rumored Harry Potter Spinoff Series Clarified By Showrunner Ahead Of Premiere",
+     "published": "2026-12-14T20:09+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Collider",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTHNMOGdsM3NDVDU3bE55alBvNEF0TS1oZ1JldjNhWlNNdTBpTEZVMlJTdjg5SW5TVFRfcDExQ2gtZFhxOUNueG41ZHBJb1l5M0FQVjhJelI2Z2hfZnFmUG5YUmUwWlp1bEJxYmdmdXlyRl9SQmZ2TVpOU1ZwLXVwSmRn?oc=5",
+     "title": "HBO Max’s Harry Potter Spin-Off Is Back in the Top 10 Just in Time for the New Series",
+     "published": "2026-12-15T22:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "sets-diagon-alley",
+   "found": "2026-12-16T07:16+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "הצצה בלעדית מבפנים לסט של סמטת דיאגון.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "sets-diagon-alley",
+    "title": "הצצה לסטים החדשים ולעולם הקסום שנבנה עבור HBO",
+    "sum": "אנשי ההפקה של סדרת HBO פתחו את שערי אולפני ליבסדן והציגו את סביבת העבודה המושקעת של העונה הראשונה. הסטים המורכבים כוללים שילוב של אלטרנטיבות מציאותיות ופרטים קסומים שנועדו להעניק תחושה אמינה ומוחשית. הפרויקט כולל הקמת אתרים רבים מאפס, תוך דגש על אפקטים מעשיים בצילום החיים עצמם.",
+    "ticker": "הפקה של מאות סטים חדשים באולפני ליבסדן נחשפת לעיתונאים",
+    "primary": "https://www.tvinsider.com/1326254/harry-potter-and-the-sorcerers-stone-set-visit-exclusive/",
+    "check": "לאמת את שמות אנשי הצוות המקצועיים המצוטטים בכתבה מהסט."
+   },
+   "sources": [
+    {
+     "name": "TV Insider",
+     "url": "https://www.tvinsider.com/1326254/harry-potter-and-the-sorcerers-stone-set-visit-exclusive/",
+     "title": "On the ‘Harry Potter’ Series Set: Our Inside Look at Diagon Alley",
+     "published": "2026-12-15T15:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "rowling-involvement",
+   "found": "2026-12-16T07:16+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "כתבת לעומק על מידת המעורבות האמיתית של ג'יי קיי רולינג מאחורי הקלעים.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "rowling-involvement",
+    "title": "ג'יי קיי רולינג מעורבת בהפקת HBO ולא תגיע לבכורה",
+    "sum": "סופרת סדרת הספרים משמשת כמפיקה בפועל בסדרת הטלוויזיה החדשה ומעורבת בבחירת אנשי המפתח בהפקה. לקראת עליית הסדרה ב-HBO, דווח כי הסופרת לא תיכח חלק באירוע ההשקה בלונדון עקב התחייבויות משפחתיות. הבמאית והיוצרת של הסדרה התייחסו בהצהרות לתפיסת עולמם לגבי הכללה ושמירה על המסר החומל של היצירה.",
+    "ticker": "רולינג מעורבת בהפקת סדרת הטלוויזיה אך תיעדר מהאירוע החגיגי",
+    "primary": "https://en.as.com/entertainment/how-involved-is-jk-rowling-in-hbos-new-harry-potter-series-inside-her-her-behind-the-scenes-role-f202612-n/",
+    "check": "לוודא את ניסוח הדברים המדויקים שנמסרו במסיבת העיתונאים לגבי מעורבותה."
+   },
+   "sources": [
+    {
+     "name": "Diario AS",
+     "url": "https://en.as.com/entertainment/how-involved-is-jk-rowling-in-hbos-new-harry-potter-series-inside-her-behind-the-scenes-role-f202612-n/",
+     "title": "How involved is J.K. Rowling in HBO’s new ‘Harry Potter’ series? Inside her behind-the-scenes role",
+     "published": "2026-12-15T14:28+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null
+    },
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/jk-rowling-harry-potter-premiere-trans-rights-b3102010.html",
+     "title": "JK Rowling shares verdict on new Harry Potter series",
+     "published": "2026-12-14T08:10+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "יוטיוב",
+     "url": "https://www.youtube.com/embed/5wUzpKCAD6k",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "cluster": "yule-log",
+   "found": "2026-12-16T07:16+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "השקת 'לג בעירה' (Yule Log) רשמית של הארי פוטר ב-HBO Max לכבוד חג המולד.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "yule-log",
+    "title": "ערוץ הסטרימינג משיק אח בעירה בסגנון גריפינדור לחג המולד",
+    "sum": "לצד ספיישל חג המולד וההכנות לעליית הסדרה ב-25 בדצמבר, פלטפורמת HBO Max שחררה שידור של אח בעירה וירטואלית. הספיישל מציג את חדר המועדון של גריפינדור מתוך עיצוב הסדרה החדשה כחלק מאירועי החג המיוחדים. השידור מצטרף לשורת תכנים עונתיים דומים ששחררה הפלטפורמה בעבר עבור מעריציה.",
+    "ticker": "אח הבעירה של גריפינדור זמינה לצפייה רציפה בסטרימינג לרגל החג",
+    "primary": "https://www.ign.com/articles/harry-potter-yule-log-hbo-max",
+    "check": "לוודא את שם האוסף המדויק בתוך אפליקציית השידור שבו מופיע הספיישל."
+   },
+   "sources": [
+    {
+     "name": "IGN",
+     "url": "https://www.ign.com/articles/harry-potter-yule-log-hbo-max",
+     "title": "Harry Potter Yule Log Hits HBO Max Just in Time for Christmas",
+     "published": "2026-12-15T15:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "יוטיוב",
+     "url": "https://www.youtube.com/embed/027pi-1hgkw",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "cluster": "viewing-guide",
+   "found": "2026-12-16T07:16+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 0
+   },
+   "why": "מדריך שימושי וחשוב לצופה הישראלי/בינלאומי: איפה ומתי צופים בסדרה.",
+   "spoiler": false,
+   "draft": {},
+   "sources": [
+    {
+     "name": "Digital Boom",
+     "url": "https://adigitalboom.com/culture/where-to-watch-harry-potter-series/",
+     "title": "Where to Watch the Harry Potter Series: Plans, Prices and Countries",
+     "published": "2026-12-15T15:53+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Digital Boom",
+     "url": "https://adigitalboom.com/culture/harry-potter-series-release-date/",
+     "title": "Harry Potter Series Release Date, Episodes and Start Time",
+     "published": "2026-12-15T09:51+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "reviews",
+   "found": "2026-12-16T07:16+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 1
+   },
+   "why": "ביקורת מוקדמת חיובית ביותר מראש סקיידאנס על העונה הראשונה.",
+   "spoiler": false,
+   "draft": {},
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZnp3WkVVdnl6WlM3eEI1azQ5ajZfbzlTellIWFdpV0tINDNRbGJsOW0yU3BLeWF3TTlQOFI4M1N4eFVtQVdzTW9zb210TUIyVWdwYzJubTJzVGVfM1V4RGFobVo2MTUtRWpnNXpXM05MdlJDYkRB?oc=5",
+     "title": "Harry Potter Season 1 Gets Glowing Early Review From New Skydance Boss",
+     "published": "2026-12-15T16:15+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  }
+ ],
+ "dropped": [
+  {
+   "title": "J. K. Rowling to skip London premiere of \"Harry Potter\" series",
+   "source": "vijesti.me",
+   "why": ""
+  },
+  {
+   "title": "Scottish Harry Potter star set to take centre stage at London premiere",
+   "source": "ScottishNews.com",
+   "why": ""
+  },
+  {
+   "title": "Why JK Rowling is skipping the Harry Potter TV premiere—and it has nothing to do with backlash",
+   "source": "IndulgExpress",
+   "why": ""
+  },
+  {
+   "title": "Rowling breaks silence on skipping ‘Harry Potter’ premiere",
+   "source": "The Bangladesh Today",
+   "why": ""
+  },
+  {
+   "title": "Are HBO Worried About Joanne Rowling’s Transphobia?",
+   "source": "Medium",
+   "why": ""
+  },
+  {
+   "title": "J.K. Rowling addresses speculation about skipping the ‘Harry Potter’ premiere, alludes to criticism of her trans comments",
+   "source": "AOL.com",
+   "why": ""
+  },
+  {
+   "title": "JK Rowling explains absence from HBO’s ‘Harry Potter’ premiere",
+   "source": "Dhaka Tribune",
+   "why": ""
+  },
+  {
+   "title": "Martina Navratilova Gives 1-Word Response As J.K. Rowling Shares Sarcastic Take on Missing Harry Potter TV Series Premiere",
+   "source": "AOL.com",
+   "why": ""
+  },
+  {
+   "title": "HBO Harry Potter Character Changes: Petunia’s hidden love for Harry",
+   "source": "شبكة تواصل الإخبارية",
+   "why": ""
+  },
+  {
+   "title": "JK Rowling reveals why she won’t attend HBO’s ‘Harry Potter’ premiere",
+   "source": "Public TV English",
+   "why": ""
+  },
+  {
+   "title": "Exclusive: HBO’s Harry Potter Episodes 1–3 officially rated TV-PG, not TV-14",
+   "source": "Howl.Link",
+   "why": ""
+  },
+  {
+   "title": "Harry Potter star reveals new TV series will bring missing book moments to life",
+   "source": "AOL.co.uk",
+   "why": ""
+  },
+  {
+   "title": "\"Buried very very very deep\": Harry Potter star Bel Powley reveals Petunia Dursley's shocking excuse for her cruelty",
+   "source": "AOL.com",
+   "why": ""
+  },
+  {
+   "title": "J.K. Rowling Skips the Premiere of the New Harry Potter Series; Her Controversial Comments on Transgender Issues Weigh Heavily",
+   "source": "jiji press",
+   "why": ""
+  },
+  {
+   "title": "Harry Potter Series Explores Hagrid Emotional Backstory",
+   "source": "cwibc.co.id",
+   "why": ""
+  },
+  {
+   "title": "Bangkok turns magical with ‘Harry Potter’ pop-up events",
+   "source": "Lifestyle Asia Hong Kong",
+   "why": ""
+  },
+  {
+   "title": "New generation of actors brings iconic Harry Potter world back to life",
+   "source": "The Business Standard",
+   "why": ""
+  },
+  {
+   "title": "Who is Arabella Stanton, the new Hermione in HBO’s Harry Potter series: 12-year-old hopes to meet Emma Wat",
+   "source": "The Economic Times",
+   "why": ""
+  },
+  {
+   "title": "Harry Potter Reboot Reveals Petunia Dursley's Hidden Affection",
+   "source": "Demokratis.co.id",
+   "why": ""
+  },
+  {
+   "title": "Harry Potter fans told to stay away from HBO series London premiere",
+   "source": "LADbible",
+   "why": ""
+  },
+  {
+   "title": "‘What’s a Horcrux?’: All the easy Harry Potter questions the new HBO cast couldn’t answer",
+   "source": "The Tab",
+   "why": ""
+  },
+  {
+   "title": "HBO's 'Harry Potter' Had to Reshoot Season 1 Scene After Dominic McLaughlin Grew Too Tall, Report Claims",
+   "source": "Inside the Magic",
+   "why": ""
+  },
+  {
+   "title": "'Harry Potter' Actor’s Growth Spurt Reportedly Forced HBO Back to the Drawing Board on Season 1 Scene",
+   "source": "Disney Fanatic",
+   "why": ""
+  },
+  {
+   "title": "HBO's new Harry Potter cast have been absolutely slammed after getting a basic question wrong",
+   "source": "The Tab",
+   "why": ""
+  },
+  {
+   "title": "HBO's 'Harry Potter' Reboot Confirms David Bowie, Dolly Parton, and Prince Are Part of the Wizarding World",
+   "source": "Inside the Magic",
+   "why": ""
+  },
+  {
+   "title": "HBO’s Harry Potter is giving the Dursleys a new backstory, and it’s seriously dividing opinions",
+   "source": "The Tab",
+   "why": ""
+  },
+  {
+   "title": "HBO Reportedly Cuts Back Paapa Essiedu's Snape Scenes After 'Harry Potter' Test Screening Backlash",
+   "source": "Fashion Times UK",
+   "why": ""
+  },
+  {
+   "title": "Actress Tilda Swinton set to play Voldemort in HBO's Harry Potter series? Viral post sparks fan fury ahead of December 25 premiere",
+   "source": "Indiatimes",
+   "why": ""
+  },
+  {
+   "title": "HBO Harry Potter Series Expands Hagrid Story Amid Rowling Debate",
+   "source": "Demokratis.co.id",
+   "why": ""
+  },
+  {
+   "title": "Harry Potter HBO Series: Release Date, Episode Schedule, Cast and Where to Watch",
+   "source": "Readers Fusion",
+   "why": ""
+  },
+  {
+   "title": "Hasbro Expands Its Wizarding World Lineup with New Harry Potter Light-Up Wands and Miniature Collectibles",
+   "source": "Get Your Comic On",
+   "why": ""
+  },
+  {
+   "title": "Video: HARRY POTTER AND THE PHILOSOPHER'S STONE Hogwarts Yule Log",
+   "source": "BroadwayWorld",
+   "why": ""
+  },
+  {
+   "title": "The Worst Witch at 40 – Before Hogwarts, There Was Miss Cackle’s Academy",
+   "source": "SciFiPulse.Net",
+   "why": ""
+  },
+  {
+   "title": "When does the new HBO Harry Potter TV series air and how to watch in the UK?",
+   "source": "The Irish Sun",
+   "why": ""
+  },
+  {
+   "title": "New Harry Potter series will be available with British Sign Language in UK",
+   "source": "London Evening Standard",
+   "why": ""
+  },
+  {
+   "title": "J.K. Rowling Says “Family Stuff” Will Keep Her From ‘Harry Potter’ Premiere",
+   "source": "Advocate.com",
+   "why": ""
+  },
+  {
+   "title": "JK Rowling and the curse of the deranged Potterheads Millennial narcissists want to burn their witch",
+   "source": "UnHerd",
+   "why": ""
+  },
+  {
+   "title": "The bizarre attacks on JK Rowling are more fantastical than anything in Harry Potter",
+   "source": "AOL.com",
+   "why": ""
+  },
+  {
+   "title": "JK Rowling will skip the London premiere of HBO’s ‘Harry Potter’ series",
+   "source": "Celebitchy",
+   "why": ""
+  },
+  {
+   "title": "Harry Potter Fans Warned to Stay Away From HBO's London Premiere as Security Tightens After Recent Protests",
+   "source": "inkl",
+   "why": ""
+  },
+  {
+   "title": "HARRY POTTER Showrunner Addresses J.K. Rowling Backlash, Says HBO Series is for Everyone",
+   "source": "GeekTyrant",
+   "why": ""
+  },
+  {
+   "title": "J.K. Rowling Fires Back At Harry Potter Critics: ‘I’ll Care Immensely When I’m Dead’",
+   "source": "Cosmic Book News",
+   "why": ""
+  },
+  {
+   "title": "Is J.K. Rowling boycotting the 'Harry Potter' premiere?",
+   "source": "Geo News",
+   "why": ""
+  },
+  {
+   "title": "HBO's Harry Potter series to reference real-life events",
+   "source": "Daily Mail",
+   "why": ""
+  },
+  {
+   "title": "J.K. Rowling Says Trans-Rights Backlash Isn't Why She's Skipping Harry Potter Series Premiere",
+   "source": "Fashion Times UK",
+   "why": ""
+  },
+  {
+   "title": "Harry Potter series makes David Bowie a wizard, Variety reports",
+   "source": "Inquisitr",
+   "why": ""
+  },
+  {
+   "title": "New Yorker suggests JK Rowling should have Harry Potter taken off her",
+   "source": "Daily Mail",
+   "why": ""
+  },
+  {
+   "title": "Essay on Rowling’s Harry Potter future draws online backlash",
+   "source": "Periskopi",
+   "why": ""
+  },
+  {
+   "title": "Harry Potter Showrunner Says HBO Series Is for Everyone",
+   "source": "cwibc.co.id",
+   "why": ""
+  },
+  {
+   "title": "J.K. Rowling refuses to attend ‘Harry Potter’ HBO premiere",
+   "source": "hungamaexpress.com",
+   "why": ""
+  },
+  {
+   "title": "J.K. Rowling to miss HBO's ‘Harry Potter' premiere amid controversy over her views",
+   "source": "NewsBreak: Local News & Alerts",
+   "why": ""
+  },
+  {
+   "title": "Media Try to Gin Up 'Backlash' Against JK Rowling Ahead of HBO's 'Harry Potter' Premiere",
+   "source": "Townhall",
+   "why": ""
+  },
+  {
+   "title": "Why J.K. Rowling Will Not Attend the Premiere of HBO’s Harry Potter TV Series",
+   "source": "Epicstream",
+   "why": ""
+  },
+  {
+   "title": "J.K. Rowling skips Harry Potter premiere: Here’s why",
+   "source": "Minute Mirror",
+   "why": ""
+  },
+  {
+   "title": "Harry Potter Showrunner Says HBO Adaptation Is Intended for Everyone",
+   "source": "gadget.qoo10.co.id",
+   "why": ""
+  },
+  {
+   "title": "J.K. Rowling to Skip 'Harry Potter' London Premiere Due to 'Family Stuff,' Not Trans 'Backlash'",
+   "source": "Breitbart",
+   "why": ""
+  },
+  {
+   "title": "J.K. Rowling Says Family Matters Kept Her From Harry Potter Premiere",
+   "source": "gadget.qoo10.co.id",
+   "why": ""
+  },
+  {
+   "title": "J.K. Rowling Denies Being Banished From ‘Harry Potter’ Premiere: ‘I Could Have Gone’",
+   "source": "TheMix.net",
+   "why": ""
+  },
+  {
+   "title": "פחות משבועיים להשקה: האם הארי פוטר של HBO תעמוד בציפיות?",
+   "source": "כיפה",
+   "why": ""
+  },
+  {
+   "title": "VTVgo מרחיבה את חוויית הבידור עם סדרת הארי פוטר.",
+   "source": "Vietnam.vn",
+   "why": ""
+  }
+ ],
+ "updated": "2026-12-16T07:16+00:00"
+}
