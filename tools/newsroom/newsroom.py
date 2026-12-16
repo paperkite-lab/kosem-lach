@@ -337,6 +337,8 @@ DESK_PROMPT = """אתה דסק הקליטה של מערכת חדשות בעבר�
 - "interesting" (מעניין): מפתיע, מרגש, מאחורי הקלעים, שיחת מעריצים, פוסט של רולינג/יוצר/שחקן, זווית ישראלית.
 
 כלל: ידיעה ראויה רק אם לפחות שניים מהשלושה גדולים מ-0.
+כתבת דעה, רשימה, מדריך צפייה או סיכום בלי מידע חדש — לכל היותר "ידיעה", ולרוב "דואר".
+דיווח שמסתמך על "מקורות" או "לפי דיווח" בלי הודעה רשמית — ציין זאת ב-why.
 "level" אחד מ:
  "קריטי" — ידיעה בעלת ערך עליון לסדרה (ליהוק קובע-סדרה, טריילר ראשי, מועד שידור שהשתנה, ביקורות ראשונות, חידוש/ביטול).
  "כותרת" — ראויה לכותרת ראשית ביום רגיל (חדש+חשוב, או פוסט משמעותי של רולינג/יוצר/שחקן).
@@ -397,9 +399,11 @@ def desk_and_write(fresh):
     for c, xs in groups.items():
         material.append({"cluster": c, "level": xs[0]["desk"]["level"], "sources": [
             {"source": x["source"], "link": x["link"], "title": x["title"],
-             "text": (x.get("excerpt") or x.get("teaser") or "")[:1800], "embeds": x.get("embeds", [])} for x in xs[:4]]})
-    drafts = gemini(WRITER_MODELS, WRITER_PROMPT.replace("{ITEMS}", json.dumps(material, ensure_ascii=False))) or []
-    by = {d.get("cluster"): d for d in drafts if isinstance(d, dict)}
+             "text": (x.get("excerpt") or x.get("teaser") or "")[:1200], "embeds": x.get("embeds", [])} for x in xs[:3]]})
+    by = {}
+    for b in range(0, len(material), 5):
+        drafts = gemini(WRITER_MODELS, WRITER_PROMPT.replace("{ITEMS}", json.dumps(material[b:b + 5], ensure_ascii=False))) or []
+        by.update({d.get("cluster"): d for d in drafts if isinstance(d, dict)})
     out = []
     for c, xs in groups.items():
         lead = max(xs, key=lambda x: (x["desk"].get("important") or 0) + (x["desk"].get("interesting") or 0))
@@ -430,6 +434,7 @@ def main():
     if not KEY:
         sys.exit("GEMINI_API_KEY חסר")
     desk = load(DESK, {"stories": [], "dropped": []})
+    fresh = fresh[:40]  # השאר נשאר לריצה הבאה
     if fresh:
         stories = desk_and_write(fresh)
         if stories is None:
