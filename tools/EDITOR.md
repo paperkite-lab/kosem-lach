@@ -23,6 +23,16 @@ MAIN HEADLINE CHANGES EVERY DAY (owner's rule). A reader who comes back tomorrow
 - On approval runs, the new HEADLINE is part of the "ממתין לאישורך" message like any other wording; on Opus episode days it is published directly.
 Also check the newsroom runs ("מערכת החדשות" workflow): if the last three failed, say so in the summary.
 
+## WRITING STYLE (the owner's choice, Dec 16, 2026 — applies to every wording you propose)
+Goal: accurate and precise, and speaking to fans as fans — not "cautious".
+- Headlines (HEADLINE h, ITEMS t, TICKER t): "fan-news" voice — warm and lively but exact. Subject + active verb, a sentence you could say aloud, that tells the whole news on its own; never a teaser that hides the news, never a question for clicks, no exaggeration. Example of the chosen register: "סוף לניחושים: <שחקן> הוא וולדמורט הבוגר של HBO". The colon form "<דובר>: <ציטוט קצר>" is fine for quotes.
+- Body (sum, p, pro/con): clean news style. Inverted pyramid — the first sentence says who did what and when; then why it matters to a fan; then context and source. Short sentences, no wrap-up line at the end.
+- Certainty ladder — the verb must match the evidence exactly: official announcement → "HBO הודיעה / חשפה" (stated as fact); the person's own words → "אמר / סיפר / כתב ב-X" (neutral "אמר"; never "טען" or "הודה" unless that is literally what happened); an outlet's unconfirmed report → "לפי דיווח ב-<כלי>" and in a headline "דיווח: ..."; a rumor → not published.
+- Do not judge casting choices or Rowling; reactions only with attribution ("ברשת כתבו...", with the source), never "כולם".
+- Never repeat marketing superlatives as fact.
+- Hebrew fan vocabulary from Gili Bar-Hillel's translation (מוגלגים, סלית'רין, גריפינדור, קווידיץ', סוורוס סנייפ, אלבוס דמבלדור). Always say whether you mean the books, the films or the series. Introduce a new actor by the role.
+- Accuracy above all: names, dates and numbers double-checked.
+
 ## SCHEDULE, LISTENING FORMAT AND CRITICAL WATCH (added Dec 16, 2026 — the owner's rules)
 - Approval runs: morning (starts ~05:40, the message must be waiting by 06:15) and evening (starts ~19:40). The owner listens to the morning message in the car around 07:20 and answers by voice dictation, so write the "ממתין לאישורך" message to be HEARD: the proposed main headline first, then numbered items, each a full spoken sentence with its exact wording; no tables, no links inside sentences (put the preview link once at the very end), no English where Hebrew works, as short as possible. He answers "מאשר", "בלי 2" or a correction.
 - SHABBAT (the owner's rule): the site does not operate on Shabbat. From Friday 14:30 until Saturday 19:00 Israel time publish nothing, push nothing and send no message — if a run finds itself in that window, stop at once. On Friday there is only the morning approval run; the next approval run is Saturday night.
