@@ -1042,12 +1042,13 @@ const state=now=>{
   else{h="הארי פוטר של HBO: הביקורות פרק אחרי פרק";p=aired+" מתוך 8 פרקים כבר שודרו."+nextLine}
  }
  /* news headline: the schedule headlines above win on premiere/episode days, unless the editor set HEADLINE today.
-    Otherwise the editor's HEADLINE stays until replaced; with none, the newest non-spoiler story leads. */
+    Otherwise the editor's HEADLINE leads for its day; with none, only a story from today may lead. */
  let go=null;const h0=h,p0=p;
  const sp=past?((next&&dayDiff(now,next.ts)<=1&&hr(next.ts)<6&&hr(now)>=17)||dayDiff(past.ts,now)<=1):pd<=1;
- const HL=HEADLINE&&HEADLINE.h?HEADLINE:null;
+ /* the editor's main headline lives one day (keep:2 = two days, only for a critical story); a stale one is never shown */
+ const HL=HEADLINE&&HEADLINE.h&&ageDays(HEADLINE.d,now)<Math.min(HEADLINE.keep||1,2)?HEADLINE:null;
  if(HL&&(HL.d===ilDate(now)||!sp)){h=HL.h;p=HL.p||p;go=HL.go||null}
- else if(!sp){const it=newsItems()[0];if(it){h=it.t;p=firstSent(it.sum)||p;go=it.t}}
+ else if(!sp){const it=newsItems()[0];if(it&&ageDays(it.d,now)<1){h=it.t;p=firstSent(it.sum)||p;go=it.t}}
  if(HERO_MODE==="site")return{h:h0,p:p0,next,go:null,lead:go?{h,p,go}:null};
  return{h,p,next,go}};
 /* "site": the hero keeps the series headline and the main story leads the "עוד חדשות" list; "news": the main story is the hero headline */
