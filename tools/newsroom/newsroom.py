@@ -340,7 +340,9 @@ DESK_PROMPT = """אתה דסק הקליטה של מערכת חדשות בעבר�
 כתבת דעה, רשימה, מדריך צפייה או סיכום בלי מידע חדש — לכל היותר "ידיעה", ולרוב "דואר".
 דיווח שמסתמך על "מקורות" או "לפי דיווח" בלי הודעה רשמית — ציין זאת ב-why.
 "level" אחד מ:
- "קריטי" — ידיעה בעלת ערך עליון לסדרה (ליהוק קובע-סדרה, טריילר ראשי, מועד שידור שהשתנה, ביקורות ראשונות, חידוש/ביטול).
+ "קריטי" — נדיר מאוד, רק אחד מאלה: ליהוק שקובע את הסדרה כולה (כמו וולדמורט הבוגר או דמות ראשית), טריילר רשמי ראשי,
+   מועד שידור שהשתנה, ביקורות המבקרים הראשונות עם ציונים, חידוש או ביטול עונה, הצהרה אישית של רולינג או של היוצרים שמעוררת סערה.
+   תקציב, תוכניות עתידיות, רשימות שינויים וראיונות — אינם "קריטי".
  "כותרת" — ראויה לכותרת ראשית ביום רגיל (חדש+חשוב, או פוסט משמעותי של רולינג/יוצר/שחקן).
  "ידיעה" — ראויה לרשימת החדשות.
  "דואר" — שורה קצרה בפס המתגלגל בלבד (טרי וקשור לסדרה, אבל קטן).
@@ -411,6 +413,7 @@ def desk_and_write(fresh):
                     "level": lead["desk"]["level"], "scores": {k: lead["desk"].get(k) for k in ("new", "important", "interesting")},
                     "why": lead["desk"].get("why", ""), "spoiler": bool(lead["desk"].get("spoiler")),
                     "draft": by.get(c, {}),
+                    "_material": None if by.get(c) else next(m for m in material if m["cluster"] == c),
                     "sources": [{"name": x["source"], "url": x["link"], "title": x["title"], "published": x["published"],
                                  "via": x["via"], "primary": bool(x.get("primary")), "stats": x.get("stats")} for x in xs],
                     "embeds": [e for x in xs for e in x.get("embeds", [])]})
@@ -453,6 +456,14 @@ def main():
             {"title": x["title"], "source": x["source"], "why": (x.get("desk") or {}).get("why", "")}
             for x in fresh if (x.get("desk") or {}).get("level") in (None, "לא")])[-60:]
         log("stories:", len(stories))
+    retry = [s for s in desk["stories"] if s.get("_material") and s["status"] == "new"][:5]
+    if retry and KEY:
+        got = gemini(WRITER_MODELS, WRITER_PROMPT.replace("{ITEMS}", json.dumps([s["_material"] for s in retry], ensure_ascii=False))) or []
+        by = {d.get("cluster"): d for d in got if isinstance(d, dict)}
+        for s in retry:
+            if by.get(s["cluster"]):
+                s["draft"], s["_material"] = by[s["cluster"]], None
+        log("drafts retried:", len(retry), "filled:", sum(1 for s in retry if not s.get("_material")))
     desk["stories"] = desk["stories"][-150:]
     desk["updated"] = NOW.isoformat(timespec="minutes")
     state["seen_links"] = (state.get("seen_links", []) + [x["link"] for x in fresh])[-3000:]
