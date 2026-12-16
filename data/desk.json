@@ -3,7 +3,7 @@
     {
       "cluster": "hbo-production-gamble",
       "found": "2026-12-16T07:21+00:00",
-      "status": "new",
+      "status": "used",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -49,12 +49,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "נכלל בהצעה על ריאיון קייסי בלויס ל-Variety (ממתין לאישור)"
     },
     {
       "cluster": "london-premiere-security",
       "found": "2026-12-16T07:21+00:00",
-      "status": "new",
+      "status": "dup",
       "level": "כותרת",
       "scores": {
         "new": 1,
@@ -92,12 +93,13 @@
         }
       ],
       "embeds": [],
-      "updated": "2026-12-16T07:33+00:00"
+      "updated": "2026-12-16T07:33+00:00",
+      "note": "כבר מכוסה באתר, מוחזר, או שחלף מועדו"
     },
     {
       "cluster": "hbo-budget-controversy",
       "found": "2026-12-16T07:21+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -134,12 +136,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "unseen-classic-photos",
       "found": "2026-12-16T07:21+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "דואר",
       "scores": {
         "new": 1,
@@ -167,7 +170,8 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "secret-wizards-easter-eggs",
@@ -200,7 +204,8 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "מקור אחד (Variety). לפרסם רק אם יימצא מקור עצמאי נוסף"
     },
     {
       "cluster": "book-to-screen-changes",
@@ -282,7 +287,7 @@
     {
       "cluster": "nineties-setting-twist",
       "found": "2026-12-16T07:21+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -310,12 +315,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "ron-actor-confession",
       "found": "2026-12-16T07:21+00:00",
-      "status": "new",
+      "status": "dup",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -343,7 +349,8 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "כבר מכוסה באתר, מוחזר, או שחלף מועדו"
     },
     {
       "cluster": "release-details-global",
@@ -443,7 +450,7 @@
     {
       "cluster": "spinoff-clarification",
       "found": "2026-12-16T07:21+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -471,12 +478,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "set-visit-diagon-alley",
       "found": "2026-12-16T07:21+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -504,12 +512,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "rowling-involvement",
       "found": "2026-12-16T07:21+00:00",
-      "status": "new",
+      "status": "dup",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -543,12 +552,13 @@
           "url": "https://www.youtube.com/embed/5wUzpKCAD6k",
           "text": ""
         }
-      ]
+      ],
+      "note": "כבר מכוסה באתר, מוחזר, או שחלף מועדו"
     },
     {
       "cluster": "merchandise-coins",
       "found": "2026-12-16T07:21+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "דואר",
       "scores": {
         "new": 1,
@@ -576,12 +586,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "hbo-max-yule-log",
       "found": "2026-12-16T07:21+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -608,12 +619,13 @@
           "url": "https://www.youtube.com/embed/027pi-1hgkw",
           "text": ""
         }
-      ]
+      ],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "hbo-max-charts",
       "found": "2026-12-16T07:21+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "דואר",
       "scores": {
         "new": 1,
@@ -643,7 +655,8 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "rowling-verdict",
@@ -702,7 +715,7 @@
     {
       "cluster": "cast-background-story",
       "found": "2026-12-16T07:21+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -723,12 +736,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "cast-interviews",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -793,12 +807,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "rowling-controversy",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "dup",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -849,12 +864,13 @@
           "text": "Can’t be a safe space for everyone as long as money is going to an anti-trans bigot and her hate crusade. deadline.com/2026/12/harr… [image or embed] — Walker Bragman ( @walkerbragman.bsky.social ) 2:09 AM · Dec 8, 2026",
           "account": "@did:plc:qp7anqcqescucfwi4wari2z4"
         }
-      ]
+      ],
+      "note": "כבר מכוסה באתר, מוחזר, או שחלף מועדו"
     },
     {
       "cluster": "nostalgia-culture",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "דואר",
       "scores": {
         "new": 1,
@@ -883,12 +899,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "character-adaptation",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "dup",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -926,12 +943,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "כבר מכוסה באתר, מוחזר, או שחלף מועדו"
     },
     {
       "cluster": "general-anticipation",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "דואר",
       "scores": {
         "new": 1,
@@ -980,12 +998,13 @@
           "url": "https://www.youtube.com/embed/fFGS4zZWGoA",
           "text": ""
         }
-      ]
+      ],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "streaming-guide",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -1014,12 +1033,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "hbo-decisions",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "dup",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -1048,12 +1068,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "כבר מכוסה באתר, מוחזר, או שחלף מועדו"
     },
     {
       "cluster": "snpe-essiedu-rumor",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -1090,12 +1111,13 @@
           "account": "@HavocCrave",
           "name": "Havoc Crave"
         }
-      ]
+      ],
+      "note": "שמועה או דיווח ממקור אחד, בלי מקור ראשוני"
     },
     {
       "cluster": "interactive-experience",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "דואר",
       "scores": {
         "new": 1,
@@ -1124,12 +1146,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "sets-production",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -1158,12 +1181,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "dumbledore-recasting",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "dup",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -1192,12 +1216,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "כבר מכוסה באתר, מוחזר, או שחלף מועדו"
     },
     {
       "cluster": "dolly-parton-mixup",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "דואר",
       "scores": {
         "new": 1,
@@ -1226,12 +1251,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "merch-collab",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "דואר",
       "scores": {
         "new": 1,
@@ -1260,12 +1286,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "bts-feature",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -1294,12 +1321,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "books-insight",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "דואר",
       "scores": {
         "new": 1,
@@ -1328,12 +1356,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "broadcasting-rivalry",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "dup",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -1362,12 +1391,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "כבר מכוסה באתר, מוחזר, או שחלף מועדו"
     },
     {
       "cluster": "rowling-thoughts",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "dup",
       "level": "כותרת",
       "scores": {
         "new": 1,
@@ -1396,12 +1426,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "כבר מכוסה באתר, מוחזר, או שחלף מועדו"
     },
     {
       "cluster": "schedule-overview",
       "found": "2026-12-16T07:33+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 1,
@@ -1437,12 +1468,13 @@
           "text": "View this post on Instagram A post shared by HBO Max (@hbomax)",
           "account": "@hbomax"
         }
-      ]
+      ],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "accessibility-sign-language",
       "found": "2026-12-16T10:12+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 2,
@@ -1480,7 +1512,8 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "נגישות בשפת הסימנים בארה\"ב ובבריטניה; לא רלוונטי במיוחד לקוראים בישראל"
     },
     {
       "cluster": "lox-pratt-draco",
@@ -1514,12 +1547,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "ראיון ב-Deadline שעוד לא נקרא"
     },
     {
       "cluster": "hbo-max-app-houses",
       "found": "2026-12-16T10:12+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 2,
@@ -1552,12 +1586,13 @@
           }
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "social-noise",
       "found": "2026-12-16T10:12+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "דואר",
       "scores": {
         "new": 1,
@@ -1595,12 +1630,13 @@
           }
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "character-promo",
       "found": "2026-12-16T10:12+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "דואר",
       "scores": {
         "new": 1,
@@ -1658,12 +1694,13 @@
           }
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "hbo-max-youtube",
       "found": "2026-12-16T10:12+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 2,
@@ -1692,12 +1729,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "royal-mint-coins",
       "found": "2026-12-16T10:12+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "דואר",
       "scores": {
         "new": 2,
@@ -1735,12 +1773,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "hbo-budget-nerve",
       "found": "2026-12-16T10:12+00:00",
-      "status": "new",
+      "status": "used",
       "level": "כותרת",
       "scores": {
         "new": 2,
@@ -1769,7 +1808,8 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "נכלל בהצעה על ריאיון קייסי בלויס ל-Variety (ממתין לאישור)"
     },
     {
       "cluster": "wizarding-world-music-icons",
@@ -1803,12 +1843,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "מקור אחד (Variety). לפרסם רק אם יימצא מקור עצמאי נוסף"
     },
     {
       "cluster": "showrunner-statement",
       "found": "2026-12-16T10:12+00:00",
-      "status": "new",
+      "status": "dup",
       "level": "ידיעה",
       "scores": {
         "new": 2,
@@ -1837,12 +1878,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "כבר מכוסה באתר, מוחזר, או שחלף מועדו"
     },
     {
       "cluster": "london-premiere",
       "found": "2026-12-16T10:12+00:00",
-      "status": "new",
+      "status": "dup",
       "level": "ידיעה",
       "scores": {
         "new": 2,
@@ -1880,12 +1922,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "כבר מכוסה באתר, מוחזר, או שחלף מועדו"
     },
     {
       "cluster": "mclaughlin-growth-reshoot",
       "found": "2026-12-16T10:12+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 2,
@@ -1914,12 +1957,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "שמועה או דיווח ממקור אחד, בלי מקור ראשוני"
     },
     {
       "cluster": "cast-trivia-quiz",
       "found": "2026-12-16T10:12+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "דואר",
       "scores": {
         "new": 2,
@@ -1948,12 +1992,13 @@
           "stats": null
         }
       ],
-      "embeds": []
+      "embeds": [],
+      "note": "לא מוסיף מידע ממשי לאתר"
     },
     {
       "cluster": "tilda-swinton-voldemort-rumor",
       "found": "2026-12-16T10:12+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 2,
@@ -1997,12 +2042,13 @@
           "account": "@HeraldofTruth30",
           "name": "Praeco Veritatis"
         }
-      ]
+      ],
+      "note": "שמועה או דיווח ממקור אחד, בלי מקור ראשוני"
     },
     {
       "cluster": "snape-scenes-cut",
       "found": "2026-12-16T10:12+00:00",
-      "status": "new",
+      "status": "skipped",
       "level": "ידיעה",
       "scores": {
         "new": 2,
@@ -2065,7 +2111,8 @@
           "url": "https://www.instagram.com/p/Dcyzj2NgWPw",
           "text": "View this post on Instagram"
         }
-      ]
+      ],
+      "note": "שמועה או דיווח ממקור אחד, בלי מקור ראשוני"
     }
   ],
   "dropped": [
