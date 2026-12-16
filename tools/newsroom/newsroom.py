@@ -237,10 +237,37 @@ def embeds(page):
     return found
 
 
+def gn_decode(link):
+    """קישור של גוגל חדשות מוצפן. מפענחים אותו לכתובת הכתבה האמיתית בשתי בקשות."""
+    m = re.search(r"/articles/([\w-]+)", link)
+    if not m:
+        return ""
+    gid = m.group(1)
+    page = fetch("https://news.google.com/rss/articles/" + gid, timeout=20).decode("utf-8", "ignore")
+    sg, ts = re.search(r'data-n-a-sg="([^"]+)"', page), re.search(r'data-n-a-ts="([^"]+)"', page)
+    if not sg or not ts:
+        return ""
+    inner = ('["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,null,null,null,0,1],'
+             '"X","X",1,[1,1,1],1,1,null,0,0,null,0],"%s",%s,"%s"]') % (gid, ts.group(1), sg.group(1))
+    body = urllib.parse.urlencode({"f.req": json.dumps([[["Fbv4je", inner, None, "generic"]]])}).encode()
+    r = fetch("https://news.google.com/_/DotsSplashUi/data/batchexecute", body,
+              {"Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"}, timeout=20).decode("utf-8", "ignore")
+    u = re.search(r'garturlres\\",\\"(https?://[^"\\]+)', r)
+    return u.group(1) if u else ""
+
+
 def read_article(item):
-    """שולף טקסט ופוסטים מוטמעים. קישורי גוגל חדשות מוצפנים ולא נפתחים ישירות — מדלגים."""
-    if "news.google.com" in item["link"] or item.get("via") in ("יוטיוב", "אינסטגרם"):
+    """שולף טקסט ופוסטים מוטמעים מהכתבה עצמה."""
+    if item.get("via") in ("יוטיוב", "אינסטגרם"):
         return
+    if "news.google.com" in item["link"]:
+        try:
+            real = gn_decode(item["link"])
+        except Exception as e:
+            real = ""; log("gn decode failed:", str(e)[:80])
+        if not real:
+            return
+        item["link"] = real
     try:
         page = fetch(item["link"], timeout=25).decode("utf-8", "ignore")
     except Exception as e:
@@ -268,8 +295,6 @@ def collect(state):
         keys.add(k)
         x["published"] = d.isoformat(timespec="minutes") if d else ""
         fresh.append(x)
-    for x in [y for y in fresh if y["via"] == "הזנת האתר"][:MAX_ARTICLES]:
-        read_article(x)
     log(f"collected {len(raw)} raw, {len(fresh)} new")
     return fresh
 
@@ -357,6 +382,9 @@ def desk_and_write(fresh):
             fresh[int(v["i"])]["desk"] = {k: v.get(k) for k in ("new", "important", "interesting", "level", "cluster", "spoiler", "why")}
         except Exception:
             pass
+    passing = [x for x in fresh if (x.get("desk") or {}).get("level") in ("קריטי", "כותרת", "ידיעה", "דואר")]
+    for x in passing[:MAX_ARTICLES]:
+        read_article(x)
     groups = {}
     for x in fresh:
         d = x.get("desk") or {}
@@ -392,6 +420,10 @@ def main():
         em = "; ".join(f'{e["platform"]} {e.get("account", "")} {e["url"]}' for e in x.get("embeds", []))
         log(f'- [{x["via"]}] {x["source"]}: {x["title"][:110]}' + (f"  ⟵ מוטמע: {em}" if em else ""))
     if no_ai:
+        for x in [y for y in fresh if y["via"] != "גוגל חדשות"][:3] + [y for y in fresh if y["via"] == "גוגל חדשות"][:6]:
+            read_article(x)
+            log("  ->", x["link"][:120], "| embeds:", [(e["platform"], e.get("account")) for e in x.get("embeds", [])],
+                "| excerpt chars:", len(x.get("excerpt", "")))
         save(STATE, state)
         return
     if not KEY:

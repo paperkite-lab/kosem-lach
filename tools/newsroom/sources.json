@@ -10,20 +10,16 @@
   ["פוטרקאסט", "he", "IL", "IL:he"]
  ],
  "feeds": [
-  ["Variety", "https://variety.com/feed/"],
-  ["Deadline", "https://deadline.com/feed/"],
-  ["The Hollywood Reporter", "https://www.hollywoodreporter.com/feed/"],
-  ["TheWrap", "https://www.thewrap.com/feed/"],
-  ["IndieWire", "https://www.indiewire.com/feed/"],
-  ["Collider", "https://collider.com/feed/"],
-  ["Screen Rant", "https://screenrant.com/feed/"],
-  ["Entertainment Weekly", "https://ew.com/feed/"],
+  ["Variety", "https://variety.com/t/harry-potter/feed/"],
+  ["Deadline", "https://deadline.com/tag/harry-potter/feed/"],
+  ["The Hollywood Reporter", "https://www.hollywoodreporter.com/t/harry-potter/feed/"],
+  ["TheWrap", "https://www.thewrap.com/tag/harry-potter/feed/"],
+  ["IndieWire", "https://www.indiewire.com/t/harry-potter/feed/"],
   ["BBC Entertainment", "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"],
   ["The Guardian TV", "https://www.theguardian.com/tv-and-radio/rss"],
   ["Radio Times", "https://www.radiotimes.com/feed/"],
   ["MuggleNet", "https://www.mugglenet.com/feed/"],
-  ["The Leaky Cauldron", "https://www.the-leaky-cauldron.org/feed/"],
-  ["Wizarding World", "https://www.wizardingworld.com/rss/news"]
+  ["The Leaky Cauldron", "https://www.the-leaky-cauldron.org/feed/"]
  ],
  "youtube": [
   ["HBO", "@HBO"],
@@ -31,7 +27,6 @@
   ["Harry Potter", "@harrypotter"],
   ["Wizarding World", "@WizardingWorld"],
   ["The Tonight Show", "@fallontonight"],
-  ["The Graham Norton Show", "@TheGrahamNortonShow"],
   ["Jimmy Kimmel Live", "@JimmyKimmelLive"]
  ],
  "keywords": ["harry potter", "hogwarts", "voldemort", "dumbledore", "snape", "hagrid",
