@@ -261,6 +261,7 @@ def read_article(item):
     if item.get("via") in ("יוטיוב", "אינסטגרם"):
         return
     if "news.google.com" in item["link"]:
+        time.sleep(2)
         try:
             real = gn_decode(item["link"])
         except Exception as e:
