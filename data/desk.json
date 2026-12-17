@@ -2532,64 +2532,531 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "london-premiere",
+   "found": "2026-12-17T00:35+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "דיווח מקיף מאירוע הבכורה העולמי החגיגי בלונדון ותגובות הקהל באולם.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "london-premiere",
+    "title": "הקסם מתחיל מחדש: בכורת הסדרה נערכה בלונדון",
+    "sum": "צוות השחקנים והיוצרים של סדרת הטלוויזיה של HBO התכנס ביום רביעי בכיכר לסטר בלונדון להקרנת הבכורה העולמית של \"הארי פוטר ואבן החכמים\". השחקנים הצעירים דומיניק מקלאפלין (הארי פוטר), אראבלה סטנטון (הרמיוני גריינג'ר) ואלאסטר סטאוט (רון וויזלי) צעדו יחד על השטיח האדום, לצד כוכבים ותיקים כמו ג'ון לית'גו שמגלם את פרופסור אלבוס דמבלדור ופאפה אסיידו בתפקיד פרופסור סוורוס סנייפ. הנוכחים באירוע צפו בשני הפרקים הראשונים, כשלפי דיווח ב-MuggleNet, התגובות הראשוניות ברשתות החברתיות היו חיוביות במיוחד ושיבחו בעיקר את ליהוק השלישייה המרכזית. הסדרה תעלה לשידור רשמי ב-HBO וב-HBO Max ב-25 בדצמבר עם שני פרקי הבכורה.",
+    "ticker": "הבכורה העולמית של סדרת הארי פוטר מבית HBO התקיימה בלונדון",
+    "primary": "",
+    "check": "לוודא את מועדי שידור הפרקים הבאים (שבועי מ-3 בינואר) וזמינות השידור בישראל במקביל ל-HBO Max."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Variety",
+     "url": "https://variety.com/2026/tv/global/harry-potter-london-premiere-paapa-essiedu-snape-1236973705/",
+     "title": "HBO’s ‘Harry Potter’ Enchants London With Magical World Premiere as Crowd Cheers for Paapa Essiedu’s Snape",
+     "published": "2026-12-16T21:31+00:00",
+     "via": "הזנת האתר",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "MuggleNet",
+     "url": "https://mugglenet.com/2026/12/hbo-harry-potter-london-premiere-red-carpet-photos/",
+     "title": "“Harry Potter” HBO Series Premieres in London: See the Red Carpet Photos",
+     "published": "2026-12-16T21:37+00:00",
+     "via": "הזנת האתר",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Latin Times",
+     "url": "https://www.latintimes.com/hbo-estrena-serie-harry-potter-londres-nuevo-trio-602910",
+     "title": "El nuevo Harry Potter, Ron y Hermione debutan juntos en la alfombra roja de Londres",
+     "published": "2026-12-16T22:02+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/article/the-cast-of-hbos-harry-potter-and-the-philosophers-stone-arrives-in-style-at-the-london-premiere-184506623.html",
+     "title": "The cast of HBO's 'Harry Potter and the Philosopher's Stone' arrives in style at the London premiere",
+     "published": "2026-12-16T19:53+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Forbes",
+     "url": "https://www.forbes.com/sites/timlammers/2026/12/16/photos-stars-arrive-at-harry-potter-tv-series-red-carpet-premiere/",
+     "title": "Photos: Stars Arrive At ‘Harry Potter’ TV Series Red Carpet Premiere",
+     "published": "2026-12-16T20:08+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "The Mirror",
+     "url": "https://www.mirror.co.uk/3am/celebrity-news/gallery/harry-potter-london-premiere-hbo-37985813",
+     "title": "Harry Potter HBO series' young stars lead arrivals at premiere as protestors try to disrupt",
+     "published": "2026-12-16T21:17+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "azcentral.com and The Arizona Republic",
+     "url": "https://www.azcentral.com/picture-gallery/entertainment/tv-streaming/2026/12/16/harry-potter-hbo-tv-series-world-premiere-red-carpet-photos/93269718007/",
+     "title": "'Harry Potter' stars conjure up red carpet magic at London premiere: Photos",
+     "published": "2026-12-16T22:37+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "The Times",
+     "url": "https://www.thetimes.com/culture/film/article/harry-potter-hbo-series-premiere-leicester-square-fs0bt6wlq",
+     "title": "New Harry Potter stars arrive at premiere — without JK Rowling",
+     "published": "2026-12-16T20:45+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "UA.NEWS",
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOWRfYlBQd2k1ajN0b2lMamQ3NnR4ak5oTElJSDl3UW8xLW5WY0FmSDFxOUpkcnpnMzBxUVVST2xOTEsyV21ZMmdrMm1rU0ZDcFhNd3NKamozX2tzNnBqOG1RWktrU0xxcUhVUGE1YWRxeE9VRHBlaEYteF8tbnNoaDQ1U2N3aUdqemJ6aUNpemVxcUlFTDJVdlRpb3Z4eXVnUWdZWVh3?oc=5",
+     "title": "World premiere of HBO’s Harry Potter series held in London — Variety",
+     "published": "2026-12-16T21:43+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "mclaughlin-radcliffe-meeting",
+   "found": "2026-12-17T00:35+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "הארי פוטר החדש מספר לראשונה על המפגש המרגש והשיחה שערך עם דניאל רדקליף.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "mclaughlin-radcliffe-meeting",
+    "title": "הארי פוגש את הארי: דומיניק מקלאפלין שוחח עם דניאל רדקליף",
+    "sum": "דומיניק מקלאפלין, שנכנס לנעליו של הארי פוטר בעיבוד הטלוויזיוני החדש של HBO, סיפר על המפגש שלו עם כוכב הסרטים המקורי, דניאל רדקליף. בריאיון לרשת BBC שנערך על השטיח האדום בבכורה בלונדון, התייחס השחקן הצעיר לשיחות ולעצות שקיבל מקודמו בתפקיד. יחד איתו שיתף גם אלאסטר סטאוט, שמגלם את רון וויזלי, על החלפת הרשמים מול רופרט גרינט.",
+    "ticker": "דומיניק מקלאפלין, הארי פוטר החדש, שיתף על השיחה עם דניאל רדקליף",
+    "primary": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
+    "check": "לוודא ציטוטים מלאים מדבריו של דומיניק מקלאפלין מתוך קטע הווידאו של ה-BBC שטרם תומלל במלואו."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "BBC Entertainment",
+     "url": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
+     "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
+     "published": "2026-12-16T19:41+00:00",
+     "via": "הזנת האתר",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "first-reactions",
+   "found": "2026-12-17T00:35+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 1
+   },
+   "why": "רשמים ותגובות ראשונות שעולות ברשת בעקבות הקרנת הבכורה של שני הפרקים הראשונים.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "first-reactions",
+    "title": "תגובות ראשונות לסדרת הארי פוטר של HBO נחשפות",
+    "sum": "לפי דיווח באתר ScreenRant, תגובות ראשונות לעונת הבכורה של סדרת הארי פוטר החלו להתפרסם לאחר הקרנת הבכורה שנערכה בלונדון. הצופים שזכו לראות את הפרקים הראשונים באירוע המיוחד שיתפו את חוות דעתם על העיבוד הטלוויזיוני החדש לספר \"הארי פוטר ואבן החכמים\". הביקורות והרשמים הראשונים מעוררים עניין רב בקרב הקהל לקראת עליית הסדרה למסכים בסוף החודש.",
+    "ticker": "רשמים ראשונים מהעונה הראשונה של סדרת הארי פוטר עלו לרשת",
+    "primary": "",
+    "check": "לוודא מה בדיוק נכתב בביקורות המלאות באתר ScreenRant, שכן הכתבה המקורית נקטעה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "url": "https://screenrant.com/hbo-harry-potter-season-1-first-reactions/",
+     "title": "HBO’s Harry Potter Season 1 First Reactions Are In",
+     "published": "2026-12-16T22:38+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "premiere-protests",
+   "found": "2026-12-17T00:35+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "פעילי זכויות טרנס הפגינו ושיבשו את השטיח האדום בבכורה העולמית בלונדון.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "premiere-protests",
+    "title": "מחאה נגד ג'יי. קיי. רולינג מחוץ לבכורת הסדרה בלונדון",
+    "sum": "קבוצת מפגינים למען זכויות טרנסג'נדרים מחתה ביום רביעי מחוץ לאולם שבו נערכה הבכורה העולמית של סדרת הארי פוטר בכיכר לסטר בלונדון. הסופרת ג'יי. קיי. רולינג לא נכחה באירוע, אך המפגינים התאספו שעות לפני הגעת השחקנים וקראו קריאות מחאה נגדה. על פי סרטון שפורסם בחשבון ה-X של מגזין The Hollywood Reporter (@THR), המפגינים צעקו קריאות בגנות עמדותיה של הסופרת, בעוד צוות השחקנים צעד אל תוך המתחם.",
+    "ticker": "מפגינים למען זכויות טרנסג'נדרים מחו מחוץ לבכורת הארי פוטר בלונדון",
+    "primary": "https://x.com/THR/status/2133239397025759512",
+    "check": "לוודא האם היו תקריות חריגות או תגובה רשמית מצד הפקת HBO או משטרת לונדון בנוגע למחאה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/jk-rowling-protestors-harry-potter-world-premiere-1236778185/",
+     "title": "Trans Rights Protesters Crash ‘Harry Potter’ World Premiere",
+     "published": "2026-12-16T20:22+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null
+    },
+    {
+     "name": "USA Today",
+     "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/16/harry-potter-premiere-protest-jk-rowling-hbo/93267617007/",
+     "title": "Protesters condemn J.K. Rowling at 'Harry Potter' world premiere",
+     "published": "2026-12-16T23:25+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/media/transgender-activists-target-hbo-harry-potter-series-premiere-over-jk-rowlings-views",
+     "title": "Transgender activists target HBO 'Harry Potter' series premiere over JK Rowling's views",
+     "published": "2026-12-16T20:37+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Them",
+     "url": "https://www.them.us/entertainment/tv-and-movies/harry-potter-tv-show-protest",
+     "title": "Protesters Crash London’s ‘Harry Potter’ TV Premiere: “Transgender Blood on Your Hands”",
+     "published": "2026-12-16T19:44+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null
+    },
+    {
+     "name": "Geo News",
+     "url": "https://www.geo.tv/latest/695374-3-hbos-harry-potter-world-premiere-met-by-trans-rights-protest-in-london",
+     "title": "HBO's Harry Potter world premiere met by trans rights protest in London",
+     "published": "2026-12-16T21:40+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://www.newsbreak.com/daily-mail-560402/5074740282269-cast-and-crew-react-to-protest-at-harry-potter-tv-series-premiere",
+     "title": "Cast and crew react to protest at Harry Potter TV series premiere",
+     "published": "2026-12-16T21:15+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "X",
+     "url": "https://x.com/THR/status/2133280614866460824",
+     "text": "A #HarryPotter cast for a new generation. The star-studded ensemble from HBO’s TV series adaptation on the stage at the world premiere in London. pic.twitter.com/MKp1RizIxv — The Hollywood Reporter (@THR) December 16, 2026",
+     "account": "@THR",
+     "name": "The Hollywood Reporter"
+    },
+    {
+     "platform": "X",
+     "url": "https://x.com/THR/status/2133239397025759512",
+     "text": "Transgender rights protestors have crashed the #HarryPotter premiere hours before the event is due to start in London’s Leicester Square. They are currently chanting “J.K. Rowling has blood on her hands.” pic.twitter.com/khnhFrSHi4 — The Hollywood Reporter (@THR) December 16, 2026",
+     "account": "@THR",
+     "name": "The Hollywood Reporter"
+    },
+    {
+     "platform": "X",
+     "url": "https://twitter.com/DEADLINE/status/2133246484305043862",
+     "text": "Protestors chant “trans rights are human rights” outside HBO’s ‘Harry Potter and the Philosopher’s Stone’ world premiere in London pic.twitter.com/vMoGgqUqWK — Deadline (@DEADLINE) December 16, 2026",
+     "account": "@DEADLINE",
+     "name": "Deadline"
+    },
+    {
+     "platform": "X",
+     "url": "https://twitter.com/THR/status/2133239397025759512",
+     "text": "Transgender rights protestors have crashed the #HarryPotter premiere hours before the event is due to start in London’s Leicester Square. They are currently chanting “J.K. Rowling has blood on her hands.” pic.twitter.com/khnhFrSHi4 — The Hollywood Reporter (@THR) December 16, 2026",
+     "account": "@THR",
+     "name": "The Hollywood Reporter"
+    },
+    {
+     "platform": "X",
+     "url": "https://twitter.com/alexritman/status/2133236709940674649",
+     "text": "Harry Potter world premiere red carpet doesn’t open for 10 mins but there’s a loud protest in Leicester Square already shouting “Trans rights are human rights” pic.twitter.com/c3JufAlTqd — Alex Ritman (@alexritman) December 16, 2026",
+     "account": "@alexritman",
+     "name": "Alex Ritman"
+    }
+   ]
+  },
+  {
+   "cluster": "draco-felton-advice",
+   "found": "2026-12-17T00:35+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "השחקן שמגלם את דראקו מאלפוי בסדרה חושף את העצה שקיבל מטום פלטון המקורי.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "draco-felton-advice",
+    "title": "דראקו החדש חושף: העצה החמה מטום פלטון",
+    "sum": "לוקס פראט בן ה-15, שמגלם את דראקו מאלפוי בסדרה החדשה של HBO, סיפר בריאיון לאתר דדליין על שיחה שקיים עם טום פלטון, מי שגילם את הדמות בסדרת הסרטים המקורית. לדברי פראט, פלטון התגלה כאדם עם שתי רגליים על הקרקע והקפיד לתת לו מרחב לעשות את התפקיד בדרכו שלו. פראט ציין גם כי שחקני הסרטים המקוריים, ובהם דניאל רדקליף ורופרט גרינט, מודעים להבדלים בין הפרויקטים ונמנעים מלהפעיל לחץ על הצוות הצעיר שנכנס לנעליהם.",
+    "ticker": "לוקס פראט (דראקו מאלפוי) מספר על השיחה והטיפ שקיבל מטום פלטון",
+    "primary": "",
+    "check": "לאתר את הריאיון המקורי באתר דדליין כדי לאמת את הציטוטים המדויקים של לוקס פראט."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Yahoo News New Zealand",
+     "url": "https://nz.news.yahoo.com/draco-malfoy-star-hbo-harry-152443289.html",
+     "title": "Draco Malfoy star of new HBO Harry Potter series reveals advice he received from Tom Felton",
+     "published": "2026-12-16T15:24+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "celebrity-wizards-easter-egg",
+   "found": "2026-12-17T00:35+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "חשיפת רשימת הסלבריטאים האמיתיים שהפכו לקוסמים בדיוקנאות שעל קירות הוגוורטס בסדרה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "celebrity-wizards-easter-egg",
+    "title": "סדרת הארי פוטר של HBO תהפוך את בואי, פרינס ודולי פרטון לקוסמים",
+    "sum": "סדרת הטלוויזיה החדשה של \"הארי פוטר\" מבית HBO תציג את המוזיקאים המנוחים דיוויד בואי ופרינס לצד דולי פרטון כקוסמים ומכשפות בעולם הקסמים, לפי דיווח ב-Variety. עבור קהל המעריצים, מדובר בהפתעה עלילתית שמשנה בדיעבד את סיפור חייהם של ענקי המוזיקה ומשלבת אותם בהיסטוריה של עולם הקוסמים. הפרסומים בנושא עוררו דיון בקרב הקהל סביב השימוש בזכויות הדמות של אמנים שהלכו לעולמם ומידת הנאמנות של העיבוד לספרי המקור.",
+    "ticker": "דיווח: דיוויד בואי, פרינס ודולי פרטון ישולבו כקוסמים בסדרת הארי פוטר של HBO",
+    "primary": "",
+    "check": "לאמת מול HBO או הדיווח המקורי בווראייטי את אופן שילוב הדמויות ואת סוגיית זכויות השימוש בדמותם של האמנים המנוחים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Newsweek",
+     "url": "https://www.newsweek.com/entertainment/harry-potter-hbo-celebrity-wizards-witches-12833063",
+     "title": "List of Celebrities That Are Wizards and Witches in HBO’s ‘Harry Potter’",
+     "published": "2026-12-16T22:40+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "VICE",
+     "url": "https://www.vice.com/en/article/hbos-harry-potter-just-turned-three-music-icons-into-wizards-and-witches/",
+     "title": "HBO’s ‘Harry Potter’ Just Turned Three Music Icons Into Wizards and Witches",
+     "published": "2026-12-17T00:17+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "ComingSoon.net",
+     "url": "https://www.comingsoon.net/tv/features/2246760-hbo-harry-potter-reboot-betraying-books-celebrity-easter-eggs",
+     "title": "HBO’s Harry Potter Reboot Is Already Betraying the Books for Cheap Easter Eggs",
+     "published": "2026-12-16T18:41+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "The Tab",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbllKQ0tvdjFrMzRFZUR4bzVxVHJZMmtkYmVwYi1zWTVrQ09FRFVBcExlTUhKa3NIVFhVal9RU0lpQTNzdi1rZUFxTTlIQTN4NEdYcGo5YlVWQ0VRdmFpQmVWYll6RUUxY3QtTWxFLWU4b2Q4aTdJY1EzbnNNWTlnalJ5MnFBUi1aU1ByRTNTanRZdDNuNWtNRURSNGZMT08wdkFOaXJWUHZwLWlGSG1ydkdkRG1VX3V4aFM0SVJSbFFzN00teVNqdE1rcw?oc=5",
+     "title": "HBO’s Harry Potter has made real-life icons into wizards and witches, and people are raging",
+     "published": "2026-12-16T11:46+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb2pqZjVNT0VLYm5WSjZObzVnZGpDS0J1Z01EbFZTalFCWDBPUGZjS3p0czJtaHJKaF81alFIUVktS0pDb25oRnNxUWdkUUdnNDlrSlpBYzJyTURXYUR2SDdhY0NubU1zVUlMQkRkWExvTWlpNERrd2huVHpGSGc3Y0tkNDhjZFVOWGtHSHROUmVLdjJQX1pYeWNNaVYtU0o0SEdVT3VWZnR4c2tTQzBvUDNPdXNZTVh4b3pJ0gHDAUFVX3lxTE1LU0I3bF9GZ0k3c1I0SFdmMVF3WWk1cUVXNDBHTk9feDRTZF95TFptREtyUDZ1N0VuVVh0TElLTnlJUkNGSmFMTlBzNTdxV3RVN3BaNEVOSHdDaW9kdm9Ua3UwWmw2NlNZWTVaT1NCRXpxaGZtRFJsYVlNM3BWNHZmQ0cxOThoazN0QjJmRGxoZW03YWdmLVl2Rkd0T1lDUEVMUFdqMlpTRWs0VEZuY1UycTRoVEw2N2doeHlkVW1kZW9IMA?oc=5",
+     "title": "HBO’s Harry Potter series reimagines Dolly Parton, David Bowie and Prince as wizards",
+     "published": "2026-12-16T11:29+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "release-schedule-analysis",
+   "found": "2026-12-17T00:35+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ניתוח מועדי שידור עתידיים בעקבות הצהרת ראש HBO שהסדרה לא תשודר בכל שנה בחג המולד.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "release-schedule-analysis",
+    "title": "לוח השידורים של סדרת הארי פוטר: ניתוח חדש מפרסם פרטים",
+    "sum": "אתר Vulture פרסם ניתוח חדש העוסק בלוח השידורים והצילומים של סדרת הארי פוטר החדשה של רשת HBO. הכתבה בחנה את מתווה השידורים המתוכנן עבור ההפקה הגדולה. המשמעות עבור המעריצים היא הבנה טובה יותר של קצב יציאת הפרקים והעונות למסך. פרטים נוספים על התוכניות של הרשת נחשפו במסגרת הסיקור התקשורתי.",
+    "ticker": "ניתוח חדש חושף את לוח הזמנים והצילומים של סדרת הארי פוטר ב-HBO",
+    "primary": "https://www.vulture.com/article/harry-potter-hbo-christmas-filming-schedule.html",
+    "check": "לאמת את הפרטים המדויקים מתוך הכתבה המקורית ב-Vulture טרם הפרסום."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Vulture",
+     "url": "https://www.vulture.com/article/harry-potter-hbo-christmas-filming-schedule.html",
+     "title": "Harry Potter Won’t Be Coming Down the Chimney Every Christmas",
+     "published": "2026-12-16T22:16+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "sign-language-accessibility",
+   "found": "2026-12-17T00:35+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 1
+   },
+   "why": "HBO הודיעה רשמית כי תשדר גרסאות של הסדרה המונגשות בשפת סימנים אמריקאית ובריטית.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "sign-language-accessibility",
+    "title": "HBO תנגיש את סדרת הארי פוטר בשפות סימנים בריטית ואמריקאית",
+    "sum": "רשת HBO Max הודיעה כי סדרת הטלוויזיה החדשה \"הארי פוטר ואבן החכמים\" תלווה בגרסאות בשפת סימנים בריטית (BSL) ובשפת סימנים אמריקאית (ASL), שיעלו מדי שבוע לצד הפרקים הרגילים החל מהבכורה ב-25 בדצמבר. המהלך פותח לראשונה את עולם הקוסמים עבור צופים חירשים בצורה שוויונית, ומציין הפקה ראשונה של המותג ושל הרשת שכוללת שפת סימנים מובנית על המסך. את גרסת ה-BSL תבצע אליסה רוביין-וואס בת ה-15 בבימויו של גאווין לילי, ואילו את גרסת ה-ASL יוביל איידי פאס בבימויו של ג'ונאס מקמילן.",
+    "ticker": "סדרת הארי פוטר ב-HBO תכלול גרסאות בשפת סימנים בריטית ואמריקאית כבר מפרק הבכורה",
+    "primary": "",
+    "check": "לוודא באילו אזורי שידור ברחבי העולם יהיו זמינות גרסאות שפת הסימנים, והאם הן יונגשו גם לצופים בישראל."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/harry-potter-series-offer-sign-172633298.html",
+     "title": "‘Harry Potter’ series to offer sign language versions for U.S. and U.K. audiences",
+     "published": "2026-12-16T17:26+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Advanced Television",
+     "url": "https://www.advanced-television.com/2026/12/17/hbo-max-to-stream-harry-potter-with-sign-language/",
+     "title": "HBO Max to stream Harry Potter with sign language",
+     "published": "2026-12-17T00:05+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "ComingSoon.net",
+     "url": "https://www.comingsoon.net/tv/news/2246715-hbo-harry-potter-tv-show-sign-language-options",
+     "title": "HBO’s Harry Potter TV Show Gives Fans 3 New Ways to Experience the Magic",
+     "published": "2026-12-16T15:37+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Cinema Express",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbFVKVUhmWGtaTThHMVhJWTIzbTFLZ1QyZTdWV1ZRZXNVa3ZPb0ZOMTVNYUpoZWdhcEZmNzZpSUxScGFKcElvOThkNF81bjBaNHpRQVZ1Q3NBcG43QkFhZUVIVVc0a3pTSW5ZUHB4UW1fTlBDTlFvNG5iRDgxcEJvN01pb09BdkcwcWdRVlFLYkZhV0pRYmR3eEd1b1p0cFhKX3Z3UmtZeUNjYUgxaFJRWEpfeUswYzNqYjNtUUhTWW5hem9WcHczcWE0ZTIwTWpER1BldlFn0gHjAUFVX3lxTE4zZjA0dEs1cURFRmFwV0lkTlpCMkd0ZVBzUjVLeGNKSm82NGtkdDRta1dDWEE5dDRRa1YwcnU4OWxTMUVLdTFFTWE0TnNWQm5rdU05LVFQNkxWNlNkUERwZ0h5TmhqNzFoZ1E1aE1jVDZqUkNlRkgyN3dvQU9nMFFseXd0YnhKSktrNzdvSlVsUHdtUXN0R2ZFWGpFbzZVYkgxV2d4Z0FGNG1JMTExb1J3bmsxZEx3SmhTS0lxS2duY2VpbU42eHhfUEZySkJQM0czeW9mdmNNVFJmMlpWSDUyOEJR?oc=5",
+     "title": "HBO's Harry Potter and the Philosopher’s Stone to premiere with sign language versions",
+     "published": "2026-12-16T09:52+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "actor-aging-concerns",
+   "found": "2026-12-17T00:35+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 2,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "שיח ברשתות סביב חשש המעריצים מהתבגרות מהירה של השחקן הראשי בין העונות.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "actor-aging-concerns",
+    "title": "מעריצי הארי פוטר דורשים מ-HBO להאיץ את ההפקה עקב גיל השחקנים",
+    "sum": "לפי דיווח ב-The Direct, תמונות חדשות של השחקן דומיניק מקלאפלין עוררו דאגה בקרב מעריצי סדרת הארי פוטר של HBO. המעריצים קוראים לרשת להאיץ את קצב העבודה על העונות הבאות מאחר שהוא כבר נראה מבוגר יותר מאז תחילת הצילומים בקיץ 2025. החשש נובע מכך שעיבוד שבעה ספרים רצופים דורש התמודדות עם גילם המשתנה של הילדים הלומדים בהוגוורטס. העניין חשוב לצופים המצפים לעקוב אחר הדמויות באופן עקבי לאורך שנות לימודיהן בספרים.",
+    "ticker": "מעריצי הארי פוטר דורשים מ-HBO להאיץ הפקה עקב שינויים במראה השחקן",
+    "primary": "https://thedirect.com/article/harry-potter-hbo-demand-hurry-up-older",
+    "check": "לוודא את נתוני התאריכים של תחילת הצילומים בקיץ 2025 ושמות המעורבים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Direct",
+     "url": "https://thedirect.com/article/harry-potter-hbo-demand-hurry-up-older",
+     "title": "Harry Potter Fans Demand HBO Hurry Up After New Potter Actor Already Looks Much Older",
+     "published": "2026-12-16T15:32+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "See Stars of ‘Harry Potter’ Series in Their First Live TV Interview",
-   "source": "TODAY.com",
-   "why": "כותרת כפולה על ראיון השלישייה שכבר דווח."
-  },
-  {
-   "title": "Harry Potter's 10-Year Plan and Split Books Seasons Get Enthusiastic Response from HBO",
-   "source": "Comic Book Resources",
-   "why": "דיווח חוזר על התוכנית בת 10 השנים וחלוקת העונות שכבר מופיע באתר."
-  },
-  {
-   "title": "J.K. Rowling shuts down rumors surrounding her absence at HBO 'Harry Potter' premiere as boycott calls mount",
-   "source": "Page Six",
-   "why": "היעדרותה של רולינג מהבכורה כבר דווחה בהרחבה תחת מספר כותרות קודמות."
-  },
-  {
-   "title": "HBO's Harry Potter Reportedly Cost a Whopping $200 Million for Its First Season Alone",
-   "source": "IGN",
-   "why": "מידע על תקציב העונה הראשונה (200 מיליון דולר) שכבר דווח באתר."
-  },
-  {
-   "title": "HBO's Harry Potter Cost $200 Million to Make, but the Studio Is Confident Their Gamble Will Pay Off in the Long Run",
-   "source": "IGN",
-   "why": "עוד דיווח ממוחזר על תקציב 200 מיליון הדולר של HBO."
-  },
-  {
-   "title": "Meet Jimmy Fallon, Kids",
-   "source": "Vulture",
-   "why": "כתבה צדדית על ג'ימי פאלון שאינה רלוונטית ישירות לעדכוני הסדרה."
-  },
-  {
-   "title": "HBO’s ‘Harry Potter’ Series Establishes Dolly Parton, David Bowie as Secret Wizards",
-   "source": "Parade Magazine",
-   "why": "כותרת כפולה המדווחת על אותו סיפור קוסמי סודי של דייוויד בואי ודולי פרטון (מופיע ב-7)."
-  },
-  {
-   "title": "JK Rowling to miss Harry Potter series premiere in London",
-   "source": "Daily Voice Of Asia",
-   "why": "עוד ידיעה כפולה על היעדרותה של רולינג מהבכורה בלונדון."
-  },
-  {
-   "title": "8 Magic School Books Better Than Harry Potter",
-   "source": "Comic Book Resources",
-   "why": "כתבת המלצות על ספרי פנטזיה אחרים שאינם קשורים לסדרה או ליקום הארי פוטר."
-  },
-  {
-   "title": "True to character.",
-   "source": "HBO (יוטיוב)",
-   "why": "סרטון אווירה שגרתי של HBO בלי מידע חדש."
-  },
-  {
-   "title": "Hogwarts Yule Log | Harry Potter and the Philosopher's Stone | HBO Max",
-   "source": "HBO (יוטיוב)",
-   "why": "סרטון אווירה (אח בוערת) שנופה לפי הכללים."
-  },
   {
    "title": "Brooms at the ready. #harrypotterhbo",
    "source": "HBO (יוטיוב)",
@@ -2834,7 +3301,62 @@
    "title": "Alnwick featured in guide of top 5 must-visit Harry Potter filming locations",
    "source": "Northumberland Gazette",
    "why": "מדריך תיירותי לאתרי צילום מהסרטים שאינו מכיל כל מידע חדש על סדרת הטלוויזיה."
+  },
+  {
+   "title": "Feeling devious & mischievous. #HarryPotterHBO",
+   "source": "HBO (יוטיוב)",
+   "why": "סרטון טיקטוק/שורט שגרתי של HBO ללא כל מידע חדשותי."
+  },
+  {
+   "title": "The most fantastical wishlist. #HarryPotterHBO",
+   "source": "HBO (יוטיוב)",
+   "why": "פרסום שגרה של HBO ברשתות החברתיות לקראת החגים ללא ערך חדשותי."
+  },
+  {
+   "title": "A nice change of scenery from Privet Drive.",
+   "source": "HBO (יוטיוב)",
+   "why": "סרטון אווירה שגרתי של HBO ברשתות ללא תוכן חדש."
+  },
+  {
+   "title": "The Gilded Age Season 4 | The Black Elite of New York: The Kirkland's Marriage | HBO Max",
+   "source": "HBO (יוטיוב)",
+   "why": "סרטון של סדרה אחרת לחלוטין (העידן המוזהב) שאינו קשור להארי פוטר."
+  },
+  {
+   "title": "Leading the way.",
+   "source": "HBO (יוטיוב)",
+   "why": "סרטון קידום קצר ושגרתי ביוטיוב ללא מידע חדש על הסדרה."
+  },
+  {
+   "title": "A downpour of shooting stars.",
+   "source": "HBO (יוטיוב)",
+   "why": "סרטון שגרה קצר של HBO ללא כל ערך עיתונאי."
+  },
+  {
+   "title": "No wonder people are complaining about HBO's Harry Potter; it was always going to be a mess",
+   "source": "The Tab",
+   "why": "טור דעה סובייקטיבי ומלא קיטורים ללא שום מידע חדשותי על הסדרה."
+  },
+  {
+   "title": "See What the ‘Harry Potter’ Cast Looks Like Out of Costume",
+   "source": "TV Insider",
+   "why": "כתבת גלריה ממוחזרת על איך השחקנים נראים מחוץ לתלבושות הדמויות."
+  },
+  {
+   "title": "'Harry Potter' TV Series: Everything You Need to Know, From How to Watch to Who's Involved",
+   "source": "Complex",
+   "why": "מדריך כללי שממחזר מידע בסיסי שכבר ידוע וסוקר מזמן באתר."
+  },
+  {
+   "title": "J.K. Rowling's Harry Potter Absence Exposes a Risk for Businesses Selling Licensed Products",
+   "source": "Inc.com",
+   "why": "ניתוח כלכלי-עסקי של מותג המוצרים ללא קשר ישיר לחדשות הסדרה עצמה."
+  },
+  {
+   "title": "HBO boss admits big-budget commitment to Harry Potter reboot is 'a little scary'",
+   "source": "Yahoo Lifestyle Canada",
+   "why": "ציטוט ממוחזר מתוך הראיון של ראש HBO לווראייטי שכבר סוקר בהרחבה באתר."
   }
  ],
- "updated": "2026-12-16T18:21+00:00"
+ "updated": "2026-12-17T00:35+00:00"
 }
