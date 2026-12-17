@@ -3526,164 +3526,319 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "london-premiere-cast",
+   "found": "2026-12-17T13:43+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 1,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "תמונות של שחקני המשנה הצעירים מהשטיח הסגול בבכורה בלונדון.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "london-premiere-cast",
+    "title": "חשבון @harrypotter חושף את שחקני סלית'רין ודמויות נוספות",
+    "sum": "חשבון האינסטגרם הרשמי @harrypotter פרסם ב-16 בדצמבר את שמותיהם של שחקני המשנה המשתתפים בסדרת הטלוויזיה של HBO לקראת הפרימיירה בלונדון. בין הליהוקים שנחשפו נמצאים רורי וילמור בתפקיד נוויל לונגבוטם, לוקס פראט בתפקיד דראקו מאלפוי, אילייג'ה אושין בתפקיד דין תומאס, וליאו ארלי בתפקיד שיימוס פיניган. פרסום זה מעניק למעריצים הצצה ראשונה לצוות שמאכלס את המסדרונות בהוגוורטס. הודעה זו מצטרפת לשורה של חשיפות לקראת עליית העיבוד הטלוויזיוני.",
+    "ticker": "רורי וילמור, לוקס פראט ושחקנים נוספים נחשפו בפוסט של @harrypotter",
+    "primary": "https://www.instagram.com/p/DhC1PtYiPUv/",
+    "check": "לוודא את האיות המדויק של שמות השחקנים בעברית אל מול רשימת הקרדיטים הרשמית."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "@harrypotter (אינסטגרם)",
+     "url": "https://www.instagram.com/p/DhC1PtYiPUv/",
+     "title": "From the Hogwarts corridors to the London premiere. ⚡",
+     "published": "2026-12-17T09:14+00:00",
+     "via": "אינסטגרם",
+     "primary": true,
+     "stats": {
+      "likes": 58906,
+      "comments": 182,
+      "views": null
+     }
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "bloys-statement",
+   "found": "2026-12-17T13:43+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "הצהרה רשמית חדשה של מנהל HBO בתגובה למחלוקות, לפיה הסדרה נועדה לאחד.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "bloys-statement",
+    "title": "פרנצ'סקה גרדינר הגיבה לביקורת על סדרת הארי פוטר של HBO",
+    "sum": "השאוראנרית של סדרת הארי פוטר מבית HBO, פרנצ'סקה גרדינר, הגנה שוב ב-17 בדצמבר על ההפקה מול גל הביקורת סביב ג'יי קיי רולינג. לדבריה, הפרויקט נועד לחבר בין אנשים ולא ליצור פילוג. אמירה זו מגיעה על רקע השיח הציבורי המלווה את הפקת הסדרה מאז הודעתה הרשמית. עבור המעריצים, מדובר בעמדה רשמית המבהירה את כוונותיו של צוות היוצרים מאחורי הפרויקט הגדול.",
+    "ticker": "השאוראנרית פרנצ'סקה גרדינר אמרה כי הסדרה נועדה לחבר בין אנשים",
+    "primary": "",
+    "check": "לוודא האם קיימת הודעה רשמית מטעם HBO ישראל או מקור ראשוני נוסף בנושא."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/17/hbo-harry-potter-tv-series-francesca-gardiner/",
+     "title": "HBO Harry Potter boss says show is ‘meant to bring people together, not divide’",
+     "published": "2026-12-17T12:50+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "premiere-fashion",
+   "found": "2026-12-17T13:43+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 1,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "פרט טריוויה אופנתי קל על הכומתה שלבש פאפא אסיידו בבכורה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "premiere-fashion",
+    "title": "פאפה אסידו לבש כובע של מעצב אוקראיני בפרימיירת הארי פוטר",
+    "sum": "השחקן פפא אסידו, המגלם את סוורוס סנייפ בסדרת הארי פוטר של HBO, הגיע לבכורה העולמית בלונדון כשהוא חובש כובע של מותג האופנה האוקראיני של רוסלן באגינסקי. מותג האופנה פרסם ברשתות החברתיות כי הבכורת של העיבוד הטלוויזיוני התקיימה בבית הקולנוע אודאון לוקס שבכיכר לסטר. עבור המעריצים, האירוע סימן ציון דרך בולט בהשקת ההפקה והצגת צוות השחקנים הראשי על השטיח האדום.",
+    "ticker": "פאפה אסידו הופיע בבכורה בלונדון עם כובע של המעצב רוסלן באגינסקי",
+    "primary": "https://united24media.com/culture/hbos-harry-potter-star-paapa-essiedu-wears-ukrainian-designer-ruslan-baginskiys-beret-at-world-premiere-25313",
+    "check": "לוודא שאין טעויות בזיהוי המותג או בפרטי הלבוש של השחקן בפרימיירה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "UNITED24 Media",
+     "url": "https://united24media.com/culture/hbos-harry-potter-star-paapa-essiedu-wears-ukrainian-designer-ruslan-baginskiys-beret-at-world-premiere-25313",
+     "title": "HBO’s “Harry Potter” Star Paapa Essiedu Wears Ukrainian Designer Ruslan Baginskiy’s Beret at World Premiere",
+     "published": "2026-12-17T09:58+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "easter-eggs",
+   "found": "2026-12-17T13:43+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 1,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "רשימת פרטים ואיסטר-אגס לצפייה בפרקים הראשונים, ללא חדשות מההפקה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "easter-eggs",
+    "title": "חומרי ההפקה של HBO חושפים פרטים נסתרים בסדרת הארי פוטר",
+    "sum": "הפקת סדרת הארי פוטר של HBO שילבה 20 פרטים נסתרים בסדרה, הכוללים בין היתר את תאריך הוצאת הספר הראשון המודפס על חולצת טריקו שלובש הארי, וכן פסלון של דייוויד בואי בתוך טירת הוגוורטס. כך עולה מתוך הערות ההפקה הרשמיות של החברה שפורסמו לקראת עליית הסדרה. הסדרה צפויה לעלות לאוויר ב-25 בדצמבר עם שני פרקים שיושקו במקביל. גילויים אלו מספקים למעריצים רמזים לקראת הצפייה הקרובה במסכים.",
+    "ticker": "הפקת HBO שילבה תאריכים היסטוריים ופסלון של דייוויד בואי בהוגוורטס",
+    "primary": "https://tbreak.com/harry-potter-series-easter-eggs-hbo-production-notes/",
+    "check": "לאמת את כל פרטי רשימת הביציות בסעיפי ההפקה הרשמיים טרם הפרסום."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "tbreak.com",
+     "url": "https://tbreak.com/harry-potter-series-easter-eggs-hbo-production-notes/",
+     "title": "Harry Potter series hides 20 details to spot on screen",
+     "published": "2026-12-17T13:16+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "london-premiere-format",
+   "found": "2026-12-17T13:43+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "חשיפה מעניינת על כך ש-HBO החליטה לסגור את הבכורה לתקשורת בלבד ללא מעריצים.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "london-premiere-format",
+    "title": "הפרימיירה העולמית של סדרת הארי פוטר בלונדון התקיימה ללא מעריצים",
+    "sum": "הבכורה העולמית לסדרת הטלוויזיה של הארי פוטר התקיימה ב-16 בדצמבר בלונדון במתכונת מצומצמת ودون حضور קהל מעריצים. לפי דיווח ב-Türkiye Today, האירוע התמקד בצוות השחקנים ובאנשי ההפקה בלבד שהגיעו לאולם הקולנוע. ההחלטה על מתכונת סגורה זו הפתיעה צופים רבים שציפו להשתתף באירוע ההשקה החגיגי של HBO.",
+    "ticker": "הבכורה העולמית של סדרת הארי פוטר בלונדון נערכה ללא נוכחות מעריצים",
+    "primary": "",
+    "check": "לוודא את נסיבות קיום האירוע הסגור מול הודעה רשמית של HBO."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Türkiye Today",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZjhmM2FYYi1QQjJrOEY0anJVdS0tZ0J6OHpCQUZxY1c2WlF6ZHhwRGRLalBSSlNIM3BGVjZ2Umh4UkJuQ0kyTGVnSzdEMVlERWJfV1J3TDNicXFUSjU2ODJnaGlDVFQ0Q2JtbWROSWtrUm92YTBkcnBST3Y4bC1MZ3hmdGtqN2hORnZGdzR3c09WUF9abnFESmtPQ0QyTWxoSkNsWEJkWXdBOFY2OFJ2bFBSb2YxREY1TU1B?oc=5",
+     "title": "'Harry Potter' TV series holds world premiere in London with no fans invited",
+     "published": "2026-12-17T08:38+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "behind-the-scenes-letters",
+   "found": "2026-12-17T13:43+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "פרטים חדשים ומסקרנים מאחורי הקלעים על צילום סצנת המכתבים המתעופפים בבית הדרסלים.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "behind-the-scenes-letters",
+    "title": "ABS-CBN חשף פרטים על צילומי סצנת מכתבי התעופה של הדארסלים",
+    "sum": "אתר ABS-CBN פרסם פרטים חדשים על אופן צילום סצנת המכתבים המעופפים בבית משפחת דארסל בסדרת האHarry Potter של HBO. הדיווח מספק הצצה טכנית מיוחדת אל מאחורי הקלעים עבור המעריצים שמצפים לעיבוד החדש. המידע מתמקד בספר הראשון בסדרה, שלפיו עוצבה העלילה עד כה.",
+    "ticker": "פרטים חדשים על צילומי סצנת המכתבים המעופפים בסדרת הארי פוטר של HBO",
+    "primary": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/17/how-the-dursleys-flying-letters-scene-was-filmed-in-hbo-s-harry-potter-series-1655",
+    "check": "לוודא שאין ספוילרים מעבר לספר הראשון ושפרטי הצילום מדויקים לחומר."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "ABS-CBN",
+     "url": "https://www.abs-cbn.com/entertainment/showbiz/movies-series/2026/12/17/how-the-dursleys-flying-letters-scene-was-filmed-in-hbo-s-harry-potter-series-1655",
+     "title": "How the Dursleys’ flying letters scene was filmed in HBO’s ‘Harry Potter’ series",
+     "published": "2026-12-17T10:13+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "mylod-interview",
+   "found": "2026-12-17T13:43+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "ראיון עומק חדש עם הבמאי הראשי מארק מילוד על משמעות הסדרה בעיניו.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "mylod-interview",
+    "title": "מארק מיילוד התייחס לחשיבותה של סדרת הארי פוטר בעולם",
+    "sum": "באינטראקציה תקשורתית, מארק מיילוד אמר כי הארי פוטר הוא כוח חיובי בעולם. הדברים משתלבים בהיערכות סביב הפקת סדרת הטלוויזיה של HBO. עבור קהילת המעריצים, ההתבטאות מספקת זווית ראייה ישירה של היוצרים על המורשת של הספר הראשון.",
+    "ticker": "מארק מיילוד אמר כי הארי פוטר הוא כוח חיובי בעולם",
+    "primary": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnF6ck10MXBUOVUzVThGbGhvWERCWVlpenJWSEVNSzloSGFIMUY3ZWY4M2pRNmpyckpPem5qMGhfTHRhRmFSVzV4QUhrS3FFa2tMV1VneG9tcGNMZENaZXRSblJ4cGczSTlLb0FLQWpyRVVXYjNOWkEwVFYxR0xNaUtTc3NNWkxvelFlNVdPMjc0Ym9SUHdTa25ySVVQaC1DU0ZsSkROMlZtdw?oc=5",
+    "check": "לוודא שהציטוט או הניסוח תואמים לחומר ושאין חריגה לספרים מתקדמים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Observer",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnF6ck10MXBUOVUzVThGbGhvWERCWVlpenJWSEVNSzloSGFIMUY3ZWY4M2pRNmpyckpPem5qMGhfTHRhRmFSVzV4QUhrS3FFa2tMV1VneG9tcGNMZENaZXRSblJ4cGczSTlLb0FLQWpyRVVXYjNOWkEwVFYxR0xNaUtTc3NNWkxvelFlNVdPMjc0Ym9SUHdTa25ySVVQaC1DU0ZsSkROMlZtdw?oc=5",
+     "title": "Mark Mylod: ‘Harry Potter is a force for good in the world’",
+     "published": "2026-12-17T05:39+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "royal-mint",
+   "found": "2026-12-17T13:43+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 1,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "השקת מדליות זיכרון של המטבעה המלכותית לכבוד הבכורה, פריט אספנות נחמד.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "royal-mint",
+    "title": "לפי דיווח ב-Daily Voice Of Asia, המטבעה המלכותית חשפה מדליות לרגל הבכורה",
+    "sum": "לפי דיווח ב-Daily Voice Of Asia, המטבעה המלכותית חשפה מדליות מיוחדות במקביל לאירוע הבכורה של סדרת הארי פוטר בלונדון. המהלך מלווה את ההשקה של הפרויקט החדש מבית HBO המבוסס על הספר הראשון. המעריצים יכולים לצפות בפריטי אספנות המציינים את עליית הסדרה.",
+    "ticker": "המדליות החדשות של המטבעה המלכותית נחשפו לקראת עליית סדרת HBO",
+    "primary": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc1hWR0t1MDQ1R0VqYmttYTQ5VENweks4M0tJODdwejAwMEV4Snp6bUNHcngtWEZfNll6S3hFa0JiV2pDdVVGUXJPV2g2WTRtQ3Q2OG4tbldtazdvdWNieEM2NEhMZE5RWk1NSTlWUF9hRkRfaDZoY0JBaVhwd1h6c2FsNWlSaGhud2kySV91eWo4dWVPMnVXMjBrVzdXbnFJSVlMRUIxeUlvN1c2QkU2R1BOMA?oc=5",
+    "check": "לוודא שמצוין כי מדובר בדיوוח מהאתר ושההקשר נשאר סביב הספר הראשון בלבד."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Daily Voice Of Asia",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc1hWR0t1MDQ1R0VqYmttYTQ5VENweks4M0tJODdwejAwMEV4Snp6bUNHcngtWEZfNll6S3hFa0JiV2pDdVVGUXJPV2g2WTRtQ3Q2OG4tbldtazdvdWNieEM2NEhMZE5RWk1NSTlWUF9hRkRfaDZoY0JBaVhwd1h6c2FsNWlSaGhud2kySV91eWo4dWVPMnVXMjBrVzdXbnFJSVlMRUIxeUlvN1c2QkU2R1BOMA?oc=5",
+     "title": "Harry Potter series holds London premiere as Royal Mint unveils medallions",
+     "published": "2026-12-17T12:49+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "premiere-afterparty",
+   "found": "2026-12-17T13:43+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 2,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "פרט צבעוני נחמד על מסיבת האפטר-פארטי ב-Guildhall שעוצב כולו כהוגוורטס.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "premiere-afterparty",
+    "title": "London Evening Standard חשף את עיצוב הגילדה להשקת סדרת HBO",
+    "sum": "עיתון London Evening Standard דיווח כי גילדהול ההיסטורית בלונדון עוצבה מחדש כהוגוורטס לרגל מסיבת ההשקה של סדרת הארי פוטר מבית HBO. העיתון קיבל גישה בלעדית לאירוע שחגג את הגעת העיבוד הטלוויזיוני החדש. מדובר באירוע מרכזי עבור המעריצים שמצפים לעלילות הספר הראשון על המסך.",
+    "ticker": "גילדהול בלונדון עוצבה כהוגוורטס לחגיגת ההשקה של סדרת HBO",
+    "primary": "https://www.standard.co.uk/showbiz/harry-potter-london-guildhall-after-party-hogwarts-b1309360.html",
+    "check": "לוודא שאין אזכורים לעלילות מעבר לספר הראשון וששם המקור מצוין נכון."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "London Evening Standard",
+     "url": "https://www.standard.co.uk/showbiz/harry-potter-london-guildhall-after-party-hogwarts-b1309360.html",
+     "title": "London’s Guildhall transformed into Hogwarts for new Harry Potter series premiere after-party",
+     "published": "2026-12-17T10:31+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "Rowling breaks silence on skipping ‘Harry Potter’ premiere",
-   "source": "The Bangladesh Today",
-   "why": "עוד דיווח ממוחזר על הפרימיירה של רולינג."
-  },
-  {
-   "title": "Harry Potter Reboot Reveals Petunia Dursley's Hidden Affection",
-   "source": "Demokratis.co.id",
-   "why": "נושא הרקע של דודה פטוניה כבר מופיע תחת 'בל פאולי' ברשימת האתר."
-  },
-  {
-   "title": "'Harry Potter' Actor’s Growth Spurt Reportedly Forced HBO Back to the Drawing Board on Season 1 Scene",
-   "source": "Disney Fanatic",
-   "why": "מיחזור של הדיווח על צילומי ההשלמה בגלל גדילת השחקן."
-  },
-  {
-   "title": "HBO's new Harry Potter cast have been absolutely slammed after getting a basic question wrong",
-   "source": "The Tab",
-   "why": "כפילות של ידיעת הטאב על טעויות השחקנים."
-  },
-  {
-   "title": "HBO's 'Harry Potter' Reboot Confirms David Bowie, Dolly Parton, and Prince Are Part of the Wizarding World",
-   "source": "Inside the Magic",
-   "why": "חזרה על הידיעה התמוהה על דיוויד בואי ודולי פרטון."
-  },
-  {
-   "title": "HBO’s Harry Potter is giving the Dursleys a new backstory, and it’s seriously dividing opinions",
-   "source": "The Tab",
-   "why": "עוד דיווח על סיפור הרקע החדש של משפחת דרזלי שכבר דווח."
-  },
-  {
-   "title": "Kit Harington Says ‘Heartthrob’ Label Is ‘Demeaning’ and Some Sex Scenes Feel Like ‘Getting My Arse Out for No Reason’",
-   "source": "Variety",
-   "why": "ראיון כללי של השחקן שאינו נוגע כלל לתפקידו כלוקהארט או לסדרת הארי פוטר."
-  },
-  {
-   "title": "Have your (virtual) quill at the ready and take our fan survey, please!",
-   "source": "The Leaky Cauldron",
-   "why": "סקר פנימי של אתר מעריצים מחו\"ל שאינו מכיל כל ערך חדשותי לגולשים."
-  },
-  {
-   "title": "Hip-hop and Comics are Intertwined",
-   "source": "HBO (יוטיוב)",
-   "why": "סרטון כללי של HBO על היפ-הופ וקומיקס ללא כל קשר להארי פוטר."
-  },
-  {
-   "title": "HBO boss confirms how often Harry Potter seasons will arrive and hints at flexibility with the books",
-   "source": "Winter is Coming",
-   "why": "מיחזור של הראיון עם קייסי בלויס ל-Variety שכבר סוקר ופורסם באתר."
-  },
-  {
-   "title": "Executive admits HBO has taken a massive bet on Harry Potter series: ‘It’s a lot of money’",
-   "source": "The Independent",
-   "why": "ציטוט על תקציב הסדרה מתוך אותו ראיון של ראש HBO שכבר נמצא באתר."
-  },
-  {
-   "title": "Harry Potter coins released by Royal Mint ahead of new TV series",
-   "source": "BBC",
-   "why": "השקת מטבעות זיכרון של המטבעה המלכותית היא קידום מסחרי ללא ערך חדשותי לסדרה."
-  },
-  {
-   "title": "J.K. Rowling will miss the Harry Potter series premiere in Leicester Square",
-   "source": "Flicker Magazine",
-   "why": "אי-הגעתה של רולינג לבכורה כבר דווחה בהרחבה באתר במספר ידיעות."
-  },
-  {
-   "title": "The Royal Mint honours launch of HBO Harry Potter series",
-   "source": "The Independent",
-   "why": "ידיעה שיווקית על מטבעות זיכרון שאינה משפיעה על הסדרה עצמה."
-  },
-  {
-   "title": "Ray-Ban Releases Kids’ Eyewear Inspired by HBO’s New Harry Potter Series",
-   "source": "Oui Speak Fashion",
-   "why": "ידיעת סחורה מסחרית על קולקציית משקפי ראייה לילדים."
-  },
-  {
-   "title": "JK Rowling reveals why she wanted a Harry Potter series after the films",
-   "source": "India Today",
-   "why": "ציטוטים ישנים של רולינג על מניעיה לעיבוד טלוויזיוני שכבר פורסמו בעבר."
-  },
-  {
-   "title": "HBO boss admits the streamer is betting 'a lot of money' on its Harry Potter series being a success",
-   "source": "Toowoomba Chronicle",
-   "why": "מחזור נוסף של התבטאות קייסי בלויס לגבי ההשקעה הכספית של HBO."
-  },
-  {
-   "title": "New Light-Up Harry Potter Wand Collection Revealed from Hasbro",
-   "source": "Bleeding Cool News",
-   "why": "השקת צעצועים ושרביטים מאירים של הסברו, עניין מסחרי גרידא."
-  },
-  {
-   "title": "HBO boss addresses JK Rowling controversy days before Harry Potter launch",
-   "source": "Castanet",
-   "why": "התייחסות של בלויס למחלוקת סביב רולינג שכבר סוקרה באתר תחת ידיעות קודמות."
-  },
-  {
-   "title": "Razer launches Harry Potter Orochi V2 mouse, mat and iPhone case",
-   "source": "Gagadget.com",
-   "why": "ידיעת מוצרי גיימינג ואביזרי מחשב של רייזר ללא קשר לתוכן הסדרה."
-  },
-  {
-   "title": "Harry Potter HBO Casting Shock: Voldemort, Narcissa, Mrs Figg and Firenze Still Uncast Days Before Premiere — Who Is Missing?",
-   "source": "www.mcgoo.com.au",
-   "why": "כתבת קליקבייט ממוחזרת על דמויות שטרם לוהקו, נושא שכבר עלה באתר בהקשר וולדמורט."
-  },
-  {
-   "title": "Alnwick featured in guide of top 5 must-visit Harry Potter filming locations",
-   "source": "Northumberland Gazette",
-   "why": "מדריך תיירותי לאתרי צילום מהסרטים שאינו מכיל כל מידע חדש על סדרת הטלוויזיה."
-  },
-  {
-   "title": "Feeling devious & mischievous. #HarryPotterHBO",
-   "source": "HBO (יוטיוב)",
-   "why": "סרטון טיקטוק/שורט שגרתי של HBO ללא כל מידע חדשותי."
-  },
-  {
-   "title": "The most fantastical wishlist. #HarryPotterHBO",
-   "source": "HBO (יוטיוב)",
-   "why": "פרסום שגרה של HBO ברשתות החברתיות לקראת החגים ללא ערך חדשותי."
-  },
-  {
-   "title": "A nice change of scenery from Privet Drive.",
-   "source": "HBO (יוטיוב)",
-   "why": "סרטון אווירה שגרתי של HBO ברשתות ללא תוכן חדש."
-  },
-  {
-   "title": "The Gilded Age Season 4 | The Black Elite of New York: The Kirkland's Marriage | HBO Max",
-   "source": "HBO (יוטיוב)",
-   "why": "סרטון של סדרה אחרת לחלוטין (העידן המוזהב) שאינו קשור להארי פוטר."
-  },
-  {
-   "title": "Leading the way.",
-   "source": "HBO (יוטיוב)",
-   "why": "סרטון קידום קצר ושגרתי ביוטיוב ללא מידע חדש על הסדרה."
-  },
-  {
-   "title": "A downpour of shooting stars.",
-   "source": "HBO (יוטיוב)",
-   "why": "סרטון שגרה קצר של HBO ללא כל ערך עיתונאי."
-  },
-  {
-   "title": "No wonder people are complaining about HBO's Harry Potter; it was always going to be a mess",
-   "source": "The Tab",
-   "why": "טור דעה סובייקטיבי ומלא קיטורים ללא שום מידע חדשותי על הסדרה."
-  },
-  {
-   "title": "See What the ‘Harry Potter’ Cast Looks Like Out of Costume",
-   "source": "TV Insider",
-   "why": "כתבת גלריה ממוחזרת על איך השחקנים נראים מחוץ לתלבושות הדמויות."
-  },
-  {
-   "title": "'Harry Potter' TV Series: Everything You Need to Know, From How to Watch to Who's Involved",
-   "source": "Complex",
-   "why": "מדריך כללי שממחזר מידע בסיסי שכבר ידוע וסוקר מזמן באתר."
-  },
   {
    "title": "J.K. Rowling's Harry Potter Absence Exposes a Risk for Businesses Selling Licensed Products",
    "source": "Inc.com",
@@ -3828,7 +3983,162 @@
    "title": "Harry Potter premiere in Leicester Square sees trans rights protest as demonstrators gather",
    "source": "inkl",
    "why": "דיווח נוסף על ההפتقות בכיכר לסטר."
+  },
+  {
+   "title": "A nice change of scenery from Privet Drive. #HarryPotterHBO",
+   "source": "@hbomax (אינסטגרם)",
+   "why": "פוסט קידום שגרתי של HBO ברשתות ללא כל מידע חדש."
+  },
+  {
+   "title": "Quite the legendary first-years. #HarryPotterHBO",
+   "source": "@harrypotter (אינסטגרם)",
+   "why": "פרסום שגרתי של שמות שחקני השלישייה שכבר ידועים ופורסמו מזמן."
+  },
+  {
+   "title": "A new era for this trio. ⚡ #HarryPotterHBO",
+   "source": "@harrypotter (אינסטגרם)",
+   "why": "פוסט תדמיתי שגרתי באינסטגרם ללא תוכן חדשותי."
+  },
+  {
+   "title": "HBO’s New ‘Harry Potter’ Series Is Getting Very Positive First Reactions",
+   "source": "Collider",
+   "why": "התגובות הראשונות והחיוביות מהקרנת הבכורה כבר סוקרו בהרחבה באתר."
+  },
+  {
+   "title": "New 'Harry Potter' series set to premiere on HBO Max Christmas Day",
+   "source": "cbs19.tv",
+   "why": "מועד עליית הסדרה בחג המולד ידוע ופורסם מזמן."
+  },
+  {
+   "title": "HBO Harry Potter premiere met with trans protest after warning to stay away",
+   "source": "PinkNews",
+   "why": "הפגנת מחאת הטרנס מחוץ לאולם הבכורה כבר דווחה באתר."
+  },
+  {
+   "title": "First 'Harry Potter' Reboot Reactions Revealed 8 Days Before HBO Max Release",
+   "source": "MovieWeb",
+   "why": "סיקור חוזר של הרשמים הראשונים מאירוע הבכורה שכבר עלה לאתר."
+  },
+  {
+   "title": "After complaints and a dark JK Rowling-shaped cloud: First impressions of Harry Potter are in",
+   "source": "The Tab",
+   "why": "סיכום תגובות הבכורה וההקשר של רולינג שכבר מופיע באתר."
+  },
+  {
+   "title": "HBO’s 'Harry Potter' series receives positive first reactions ahead of Christmas premiere",
+   "source": "The Express Tribune",
+   "why": "דיווח נוסף על השבחים בבכורה שכבר כוסה במלואו."
+  },
+  {
+   "title": "New Harry Potter trio steps onto purple carpet at London world premiere ahead of Christmas Day debut",
+   "source": "IndulgExpress",
+   "why": "צעידת השלישייה על השטיח הסגול בבכורה כבר דווחה באתר."
+  },
+  {
+   "title": "Protests at the premiere of the \"Harry Potter\" series",
+   "source": "vijesti.me",
+   "why": "המחאה מחוץ לבכורה כבר קיבלה סיקור נפרד באתר."
+  },
+  {
+   "title": "HBO’s Harry Potter premiere draws a small protest as JK Rowling stays away",
+   "source": "Firstpost",
+   "why": "המחאה בבכורה והיעדרותה של רולינג כבר מופיעים שניהם באתר."
+  },
+  {
+   "title": "HBO’s Harry Potter Adds Scenes the Books and Films Missed",
+   "source": "tbreak.com",
+   "why": "נושא הסצנות החדשות שהוספו מעבר לספרים כבר כוסה באתר."
+  },
+  {
+   "title": "Harry Potter TV show reactions say its \"excellent\" first two episodes \"surpassed the movies\"",
+   "source": "GamesRadar+",
+   "why": "הציטוטים מתוך התגובות לבכורה על כך שהסדעלתה על הסרטים כבר מופיעים באתר."
+  },
+  {
+   "title": "New Harry Potter Trio Makes Purple Carpet Debut At London Premiere Of HBO Series",
+   "source": "Outlook India",
+   "why": "הופעת השלישייה על השטיח הסגול בלונדון כבר סוקרה באתר."
+  },
+  {
+   "title": "Beyond the books: ‘Harry Potter’ TV show to explore untold stories",
+   "source": "Arab News",
+   "why": "כתבה ממוחזרת על הרחבת העלילה מעבר לספרים שכבר נידונה באתר."
+  },
+  {
+   "title": "‘YOU'RE A WIZARD HARRY’ 🪄\n\nTwenty-five years after the first “Harry Potter” movie hit cinemas, a new Harry, Ron and Hermione walked the purple carpet on a rainy Wednesday night, Dec. 16, 2026, at Leicester Square.\n\nHBO formally presented the cast of its original series “Harry Potter and the Philosopher’s Stone” at the world premiere, for which more than a hundred members of the media from around the world, including The Philippine STAR, were flown in.\n\nThere was much speculation early on as to whether J.K. Rowling, author of the mega-hit books and one of the executive producers of the series, would show up at the premiere. She didn’t, having earlier cited family commitments.\n\nTaking on the roles made famous by Daniel Radcliffe, Rupert Grint and Emma Watson are Dominic McLaughlin as Harry Potter, Alastair Stout as Ron Weasley and Arabella Stanton as Hermione Granger, respectively.\n\nJoining the young actors are John Lithgow as Albus Dumbledore, Janet McTeer as Minerva McGonagall, Paapa E",
+   "source": "Facebook",
+   "why": "דיווח פייסבוק סטנדרטי המסכם את הבכורה בלונדון שכבר דווחה."
+  },
+  {
+   "title": "Engrandeng set ng 'Harry Potter' series sa UK ipinasilip",
+   "source": "ABS-CBN",
+   "why": "דיווח וידאו בשפה זרה הממחזר את תוכן הצילומים מאחורי הקלעים."
+  },
+  {
+   "title": "Harry Potter HBO premiere: trans rights protesters are heard across Leicester Square",
+   "source": "Flicker Magazine",
+   "why": "סיקור נוסף של קולות המחאה בבכורה בלסטר סקוור שכבר באתר."
+  },
+  {
+   "title": "Why Is JK Rowling’s Harry Potter Facing Protests 29 Years After Its First Book?",
+   "source": "Open Magazine",
+   "why": "מאמר דעה ופרשנות היסטורי ללא כל מידע חדשותי על הסדרה."
+  },
+  {
+   "title": "Magic returns to London as ‘Harry Potter and the Philosopher’s Stone’ Series holds star-studded premiere at Leicester Square",
+   "source": "Yahoo",
+   "why": "ידיעה כללית על קיום הבכורה בלונדון שכבר כוסתה מכל זווית."
+  },
+  {
+   "title": "J.K. Rowling Debate Pulls Universal Orlando’s February Harry Potter Ad Back Into the Spotlight",
+   "source": "Inside the Magic",
+   "why": "עוסק בפרסומת ישנה של פארקי יוניברסל וללא קשר ישיר לסדרת הטלוויזיה."
+  },
+  {
+   "title": "HBO’s Harry Potter series holds London world premiere ahead of December 25 debut on JioHotstar",
+   "source": "MediaBrief",
+   "why": "הודעה על שידור מקומי בהודו בלבד, חסרת רלוונטיות לצופה הישראלי."
+  },
+  {
+   "title": "UK: A new generation of Harry Potter stars makes its debut in London",
+   "source": "Africanews",
+   "why": "דיווח כללי על השחקנים הצעירים בבכורה שכבר קיים באתר."
+  },
+  {
+   "title": "Trans rights activists protest at Harry Potter series premiere in Leicester Square",
+   "source": "London Evening Standard",
+   "why": "הפגנת האקטיביסטים בבכורה בלונדון כבר סוקרה באתר."
+  },
+  {
+   "title": "‘Be nice to the crew,’ ‘really enjoy yourself’ and ‘steal as many props as you can’: How the original ‘Harry Potter’ cast is passing the wand to the new generation",
+   "source": "AOL.com",
+   "why": "אוסף טיפים ישנים וממוחזרים שנתנו שחקני סרטי הקולנוע לדור החדש."
+  },
+  {
+   "title": "Trans rights protesters demonstrate outside 'Harry Potter' series premiere in London",
+   "source": "The Express Tribune",
+   "why": "עוד דיווח על מחאת הטרנס בבכורה שכבר מופיע באתר."
+  },
+  {
+   "title": "Potterheads, know how this famous \"Harry Potter\" scene was filmed.\n\nCheck the comments section for the full story.",
+   "source": "Facebook",
+   "why": "פוסט קידום בפייסבוק המפנה לכתבה שכבר סווגה בנפרד."
+  },
+  {
+   "title": "The New “Harry Potter” Is Getting Dragged (Again), Here Are The Latest Talking Points",
+   "source": "BuzzFeed",
+   "why": "לקט תגובות רשת ומחלוקות ממוחזרות בבאזפיד ללא מידע חדש."
+  },
+  {
+   "title": "HBO’s Harry Potter adaptation set for Christmas Day debut",
+   "source": "Daily Observer",
+   "why": "תזכורת שגרתית על מועד הבכורה בחג המולד שכבר ידוע מזמן."
+  },
+  {
+   "title": "Harry Potter series world premiere meets with Trans rights protesters in London",
+   "source": "Mid-Day",
+   "why": "דיווח נוסף על המחאה מחוץ לבכורה שכבר כוסה בהרחבה."
   }
  ],
- "updated": "2026-12-17T06:33+00:00"
+ "updated": "2026-12-17T13:43+00:00"
 }
