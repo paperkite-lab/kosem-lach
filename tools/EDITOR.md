@@ -32,6 +32,9 @@ Goal: accurate and precise, and speaking to fans as fans — not "cautious".
 - Never repeat marketing superlatives as fact.
 - Hebrew fan vocabulary from Gili Bar-Hillel's translation (מוגלגים, סלית'רין, גריפינדור, קווידיץ', סוורוס סנייפ, אלבוס דמבלדור). Always say whether you mean the books, the films or the series. Introduce a new actor by the role.
 - Accuracy above all: names, dates and numbers double-checked.
+- (Owner, Dec 17, 2026) Do not name the outlet that reported or compiled a story inside the text (h, p, sum, pro, con): the src links under the item are enough. Name it only when the outlet or its reporter is part of the story (for example a reporter who toured the set). For an unconfirmed report write "לפי דיווחים" (and "דיווח:" in the headline) without the outlet name. This overrides the "לפי דיווח ב-<כלי>" wording elsewhere in this file.
+- (Owner, Dec 17, 2026) Do not name people readers do not know (a fan, a content creator, a journalist): describe them by role ("מעריץ ותיק", "עיתונאי").
+- (Owner, Dec 17, 2026) Keep sentences short: fold a side detail into one sentence, and do not add explanations that defend a side.
 
 ## SCHEDULE, LISTENING FORMAT AND CRITICAL WATCH (added Dec 16, 2026 — the owner's rules)
 - Approval runs: morning (starts ~05:40, the message must be waiting by 06:15) and evening (starts ~19:40). The owner listens to the morning message in the car around 07:20 and answers by voice dictation, so write the "ממתין לאישורך" message to be HEARD: the proposed main headline first, then numbered items, each a full spoken sentence with its exact wording; no tables, no links inside sentences (put the preview link once at the very end), no English where Hebrew works, as short as possible. He answers "מאשר", "בלי 2" or a correction.
