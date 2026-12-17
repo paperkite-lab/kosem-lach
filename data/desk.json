@@ -3065,144 +3065,470 @@
    ],
    "embeds": [],
    "note": "שיח ברשת, לא חדשה"
+  },
+  {
+   "cluster": "hbo-expansion",
+   "found": "2026-12-17T06:33+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 1
+   },
+   "why": "דיווח מקיף על ההרחבה הגדולה של הסדרה לקראת חג המולד, חדש וחשוב לעונה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "hbo-expansion",
+    "title": "סדרת הארי פוטר צפויה להתרחב לקראת עלייתה בחג המולד",
+    "sum": "לפי דיווח באתר Collider, סדרת \"הארי פוטר\" של HBO נערכת להתרחבות משמעותית לקראת עלייתה בעונת חג המולד. במסגרת הפרסום נחשפה תמונה של השחקנית ג'נט מקטיר בתפקיד הפרופסור מקגונגל, כשהיא יושבת ליד שולחנה ומתבוננת בנייר בוער. עבור המעריצים מדובר בהצצה נוספת להפקה שמבוססת על \"הארי פוטר ואבן החכמים\".",
+    "ticker": "דיווח ב-Collider: סדרת הארי פוטר של HBO תתרחב לקראת עלייתה בחג המולד",
+    "primary": "",
+    "check": "לאמת את מהות ההתרחבות שעליה מדווח האתר ואת תאריך היעד הרשמי של העלייה לשידור."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Collider",
+     "url": "https://collider.com/hbo-harry-potter-british-sign-language-expansion/",
+     "title": "HBO’s ‘Harry Potter’ Series Set for Major Expansion Ahead of Christmas Release",
+     "published": "2026-12-17T03:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "dursleys-relationship",
+   "found": "2026-12-17T06:33+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "שינוי משמעותי ומפתיע במערכת היחסים של הארי עם משפחת דרסלי בסדרה.",
+   "spoiler": true,
+   "draft": {
+    "cluster": "dursleys-relationship",
+    "title": "ב-HBO משנים מהיסוד את מערכת היחסים של הארי עם הדרסלים",
+    "sum": "לפי דיווח באתר Newsweek, סדרת הטלוויזיה החדשה של HBO משנה באופן מהותי את יחסיו של הארי פוטר עם משפחת דרסלי. עבור חובבי הספרים, מדובר בשינוי בולט בדינמיקה המוכרת היטב מתחילת הסיפור בדרך פריווט. פרטי השינויים ואופן הצגתם על המסך טרם פורסמו במלואם.",
+    "ticker": "דיווח ב-Newsweek: סדרת הטלוויזיה של HBO תשנה את יחסי הארי ומשפחת דרסלי",
+    "primary": "",
+    "check": "לאמת מול הפקת HBO את אופי השינויים שנעשו במערכת היחסים של הארי והדרסלים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Newsweek",
+     "url": "https://www.newsweek.com/entertainment/hbo-radically-changes-harry-potters-relationship-with-the-dursleys-12833584",
+     "title": "HBO Radically Changes Harry Potter’s Relationship With the Dursleys",
+     "published": "2026-12-17T02:48+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "boycott-rowling",
+   "found": "2026-12-17T06:33+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "שחקנית נוספת שמצהירה שלא תצפה בסדרה בגלל דעותיה של רולינג.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "boycott-rowling",
+    "title": "ניקולה קוכלן לא תצפה בסדרת הארי פוטר בשל עמדותיה של רולינג",
+    "sum": "לפי דיווח באתר Gayety, השחקנית ניקולה קוכלן החליטה שלא לצפות בעיבוד הטלוויזיוני החדש של HBO ל\"הארי פוטר\". עמדתה מגיעה בעקבות התבטאויותיה והשקפותיה של הסופרת ג'יי קיי רולינג ביחס לקהילה הטרנסג'נדרית. זוהי התבטאות פומבית נוספת של דמות מוכרת בתעשייה סביב השיח על הסדרה.",
+    "ticker": "לפי דיווח ב-Gayety, השחקנית ניקולה קוכלן תחרים את סדרת הארי פוטר של HBO",
+    "primary": "",
+    "check": "לאמת את הריאיון או הפוסט המקורי שבו ניקולה קוכלן אמרה את הדברים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Gayety",
+     "url": "https://gayety.com/nicola-coughlan-harry-potter-jk-rowling",
+     "title": "Nicola Coughlan Won’t Watch HBO’s ‘Harry Potter’ Over J.K. Rowling’s Anti-Trans Views",
+     "published": "2026-12-17T00:27+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "merchandise",
+   "found": "2026-12-17T06:33+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "דיון כללי על עתיד המוצרים הנלווים של הסרטים המקוריים מול הסדרה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "merchandise",
+    "title": "סדרת HBO צפויה להשיק גל מרצ'נדייז חדש עם עיצובים מעודכנים",
+    "sum": "לפי דיווח באתר The Statesman, הסדרה החדשה של HBO צפויה לפתוח גל חדש של פריטי אספנות ומוצרים ממותגים מעולם הקוסמים. העיבוד הטלוויזיוני יכלול שחקנים חדשים, תפאורות מחודשות ופרשנות חזותית שונה, שיאפשרו להציע שרביטים ואביזרים מוכרים במראה עדכני. הדבר עשוי להציב בפני אספנים ומעריצים ותיקים התלבטות האם לרכוש מחדש פריטים שכבר ברשותם.",
+    "ticker": "לפי The Statesman, סדרת הארי פוטר של HBO תביא עמה עיצובים חדשים למרצ'נדייז",
+    "primary": "",
+    "check": "לבדוק האם פורסמה הכרזה רשמית של האולפנים על קווי מוצרים חדשים לסדרה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Statesman",
+     "url": "https://www.thestatesman.com/entertainment/harry-potter-series-could-create-a-new-merchandise-craze-what-happens-to-collectibles-from-the-original-films-1503675345.html",
+     "title": "Harry Potter series could create a new merchandise craze: What happens to collectibles from the original films?",
+     "published": "2026-12-17T01:57+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "hbo-warning-premiere",
+   "found": "2026-12-17T06:33+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "אזהרת HBO למעריצים שלא להגיע לבכורה בלונדון עקב ההיערכות.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "hbo-warning-premiere",
+    "title": "ב-HBO קוראים למעריצים שלא להגיע לבכורת הארי פוטר בלונדון",
+    "sum": "לפי דיווח באתר IMDb, רשת HBO קוראת למעריצי \"הארי פוטר\" להימנע מהגעה לאירוע הבכורה של הסדרה בלונדון. ההודעה נועדה ככל הנראה למנוע התקהלויות ועומסים חריגים בסמוך למתחם. עבור מעריצים שתכננו לתפוס מקום ליד השטיח האדום, מדובר בהנחיה ישירה שלא להגיע לאזור.",
+    "ticker": "לפי IMDb, רשת HBO קוראת למעריצים לא להגיע לאירוע הבכורה בלונדון",
+    "primary": "",
+    "check": "לאתר את ההודעה הרשמית של HBO או של מארגני האירוע בלונדון כדי לוודא את הניסוח המדויק."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "IMDb",
+     "url": "https://www.imdb.com/news/ni66156717/?ref_",
+     "title": "HBO Urges Fans to Stay Away From London “Harry Potter” Premiere",
+     "published": "2026-12-16T23:02+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "accessibility",
+   "found": "2026-12-17T06:33+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "הודעה על זמינות הסדרה בשפת הסימנים הבריטית והאמריקאית.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "accessibility",
+    "title": "HBO Max תציע תרגום לשפת הסימנים בסדרת הארי פוטר מהבכורה",
+    "sum": "לפי דיווח ב-Indian Television Dot Com, שירות HBO Max יציע את הסדרה \"הארי פוטר ואבן החכמים\" בשפת הסימנים הבריטית (BSL) ובשפת הסימנים האמריקאית (ASL) כבר מפרק הבכורה ב-25 בדצמבר. המהלך יאפשר לצופים חירשים וכבדי שמיעה לחוות את עולם הקוסמים בשפתם המועדפת מדי שבוע במקביל לשידור הרגיל, ללא המתנה לעיבודים עתידיים. את הגרסה הבריטית תבצע אליסה רובאן-וואס בת ה-15 בבימויו של גאווין לילי, ובגרסה האמריקאית תופיע אידי פאס בבימויו של ג'ונז מקמילן.",
+    "ticker": "סדרת הארי פוטר ב-HBO Max תכלול תרגום לשפת סימנים בריטית ואמריקאית מהבכורה",
+    "primary": "",
+    "check": "לאמת מול הודעה רשמית של HBO Max את תאריך העלייה ב-25 בדצמבר ואת שמות צוות שפת הסימנים והבמאים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Indian Television Dot Com",
+     "url": "https://indiantelevision.com/iworld/hbo-max-to-offer-harry-potter-series-in-bsl-and-asl-from-premiere/",
+     "title": "HBO Max to offer Harry Potter series in BSL and ASL from premiere",
+     "published": "2026-12-17T02:22+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "יוטיוב",
+     "url": "https://www.youtube.com/embed/UpDmhue74C8",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "cluster": "pop-culture-jokes",
+   "found": "2026-12-17T06:33+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 1,
+    "important": 0,
+    "interesting": 2
+   },
+   "why": "כתבת הומור וסאטירה על מייקל ג'ורדן ועולם הקוסמים.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "pop-culture-jokes",
+    "title": "BroBible מדווח: סדרת הארי פוטר תעסוק בתרבות הפופ ובמייקל ג'ורדן",
+    "sum": "לפי דיווח באתר BroBible, סדרת \"הארי פוטר\" של HBO צפויה לבדוק האם קוסמים ידעו על תקופת השיא של מייקל ג'ורדן בשיקגו בולס. עבור המעריצים, מדובר באפשרות לשילוב מעניין בין עולם הקסם לעולם המוגלגים ולתרבות הפופולרית של שנות התשעים. בעקבות דיווח של מגזין Variety בנושא, כתב משתמש הרשת Max Nathanson בחשבון ה-X שלו (@mdnate9): \"הם סוף סוף מתקנים את זה\".",
+    "ticker": "דיווח ב-BroBible: סדרת הארי פוטר תבדוק אם קוסמים שמעו על מייקל ג'ורדן",
+    "primary": "",
+    "check": "לבדוק האם מדובר בפרט עלילתי ממשי ומאושר או בטור דעה סאטירי, ולאמת את תוכן הדיווח המקורי של Variety."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "BroBible",
+     "url": "https://brobible.com/culture/article/hbo-harry-potter-pop-culture-references/",
+     "title": "HBO's 'Harry Potter' Will Answer The Age Old Question Of Whether Any Wizards Knew About Michael Jordan's Dominance With The Chicago Bulls",
+     "published": "2026-12-15T23:48+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "X",
+     "url": "https://twitter.com/mdnate9/status/2132894037933703546",
+     "text": "@Variety They’re finally fixing it https://t.co/krJiAtXzLE — Max Nathanson (@mdnate9) December 15, 2026",
+     "account": "@mdnate9",
+     "name": "Max Nathanson"
+    },
+    {
+     "platform": "יוטיוב",
+     "url": "https://www.youtube.com/embed/ff8LEx9Mw54",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "cluster": "hbo-december-shows",
+   "found": "2026-12-17T06:33+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "המלצת צפייה כללית של HBO למחצית דצמבר.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "hbo-december-shows",
+    "title": "אתר AOL סוקר חמש סדרות חדשות ב-HBO Max לקראת דצמבר 2026",
+    "sum": "לפי דיווח באתר AOL.com, שירות הסטרימינג HBO Max יציע חמש סדרות חדשות לצפיית מרתון במהלך חופשת חודש דצמבר 2026. הידיעה מעוררת עניין בקרב מעריצים העוקבים אחר לוחות הזמנים ותקופות השידור המיועדות להפקות הגדולות של הרשת. עם זאת, בדיווח הנוכחי לא צוינו שמות הסדרות הספציפיות הנכללות ברשימה.",
+    "ticker": "אתר AOL פרסם רשימת סדרות לצפייה ב-HBO Max לחודש דצמבר 2026",
+    "primary": "",
+    "check": "לפתוח את הכתבה המלאה באתר AOL ולוודא האם סדרת הארי פוטר מוזכרת בה באופן מפורש."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKSmFvVmwzT3gydVFxRGJOMGEzMEdMWlB4NG1tVW5DNTlBclpsVi1BTUVoclA3VFJDcUdnaU5fNnlEb2N4cjJfRXhaR3htb0JZeGdYSmhGZXFIYkRJS1lRaVZUeVZoX1NQNnRZUEk3dEF6M2s?oc=5",
+     "title": "5 New HBO Max Shows to Watch in December 2026 for Your Holiday Binge-Watching",
+     "published": "2026-12-16T20:31+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "season-gap",
+   "found": "2026-12-17T06:33+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ניתוח לוחות הזמנים וההמתנה בין עונות בסדרה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "season-gap",
+    "title": "גיים ראנט טוען: הארי פוטר לא יכולה לחכות כמו בית הדרקון",
+    "sum": "לפי מאמר באתר GameRant שפורסם ב-16 בדצמבר 2026, הכתב ג'ו גראנת'ם טוען כי הפקת \"הארי פוטר\" אינה יכולה להרשות לעצמה הפסקה ממושכת בין העונות בדומה ל\"בית הדרקון\". עבור קהילת המעריצים מדובר בסוגיה בוערת, בעיקר לאור הצורך לשמור על קצב התבגרות אמין של השחקנים הצעירים משנה לשנה. הטיעון הוצג במסגרת מדור הדעות והסיקור של האתר, ללא תגובה רשמית מ-HBO על מרווחי השידור המתוכננים.",
+    "ticker": "ב-GameRant מזהירים: אסור לסדרת הארי פוטר לחכות זמן רב מדי בין העונות",
+    "primary": "",
+    "check": "לבדוק האם המאמר מתבסס על מידע פנימי מהפקת HBO או שמדובר בטור דעה וניתוח בלבד."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "GameRant",
+     "url": "https://gamerant.com/harry-potter-hbo-cant-afford-long-season-gaps/",
+     "title": "Harry Potter Can't Afford a House of the Dragon Wait Between Seasons",
+     "published": "2026-12-16T21:08+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "reshoots-growth-spurt",
+   "found": "2026-12-17T06:33+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "צילומים מחדש של סצנת הגן עקב גדילת השחקן הראשי.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "reshoots-growth-spurt",
+    "title": "דיווח: HBO מצלמת מחדש סצנה בהארי פוטר עקב קפיצת גדילה של שחקן",
+    "sum": "לפי דיווח באתר Demokratis.co.id, רשת HBO נאלצה לצלם מחדש סצנה בסדרת \"הארי פוטר\" בעקבות קפיצת גדילה פתאומית של אחד השחקנים. שינויים מסוג זה מעסיקים רבות את המעריצים, שמודעים לרגישות צילומי שנת הלימודים הראשונה וההתאמה למראה הדמויות בספר הראשון. הפרסום לא ציין את שם השחקן המדובר או את הסצנה הספציפית, ומטעם ההפקה טרם נמסרה הודעה בנושא.",
+    "ticker": "לפי דיווח, HBO צילמה מחדש סצנה בסדרת הארי פוטר בשל קפיצת גדילה של שחקן",
+    "primary": "",
+    "check": "לאמת את מהימנות האתר Demokratis.co.id ולחפש אימות מול גורמי הפקה רשמיים של HBO או כלי תקשורת מרכזיים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Demokratis.co.id",
+     "url": "https://demokratis.co.id/en/harry-potter-scene-reshoot",
+     "title": "HBO Reshoots Harry Potter Scene After Actor's Growth Spurt",
+     "published": "2026-12-16T21:20+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "hbo-strategy",
+   "found": "2026-12-17T06:33+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "התייחסות לכך שהבכורה בחג המולד היא אירוע חד-פעמי של HBO.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "hbo-strategy",
+    "title": "בכורת הארי פוטר בחג המולד תהיה חד-פעמית עבור HBO",
+    "sum": "רשת HBO מתכננת להשיק את סדרת הארי פוטר החדשה בערב חג המולד, אך אין בכוונתה לחזור על המועד הזה מדי שנה, לפי דיווח באתר Firstpost. המעריצים שקיוו למסורת חורפית עקבית יגלו כי לוחות הזמנים בעונות הבאות צפויים להשתנות. הדיווח אינו מפרט מתי ישודרו העונות הבאות של ההפקה השאפתנית.",
+    "ticker": "לפי דיווח ב-Firstpost: בכורת הארי פוטר בחג המולד לא תחזור על עצמה מדי שנה",
+    "primary": "",
+    "check": "לאמת מול HBO את לוח השידורים המתוכנן ואת ההחלטה שלא לקבע את עליית העונות לחג המולד."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Firstpost",
+     "url": "https://www.firstpost.com/lifestyle/the-harry-potter-premiere-is-a-christmas-present-hbo-will-not-repeat-yearly-14067323.html",
+     "title": "The Harry Potter premiere is a Christmas present HBO will not repeat yearly",
+     "published": "2026-12-17T05:52+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "hbo-gamble",
+   "found": "2026-12-17T06:33+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ניתוח עסקי על ההימור הגדול של HBO עם הארי פוטר.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "hbo-gamble",
+    "title": "HBO מהמרת על הארי פוטר: תקציב ענק ותאריך עלייה",
+    "sum": "רשת HBO קבעה את עליית העונה הראשונה של סדרת \"הארי פוטר\" ל-25 בדצמבר, עם שמונה פרקים ותקציב עתק מדווח של כ-200 מיליון דולר, לפי דיווח ב-The Business Standard. העיבוד צפוי לכלול לפחות שבע עונות שייצמדו לספרים המקוריים באווירת שנות ה-90, כאשר ההפקה לעונה השנייה כבר החלה. בשלישיית הקוסמים יככבו דומיניק מקלפלין כהארי פוטר, אלאסטייר סטאוט כרון וויזלי ועראבלה סטנטון כהרמיוני גריינג'ר, והצילומים מתבצעים ב-207 סטים באולפני ליווסדן. ברקע ההפקה נרשמו אתגרים ציבוריים בעקבות התבטאויותיה של ג'יי קיי רולינג, לצד מתקפות גזעניות נגד השחקן פאפא אסיידו שלוהק לתפקיד פרופסור סנייפ.",
+    "ticker": "העונה הראשונה של הארי פוטר תעלה ב-25 בדצמבר עם 8 פרקים ותקציב ענק",
+    "primary": "",
+    "check": "לאמת מול HBO את גובה התקציב (200 מיליון דולר), תאריך הבכורה והתחלת העבודה על עונה 2."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Business Standard",
+     "url": "https://www.tbsnews.net/splash/harry-potter-reboot-becomes-hbos-biggest-gamble-yet-1635206",
+     "title": "Harry Potter reboot becomes HBO's biggest gamble yet",
+     "published": "2026-12-16T12:57+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "behind-the-scenes",
+   "found": "2026-12-17T06:33+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "כתבת מאחורי הקלעים על הדרך שעשתה הסדרה למסך.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "behind-the-scenes",
+    "title": "הרכבת ששינתה הכול: כך נולד הארי פוטר במוחה של רולינג",
+    "sum": "ג'יי קיי רולינג הגתה את הרעיון לעולם הקוסמים של הארי פוטר במהלך עיכוב של 40 דקות בנסיעת רכבת ממנצ'סטר ללונדון בשנת 1990, כך מפרט דיווח ב-Daily Express לקראת הפקת סדרת הטלוויזיה של HBO. ללא כלי כתיבה, רולינג דמיינה ילד צנום שמגלה לראשונה כי הוא קוסם המוזמן לפנימייה לקסמים, ושחזרה לימים: \"מעולם לא התרגשתי כל כך מרעיון\". באותה נסיעה החלו להתגבש גם דמויותיהם של שומר הקרקעות האגריד ורוחות הרפאים ניק כמעט-בלי-ראש ופיבס הפולטרגייסט.",
+    "ticker": "לפי Daily Express: המסע ברכבת ב-1990 שבו רולינג הגתה את עולם הקוסמים",
+    "primary": "",
+    "check": "לוודא את מקור הציטוטים של רולינג ואת הקשר הדיווח ב-Daily Express לפרטים רשמיים מ-HBO."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Daily Express",
+     "url": "https://www.express.co.uk/celebrity-news/2274094/harry-potter-untold-story-jk-rowling-hbo",
+     "title": "Inside the untold story of Harry Potter coming to life as new HBO show set to be released",
+     "published": "2026-12-16T07:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "Brooms at the ready. #harrypotterhbo",
-   "source": "HBO (יוטיוב)",
-   "why": "סרטון טיזר גרפי קצר בלי ערך חדשותי."
-  },
-  {
-   "title": "Daniel Radcliffe Wrote the New ‘Harry Potter’ Star a Letter. What He Wrote Back",
-   "source": "TODAY.com",
-   "why": "כבר דווח בהרחבה באתר על המכתב של דניאל רדקליף לשחקן החדש."
-  },
-  {
-   "title": "HBO Max ‘25 Days of Hogwarts’",
-   "source": "The Drum",
-   "why": "קמפיין שיווקי שכבר דווח עליו ('25 ימים של הוגוורטס')."
-  },
-  {
-   "title": "\"Skipped it and just looked\" - Harry Potter star Dominic McLaughlin recalls reading Daniel Radcliffe's letter",
-   "source": "AOL.com",
-   "why": "חזרה על סיפור מכתבו של רדקליף שכבר דווח."
-  },
-  {
-   "title": "Who is Arabella Stanton, the new Hermione in HBO’s Harry Potter series: 12-year-old hopes to meet Emma Wat",
-   "source": "The Economic Times",
-   "why": "פרופיל אישי על השחקנית של הרמיוני שכבר סוקר בהרחבה."
-  },
-  {
-   "title": "J K Rowling To Miss Harry Potter Series Premiere",
-   "source": "Rediff.com",
-   "why": "ידיעה ישנה שחוזרת על כך שרולינג לא תגיע לבכורה בלונדון."
-  },
-  {
-   "title": "J.K. Rowling reveals why she will skip Harry Potter series premiere",
-   "source": "Qazinform",
-   "why": "כבר דווח בהרחבה באתר על הסיבות לאי-הגעתה של רולינג לבכורה."
-  },
-  {
-   "title": "Bel Powley says HBO’s Petunia loves Harry Potter—very, very deep down",
-   "source": "Digg",
-   "why": "כבר דווח באתר על הראיון של בל פאולי בנוגע לדודה פטוניה."
-  },
-  {
-   "title": "HBO Harry Potter Series Cast, Release Date & Episode Schedule (Dec. 2026): Where to Watch",
-   "source": "theoptimist.news",
-   "why": "מדריך שגרתי של לוח שידורים ותאריכים שכבר ידועים."
-  },
-  {
-   "title": "Disney's Better Harry Potter Replacement Officially Scores 700M+ Minutes Watched in Just 1 Week",
-   "source": "Collider",
-   "why": "עוסק בסדרה מתחרה של דיסני ולא בהארי פוטר."
-  },
-  {
-   "title": "J. K. Rowling to skip London premiere of \"Harry Potter\" series",
-   "source": "vijesti.me",
-   "why": "דיווח נוסף וממוחזר על היעדרותה של רולינג מהבכורה."
-  },
-  {
-   "title": "J.K. Rowling Skipping Harry Potter Premiere Has Everyone Saying the Same Thing",
-   "source": "NewsBreak: Local News & Alerts",
-   "why": "סיכום תגובות רשת על היעדרות רולינג, מידע שכבר דווח."
-  },
-  {
-   "title": "פוסט חדש",
-   "source": "@ (אינסטגרם)",
-   "why": "פוסט ריק מתוכן."
-  },
-  {
-   "title": "Make yourself at home. We’ve seen to the fire. Behind door fifteen – the Hogwarts Yule Log, waiting for you on HBO Max.",
-   "source": "@harrypotter (אינסטגרם)",
-   "why": "סרטון אווירה שגרתי של אח בוערת (Yule Log), נופל בכלל 'לא'."
-  },
-  {
-   "title": "How much can go unsaid between two people who grew up like brothers?",
-   "source": "@entertainmentweekly (אינסטגרם)",
-   "why": "עוסק בסדרה אחרת של HBO ולא בהארי פוטר."
-  },
-  {
-   "title": "'Harry Potter' Star Lox Pratt On Playing Draco & Meeting JK Rowling",
-   "source": "Deadline",
-   "why": "סיפור חוזר או כפוף לראיון של לוקס פראט שכבר דווח."
-  },
-  {
-   "title": "Lox Pratt Discusses Draco Malfoy’s Complexities in HBO’s ‘Harry Potter’ Series",
-   "source": "The Chenab Times",
-   "why": "עוד חזרה על הראיון של לוקס פראט."
-  },
-  {
-   "title": "Hogwarts Legacy sequel hysteria begins as cryptic tease drops after Game Awards no-show",
-   "source": "GAMINGbible",
-   "why": "עוסק במשחק המחשב Hogwarts Legacy ולא בסדרת הטלוויזיה של HBO."
-  },
-  {
-   "title": "Winter Break Watchlist: What to Watch Dec. 18 to 25",
-   "source": "Sweety High",
-   "why": "רשימת צפייה כללית לחגים ללא מידע חדש."
-  },
-  {
-   "title": "You won't believe how much HBO spent on the new Harry Potter series!",
-   "source": "Unboxholics",
-   "why": "מיחזור של ידיעת התקציב של HBO."
-  },
-  {
-   "title": "Minting Magic: The Royal Mint Unveils New Harry Potter Collectables",
-   "source": "The Laconia Daily Sun",
-   "why": "עוד אזכור ממחזר של מטבעות האספנות."
-  },
-  {
-   "title": "Harry Potter: The first trailer for the highly anticipated HBO series has been released, with Hogwarts returning for Christmas 2026.",
-   "source": "L'Unione Sarda",
-   "why": "סיפור ישן על יציאת הטריילר שדווח כבר בהרחבה."
-  },
-  {
-   "title": "Royal Mint launches 'magic' Harry Potter medallions worth £495",
-   "source": "Wales Farmer",
-   "why": "עוד כתבה על מטבעות האספנות."
-  },
-  {
-   "title": "J.K. Rowling addresses speculation about skipping the ‘Harry Potter’ premiere, alludes to criticism of her trans comments",
-   "source": "AOL.com",
-   "why": "נושא היעדרותה של רולינג מהבכורה כבר דווח בהרחבה באתר ('כבר באתר')."
-  },
-  {
-   "title": "Are HBO Worried About Joanne Rowling’s Transphobia?",
-   "source": "Medium",
-   "why": "ניתוח דעה ישן על סוגיית רולינג."
-  },
-  {
-   "title": "JK Rowling explains absence from HBO’s ‘Harry Potter’ premiere",
-   "source": "Dhaka Tribune",
-   "why": "חזרה על ידיעת היעדרותה של רולינג."
-  },
-  {
-   "title": "Martina Navratilova Gives 1-Word Response As J.K. Rowling Shares Sarcastic Take on Missing Harry Potter TV Series Premiere",
-   "source": "AOL.com",
-   "why": "תגובה ישנה של מרטינה נברטילובה לפוסט של רולינג."
-  },
   {
    "title": "Rowling breaks silence on skipping ‘Harry Potter’ premiere",
    "source": "The Bangladesh Today",
@@ -3367,7 +3693,142 @@
    "title": "HBO boss admits big-budget commitment to Harry Potter reboot is 'a little scary'",
    "source": "Yahoo Lifestyle Canada",
    "why": "ציטוט ממוחזר מתוך הראיון של ראש HBO לווראייטי שכבר סוקר בהרחבה באתר."
+  },
+  {
+   "title": "'Harry Potter' stars gather for premiere as small group of transgender rights activists protest",
+   "source": "Reuters",
+   "why": "סיפור חוזר שכבר דווח בהרחבה באתר על המחאות בבכורה בלונדון."
+  },
+  {
+   "title": "Crowd Reactions at HBO's Harry Potter Premiere Event Make It Clear How Fans Feel About Snape's Recasting",
+   "source": "ComicBook.com",
+   "why": "חזרה על תגובות הקהל לסנייפ שכבר דווחו לאחר הבכורה בלונדון."
+  },
+  {
+   "title": "Harry Potter premiere faces trans rights protests: Is JK Rowling’s controversy becoming a threat to HBO’s new series?",
+   "source": "The Statesman",
+   "why": "עוד דיواח על המחאות בבכורה שכבר כוסו באתר."
+  },
+  {
+   "title": "Harry Potter Season 1 First Reactions: Faithful Adaptation And New Golden Trio Draw Praise, Fans Call It 'Magical'",
+   "source": "NDTV Profit",
+   "why": "חזרה על השבחים הראשונים מהבכורה שכבר פורסמו בהרחבה."
+  },
+  {
+   "title": "Transgender rights activists crash 'Harry Potter and the Philosopher's Stone' premiere in London",
+   "source": "Yahoo",
+   "why": "סיפור שכבר דווח על הפרעות המפגינים בבכורה."
+  },
+  {
+   "title": "Harry Potter series premiere in London disrupted by trans rights protests over JK Rowling's views on...",
+   "source": "Moneycontrol.com",
+   "why": "חזרה נוספת על המחאות בבכורה בלונדון."
+  },
+  {
+   "title": "HBO is asking fans without invitations not to attend the premiere of the new Harry Potter series, taking place Wednesday in London",
+   "source": "Informat.ro",
+   "why": "דיווח נוסף על בקשת HBO לא להגיע לבכורה."
+  },
+  {
+   "title": "HBO Asks Fans to Stay Away From Its ‘Harry Potter’ Premiere in London",
+   "source": "Inside the Magic",
+   "why": "עוד מאמר על אזהרת HBO למעריצים."
+  },
+  {
+   "title": "Harry Potter World Premiere Draws Just a Handful of Trans Protesters",
+   "source": "Cosmic Book News",
+   "why": "סיקור נוסף של המחאות בבכורה."
+  },
+  {
+   "title": "HBO's \"Harry Potter\" Unveils First 2 Episodes at London Premiere",
+   "source": "스타뉴스",
+   "why": "דיווח על הקרנת פרקים 1 ו-2 בבכורה שכבר דווחה."
+  },
+  {
+   "title": "Harry Potter TV series premieres, minus fans and author",
+   "source": "Bangkok Post",
+   "why": "כתבה נוספת על הבכורה ללא מעריצים ורולינג."
+  },
+  {
+   "title": "Harry Potter Cast: Who Plays Who in the HBO Series and the 2001 Film",
+   "source": "Digital Boom",
+   "why": "השוואת ליהוקים ישנה בין הסדרה לסרטים."
+  },
+  {
+   "title": "Harry Potter Season 2: Release Date, New Cast and Recasts",
+   "source": "Digital Boom",
+   "why": "פרטים על עונה 2 שכבר דווחו בעבר."
+  },
+  {
+   "title": "Harry Potter Cast Joins Jimmy Fallon on The Tonight Show",
+   "source": "cwibc.co.id",
+   "why": "אירוח השחקנים אצל פאלון שכבר דווח בהרחבה."
+  },
+  {
+   "title": "Harry Potter child stars beam at premiere of TV series after venue locked down amid trans rights protest",
+   "source": "The Sun",
+   "why": "עוד דיווח צהובוני על הנעשה בבכורה."
+  },
+  {
+   "title": "Why HBO is warning Harry Potter fans against attending London premiere",
+   "source": "The Express Tribune",
+   "why": "עוד ניתוח של אזהרות HBO לקראת הבכורה."
+  },
+  {
+   "title": "Harry Potter Cast Debuts on Jimmy Fallon Show",
+   "source": "Demokratis.co.id",
+   "why": "חזרה על הופעת השחקנים אצל פאלון."
+  },
+  {
+   "title": "HBO Reshoots Harry Potter Zoo Scene After Dominic McLaughlin Growth Spurt",
+   "source": "gadget.qoo10.co.id",
+   "why": "סיפור דומה שכבר דווח על צילומי הגן מחדש."
+  },
+  {
+   "title": "Harry Potter HBO Series: Release Date, Episode Schedule, Cast and Where to Watch",
+   "source": "Readers Fusion",
+   "why": "מדריך צפייה ולוח שידורים שגרתי."
+  },
+  {
+   "title": "Video: HARRY POTTER AND THE PHILOSOPHER'S STONE Hogwarts Yule Log",
+   "source": "BroadwayWorld",
+   "why": "סרטון אווירה שגרתי (אח בוערת) בלי מידע חדש."
+  },
+  {
+   "title": "Harry Potter Season 3 & Beyond Plans Get Bold Update In New Report",
+   "source": "ScreenRant",
+   "why": "תוכניות עתידיות לעונה 3 שכבר דווחו באתר."
+  },
+  {
+   "title": "HBO’s Harry Potter premiered in London, streams Dec. 25",
+   "source": "Pirates and Princesses",
+   "why": "סיכום חדשותי שכבר דווח על הבכורה ותאריך השידור."
+  },
+  {
+   "title": "'Harry Potter' TV series premieres — but no fans or J.K. Rowling",
+   "source": "Philstar.com",
+   "why": "עוד ידיעה על היעדרות רולינג והמעריצים מהבכורה."
+  },
+  {
+   "title": "Protests over Rowling at Harry Potter TV show premiere",
+   "source": "RTE.ie",
+   "why": "דיווח חדשותי חוזר על המחאות נגד רולינג."
+  },
+  {
+   "title": "Protesters target 'Harry Potter' premiere with messages against JK Rowling",
+   "source": "The News International",
+   "why": "עוד סיקור של שלטי המחאה בבכורה."
+  },
+  {
+   "title": "New Harry Potter series will be available with British Sign Language in UK",
+   "source": "London Evening Standard",
+   "why": "חזרה על הידיעה על שפת הסימנים הבריטית."
+  },
+  {
+   "title": "Harry Potter premiere in Leicester Square sees trans rights protest as demonstrators gather",
+   "source": "inkl",
+   "why": "דיווח נוסף על ההפتقות בכיכר לסטר."
   }
  ],
- "updated": "2026-12-17T00:35+00:00"
+ "updated": "2026-12-17T06:33+00:00"
 }
