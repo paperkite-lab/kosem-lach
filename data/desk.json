@@ -176,7 +176,7 @@
   {
    "cluster": "secret-wizards-easter-eggs",
    "found": "2026-12-16T07:21+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -205,7 +205,7 @@
     }
    ],
    "embeds": [],
-   "note": "מקור אחד (Variety). לפרסם רק אם יימצא מקור עצמאי נוסף"
+   "note": "כנ\"ל"
   },
   {
    "cluster": "book-to-screen-changes",
@@ -1814,7 +1814,7 @@
   {
    "cluster": "wizarding-world-music-icons",
    "found": "2026-12-16T10:12+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -1844,7 +1844,7 @@
     }
    ],
    "embeds": [],
-   "note": "מקור אחד (Variety). לפרסם רק אם יימצא מקור עצמאי נוסף"
+   "note": "כנ\"ל"
   },
   {
    "cluster": "showrunner-statement",
@@ -2117,7 +2117,7 @@
   {
    "cluster": "premiere_protests",
    "found": "2026-12-16T18:21+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -2222,12 +2222,13 @@
      "account": "@DEADLINE",
      "name": "Deadline"
     }
-   ]
+   ],
+   "note": "בהצעה לאישור 17.12"
   },
   {
    "cluster": "premiere_fans_stay_away",
    "found": "2026-12-16T18:21+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -2316,12 +2317,13 @@
      "url": "https://www.youtube.com/embed/L6zz0IRX7IM",
      "text": ""
     }
-   ]
+   ],
+   "note": "התיישן אחרי הבכורה"
   },
   {
    "cluster": "premiere_red_carpet_photos",
    "found": "2026-12-16T18:21+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -2359,7 +2361,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מכוסה בידיעת הבכורה"
   },
   {
    "cluster": "draco_malfoy_felton",
@@ -2398,7 +2401,7 @@
   {
    "cluster": "celebrity_wizards_canon",
    "found": "2026-12-16T18:21+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -2454,12 +2457,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "כנ\"ל"
   },
   {
    "cluster": "season_count_split",
    "found": "2026-12-16T18:21+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -2488,7 +2492,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ספקולציה ממקור לא ראשוני"
   },
   {
    "cluster": "sign_language_stream",
@@ -2536,7 +2541,7 @@
   {
    "cluster": "london-premiere",
    "found": "2026-12-17T00:35+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -2637,7 +2642,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "בהצעה לאישור 17.12"
   },
   {
    "cluster": "mclaughlin-radcliffe-meeting",
@@ -2676,7 +2682,7 @@
   {
    "cluster": "first-reactions",
    "found": "2026-12-17T00:35+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -2705,12 +2711,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "בהצעה לאישור 17.12"
   },
   {
    "cluster": "premiere-protests",
    "found": "2026-12-17T00:35+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -2820,7 +2827,8 @@
      "account": "@alexritman",
      "name": "Alex Ritman"
     }
-   ]
+   ],
+   "note": "בהצעה לאישור 17.12"
   },
   {
    "cluster": "draco-felton-advice",
@@ -2859,7 +2867,7 @@
   {
    "cluster": "celebrity-wizards-easter-egg",
    "found": "2026-12-17T00:35+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -2924,12 +2932,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "בהצעה לאישור 17.12"
   },
   {
    "cluster": "release-schedule-analysis",
    "found": "2026-12-17T00:35+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -2958,7 +2967,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "כבר בריאיון בלויס"
   },
   {
    "cluster": "sign-language-accessibility",
@@ -3024,7 +3034,7 @@
   {
    "cluster": "actor-aging-concerns",
    "found": "2026-12-17T00:35+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -3053,7 +3063,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שיח ברשת, לא חדשה"
   }
  ],
  "dropped": [
