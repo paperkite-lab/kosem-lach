@@ -1548,7 +1548,7 @@
     }
    ],
    "embeds": [],
-   "note": "ראיון ב-Deadline שעוד לא נקרא"
+   "note": "לא אומת: דף Deadline לא נפתח בריצת 17.12 בערב; לבדוק שוב"
   },
   {
    "cluster": "hbo-max-app-houses",
@@ -2367,7 +2367,7 @@
   {
    "cluster": "draco_malfoy_felton",
    "found": "2026-12-16T18:21+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -2396,7 +2396,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותה ידיעה כמו draco-felton-advice"
   },
   {
    "cluster": "celebrity_wizards_canon",
@@ -2536,7 +2537,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לא אומת: הדפים לא נפתחו ולא נמצאה הודעה רשמית; לבדוק שוב"
   },
   {
    "cluster": "london-premiere",
@@ -2677,7 +2679,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לא אומת: דף BBC לא נפתח; לבדוק שוב"
   },
   {
    "cluster": "first-reactions",
@@ -2862,7 +2865,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לא אומת: המקור (ריאיון Deadline) לא נפתח; לבדוק שוב"
   },
   {
    "cluster": "celebrity-wizards-easter-egg",
@@ -2973,7 +2977,7 @@
   {
    "cluster": "sign-language-accessibility",
    "found": "2026-12-17T00:35+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -3029,7 +3033,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותה ידיעה כמו sign_language_stream"
   },
   {
    "cluster": "actor-aging-concerns",
@@ -3069,7 +3074,7 @@
   {
    "cluster": "hbo-expansion",
    "found": "2026-12-17T06:33+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -3098,12 +3103,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותה ידיעה כמו sign_language_stream"
   },
   {
    "cluster": "dursleys-relationship",
    "found": "2026-12-17T06:33+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -3132,12 +3138,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מקור יחיד שלא נבדק, וספוילר"
   },
   {
    "cluster": "boycott-rowling",
    "found": "2026-12-17T06:33+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -3166,12 +3173,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מקור יחיד חלש, לא אומת"
   },
   {
    "cluster": "merchandise",
    "found": "2026-12-17T06:33+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -3200,12 +3208,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "טור על מרצ'נדייז"
   },
   {
    "cluster": "hbo-warning-premiere",
    "found": "2026-12-17T06:33+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -3234,12 +3243,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "הבכורה כבר הייתה"
   },
   {
    "cluster": "accessibility",
    "found": "2026-12-17T06:33+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -3274,12 +3284,13 @@
      "url": "https://www.youtube.com/embed/UpDmhue74C8",
      "text": ""
     }
-   ]
+   ],
+   "note": "אותה ידיעה כמו sign_language_stream"
   },
   {
    "cluster": "pop-culture-jokes",
    "found": "2026-12-17T06:33+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -3321,12 +3332,13 @@
      "url": "https://www.youtube.com/embed/ff8LEx9Mw54",
      "text": ""
     }
-   ]
+   ],
+   "note": "קוריוז"
   },
   {
    "cluster": "hbo-december-shows",
    "found": "2026-12-17T06:33+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -3355,12 +3367,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רשימת המלצות כללית"
   },
   {
    "cluster": "season-gap",
    "found": "2026-12-17T06:33+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -3389,12 +3402,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "טור דעה"
   },
   {
    "cluster": "reshoots-growth-spurt",
    "found": "2026-12-17T06:33+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -3423,12 +3437,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אתר לא מוכר, לא אומת"
   },
   {
    "cluster": "hbo-strategy",
    "found": "2026-12-17T06:33+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -3457,12 +3472,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פרשנות"
   },
   {
    "cluster": "hbo-gamble",
    "found": "2026-12-17T06:33+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -3491,12 +3507,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "סיכום של מידע ידוע"
   },
   {
    "cluster": "behind-the-scenes",
    "found": "2026-12-17T06:33+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -3525,12 +3542,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "סיפור ישן ממוחזר"
   },
   {
    "cluster": "london-premiere-cast",
    "found": "2026-12-17T13:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -3563,12 +3581,13 @@
      }
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פוסט קידום שגרתי"
   },
   {
    "cluster": "bloys-statement",
    "found": "2026-12-17T13:43+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -3597,12 +3616,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לפי הכותרת חוזר על דברי גרדינר שכבר באתר (הדף לא נפתח)"
   },
   {
    "cluster": "premiere-fashion",
    "found": "2026-12-17T13:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -3631,12 +3651,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "טריוויית אופנה"
   },
   {
    "cluster": "easter-eggs",
    "found": "2026-12-17T13:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -3665,12 +3686,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רשימת פרטים, לא חדשה"
   },
   {
    "cluster": "london-premiere-format",
    "found": "2026-12-17T13:43+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -3699,12 +3721,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "הבכורה והיעדר רולינג כבר באתר"
   },
   {
    "cluster": "behind-the-scenes-letters",
    "found": "2026-12-17T13:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -3733,7 +3756,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מקור יחיד שלא נבדק"
   },
   {
    "cluster": "mylod-interview",
@@ -3767,12 +3791,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "עוד לא נקרא; לבדוק בריצת הבוקר"
   },
   {
    "cluster": "royal-mint",
    "found": "2026-12-17T13:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -3801,12 +3826,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מרצ'נדייז"
   },
   {
    "cluster": "premiere-afterparty",
    "found": "2026-12-17T13:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -3835,7 +3861,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "קישוט מסיבה, קטן מדי"
   }
  ],
  "dropped": [
