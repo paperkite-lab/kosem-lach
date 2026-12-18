@@ -5177,174 +5177,253 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "hogwarts-staff-room",
+   "found": "2026-12-18T10:00+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 1,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "כתבת הסבר וניתוח על חדר המורים בהוגוורטס ללא מידע חדשותי דרמטי.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "hogwarts-staff-room",
+    "title": "חדר המורים בהוגוורטס מגיע למסך בסדרה של HBO",
+    "sum": "הסדרה החדשה של HBO על הארי פוטר תכלול חדר בהוגוורטס שלא נראה בעיבודים הקולנועיים הקודמים, כך עולה מפרסום באתר IGN. לפי הדיווח, ההפקה תציג את חדר המורים של בית הספר לקוסמות, חלל שהופיע בספרים אך נותר מחוץ לסרטים. עבור המעריצים מדובר בהרחבה משמעותית של שטח הטירה הנאמן לספרי המקור. פרטים נוספים אודות מראה החדר ועיצובו טרם נחשפו.",
+    "ticker": "חדר המורים של הוגוורטס ייחשף לראשונה בסדרת הארי פוטר של HBO",
+    "primary": "",
+    "check": "לוודא את תוכן הכתבה המלאה ב-IGN ואת ההסבר של היוצרים על שילוב החדר בסדרה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "IGN",
+     "url": "https://www.ign.com/articles/why-the-harry-potter-tv-series-includes-a-room-at-hogwarts-you-dont-see-in-the-movies",
+     "title": "Harry Potter HBO Series: Hogwarts Staff Room Explained",
+     "published": "2026-12-18T06:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "castle-design",
+   "found": "2026-12-18T10:00+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ניתוח העיצוב החיצוני של טירת הוגוורטס בסדרה וההבדלים לעומת הסרטים.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "castle-design",
+    "title": "עיצוב חדש לטירת הוגוורטס בסדרת הטלוויזיה של HBO",
+    "sum": "מראות חוץ מפורטים של טירת הוגוורטס נחשפו לקראת עליית הסדרה של HBO, ומציגים שינויים ניכרים לעומת גרסת הסרטים, כך לפי דיווח באתר The Direct. העיצוב המעודכן הוצג בחומרי קידום שפורסמו לקראת הבכורה של העונה הראשונה. עבור קהל המעריצים מדובר בהבדל חזותי בולט לעומת מראה הטירה המוכר מסרטי הקולנוע בכיכובו של דניאל רדקליף. לפי הדיווח, הסדרה עתידה לעלות בפרק כפול ביום חג המולד.",
+    "ticker": "מראות חוץ מעודכנים של טירת הוגוורטס נחשפו לקראת בכורת סדרת HBO",
+    "primary": "",
+    "check": "לאמת את תאריך הבכורה המדויק ואת מקור התמונות וחומרי הפרומו של הטירה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Direct",
+     "url": "https://thedirect.com/article/hbo-harry-potter-castle-scenes-daniel-radcliffe-movie-version-exterior",
+     "title": "HBO's Upcoming Harry Potter Show Debuts New Castle Exterior Scenes That Greatly Differ From Daniel Radcliffe’s Movie Version",
+     "published": "2026-12-18T05:46+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "trio-auditions",
+   "found": "2026-12-18T10:00+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "פרטים חדשים של השואוראנרית על תהליך האודישנים של 32,000 ילדים לשלישייה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "trio-auditions",
+    "title": "כ-32,000 ילדים נבחנו לתפקידי הארי, רון והרמיוני",
+    "sum": "כ-32 אלף ילדים נבחנו לתפקידי הארי פוטר, רון ויזלי והרמיוני גריינג'ר בסדרה החדשה של HBO, כך שיתפה מנהלת הסדרה פרנצ'סקה גרדינר לפי פוסט בעמוד הפייסבוק של ABS-CBN News. גרדינר פירטה את שלבי תהליך המיון המורכב שנועד למצוא את השחקנים המתאימים ביותר לשלישייה המרכזית. עבור המעריצים מדובר בהצצה להיקף העצום של החיפושים אחר הדור הבא של כוכבי עולם הקוסמים. זהות השחקנים שנבחרו טרם נחשפה בפרסום.",
+    "ticker": "פרנצ'סקה גרדינר חשפה: כ-32 אלף ילדים נבחנו לתפקידי השלישייה ב-HBO",
+    "primary": "https://www.facebook.com/abscbnNEWS/posts/out-of-around-32000-children-auditioned-for-the-roles-of-harry-potter-ron-weasle/1821508863357695/",
+    "check": "לאמת את הציטוטים המלאים של גרדינר ואת הפלטפורמה שבה התראיינה במקור."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/abscbnNEWS/posts/out-of-around-32000-children-auditioned-for-the-roles-of-harry-potter-ron-weasle/1821508863357695/",
+     "title": "Out of around 32,000 children auditioned for the roles of Harry Potter, Ron Weasley, and Hermione Granger in the new television series based on the hit novels.\n\nShowrunner Francesca Gardiner walked through the selection process to find the right cast for the show.\n\nRead more in the comments.",
+     "published": "2026-12-18T06:32+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "sign-language",
+   "found": "2026-12-18T10:00+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "עדכון טכני חיובי על הוספת גרסאות מונגשות בשפת סימנים ב-HBO.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "sign-language",
+    "title": "סדרת הארי פוטר של HBO תכלול גרסאות בשפת סימנים",
+    "sum": "הסדרה החדשה של הארי פוטר מבית HBO תציע גרסאות מונגשות בשפת סימנים, כך לפי דיווח באתר Tempo.co. המהלך נועד לאפשר לצופים חירשים וכבדי שמיעה לחוות את עולם הקוסמים בעיבוד הטלוויזיוני החדש. עבור קהילת המעריצים מדובר בצעד חשוב להרחבת הנגישות לצפייה בסדרה המצופה. בשלב זה לא נמסר אילו שפות סימנים מקומיות ייכללו בשידור.",
+    "ticker": "סדרת הארי פוטר מבית HBO תונגש גם בגרסאות בשפת סימנים",
+    "primary": "",
+    "check": "לוודא מול הודעה רשמית של HBO או Max באילו שפות סימנים מדובר וכיצד יופצו."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Tempo.co English",
+     "url": "https://en.tempo.co/read/2125913/hbos-harry-potter-series-adds-sign-language-versions",
+     "title": "HBO's 'Harry Potter' Series Adds Sign Language Versions",
+     "published": "2026-12-18T02:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "potions-set",
+   "found": "2026-12-18T10:00+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "פרט טריוויה מעניין מההפקה על בניית כיתת השיקויים באולפן של 'משימה בלתי אפשרית'.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "potions-set",
+    "title": "כיתת השיקויים של הוגוורטס נבנתה במתחם צילומי אקשן",
+    "sum": "כיתת השיקויים בסדרה של HBO נבנתה באולפן ששימש בעבר לצילומי סדרת הסרטים 'משימה בלתי אפשרית', כך מדווח האתר Indian Television Dot Com. הסט ממוקם במבנה המכונה 'המכל' באולפני האחים וורנר בליבסדן שבאנגליה, ומשתרע על פני כ-1,000 מטרים רבועים. המבנה נועד במקור למלאו במים לסצנות ימיות, אך בצילומי הסדרה ישמש כיתה יבשה ללימוד רקחות קסומות. החלל הענק יעניק להפקה מרחב לצילום שיעורי הקסם של תלמידי הוגוורטס.",
+    "ticker": "כיתת השיקויים החדשה של הוגוורטס נבנתה באולפן ששימש ל'משימה בלתי אפשרית'",
+    "primary": "",
+    "check": "לאמת את ממדי האולפן (10,800 רגל רבוע) ואת סרט 'משימה בלתי אפשרית' הספציפי שצולם שם."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Indian Television Dot Com",
+     "url": "https://indiantelevision.com/television/harry-potter-series-potions-classroom-built-on-mission-impossible-set/",
+     "title": "Harry Potter series Potions classroom built on Mission Impossible set",
+     "published": "2026-12-18T06:55+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "יוטיוב",
+     "url": "https://www.youtube.com/embed/UpDmhue74C8",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "cluster": "lithgow-dumbledore",
+   "found": "2026-12-18T10:00+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "ראיון חדש שבו ג'ון לית'גו מספר מה שכנע אותו להיכנס לנעליו של דמבלדור.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "lithgow-dumbledore",
+    "title": "ג'ון לית'גו חשף מה שכנע אותו לגלם את דמבלדור בסדרה",
+    "sum": "השחקן ג'ון לית'גו סיפר מה גרם לו להסכים לגלם את דמבלדור בסדרת הארי פוטר של HBO, ונזכר ביום הצילומים הראשון שלו. עבור המעריצים מדובר בהצצה ראשונה אל מאחורי הקלעים של דמות המנהל הנערצת בהפקה החדשה. הידיעות מבוססות על דיווח שפורסם ב-The Times of India.",
+    "ticker": "ג'ון לית'גו משתף בפרטים חדשים על התפקיד של דמבלדור בסדרת HBO",
+    "primary": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/harry-potter-and-the-philosophers-stone-john-lithgow-reveals-what-convinced-him-to-play-dumbledore-recalls-challenging-first-day-on-set/articleshow/136838296.cms",
+    "check": "לוודא מה בדיוק אמר השחקן על יום הצילומים הראשון ועל הבחירה בתפקיד לפי המקור המלא"
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Times of India",
+     "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/harry-potter-and-the-philosophers-stone-john-lithgow-reveals-what-convinced-him-to-play-dumbledore-recalls-challenging-first-day-on-set/articleshow/136838296.cms",
+     "title": "‘Harry Potter and the Philosopher’s Stone’: John Lithgow reveals what convinced him to play Dumbledore; r",
+     "published": "2026-12-18T03:17+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "stanton-premiere-fashion",
+   "found": "2026-12-18T10:00+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 1,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "אייטם שטיח אדום קליל על השמלה שלבשה הרמיוני החדשה בבכורה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "stanton-premiere-fashion",
+    "title": "כוכבת הארי פוטר ערבלה סטנטון הגיעה לבכורת HBO",
+    "sum": "ערבלה סטנטון, המגלמת את הרמיוני גריינג'ר בסדרת הארי פוטר של HBO, הופיעה בבכורת הסדרה בכיכר לסטר בלונדון שהתקיימה ביום רביעי. לצדה השתתפו שאר חברי השלישייה הראשית, דומיניק מקלוהן ואלאסטير סטוט. הסדרה החדשה, המבוססת על ספרו הראשון של J.K. רולינג, צפויה לעלות לחג המולד.",
+    "ticker": "השלישייה הראשית של HBO הופיעה בבכורת הסדרה בלונדון",
+    "primary": "https://t2online.in/goodlife/fashion-beauty/arabella-stanton-pays-homage-to-nature-and-roots-with-elie-saab-at-hbo-s-harry-potter-premiere-in-london/2009919",
+    "check": "לוודא את שמות השחקנים המלאים ואת פרטי הבכורה המדויקים מתוך הכתבה"
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "t2ONLINE",
+     "url": "https://t2online.in/goodlife/fashion-beauty/arabella-stanton-pays-homage-to-nature-and-roots-with-elie-saab-at-hbo-s-harry-potter-premiere-in-london/2009919",
+     "title": "Arabella Stanton pays homage to nature and roots with Elie Saab at HBO’s Harry Potter premiere in London",
+     "published": "2026-12-18T04:04+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "Protests at the premiere of the \"Harry Potter\" series",
-   "source": "vijesti.me",
-   "why": "המחאה מחוץ לבכורה כבר קיבלה סיקור נפרד באתר."
-  },
-  {
-   "title": "HBO’s Harry Potter premiere draws a small protest as JK Rowling stays away",
-   "source": "Firstpost",
-   "why": "המחאה בבכורה והיעדרותה של רולינג כבר מופיעים שניהם באתר."
-  },
-  {
-   "title": "HBO’s Harry Potter Adds Scenes the Books and Films Missed",
-   "source": "tbreak.com",
-   "why": "נושא הסצנות החדשות שהוספו מעבר לספרים כבר כוסה באתר."
-  },
-  {
-   "title": "Harry Potter TV show reactions say its \"excellent\" first two episodes \"surpassed the movies\"",
-   "source": "GamesRadar+",
-   "why": "הציטוטים מתוך התגובות לבכורה על כך שהסדעלתה על הסרטים כבר מופיעים באתר."
-  },
-  {
-   "title": "New Harry Potter Trio Makes Purple Carpet Debut At London Premiere Of HBO Series",
-   "source": "Outlook India",
-   "why": "הופעת השלישייה על השטיח הסגול בלונדון כבר סוקרה באתר."
-  },
-  {
-   "title": "Beyond the books: ‘Harry Potter’ TV show to explore untold stories",
-   "source": "Arab News",
-   "why": "כתבה ממוחזרת על הרחבת העלילה מעבר לספרים שכבר נידונה באתר."
-  },
-  {
-   "title": "‘YOU'RE A WIZARD HARRY’ 🪄\n\nTwenty-five years after the first “Harry Potter” movie hit cinemas, a new Harry, Ron and Hermione walked the purple carpet on a rainy Wednesday night, Dec. 16, 2026, at Leicester Square.\n\nHBO formally presented the cast of its original series “Harry Potter and the Philosopher’s Stone” at the world premiere, for which more than a hundred members of the media from around the world, including The Philippine STAR, were flown in.\n\nThere was much speculation early on as to whether J.K. Rowling, author of the mega-hit books and one of the executive producers of the series, would show up at the premiere. She didn’t, having earlier cited family commitments.\n\nTaking on the roles made famous by Daniel Radcliffe, Rupert Grint and Emma Watson are Dominic McLaughlin as Harry Potter, Alastair Stout as Ron Weasley and Arabella Stanton as Hermione Granger, respectively.\n\nJoining the young actors are John Lithgow as Albus Dumbledore, Janet McTeer as Minerva McGonagall, Paapa E",
-   "source": "Facebook",
-   "why": "דיווח פייסבוק סטנדרטי המסכם את הבכורה בלונדון שכבר דווחה."
-  },
-  {
-   "title": "Engrandeng set ng 'Harry Potter' series sa UK ipinasilip",
-   "source": "ABS-CBN",
-   "why": "דיווח וידאו בשפה זרה הממחזר את תוכן הצילומים מאחורי הקלעים."
-  },
-  {
-   "title": "Harry Potter HBO premiere: trans rights protesters are heard across Leicester Square",
-   "source": "Flicker Magazine",
-   "why": "סיקור נוסף של קולות המחאה בבכורה בלסטר סקוור שכבר באתר."
-  },
-  {
-   "title": "Why Is JK Rowling’s Harry Potter Facing Protests 29 Years After Its First Book?",
-   "source": "Open Magazine",
-   "why": "מאמר דעה ופרשנות היסטורי ללא כל מידע חדשותי על הסדרה."
-  },
-  {
-   "title": "Magic returns to London as ‘Harry Potter and the Philosopher’s Stone’ Series holds star-studded premiere at Leicester Square",
-   "source": "Yahoo",
-   "why": "ידיעה כללית על קיום הבכורה בלונדון שכבר כוסתה מכל זווית."
-  },
-  {
-   "title": "J.K. Rowling Debate Pulls Universal Orlando’s February Harry Potter Ad Back Into the Spotlight",
-   "source": "Inside the Magic",
-   "why": "עוסק בפרסומת ישנה של פארקי יוניברסל וללא קשר ישיר לסדרת הטלוויזיה."
-  },
-  {
-   "title": "HBO’s Harry Potter series holds London world premiere ahead of December 25 debut on JioHotstar",
-   "source": "MediaBrief",
-   "why": "הודעה על שידור מקומי בהודו בלבד, חסרת רלוונטיות לצופה הישראלי."
-  },
-  {
-   "title": "UK: A new generation of Harry Potter stars makes its debut in London",
-   "source": "Africanews",
-   "why": "דיווח כללי על השחקנים הצעירים בבכורה שכבר קיים באתר."
-  },
-  {
-   "title": "Trans rights activists protest at Harry Potter series premiere in Leicester Square",
-   "source": "London Evening Standard",
-   "why": "הפגנת האקטיביסטים בבכורה בלונדון כבר סוקרה באתר."
-  },
-  {
-   "title": "‘Be nice to the crew,’ ‘really enjoy yourself’ and ‘steal as many props as you can’: How the original ‘Harry Potter’ cast is passing the wand to the new generation",
-   "source": "AOL.com",
-   "why": "אוסף טיפים ישנים וממוחזרים שנתנו שחקני סרטי הקולנוע לדור החדש."
-  },
-  {
-   "title": "Trans rights protesters demonstrate outside 'Harry Potter' series premiere in London",
-   "source": "The Express Tribune",
-   "why": "עוד דיווח על מחאת הטרנס בבכורה שכבר מופיע באתר."
-  },
-  {
-   "title": "Potterheads, know how this famous \"Harry Potter\" scene was filmed.\n\nCheck the comments section for the full story.",
-   "source": "Facebook",
-   "why": "פוסט קידום בפייסבוק המפנה לכתבה שכבר סווגה בנפרד."
-  },
-  {
-   "title": "The New “Harry Potter” Is Getting Dragged (Again), Here Are The Latest Talking Points",
-   "source": "BuzzFeed",
-   "why": "לקט תגובות רשת ומחלוקות ממוחזרות בבאזפיד ללא מידע חדש."
-  },
-  {
-   "title": "HBO’s Harry Potter adaptation set for Christmas Day debut",
-   "source": "Daily Observer",
-   "why": "תזכורת שגרתית על מועד הבכורה בחג המולד שכבר ידוע מזמן."
-  },
-  {
-   "title": "Harry Potter series world premiere meets with Trans rights protesters in London",
-   "source": "Mid-Day",
-   "why": "דיווח נוסף על המחאה מחוץ לבכורה שכבר כוסה בהרחבה."
-  },
-  {
-   "title": "‘Harry Potter’ First Reactions Praise HBO’s ‘Excellent’ Series Reboot and Give Instant Raves to Dominic McLaughlin: Fans ‘Are Going to Be Very Happy’",
-   "source": "Variety",
-   "why": "התגובות והשבחים הראשונים מהבכורה בלונדון כבר סוקרו בהרחבה באתר."
-  },
-  {
-   "title": "Big day lads.",
-   "source": "HBO Max (יוטיוב)",
-   "why": "סרטון שיווקי קצר ללא מידע חדש."
-  },
-  {
-   "title": "Today’s countdown takes us to Paris, at Le Grand Palais de Glace ✨",
-   "source": "@harrypotter (אינסטגרם)",
-   "why": "פוסט ספירה לאחור שגרתי של HBO ברשתות החברתיות ללא מידע חדש."
-  },
-  {
-   "title": "Big day, lads. #HarryPotterHBO",
-   "source": "@hbomax (אינסטגרם)",
-   "why": "פוסט קידום שגרתי באינסטגרם ללא תוכן חדשותי."
-  },
-  {
-   "title": "HBO's 'Harry Potter' Set To Challenge Netflix's NFL Christmas Ratings",
-   "source": "Deadline",
-   "why": "כפילות של ניתוח נתוני הרייטינג שכבר נבחן מדיליין."
-  },
-  {
-   "title": "The New ‘Harry Potter’ Series Is Coming Soon to HBO. Meet the Cast Taking Over Hogwarts.",
-   "source": "Biography: Historical and Celebrity Profiles",
-   "why": "רשימת ליהוק בסיסית וממוחזרת ללא פרטים חדשים."
-  },
-  {
-   "title": "First Reactions To HBO's Harry Potter TV Series Have Critics And Fans United",
-   "source": "SlashFilm",
-   "why": "סיכום תגובות ראשונות מהבכורה בלונדון, נושא שכבר עלה לאתר."
-  },
-  {
-   "title": "Harry Potter HBO Series: No Reviews Yet, but Here’s What We Know Before Christmas",
-   "source": "25YearsLaterSite.com",
-   "why": "מדריך מקדים שמסכם מידע קיים ללא פרטים חדשים."
-  },
-  {
-   "title": "HBO's Harry Potter TV show officially gives Dolly Parton, Prince, and David Bowie a place in Hogwarts",
-   "source": "Polygon.com",
-   "why": "הידיעה על הופעתם של דייוויד בואי ודולי פרטון כקוסמים כבר פורסמה באתר."
-  },
-  {
-   "title": "New \"Harry Potter\": the world premiere of HBO series took place in London, but Rowling missed the event",
-   "source": "ukranews",
-   "why": "היעדרותה של רולינג מהבכורה בלונדון כבר דווחה באתר."
-  },
-  {
-   "title": "HBO's 'Harry Potter' Reboot Receives Glowing First Reactions, With Some Viewers Already Preferring It to the Films",
-   "source": "Inside the Magic",
-   "why": "דיווח ממוחזר על התגובות הנלהבות מהקרנת הבכורה."
-  },
-  {
-   "title": "HBO’s Harry Potter First Reactions Officially Exceed Expectations as Near-Perfect Adaptation",
-   "source": "FandomWire",
-   "why": "תגובות הבכורה בלונדון כבר כוסו באתר בהרחבה."
-  },
   {
    "title": "Harry Potter series first reactions: Critics praise young cast, faithful adaptation of the book",
    "source": "The Indian Express",
@@ -5479,7 +5558,172 @@
    "title": "Trans Rights Protest at Harry Potter Premiere Targets J.K. Rowling",
    "source": "POLITIS - To the point",
    "why": "עוד אזכור ממוחזר של מחאות הטרנסים בבכורה."
+  },
+  {
+   "title": "THE MAGIC LIVES ON ✨\n\nThe cast of HBO’s highly anticipated Harry Potter and the Philosopher’s Stone series shared their excitement during the show’s star-studded world premiere at Leicester Square in London on Wednesday, December 16, 2026.\n\nNew leads Dominic McLaughlin (Harry Potter), Arabella Stanton (Hermione Granger), and Alastair Stout (Ron Weasley) walked the red carpet alongside fellow cast members John Lithgow (Albus Dumbledore), Janet McTeer (Minerva McGonagall), Paapa Essiedu (Severus Snape), Nick Frost (Rubeus Hagrid), and Warwick Davis (Professor Flitwick).\n\nThe eight-part series is set to premiere its first two episodes on December 25, Christmas Day, exclusively on HBO Max.",
+   "source": "Facebook",
+   "why": "אירוע הבכורה בלונדון והשטיח האדום כבר סוקרו בהרחבה באתר."
+  },
+  {
+   "title": "HBO's Harry Potter Series Debuts on South Korea's Coupang Play Christmas Day",
+   "source": "매일경제",
+   "why": "עסקת שידור מקומית בדרום קוריאה שאינה רלוונטית לקהל הישראלי."
+  },
+  {
+   "title": "HBO's 'Harry Potter' Series Draws Strong First Reactions",
+   "source": "Tempo.co English",
+   "why": "התגובות והרשמים הראשונים מההקרנה כבר פורסמו באתר."
+  },
+  {
+   "title": "Harry Potter series Twitter review: Netizens call HBO reboot 'fantastic', praise casting,...",
+   "source": "Moneycontrol.com",
+   "why": "תגובות ברשתות החברתיות על הבכורה והליהוק כבר מכוסות באתר."
+  },
+  {
+   "title": "Harry Potter and the Philosopher’s Stone to Emily in Paris: the seven best shows to stream this week",
+   "source": "The Guardian",
+   "why": "רשימת המלצות צפייה כללית של סדרות ללא מידע חדש."
+  },
+  {
+   "title": "‘Harry Potter’ series opens to glowing early reviews: Critics call it ‘genius’, ‘magical’; Dominic McLaug",
+   "source": "The Times of India",
+   "why": "ביקורות ראשונות נלהבות על הסדרה כבר מופיעות באתר."
+  },
+  {
+   "title": "Harry Potter Series 1st Review: Fans Call It 'Honestly Fantastic', Others Say 'The TV Show Surpassed The Movie'",
+   "source": "NDTV",
+   "why": "סיקור תגובות המעריצים מהבכורה כבר קיים באתר."
+  },
+  {
+   "title": "HBO's \"Harry Potter\" Series to Premiere Exclusively on Coupang Play on the 25th",
+   "source": "아시아경제",
+   "why": "זכויות שידור בלעדיות בקוריאה, חסר עניין לצופה בארץ."
+  },
+  {
+   "title": "HBO Series 'Harry Potter and the Philosopher’s Stone' to Premiere Exclusively on Coupang Play in Korea on Christmas Day",
+   "source": "씨네플레이",
+   "why": "ידיעה זהה על שידור הסדרה בפלטפורמה קוריאנית."
+  },
+  {
+   "title": "Harry Potter HBO Series: First Reactions and Release Schedule",
+   "source": "ShiftDelete.Net",
+   "why": "שילוב של תגובות ראשונות ולוח שידורים שכבר ידועים ומפורסמים באתר."
+  },
+  {
+   "title": "Harry Potter: HBO's $200 million gamble",
+   "source": "Vietnam.vn",
+   "why": "כתבת רקע וניתוח כלכלי ללא נתונים חדשים שלא פורסמו."
+  },
+  {
+   "title": "Harry Potter's return to screens faces protest as activists challenge JK Rowling's involvement",
+   "source": "WION",
+   "why": "המחאות של פעילי זכויות טרנסג'נדרים בבכורה כבר סוקרו באתר."
+  },
+  {
+   "title": "Entire HBO Harry Potter cast announce plans to transition",
+   "source": "The Daily Mash",
+   "why": "אתר סאטירה והומור, אינו דיווח חדשותי אמיתי."
+  },
+  {
+   "title": "HBO’s Harry Potter first reactions out: Critics praise young cast, Paapa Essiedu’s Snape impresses",
+   "source": "News9live",
+   "why": "השבחים לסנייפ ולשחקנים הצעירים כבר מופיעים באתר."
+  },
+  {
+   "title": "Harry Potter and the cursed TV show",
+   "source": "Daily Mail",
+   "why": "טור דעה ומחזור סערות ישנות ללא כל מידע חדש."
+  },
+  {
+   "title": "Harry Potter and the Philosopher's Stone: HBO Series Release Date, Cast, Episodes and Where to Watch",
+   "source": "wheretowatch.tv",
+   "why": "מדריך צפייה שגרתי המאגד פרטים בסיסיים שכבר פורסמו."
+  },
+  {
+   "title": "Harry Potter HBO Series Twitter Review: Critics Praise Casting",
+   "source": "jay-ho.com",
+   "why": "ליקוט נוסף של תגובות טוויטר שכבר סוקרו בהרחבה."
+  },
+  {
+   "title": "HBO Harry Potter Series Draws Strong Early Reviews Ahead of Debut",
+   "source": "Peradaban.id",
+   "why": "דיווח חוזר על הביקורות המוקדמות החיוביות."
+  },
+  {
+   "title": "Dominic McLaughlin’s Harry Potter Episodes 1 & 2 Reactions Are All Saying the Same Things",
+   "source": "ComingSoon.net",
+   "why": "תגובות לפרקים 1 ו-2 ולמשחקו של מקלפלין כבר נמצאות באתר."
+  },
+  {
+   "title": "J. K. Rowling’s HBO Crime Thriller Series Has Officially Surpassed Agatha Christie",
+   "source": "ScreenRant",
+   "why": "עוסק בסדרת הבילוש 'סטרייק' של רולינג ולא בהארי פוטר."
+  },
+  {
+   "title": "WeTV unveils 2027 slate of C-dramas, BL, GL series",
+   "source": "ABS-CBN",
+   "why": "ידיעה שאינה קשורה כלל להארי פוטר או ל-HBO."
+  },
+  {
+   "title": "HBO Harry Potter Series Earns Praise From First Viewers",
+   "source": "www.suaralandak.co.id",
+   "why": "שבחי הצופים הראשונים כבר דווחו בהרחבה."
+  },
+  {
+   "title": "Harry Potter And The Philosopher's Stone First Reactions: Is HBO's Reboot A Worthy Adaptation Of The Books?",
+   "source": "SFFGazette.com",
+   "why": "סקירת תגובות ראשונות ונאמנות לספרים שכבר פורסמה."
+  },
+  {
+   "title": "Paapa Essiedu's Snape draws 'biggest cheer of the night' at HBO Harry Potter premiere as early reviews emerge",
+   "source": "GB News",
+   "why": "התשואות לפאפא אסיידו כסנייפ בבכורה כבר מופיעות בכותרות האתר."
+  },
+  {
+   "title": "HBO’s Harry Potter Series Earns Early Praise Following London Premiere",
+   "source": "Zoom TV",
+   "why": "דיווח נוסף על השבחים בבכורה בלונדון שכבר כוסה."
+  },
+  {
+   "title": "Netflix Series Unaccustomed Earth Struggles to Balance Melodrama and Emotional Depth",
+   "source": "Zoom TV",
+   "why": "ידיעה על סדרה של נטפליקס ללא קשר להארי פוטר."
+  },
+  {
+   "title": "Beast Games Season 3 Release Schedule: When Do New Episodes of World Champions Come Out?",
+   "source": "EkSukoon",
+   "why": "ידיעה שאינה קשורה להארי פוטר."
+  },
+  {
+   "title": "Melcow Pondicherry OTT Release: JioHotstar Date, Cast, Story and Languages",
+   "source": "EkSukoon",
+   "why": "ידיעה שאינה קשורה להארי פוטר."
+  },
+  {
+   "title": "Obsessed ‘woke mob’ descends on JK Rowling at HBO’s Harry Potter premiere",
+   "source": "News24",
+   "why": "הפגנות המחאה מחוץ לבכורה כבר עלו לאתר."
+  },
+  {
+   "title": "JK Rowling absent from the premiere of the Harry Potter series / Author cites family issues",
+   "source": "Informat.ro",
+   "why": "היעדרותה של רולינג מהבכורה כבר דווחה באתר."
+  },
+  {
+   "title": "Trans Rights Protesters Crash ‘Harry Potter’ Premiere in London: ‘J.K. Rowling Has Blood on Her Hands’",
+   "source": "Us Weekly",
+   "why": "סיקור חוזר של שלטי המחאה נגד רולינג בבכורה שכבר כוסה."
+  },
+  {
+   "title": "J.K. Rowling sends congratulations, but reportedly won’t join HBO’s Harry Potter premiere party",
+   "source": "Digg",
+   "why": "אי-הגעתה של רולינג ומכתב הברכה שלה כבר פורסמו באתר."
+  },
+  {
+   "title": "JK Rowling’s Views Spark Trans Rights Protest at Harry Potter Premiere",
+   "source": "Deccan Chronicle",
+   "why": "מחאת פעילי הטרנס בבכורה כבר מופיעה בכותרות האתר."
   }
  ],
- "updated": "2026-12-18T02:41+00:00"
+ "updated": "2026-12-18T10:00+00:00"
 }
