@@ -3969,7 +3969,7 @@
   {
    "cluster": "cbs_preview",
    "found": "2026-12-17T19:16+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -3998,7 +3998,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "סקירה כללית ללא חדש"
   },
   {
    "cluster": "episode_schedule",
@@ -4037,7 +4038,7 @@
   {
    "cluster": "music_90s",
    "found": "2026-12-17T19:16+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -4066,7 +4067,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "תוכן שולי/חוזר"
   },
   {
    "cluster": "arabella_hermione",
@@ -4148,7 +4150,7 @@
   {
    "cluster": "rowling_finances",
    "found": "2026-12-17T19:16+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -4177,7 +4179,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "כתבת הון, לא על הסדרה עצמה"
   },
   {
    "cluster": "frost_lithgow_interview",
@@ -4216,7 +4219,7 @@
   {
    "cluster": "premiere_afterparty",
    "found": "2026-12-17T19:16+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -4245,7 +4248,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פרט עיצובי שולי מהבכורה"
   },
   {
    "cluster": "gardiner_mclaughlin",
@@ -4284,7 +4288,7 @@
   {
    "cluster": "cast_lore_criticism",
    "found": "2026-12-17T19:16+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -4319,12 +4323,13 @@
      "url": "https://www.youtube-nocookie.com/embed/mT-TEM6PAKM",
      "text": ""
     }
-   ]
+   ],
+   "note": "עניין שולי, אין חדש"
   },
   {
    "cluster": "merch-glasses",
    "found": "2026-12-18T02:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -4353,7 +4358,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מרצ'נדייזינג, לא ידיעה על הסדרה"
   },
   {
    "cluster": "actor-cbeebies",
@@ -4831,7 +4837,7 @@
   {
    "cluster": "bts-photos",
    "found": "2026-12-18T02:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -4860,7 +4866,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "גלריית השוואה, אין מידע חדש"
   },
   {
    "cluster": "showrunner-statement",
@@ -4933,7 +4940,7 @@
   {
    "cluster": "casting-parents",
    "found": "2026-12-18T02:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -4962,12 +4969,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שמועה ממקור יחיד לא ראשוני"
   },
   {
    "cluster": "casting-season2",
    "found": "2026-12-18T02:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -4996,12 +5004,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ספקולציה"
   },
   {
    "cluster": "casting-ginny",
    "found": "2026-12-18T02:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5030,7 +5039,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שמועה ממקור יחיד; ג'יני כבר מכוסה באתר"
   },
   {
    "cluster": "villain-casting",
