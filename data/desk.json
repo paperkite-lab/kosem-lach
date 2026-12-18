@@ -4157,20 +4157,15 @@
    },
    "why": "הערכת פורבס לגבי הגידול בהונה של רולינג בעקבות הסדרה.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "rowling_finances",
-    "level": "דואר",
-    "sources": [
-     {
-      "source": "Forbes",
-      "link": "https://www.forbes.com/sites/mattcraig/2026/12/17/hundreds-of-millions-of-reasons-why-billionaire-jk-rowling-is-uncancellable/",
-      "title": "Billionaire JK Rowling’s Wealth Surges With New HBO Show, Growing Reach",
-      "text": "",
-      "embeds": []
-     }
-    ]
+    "title": "עושרה של ג'יי קיי רולינג גדל בעקבות סדרת הא HBO",
+    "sum": "מגזין פורבס דיווח כי הונו של סופרת סדרת הארי פוטר גדל באופן משמעותי יחד עם הרחבת הקהל והפקת סדרת הטלוויזיה החדשה של HBO. הנתונים הכלכליים מספקים הצצה למצבה הפיננסי של המחברת לצד עליית ההפקה החדשה למסך. הידיעה מגיעה מתוך ניתוח שפורסם לאחרונה על ידי המגזין.",
+    "ticker": "הונו של ג'יי קיי רולינג מזנק בעקבות הפקת סדרת הארי פוטר החדשה ב-HBO",
+    "primary": "https://www.forbes.com/sites/mattcraig/2026/12/17/hundreds-of-millions-of-reasons-why-billionaire-jk-rowling-is-uncancellable/",
+    "check": "לאמת את נתוני הדיווח המדויקים מתוך כתבת המקור של פורבס."
    },
+   "_material": null,
    "sources": [
     {
      "name": "Forbes",
@@ -4196,20 +4191,15 @@
    },
    "why": "ראיון משותף של ג'ון לית'גו וניק פרוסט על כניסתם לנעלי דמבלדור והאגריד ופחד הבמה.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "frost_lithgow_interview",
-    "level": "ידיעה",
-    "sources": [
-     {
-      "source": "Facebook",
-      "link": "https://www.facebook.com/abscbnNEWS/posts/john-lithgow-and-nick-frost-step-into-the-magical-world-of-harry-potter-as-dumbl/1819965186845396/",
-      "title": "John Lithgow and Nick Frost step into the magical world of Harry Potter as Dumbledore and Hagrid, respectively.\n \nBoth actors share their experiences, including excitement and stage fright.\n\nFull story link in the comments.",
-      "text": "",
-      "embeds": []
-     }
-    ]
+    "title": "ג'ון ליטגו וניק פרוסט מדברים על תפקידיהם בסדרה",
+    "sum": "שחקני הסדרה ג'ון ליטגו וניק פרוסט שיתפו בחוויותיהם, בהתרגשות ובפחד הבמה הנלווים לכניסתם לעולמו הקסום של הארי פוטר כדמבלדור והאגריד. הדברים נחשפו בפוסט של חשבון הפייסבוק של abscbnNEWS, המפנה לסיפור המלא. עבור המעריצים, מדובר בהצצה ראשונה לרגשותיהם של השחקנים המרכזיים מאחורי הדמויות האהובות.",
+    "ticker": "ג'ון ליטגו וניק פרוסט משתפים בהתרגשות ובפחד הבמה סביב תפקידיהם כמורים בהוגוורטס",
+    "primary": "https://www.facebook.com/abscbnNEWS/posts/john-lithgow-and-nick-frost-step-into-the-magical-world-of-harry-potter-as-dumbl/1819965186845396/",
+    "check": "לוודא את פרטי הקישור המלא המופיע בתגובות פוסט הפייסבוק של abscbnNEWS."
    },
+   "_material": null,
    "sources": [
     {
      "name": "Facebook",
@@ -4330,74 +4320,856 @@
      "text": ""
     }
    ]
+  },
+  {
+   "cluster": "merch-glasses",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "שיתוף פעולה מסחרי חדש עם ריי-באן לקראת הבכורה, מעניין את המעריצים אך לא קריטי לעלילה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "merch-glasses",
+    "title": "ריי-באן משיקה את משקפי הראייה העגולים של הארי פוטר",
+    "sum": "חברת המשקפיים ריי-באן חברה לערוץ HBO והשיקה קולקציית משקפיים חדשה המעוצבת בהשראת משקפיו המוכרים של הארי פוטר. הקולקציה, שנועדה לקהל צעיר וכוללת ארבעה דגמים, מגיעה לקראת עליית הסדרה \"הארי פוטר ואבן החכמים\" ביום חג המולד. הפריטים זמינים כעת לרכישה ברחבי העולם באתר הרשמי של ריי-באן ובחנויות נבחרות. המהלך מאפשר לדור חדש של מוגלגים ומעריצים לענוד את המשקפיים המזוהים ביותר עם הדמות.",
+    "ticker": "ריי-באן ו-HBO משיקות קולקציית משקפיים עגולים של הארי פוטר לקראת עליית הסדרה",
+    "primary": "https://variety.com/2026/shopping/news/harry-potter-ray-ban-collection-shop-online-1236978216/",
+    "check": "לאמת שקולקציית המשקפיים מיועדת לצעירים וזמינה כעת ברחבי העולם."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Variety",
+     "url": "https://variety.com/2026/shopping/news/harry-potter-ray-ban-collection-shop-online-1236978216/",
+     "title": "Harry Potter’s Signature Round Glasses Are Recreated in New Ray-ban Collection",
+     "published": "2026-12-17T20:00+00:00",
+     "via": "הזנת האתר",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "actor-cbeebies",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 2,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "אייטם חביב על שחקני הסדרה המשתתפים בתוכנית ילדים, קטן מכדי לקבל יותר מזה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "actor-cbeebies",
+    "title": "פאפה אסידו יקרא סיפור לילדים ב-CBeebies בחג המולד",
+    "sum": "השחקן פאפה אסידו, המגלם את פרופסור סוורוס סנייפ בסדרת הפנטזיה החדשה של HBO, ישתתף בתוכנית הסיפורים לילדים CBeebies Bedtime Stories של ה-BBC. אסידו יקרא את הספר \"The Beginner's\" בערב חג המולד ויביא קסם חגיגי לצופים הצעירים. לצידו בתוכנית תשתתף גם כוכבת \"דוקטור הו\" קארן גילאן, שתקרא סיפור ב-18 בדצמבר.",
+    "ticker": "כוכב סדרת הארי פוטר פאפה אסידו יקרא סיפור חג מולד בתוכנית CBeebies",
+    "primary": "https://www.radiotimes.com/tv/sci-fi/karen-gillan-paapa-essiedu-cbeebies-bedtime-newsupdate/",
+    "check": "לוודא שפאפה אסידו אכן מקריא בערב חג המולד וששמו מנוקד נכון בעברית."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Radio Times",
+     "url": "https://www.radiotimes.com/tv/sci-fi/karen-gillan-paapa-essiedu-cbeebies-bedtime-newsupdate/",
+     "title": "Doctor Who legend Karen Gillan and new Harry Potter TV series star confirmed for CBeebies Bedtime Stories",
+     "published": "2026-12-18T00:01+00:00",
+     "via": "הזנת האתר",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "cast-sorting",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "סרטון רשמי מאחורי הקלעים שבו השחקנים חושפים את הבתים שלהם בהוגוורטס.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "cast-sorting",
+    "title": "צוות השחקנים של הארי פוטר נחשף לבית ההוגוורטס שלו",
+    "sum": "סרטון רשמי שפרסמה HBO בערוץ היוטיוב שלה חושף את בתיהם בהוגוורטס של צוות השחקנים בסדרת הארי פוטר. החשיפה מגיעה לקראת בכורת הסדרה המקורית הארי פוטר ואבן החכמים, העולה לשירות הסטרימינג HBO Max בחג המולד הקרוב. ההכרזה מעניקה למעריצים רגע קליל ומעניין סביב שיוך השחקנים לבתים השונים.",
+    "ticker": "צוות השחקנים של סדרת הארי פוטר ב-HBO מגלה לאיזה בית בהוגוורטס הוא שייך",
+    "primary": "https://www.youtube.com/shorts/Gh5kWczoAWw",
+    "check": "לוודא את שם פלטפורמת השידור המדויקת ומועד העלייה המדויק בסרטון היוטיוב."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "HBO (יוטיוב)",
+     "url": "https://www.youtube.com/shorts/Gh5kWczoAWw",
+     "title": "The Harry Potter cast shares which Hogwarts House they would be sorted into. #HarryPotterHBO",
+     "published": "2026-12-17T21:00+00:00",
+     "via": "יוטיוב",
+     "primary": true,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "premiere-reactions",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "ביקורות ראשונות על הסדרה שמתחילות להתפרסם ומדווחות על שבחים.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "premiere-reactions",
+    "title": "שבחים לפרקים הראשונים של סדרת הארי פוטר בבכורה בלונדון",
+    "sum": "שני הפרקים הראשונים של סדרת הארי פוטר החדשה הוקרנו לראשונה בבכורה בבתי הקולנוע אודאון לוקס בלונדון. מבקרי טלוויזיה ועיתונאים שהשתתפו באירוע פרסמו ברשתות החברתיות תגובות נלהבות על העיבוד המחודש. בין היתר, ציינו המגיבים לשבח את הליהוק של דומיניק מקלאפלין בתפקיד הארי ואת האווירה הקומית והייחודית של ההפקה. הסדרה צפויה לעלות למסכים ביום חג המולד ב-HBO.",
+    "ticker": "תגובות ראשונות משבחות את שני הפרקים הראשונים של סדרת הארי פוטר מבית HBO",
+    "primary": "https://variety.com/2026/tv/news/harry-potter-first-reactions-hbo-series-1236975070/",
+    "check": "לאמת את שמות המבקרים והרשתות שמהן הגיעו הציטוטים וההתרשמויות מההקרנה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Variety",
+     "url": "https://variety.com/2026/tv/news/harry-potter-first-reactions-hbo-series-1236975070/",
+     "title": "'Harry Potter' First Reactions: HBO Series Praised, Called 'Excellent",
+     "published": "2026-12-17T15:18+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null
+    },
+    {
+     "name": "ComicBook.com",
+     "url": "https://comicbook.com/tv-shows/news/harry-potter-first-reaction-praise-hbo-series-magic-is-back/",
+     "title": "Harry Potter First Reaction Praise HBO Series: “Magic Is Back”",
+     "published": "2026-12-17T23:09+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null
+    },
+    {
+     "name": "ComicBookMovie.com",
+     "url": "https://comicbookmovie.com/fantasy/harry-potter/harry-potter-and-the-philosophers-stone-first-reactions-is-hbos-wizarding-world-revival-worth-watching-a231564",
+     "title": "Harry Potter And The Philosopher's Stone First Reactions: Is HBO's Wizarding World Revival Worth Watching?",
+     "published": "2026-12-17T22:37+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null
+    },
+    {
+     "name": "Digg",
+     "url": "https://digg.com/entertainment/ecfw1okn",
+     "title": "Early reactions to HBO's Harry Potter and the Philosopher's Stone series are glowing",
+     "published": "2026-12-17T19:29+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "X",
+     "url": "https://x.com/colliderfrosty/status/2133360474293166468",
+     "text": "I've seen the first two episodes of @HBO 's @harrypotter series and they're excellent. I have SO much more to say, but can’t until the embargo lifts. Just know that if you’re a Harry Potter fan, you’re going to be very happy. pic.twitter.com/1Pu3i3h5Or — Steven Weintraub (@colliderfrosty) December 17, 2026",
+     "account": "@colliderfrosty",
+     "name": "Steven Weintraub"
+    },
+    {
+     "platform": "X",
+     "url": "https://x.com/JordanFarley/status/2133520745297011163",
+     "text": "Saw the first two episodes of HBO's Harry Potter. Already sold on Dominic McLaughlin as Harry, it's very handsomely mounted and there's a whimsy to the humour that I enjoyed. But still a creeping sense it's a redundant endeavour. Will reserve full judgement till I've seen more. — Jordan Farley (@JordanFarley) December 17, 2026",
+     "account": "@JordanFarley",
+     "name": "Jordan Farley"
+    },
+    {
+     "platform": "X",
+     "url": "https://x.com/TusharrJoshi/status/2133303835519340768",
+     "text": "“After all this time?” “Always.” The magic of Harry Potter never really left us. Watched the first two episodes and despite the review embargo safe to say am so glad that some magic is back in our muggle lives :)) #HarryPotter #HarryPotterHBO https://t.co/3YM0xeVkqU — Tushar Joshi (@TusharrJoshi) December 16, 2026",
+     "account": "@TusharrJoshi",
+     "name": "Tushar Joshi"
+    },
+    {
+     "platform": "X",
+     "url": "https://x.com/cacocardassi/status/2133312627069923376",
+     "text": "Mano, ainda tô processando os dois primeiros episódios da série Harry Potter. Não posso dar detalhe nenhum, só posso dizer que superou as minhas expectativas! Eu AMEI DEMAIS! Ansioso para assistir novamente no dia 25! Acho que vocês vão gostar muito. — Caco Cardassi (@cacocardassi) December 16, 2026",
+     "account": "@cacocardassi",
+     "name": "Caco Cardassi"
+    },
+    {
+     "platform": "X",
+     "url": "https://x.com/thiegonovais/status/2133310497349120393",
+     "text": "Eles conseguiram. Os dois primeiros episódios da série Harry Potter saíram das páginas dos livros e o trio, aliás todo casting, mas o trio foi perfeitamente escolhido. Dominic McLaughlin faz um Harry engraçado, que provoca e que também emociona. Será uma temporada única! — Thiego Novais (@thiegonovais) December 16, 2026",
+     "account": "@thiegonovais",
+     "name": "Thiego Novais"
+    },
+    {
+     "platform": "X",
+     "url": "https://x.com/TusharrJoshi/status/2133303835519340768",
+     "text": "“After all this time?” “Always.” The magic of Harry Potter never really left us. Watched the first two episodes and despite the review embargo safe to say am so glad that some magic is back in our muggle lives :)) #HarryPotter #HarryPotterHBO https://t.co/3YM0xeVkqU — Tushar Joshi (@TusharrJoshi) December 16, 2026",
+     "account": "@TusharrJoshi",
+     "name": "Tushar Joshi"
+    },
+    {
+     "platform": "X",
+     "url": "https://x.com/JordanFarley/status/2133520745297011163",
+     "text": "Saw the first two episodes of HBO's Harry Potter. Already sold on Dominic McLaughlin as Harry, it's very handsomely mounted and there's a whimsy to the humour that I enjoyed. But still a creeping sense it's a redundant endeavour. Will reserve full judgement till I've seen more. — Jordan Farley (@JordanFarley) December 17, 2026",
+     "account": "@JordanFarley",
+     "name": "Jordan Farley"
+    },
+    {
+     "platform": "X",
+     "url": "https://x.com/colliderfrosty/status/2133360474293166468",
+     "text": "I've seen the first two episodes of @HBO's @harrypotter series and they're excellent. I have SO much more to say, but can’t until the embargo lifts. Just know that if you’re a Harry Potter fan, you’re going to be very happy. \">https://t.co/1Pu3i3h5Or — Steven Weintraub (@colliderfrosty) December 17, 2026",
+     "account": "@colliderfrosty",
+     "name": "Steven Weintraub"
+    },
+    {
+     "platform": "X",
+     "url": "https://x.com/TusharrJoshi/status/2133303835519340768",
+     "text": "“After all this time?” “Always.” The magic of Harry Potter never really left us. Watched the first two episodes and despite the review embargo safe to say am so glad that some magic is back in our muggle lives :)) #HarryPotter #HarryPotterHBO — Tushar Joshi (@TusharrJoshi) December 16, 2026",
+     "account": "@TusharrJoshi",
+     "name": "Tushar Joshi"
+    },
+    {
+     "platform": "X",
+     "url": "https://x.com/cacocardassi/status/2133312627069923376",
+     "text": "Mano, ainda tô processando os dois primeiros episódios da série Harry Potter. Não posso dar detalhe nenhum, só posso dizer que superou as minhas expectativas! Eu AMEI DEMAIS! Ansioso para assistir novamente no dia 25! Acho que vocês vão gostar muito. — Caco Cardassi (@cacocardassi) December 16, 2026",
+     "account": "@cacocardassi",
+     "name": "Caco Cardassi"
+    },
+    {
+     "platform": "X",
+     "url": "https://x.com/cacocardassi/status/2133315253605957916",
+     "text": "Na boa, Dominic AMASSA demais tá? Ele é realmente muito bom e tudo que falaram dele até o momento é real. — Caco Cardassi (@cacocardassi) December 16, 2026",
+     "account": "@cacocardassi",
+     "name": "Caco Cardassi"
+    },
+    {
+     "platform": "X",
+     "url": "https://x.com/thiegonovais/status/2133310497349120393",
+     "text": "Eles conseguiram. Os dois primeiros episódios da série Harry Potter saíram das páginas dos livros e o trio, aliás todo casting, mas o trio foi perfeitamente escolhido. Dominic McLaughlin faz um Harry engraçado, que provoca e que também emociona. Será uma temporada única! — Thiego Novais (@thiegonovais) December 16, 2026",
+     "account": "@thiegonovais",
+     "name": "Thiego Novais"
+    },
+    {
+     "platform": "X",
+     "url": "https://x.com/thiegonovais/status/2133311262499250204",
+     "text": "Dominic McLaughlin, ele realmente é tudo que todos já falaram e mais um pouco. Nunca vi um uma atuação tão orgânica e natural. Ele atua com facilidade, ele é o HARRY dos livros e faz isso perfeitamente. — Thiego Novais (@thiegonovais) December 16, 2026",
+     "account": "@thiegonovais",
+     "name": "Thiego Novais"
+    }
+   ]
+  },
+  {
+   "cluster": "controversy-general",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "סקירה כללית על המחלוקות סביב הסדרה לקראת הבכורה, מידע שכבר דווח בחלקו.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "controversy-general",
+    "title": "סדרת הארי פוטר של HBO מלווה במחלוקות לקראת השקתה",
+    "sum": "מגזין Fast Company דיווח כי סדרת הארי פוטר של HBO מוקפת במחלוקות מזה חודשים רבים לקראת עלייתה לאוויר בחג המולד. הדיווח מסכם את התקופה הסוערת שעוברת על ההפקה עוד בטרם שידור הפרק הראשון. מדובר בפרטים חדשים על האווירה הציבורית סביב הפרויקט המדובר.",
+    "ticker": "חודשים של מחלוקות סובבים את סדרת הארי פוטר של HBO לקראת שידורה בחג המולד",
+    "primary": "https://www.fastcompany.com/91660017/harry-potter-hbo-series-has-been-mired-in-controversy-for-months-ahead-of-its-christmas-release-heres-the-latest",
+    "check": "לוודא את כלל הפרטים המרכזיים המופיעים בכתבת העומק של Fast Company."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Fast Company",
+     "url": "https://www.fastcompany.com/91660017/harry-potter-hbo-series-has-been-mired-in-controversy-for-months-ahead-of-its-christmas-release-heres-the-latest",
+     "title": "HBO’s ‘Harry Potter’ series has been mired in controversy for months ahead of its Christmas release. Here's the latest",
+     "published": "2026-12-17T22:40+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "watch-guide",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 0
+   },
+   "why": "מדריך טכני איך ואיפה לצפות בפרק הבכורה בחג המולד.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "watch-guide",
+    "title": "הסדרה של HBO תעלה ב-25 בדצמבר: פרטי לוח השידורים של הארי פוטר",
+    "sum": "פרק הבכורה הכפול של העיבוד הטלוויזיוני לספר \"הארי פוטר ואבן החכמים\" יעלה ביום שישי, 25 בדצמבר, בשירות הסטרימינג HBO Max ובערוץ HBO. עבור קהל המעריצים שמחכה לעיבוד הטלוויזיוני, מדובר בהשקה חגיגית עם שני פרקים רצופים שיעלו בשעות הבוקר של חג המולד. לפי דיווחים במדריכי השידורים של Sling TV ו-Dish, שאר פרקי העונה ישודרו במתכונת שבועית בימי ראשון החל מ-3 בינואר בשעה שמונה בערב לפי שעון החוף המזרחי בארצות הברית. בנוסף, הסדרה וסרטי המותג יהיו זמינים לצפייה גם במסגרת Prime Video.",
+    "ticker": "הבכורה הכפולה של הארי פוטר ב-25 בדצמבר, פרקים שבועיים בימי ראשון החל מ-3 בינואר",
+    "primary": "",
+    "check": "לאמת את מועדי השידור המדויקים בישראל ואת זמינות הפלטפורמות המקומיות להקרנת הבכורה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Dish",
+     "url": "https://www.dish.com/dig/tv-shows/watch-harry-potter-series-hbo",
+     "title": "How to watch the HBO Original ‘Harry Potter and the Philosopher’s Stone’ premiere on Christmas Day",
+     "published": "2026-12-17T19:53+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null
+    },
+    {
+     "name": "About Amazon",
+     "url": "https://www.aboutamazon.com/news/entertainment/harry-potter-tv-series-films-audiobooks-prime-video",
+     "title": "How to watch the ‘Harry Potter’ TV show and films on Prime Video",
+     "published": "2026-12-17T22:54+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Sling TV",
+     "url": "https://www.sling.com/whatson/entertainment/action/how-to-watch-harry-potter-series",
+     "title": "How to Watch the Harry Potter Series on HBO | Sling",
+     "published": "2026-12-17T17:54+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "EkSukoon",
+     "url": "https://eksukoon.com/harry-potter-hbo-premiere-time-us-et-pt/",
+     "title": "What Time Does Harry Potter Come Out on HBO Max? US Premiere Time and Full Episode Schedule",
+     "published": "2026-12-17T05:30+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "יוטיוב",
+     "url": "https://www.youtube.com/embed/lUNaXbZ1zqQ",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "cluster": "book-changes",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "דיווח על שינוי משמעותי ועלילתי בסדרה לעומת הספרים והסרטים.",
+   "spoiler": true,
+   "draft": {
+    "cluster": "book-changes",
+    "title": "שינויים מהספרים ב-HBO: חשמל בהוגוורטס ומחיקת הדודה פטוניה",
+    "sum": "דיווחים באתרי בידור מעלים כי סדרת הטלוויזיה של HBO צפויה לכלול שינויים בולטים מעלילת הספרים המקורית. לפי דיווח באתר Comic Book Resources, העיבוד החדש ימחק או ישנה באופן משמעותי את דמותה של הדודה פטוניה, לצד הצגת השחקן דומיניק מקלפלין עם שרביט בתפקיד הארי פוטר. בנוסף, לפי דיווח ב-IGN, הסדרה תציג לראשונה שימוש בחשמל – אלמנט שלא הופיע בעולם הקסמים בספרים ובסרטים. עבור קוראי הספרים, כל סטייה מהקאנון המקורי מעוררת עניין וסקרנות רבה לקראת הבכורה.",
+    "ticker": "דיווחים: סדרת HBO תציג חשמל בהוגוורטס ושינויים סביב דמותה של הדודה פטוניה",
+    "primary": "",
+    "check": "לאמת מול הודעות רשמיות של HBO האם דומיניק מקלפלין אכן לוהק להארי והאם אושרו שינויי עלילה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Comic Book Resources",
+     "url": "https://www.cbr.com/hbo-potter-reboot-first-real-villain-aunt-petunia/",
+     "title": "HBO Is Wiping Out Harry Potter's First Real Villain in the Upcoming Reboot",
+     "published": "2026-12-18T01:36+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "IGN Southeast Asia",
+     "url": "https://sea.ign.com/harry-potter-the-series/253498/why-the-harry-potter-tv-series-features-electricity-while-the-books-and-movies-dont",
+     "title": "Why the Harry Potter TV Series Features Electricity While the Books and Movies Don't",
+     "published": "2026-12-17T21:12+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "bts-set",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "פרט טריוויה מעניין על בניית סט שיקויים על סט של סרט אחר.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "bts-set",
+    "title": "כיתת השיקויים בסדרה של HBO נבנתה על סט של משימה בלתי אפשרית",
+    "sum": "כיתת השיקויים המפורסמת של הוגוורטס בעיבוד החדש נבנתה על גבי סט ששימש בעבר את סדרת סרטי \"משימה בלתי אפשרית\", כך לפי דיווח באתר IGN. עבור המעריצים שעוקבים בדריכות אחרי עיצוב העולם, מדובר בהצצה ראשונה לאופן שבו מוקמים המרתפים של בית הספר לקוסמות בהפקה החדשה. המידע התפרסם כחלק מסקירה מאחורי הקלעים של הפקת הטלוויזיה של HBO.",
+    "ticker": "לפי IGN: כיתת השיקויים של הוגוורטס בסדרת HBO נבנתה על סט של משימה בלתי אפשרית",
+    "primary": "",
+    "check": "לאמת את הדיווח על הסט מול הודעות הפקה רשמיות של HBO או אולפני וורנר."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "IGN",
+     "url": "https://www.ign.com/articles/hbos-harry-potter-potions-classroom-was-built-on-a-mission-impossible-set",
+     "title": "HBO's Harry Potter Potions Classroom Was Built on a Mission: Impossible Set",
+     "published": "2026-12-17T20:50+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "cast-interviews",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "ראיון בלעדי עם השחקנים החדשים על השורות האהובות עליהם.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "cast-interviews",
+    "title": "שחקני הארי פוטר החדשים של HBO חושפים את המשפטים האהובים עליהם",
+    "sum": "צוות השחקנים החדש של סדרת הארי פוטר ב-HBO חשף את השורות והציטוטים האהובים עליו מתוך הספרים והסרטים, כך לפי דיווח בלעדי במגזין People. עבור קהל המעריצים מדובר בחיבור ישיר בין פניה החדשות של ההפקה לבין המילים שהפכו לאבני יסוד בעולם הקוסמים. הראיון הבלעדי עוסק ברגעים ובמשפטים המוכרים שליוו את הזיכיון לאורך השנים.",
+    "ticker": "שחקני סדרת הארי פוטר החדשה של HBO חושפים את השורות האהובות עליהם מתוך היצירה",
+    "primary": "",
+    "check": "לבדוק את הטקסט המלא בכתבה של People כדי לאמת אילו שחקנים התראיינו ומה הציטוטים המדויקים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "People.com",
+     "url": "https://people.com/new-harry-potter-cast-reveal-their-favorite-lines-from-the-books-and-movies-exclusive-12389630",
+     "title": "New Harry Potter Cast Reveal Their Favorite Lines from the Books and Movies — Including One Fans (Exclusive)",
+     "published": "2026-12-17T20:20+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "hbo-strategy",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ניתוח אסטרטגי של האם HBO תצליח להגיע לדור ה-Z.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "hbo-strategy",
+    "title": "ביקורות ראשונות וחששות: האם סדרת הארי פוטר תכבוש את דור ה-Z?",
+    "sum": "סדרת הארי פוטר של רשת HBO מתקרבת לשידור ב-25 בדצמבר, בעוד ביקורות ראשונות מעידות כי היא \"טובה למדי\", לפי דיווח באתר Thred. הדיווח מעלה את שאלת יכולתה של הסדרה לחבר אליה את דור ה-Z, על רקע תלונות ברשת על דמיון חזותי לסרטים הקודמים וחילוקי דעות סביב ליהוקים שונים. בנוסף, נטען כי הרשת מתמודדת עם האתגר התדמיתי סביב ג'יי קיי רולינג, אשר עמדותיה הציבוריות בנושאי זהות מגדרית עוררו ביקורת נרחבת בשנים האחרונות.",
+    "ticker": "ביקורות ראשונות מחמיאות לסדרת הארי פוטר של HBO לקראת הבכורה, כך לפי דיווח ב-Thred",
+    "primary": "",
+    "check": "לאמת האם פורסמו ביקורות רשמיות מקדימות על הסדרה מעבר לדיווח באתר Thred."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Thred Website",
+     "url": "https://thred.com/culture/will-hbo-be-able-to-resell-harry-potter-to-gen-z/",
+     "title": "Will HBO be able to resell Harry Potter to Gen Z?",
+     "published": "2026-12-17T18:26+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "יוטיוב",
+     "url": "https://www.youtube.com/embed/5wUzpKCAD6k",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "cluster": "bts-photos",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 2,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "השוואת תמונות בין הקאסט הישן לחדש, כתבת רשת שגרתית.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "bts-photos",
+    "title": "תמונות השוואה: שחקני סדרת הארי פוטר מול הצוות המקורי",
+    "sum": "אתר Bored Panda פרסם סדרת תמונות המשווה בין שחקני העיבוד החדש של HBO לבין צוות השחקנים המקורי של סרטי הארי פוטר באירועי הבכורה שלהם. ההשוואה מציגה זה לצד זה את הדור החדש של עולם הקוסמים מול השחקנים הוותיקים שהובילו את הזיכיון במשך למעלה משני עשורים. עבור מעריצי הסדרה, מדובר בהצצה ראשונה להבדלים הוויזואליים בין שני הדורות של הדמויות האהובות.",
+    "ticker": "השוואה בתמונות: שחקני סדרת הארי פוטר לצד צוות הסרטים המקורי בבכורות",
+    "primary": "",
+    "check": "לוודא באילו שחקנים מדובר והאם התמונות אותנטיות ומאירוע בכורה אמיתי."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Bored Panda",
+     "url": "https://www.boredpanda.com/side-by-side-comparison-harry-potter-actors/",
+     "title": "10 Side-By-Side Photos That Compare HBO’s ‘Harry Potter’ Actors On Their First Premiere vs Original Cast",
+     "published": "2026-12-18T01:20+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "showrunner-statement",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 1
+   },
+   "why": "הצהרה רשמית של שואוורנר הסדרה על האופי השנוי במחלוקת של הריבוט.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "showrunner-statement",
+    "title": "גרדינר בבכורה: סדרת הארי פוטר נועדה לחבר ולא לפלג",
+    "sum": "שואוראנרית סדרת הארי פוטר של HBO, פרנצ'סקה גרדינר, אמרה בבכורה בלונדון כי ההפקה \"נועדה לחבר בין אנשים, לא לפלג\", לפי דיווח ב-EDGE Media Network. גרדינר ציינה כי היא מודעת לרגישויות, אך הדגישה כי הוגוורטס הוא מקום שמתאים לכולם וכי הסדרה נעשתה באהבה. הדברים נאמרו בעת שמחוץ לאולם התאספה קבוצה של כעשרה מפגינים למען זכויות טרנסג'נדרים, אשר מחו על עמדותיה של ג'יי קיי רולינג.",
+    "ticker": "שואוראנרית הסדרה בבכורה: הוגוורטס מיועד לכולם והיצירה נועדה לאחד",
+    "primary": "",
+    "check": "לאמת את ציטוטי השואוראנרית מול סוכנות הידיעות רויטרס או הדיילי מייל."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "EDGE Media Network",
+     "url": "https://www.edgemedianetwork.com/story/172984/hbos-harry-potter-showrunner-insists-divisive-reboot-is-for-everyone",
+     "title": "HBO’s 'Harry Potter' Showrunner Insists Divisive Reboot Is “For Everyone”",
+     "published": "2026-12-17T17:56+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "series-choices",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 1
+   },
+   "why": "דיון על בחירה אמנותית שנויה במחלוקת שהסדרה עלולה לשחזר מהסרטים.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "series-choices",
+    "title": "ב-HBO שוקלים: הספר האחרון של הארי פוטר יפוצל לכמה עונות",
+    "sum": "סדרת הארי פוטר של HBO אינה שוללת פיצול של עיבוד הספר השביעי למספר עונות, לפי דיווח באתר IGN. לפי הדיווח, ההפקה תבחן אפשרות כזו במידה והתסריטאים ירגישו שיש בכך צורך אמיתי. בנוסף צוין כי עלות הפקת העונה הראשונה של הסדרה מוערכת בכ-200 מיליון דולר.",
+    "ticker": "דיווח: HBO עשויה לפצל את עיבוד הספר האחרון של הארי פוטר לכמה עונות",
+    "primary": "",
+    "check": "לאמת את הדיווח מול גורמים רשמיים ב-HBO לגבי פיצול עונות ותקציב העונה הראשונה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "IGN",
+     "url": "https://me.ign.com/en/harry-potter-the-series/250662/hbos-harry-potter-series-could-repeat-one-of-the-films-most-controversial-gimmicks",
+     "title": "HBO's Harry Potter Series Could Repeat One of the Films' Most Controversial Gimmicks",
+     "published": "2026-12-16T08:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "casting-parents",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 1
+   },
+   "why": "חשיפת ליהוק של דמויות משנה חשובות (הוריו של הארי).",
+   "spoiler": false,
+   "draft": {
+    "cluster": "casting-parents",
+    "title": "דיווח: ג'ספר טלבוט והאנה צ'ין יגלמו את ג'יימס ולילי פוטר",
+    "sum": "השחקנים ג'ספר טלבוט והאנה צ'ין יגלמו את ג'יימס ולילי פוטר בסדרה של HBO, לפי דיווח באתר EkSukoon. דמויותיהם של הוריו של הארי נושאות משקל רב בעיצוב סיפורו מילדותו בבית משפחת דרסלי. נכון לעכשיו, HBO לא פרסמה אישור רשמי לליהוק של השניים.",
+    "ticker": "דיווח: ג'ספר טלבוט והאנה צ'ין לוהקו לתפקידי ג'יימס ולילי פוטר בסדרה",
+    "primary": "",
+    "check": "לוודא האם קיים אישור רשמי מ-HBO או מסוכנויות השחקנים לליהוקם של טלבוט וצ'ין."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "EkSukoon",
+     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iNGdwRlF1bjJhVUh0M1pkLTlzRTdyZXR5UFBoWnZJenluSndXMkIybkc0amlLZWdPNXQ5dHM2SGQ4c2E1LWRMVnVBLUF0NUdaNGtaVUpTamQ4SWlnS3hqWTB2QjlXcENZV0MxYS0zNWtYZWp0?oc=5",
+     "title": "Who Plays James and Lily Potter in HBO’s Harry Potter? Meet Jasper Talbot and Hannah Chinn",
+     "published": "2026-12-17T08:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "casting-season2",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "פרטים חדשים על ליהוקים לעונה 2 (דובי, טום רידל וכו').",
+   "spoiler": true,
+   "draft": {
+    "cluster": "casting-season2",
+    "title": "ספקולציות ליהוק לעונה 2: מי יגלמו את דובי, לוקהרט ורידל?",
+    "sum": "באתר EkSukoon עלו שאלות בנוגע לשחקנים שיגלמו את גילדרוי לוקהרט, דובי וטום רידל בעונה השנייה של סדרת הארי פוטר. הפרסום אינו מציג שמות של שחקנים שנבחרו לתפקידים אלה ומסתפק בהעלאת השאלה בלבד. בשלב זה רשת HBO טרם מסרה הודעה רשמית בדבר ליהוקים כלשהם לקראת העונה הבאה.",
+    "ticker": "סימני שאלה סביב ליהוק לוקהרט, דובי וטום רידל לעונה השנייה ב-HBO",
+    "primary": "",
+    "check": "לבדוק האם פורסם מידע רשמי כלשהו על ליהוקים לעונה השנייה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "EkSukoon",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5TX0s3N2dGYTA1SVZZT3JaT01zRUVzSkJqanFwSHo4bHlCMkRNNF9sSDViRnd1Tm1QbjVVMjk5eTdXMFZvdG5QQV9wTW9aMjhhWEdHTGphTjQyTzJMa09zVEFBeG9pb09aMEJ0Mk50enNZME9hRExOamRlYnJTRUk?oc=5",
+     "title": "Harry Potter Season 2 Cast: Who Plays Dobby, Tom Riddle and Lockhart in HBO’s Series",
+     "published": "2026-12-17T06:30+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "casting-ginny",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 1
+   },
+   "why": "עדכון על ליהוק דמותה של ג'יני ויזלי.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "casting-ginny",
+    "title": "דיווח: גרייסי קוקרן ובוני היל יגלמו את ג'יני וויזלי",
+    "sum": "לפי דיווח באתר EkSukoon, השחקניות גרייסי קוקרן ובוני היל יגלמו את דמותה של ג'יני וויזלי בעיבוד הטלוויזיוני של HBO. עבור הקהל מדובר באחת הדמויות המוכרות במשפחת וויזלי, המופיעה כבר בתחנת קינגס קרוס בספר הראשון. עם זאת, טרם נמסרה הודעה רשמית בנושא מטעם HBO או הפקת הסדרה.",
+    "ticker": "דיווח ב-EkSukoon: גרייסי קוקרן ובוני היל יגלמו את ג'יני וויזלי בסדרה של HBO",
+    "primary": "",
+    "check": "לאמת מול הודעות הליהוק הרשמיות של HBO או סוכנויות השחקניות, ולבדוק את אמינות הדיווח באתר EkSukoon."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "EkSukoon",
+     "url": "https://eksukoon.com/who-plays-ginny-weasley-hbo-harry-potter/",
+     "title": "Who Plays Ginny Weasley in HBO’s Harry Potter? Gracie Cochrane, Then Bonnie Hill",
+     "published": "2026-12-17T04:30+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "villain-casting",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "ראיון עם אחד השחקנים המרכזיים על עצות שקיבל ישירות מרולינג.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "villain-casting",
+    "title": "הנבל החדש של הארי פוטר חושף את העצה שקיבל מרולינג",
+    "sum": "השחקן שמגלם את דמות הנבל החדש בעולם של הארי פוטר חשף עצה שקיבל מג'יי קיי רולינג, כך לפי כותרת שפורסמה באתר Collider. עבור המעריצים מדובר ברמז מסקרן לקשר הישיר בין הסופרת לבין הדמות המרכזית שתוביל את הצד האפל. הפרטים המלאים על תוכן השיחה וזהות הדמות טרם פורטו בהרחבה.",
+    "ticker": "לפי דיווח ב-Collider, שחקן הנבל החדש של הארי פוטר חשף עצה שקיבל מרולינג",
+    "primary": "",
+    "check": "לאתר את הטקסט המלא של הכתבה ב-Collider כדי לוודא מיהו השחקן, איזו דמות הוא מגלם ומה בדיוק נאמר בעצה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Collider",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8xdW9KLXlPQjVvWndhREFDZlRhMHJwaFhzdUVzdFB2RVdicGU2dUR3dnBTRWx5Sk51WW5CcXhETVV2dHlJTmplUGlHcVFFUW41dGxqbDMtbEZBVGlBbzZsNUpldnFSdUJodzV5UEVDZzJUUlRDOFVMQw?oc=5",
+     "title": "’Harry Potter’s Newest Villain Reveals J.K. Rowling’s Advice to Him",
+     "published": "2026-12-18T00:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "rowling-sales",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "תגובה פומבית של רולינג על נתוני המכירות למרות קריאות החרם.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "rowling-sales",
+    "title": "רולינג עוקצת את מחאת החרם בעקבות נתוני המכירות",
+    "sum": "ג'יי קיי רולינג עקצה את המפגינים הקוראים להחרים את יצירותיה, וזאת בעקבות נתוני מכירות עדכניים, כך דיווח העיתון London Evening Standard. הסופרת, שמשמשת גם כמפיקה בפועל בסדרת הטלוויזיה של HBO, ניצבת מול חרם מצד פעילי זכויות טרנס על רקע עמדותיה בנושאי זהות מגדרית. בעבר הצהירה רולינג כי מין ביולוגי הוא \"אמיתי\" ו\"בלתי ניתן לשינוי\".",
+    "ticker": "לפי London Evening Standard, רולינג עקצה את המחרימים לאחר פרסום נתוני המכירות",
+    "primary": "",
+    "check": "לאתר את המקור לדבריה של רולינג (ציוץ או התבטאות ישירה) ולבדוק את נתוני המכירות המדויקים שנזכרו בדיווח."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "London Evening Standard",
+     "url": "https://www.standard.co.uk/showbiz/celebrity-news/jk-rowling-london-hbo-harry-potter-alistair-darling-b1309452.html",
+     "title": "JK Rowling takes dig at book boycott after latest sales figures",
+     "published": "2026-12-17T15:41+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "london-premiere",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "אזהרה רשמית של HBO למעריצים להתרחק מהאירוע בעקבות האיומים והמחאות.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "london-premiere",
+    "title": "דיווח: HBO קוראת למעריצים להתרחק מהבכורה בלונדון",
+    "sum": "רשת HBO הזהירה מעריצים שלא להגיע לאירוע הבכורה בלונדון בעקבות מחאות מתוכננות, כך לפי כותרת באתר Hollywood PQ. במקביל לכך, דווח כי הסופרת ג'יי קיי רולינג אישרה כי לא תנכח באירוע. מדובר בהתפתחות משמעותית המעידה על המתיחות סביב השקת הפרויקט בבירה הבריטית.",
+    "ticker": "לפי דיווח ב-Hollywood PQ, רשת HBO ביקשה ממעריצים שלא להגיע לבכורה בלונדון",
+    "primary": "",
+    "check": "לוודא האם קיימת הודעה רשמית של HBO למעריצים, ולבדוק באילו ערוצים אישרה רולינג את היעדרותה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Hollywood PQ",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN2lwU3F1RkY4TVRQUWl2VWdhVWU2Q2xjMWdFUDRVSjVZYkxILXktTlVZcE5RcURUOEdqSHZSNFBqNWFXX1hOdWQ1UERtd1FubnpUVlN2aWhkaDROYV9IVnBLaTY3X2lKdVAwbEdraWhxSE8waUZvNVBudFdIb01ZSXd1YnA5X0pXck1qS2NVYlRSdUc2X1FQcEhOWE9IdEljVmpuZm1xQVB4bnVfeFRLbmxLeEcyU0ZIYVlwZFdDVEY3aWpxcUZtTWJkMUZONHZuOUdWbTNxRU45U0ZS?oc=5",
+     "title": "HBO Warns Harry Potter Fans to Stay Away From London Premiere Following Protests as J.K. Rowling Confirms Her Absence",
+     "published": "2026-12-17T13:49+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "cast-defense",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "שחקני הסדרה יוצאים להגנת הספרים של רולינג על רקע המחאות בבכורה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "cast-defense",
+    "title": "כוכבי הארי פוטר מגנים על ספרי רולינג מול מחאות בבכורה",
+    "sum": "כוכבי הארי פוטר יצאו להגנת ספריה של ג'יי קיי רולינג בזמן שפעילי זכויות טרנס הפגינו באירוע בכורה, כך לפי כותרת באתר AOL.com. עבור קהילת המעריצים מדובר בתמיכה פומבית של חברי הצוות בספרים המקוריים אל מול מחלוקת ציבורית רחבה. הדיווח מצביע על התייצבות לצד היצירה הספרותית על רקע ההפגנות במקום.",
+    "ticker": "לפי AOL.com, שחקנים מהארי פוטר יצאו להגנת ספריה של רולינג בעת הפגנות בבכורה",
+    "primary": "",
+    "check": "לקרוא את הידיעה המלאה כדי לברר באילו שחקנים מדובר, מה הציטוטים המדויקים שלהם ובאיזו בכורה התרחש האירוע."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "AOL.com",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTEdESjlZLTc0cy1TMVo5QjQwdmNKS1pFY05ybDY3VDVzOVdDN0VRUDlyajAycWk1U2NndXAwRXZwUHAxaGdRemNvZExyWHllb0ZhR3RaQS1OX3cxZFZ6dWZGSjRWLU9Da0tuZm4waXlKSFNEd3BUX3JTRFRwM0JLOHVzRQ?oc=5",
+     "title": "Harry Potter Stars Defend Rowling’s Books as Trans Rights Activists Protest Premiere",
+     "published": "2026-12-17T23:45+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "Protesters target 'Harry Potter' premiere with messages against JK Rowling",
-   "source": "The News International",
-   "why": "עוד סיקור של שלטי המחאה בבכורה."
-  },
-  {
-   "title": "New Harry Potter series will be available with British Sign Language in UK",
-   "source": "London Evening Standard",
-   "why": "חזרה על הידיעה על שפת הסימנים הבריטית."
-  },
-  {
-   "title": "Harry Potter premiere in Leicester Square sees trans rights protest as demonstrators gather",
-   "source": "inkl",
-   "why": "דיווח נוסף על ההפتقות בכיכר לסטר."
-  },
-  {
-   "title": "A nice change of scenery from Privet Drive. #HarryPotterHBO",
-   "source": "@hbomax (אינסטגרם)",
-   "why": "פוסט קידום שגרתי של HBO ברשתות ללא כל מידע חדש."
-  },
-  {
-   "title": "Quite the legendary first-years. #HarryPotterHBO",
-   "source": "@harrypotter (אינסטגרם)",
-   "why": "פרסום שגרתי של שמות שחקני השלישייה שכבר ידועים ופורסמו מזמן."
-  },
-  {
-   "title": "A new era for this trio. ⚡ #HarryPotterHBO",
-   "source": "@harrypotter (אינסטגרם)",
-   "why": "פוסט תדמיתי שגרתי באינסטגרם ללא תוכן חדשותי."
-  },
-  {
-   "title": "HBO’s New ‘Harry Potter’ Series Is Getting Very Positive First Reactions",
-   "source": "Collider",
-   "why": "התגובות הראשונות והחיוביות מהקרנת הבכורה כבר סוקרו בהרחבה באתר."
-  },
-  {
-   "title": "New 'Harry Potter' series set to premiere on HBO Max Christmas Day",
-   "source": "cbs19.tv",
-   "why": "מועד עליית הסדרה בחג המולד ידוע ופורסם מזמן."
-  },
-  {
-   "title": "HBO Harry Potter premiere met with trans protest after warning to stay away",
-   "source": "PinkNews",
-   "why": "הפגנת מחאת הטרנס מחוץ לאולם הבכורה כבר דווחה באתר."
-  },
-  {
-   "title": "First 'Harry Potter' Reboot Reactions Revealed 8 Days Before HBO Max Release",
-   "source": "MovieWeb",
-   "why": "סיקור חוזר של הרשמים הראשונים מאירוע הבכורה שכבר עלה לאתר."
-  },
-  {
-   "title": "After complaints and a dark JK Rowling-shaped cloud: First impressions of Harry Potter are in",
-   "source": "The Tab",
-   "why": "סיכום תגובות הבכורה וההקשר של רולינג שכבר מופיע באתר."
-  },
-  {
-   "title": "HBO’s 'Harry Potter' series receives positive first reactions ahead of Christmas premiere",
-   "source": "The Express Tribune",
-   "why": "דיווח נוסף על השבחים בבכורה שכבר כוסה במלואו."
-  },
-  {
-   "title": "New Harry Potter trio steps onto purple carpet at London world premiere ahead of Christmas Day debut",
-   "source": "IndulgExpress",
-   "why": "צעידת השלישייה על השטיח הסגול בבכורה כבר דווחה באתר."
-  },
   {
    "title": "Protests at the premiere of the \"Harry Potter\" series",
    "source": "vijesti.me",
@@ -4632,7 +5404,72 @@
    "title": "Protesters take aim at JK Rowling’s trans views at Harry Potter TV show premiere",
    "source": "Express and Star",
    "why": "ההפגנות נגד רולינג בבכורה בלונדון כבר סוקרו בהרחבה."
+  },
+  {
+   "title": "A son's responsibility. #GaryGulman: Grandiloquent premieres tomorrow on HBO Max at 8pm ET.",
+   "source": "HBO (יוטיוב)",
+   "why": "פרומו לסדרה אחרת של HBO ולא קשור להארי פוטר."
+  },
+  {
+   "title": "The cast of the highly anticipated television adaptation of the Harry Potter books attended a world premiere in London, but no fans were invited—and J.K. Rowling, the author herself, did not attend either.\n\nRead more in the comments.",
+   "source": "Facebook",
+   "why": "מידע כפול שכבר קיים באתר על הבכורה בלונדון והיעדרות רולינג."
+  },
+  {
+   "title": "HBO Gives 'Sunken Meadow' Series Pilot Order From North Road TV",
+   "source": "Deadline",
+   "why": "הודעה על סדרה אחרת לגמרי של HBO שאינה קשורה לפוטר."
+  },
+  {
+   "title": "Protesters Chant 'Blood on Her Hands' Outside London Premiere of HBO's 'Harry Potter' Series as J.K. Rowling Skips Event, Citing Family Reasons",
+   "source": "AOL.com",
+   "why": "כפול מהדיווחים שכבר קיימים באתר על המחאות בבכורה והיעדרות רולינג."
+  },
+  {
+   "title": "Harry Potter series premiere: what happened as trans rights protesters gathered in London",
+   "source": "Around Prague",
+   "why": "סיקור נוסף ולא מחדש של המחאות בבכורה בלונדון."
+  },
+  {
+   "title": "\"Transgender blood on your hands\": Harry Potter premiere leads to pro-trans protests in London",
+   "source": "LGBTQ Nation",
+   "why": "מידע ממוחזר על ההפגנות בבכורה."
+  },
+  {
+   "title": "HBO's Controversial Snape Casting Decision Receives Huge Applause at 'Harry Potter' Premiere",
+   "source": "Disney Fanatic",
+   "why": "מידע שכבר פורסם באתר על התשואות לפאפא אסיידו בתפקיד סנייפ בבכורה."
+  },
+  {
+   "title": "Original Harry Potter Cast Guides HBO Series Stars",
+   "source": "Demokratis.co.id",
+   "why": "דיווח ישן שכבר מכוסה באתר על כך שהקאסט המקורי מדריך את החדשים."
+  },
+  {
+   "title": "Harry Potter’s new stars pose at TV premiere as JK Rowling skips protest-hit event",
+   "source": "The Independent",
+   "why": "עוד ידיעה ממוחזרת על הבכורה והמחאות."
+  },
+  {
+   "title": "Harry Potter: J.K. Rowling Fires a Sarcastic Shot at Critics After Record Profits",
+   "source": "SuperHeroHype",
+   "why": "סיכום כפול של אותה אמירה של רולינג על נתוני המכירות והמבקרים."
+  },
+  {
+   "title": "Protesters Target J.K. Rowling at HBO's \"Harry Potter\" World Premiere [Star Issue]",
+   "source": "스타뉴스",
+   "why": "דיווח חוזר על ההפגנות נגד רולינג בבכורה."
+  },
+  {
+   "title": "'Trans Rights Are Human Rights': Protesters Say 'J.K. Rowling Has Blood on Her Hands' at Harry Potter Premiere",
+   "source": "International Business Times UK",
+   "why": "עוד כותרת על אותן הפגנות מול הבכורה."
+  },
+  {
+   "title": "Trans Rights Protest at Harry Potter Premiere Targets J.K. Rowling",
+   "source": "POLITIS - To the point",
+   "why": "עוד אזכור ממוחזר של מחאות הטרנסים בבכורה."
   }
  ],
- "updated": "2026-12-17T19:16+00:00"
+ "updated": "2026-12-18T02:41+00:00"
 }
