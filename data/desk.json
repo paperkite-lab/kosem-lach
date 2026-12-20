@@ -2389,7 +2389,7 @@
   {
    "cluster": "arabella_hermione",
    "found": "2026-12-17T19:16+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -2418,12 +2418,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ראיון קל, לא מוסיף מידע חדש; לא נפתח"
   },
   {
    "cluster": "radcliffe_mclaughlin_visit",
    "found": "2026-12-17T19:16+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -2461,7 +2462,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ביקור בבית – רק מקור משני (The Tab), מכתב רדקליף כבר ידוע"
   },
   {
    "cluster": "frost_lithgow_interview",
@@ -2602,7 +2604,7 @@
   {
    "cluster": "premiere-reactions",
    "found": "2026-12-18T02:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -2750,7 +2752,8 @@
      "account": "@thiegonovais",
      "name": "Thiego Novais"
     }
-   ]
+   ],
+   "note": "כבר באתר"
   },
   {
    "cluster": "controversy-general",
@@ -3172,7 +3175,7 @@
   {
    "cluster": "london-premiere",
    "found": "2026-12-18T02:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -3220,7 +3223,8 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-20T11:07+00:00"
+   "updated": "2026-12-20T11:07+00:00",
+   "note": "הבכורה כבר באתר"
   },
   {
    "cluster": "cast-defense",
@@ -4828,7 +4832,7 @@
   {
    "cluster": "radcliffe_mclaughlin_advice",
    "found": "2026-12-20T04:26+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -4857,7 +4861,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "כפילות של ביקור רדקליף"
   },
   {
    "cluster": "sets-leavesden",
@@ -4896,7 +4901,7 @@
   {
    "cluster": "release-schedule",
    "found": "2026-12-20T05:36+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -4934,12 +4939,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ציטוט ישן: Variety מ-30.3.2026 (בלויס בראיון ל-Times)"
   },
   {
    "cluster": "rowling-books",
    "found": "2026-12-20T05:36+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -4968,7 +4974,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "הוכרז באוקטובר 2026 (Pocket Potters), לא חדש"
   },
   {
    "cluster": "lox-pratt-advice",
@@ -5166,7 +5173,7 @@
   {
    "cluster": "trio-casting-process",
    "found": "2026-12-20T11:07+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -5204,7 +5211,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נתון 40 אלף נבחנים פורסם כבר באפריל 2026"
   },
   {
    "cluster": "boycott-protests",
@@ -5372,7 +5380,7 @@
   {
    "cluster": "radcliffe-advice",
    "found": "2026-12-20T11:07+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -5410,7 +5418,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "כפילות של ביקור רדקליף"
   },
   {
    "cluster": "character-adaptation",
@@ -5594,7 +5603,7 @@
   {
    "cluster": "israel-coverage",
    "found": "2026-12-20T11:07+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -5632,7 +5641,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "סקירות כלליות, אין חדש"
   },
   {
    "cluster": "general-overview",
@@ -5963,7 +5973,7 @@
   {
    "cluster": "owner_tip_cast_not_read_books",
    "found": "2026-12-20T17:35+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -5981,7 +5991,8 @@
     "check": "למצוא את הראיון המקורי; לאמת ציטוט מדויק לכל שחקן בנפרד"
    },
    "sources": [],
-   "embeds": []
+   "embeds": [],
+   "note": "לא אומת: בכתבה של Geeks+Gamers מ-15.12 על תחרות הטריוויה (JOE) אין אמירה של לית'גו, פרוסט או אסיידו שלא קראו את הספרים – רק שלית'גו לא הכיר \"הורקרוקס\". נדרש הראיון המקורי"
   }
  ],
  "dropped": [
