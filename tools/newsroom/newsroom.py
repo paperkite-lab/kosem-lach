@@ -463,8 +463,15 @@ def main():
     if fresh:
         stories = desk_and_write(fresh)
         if stories is None:
+            # תקלה זמנית אצל גוגל: הפריטים לא סומנו כנראו, אז הם ייבדקו שוב בריצה הבאה.
+            # מתריעים (ריצה אדומה ומייל) רק אחרי 3 כישלונות רצופים, כדי לא להציף במיילים.
+            state["gemini_fails"] = state.get("gemini_fails", 0) + 1
             save(STATE, state)
-            sys.exit("ג'מיני לא ענה, ננסה בריצה הבאה")
+            if state["gemini_fails"] >= 3:
+                sys.exit(f"ג'מיני לא עונה כבר {state['gemini_fails']} ריצות ברציפות")
+            print(f"::warning::ג'מיני לא ענה (פעם {state['gemini_fails']} ברציפות), ננסה בריצה הבאה")
+            return
+        state["gemini_fails"] = 0
         old = {s["cluster"]: s for s in desk["stories"]}
         for s in stories:
             if s["cluster"] in old and old[s["cluster"]]["status"] == "new":
