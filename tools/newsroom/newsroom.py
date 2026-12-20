@@ -427,7 +427,8 @@ def desk_and_write(fresh):
                     "draft": by.get(c, {}),
                     "_material": None if by.get(c) else next(m for m in material if m["cluster"] == c),
                     "sources": [{"name": x["source"], "url": x["link"], "title": x["title"], "published": x["published"],
-                                 "via": x["via"], "primary": bool(x.get("primary")), "stats": x.get("stats")} for x in xs],
+                                 "via": x["via"], "primary": bool(x.get("primary")), "stats": x.get("stats"),
+                                 "excerpt": (x.get("excerpt") or "")[:2000]} for x in xs],
                     "embeds": [e for x in xs for e in x.get("embeds", [])]})
     return out
 
@@ -493,7 +494,18 @@ def main():
             if by.get(s["cluster"]):
                 s["draft"], s["_material"] = by[s["cluster"]], None
         log("drafts retried:", len(retry), "filled:", sum(1 for s in retry if not s.get("_material")))
-    desk["stories"] = desk["stories"][-150:]
+    # ידיעה שלא טופלה תוך 3 ימים כבר לא חדשות: מסמנים אותה כפגת תוקף, כדי שהעורך יתמקד בחדש.
+    for s in desk["stories"]:
+        if s["status"] == "new":
+            try:
+                t = datetime.fromisoformat(s.get("updated") or s["found"])
+                if NOW - t > timedelta(days=3):
+                    s["status"] = "expired"
+            except Exception:
+                pass
+    keep_new = [s for s in desk["stories"] if s["status"] == "new"]
+    rest = [s for s in desk["stories"] if s["status"] != "new"]
+    desk["stories"] = (rest[-max(0, 150 - len(keep_new)):] if len(keep_new) < 150 else []) + keep_new[-150:]
     desk["updated"] = NOW.isoformat(timespec="minutes")
     state["seen_links"] = (state.get("seen_links", []) + [x["link"] for x in fresh])[-3000:]
     state["seen_keys"] = (state.get("seen_keys", []) + [key_of(x["title"]) for x in fresh])[-3000:]
