@@ -1,182 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "premiere_red_carpet_photos",
-   "found": "2026-12-16T18:21+00:00",
-   "status": "dup",
-   "level": "ידיעה",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "גלריית תמונות רשמית ראשונה של כוכבי הסדרה והקאסט הבוגר על השטיח האדום בלונדון.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "premiere_red_carpet_photos",
-    "title": "השטיח האדום נפתח: צוות סדרת הארי פוטר התייצב בלונדון",
-    "sum": "שחקני הסדרה החדשה של HBO, המעבדת למסך את \"הארי פוטר ואבן החכמים\", צעדו על השטיח האדום בבכורה העולמית שנערכה בלונדון. האירוע מסמן את תחילת ההשקה של הפרויקט הטלוויזיוני המצופה, שבו יוצג לראשונה הדור החדש של תלמידי בית הספר לקוסמים. תמונות ראשונות מתוך האירוע בבירה הבריטית פורסמו ברשתות החברתיות ובאתר Deadline.",
-    "ticker": "כוכבי סדרת הארי פוטר של HBO צעדו על השטיח האדום בבכורה העולמית בלונדון",
-    "primary": "https://www.facebook.com/deadline/posts/the-cast-of-harrypotter-and-the-philosophers-stone-hit-the-red-carpet-for-the-wo/1525051622828506/",
-    "check": "לוודא אילו מחברי הקאסט נכחו בפועל על השטיח האדום ואילו תמונות הועלו לגלריה"
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Deadline",
-     "url": "https://deadline.com/gallery/harry-potter-and-the-philosophers-stone-red-carpet-premiere-photos-hbo/",
-     "title": "‘Harry Potter And The Philosopher’s Stone’ Red Carpet Premiere Photos",
-     "published": "2026-12-16T17:04+00:00",
-     "via": "הזנת האתר",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/deadline/posts/the-cast-of-harrypotter-and-the-philosophers-stone-hit-the-red-carpet-for-the-wo/1525051622828506/",
-     "title": "The cast of #HarryPotter and the Philosopher’s Stone hit the red carpet for the world premiere of the HBO show in London. See our full photo gallery at the link in bio. (Photos: Getty)",
-     "published": "2026-12-16T18:02+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [],
-   "note": "מכוסה בידיעת הבכורה"
-  },
-  {
-   "cluster": "draco_malfoy_felton",
-   "found": "2026-12-16T18:21+00:00",
-   "status": "dup",
-   "level": "ידיעה",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "השחקן החדש של דראקו מאלפוי משתף בעצה שקיבל מטום פלטון, שיח בין-דורי מסקרן.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "draco_malfoy_felton",
-    "title": "דראקו החדש חושף את העצה שקיבל מטום פלטון",
-    "sum": "לוקס פראט בן ה-15, שנבחר לגלם את דראקו מאלפוי בסדרת הטלוויזיה של HBO, סיפר על שיחה שקיים עם טום פלטון שגילם את הדמות בסרטים המקוריים. בריאיון לאתר Deadline סיפר פראט כי פלטון התגלה כאדם עם רגליים על הקרקע והעדיף לתת לו מרחב לעשות את התפקיד בדרכו שלו. בנוסף ציין פראט כי כוכבי הסרטים המקוריים מקפידים שלא להפעיל לחץ מיותר על הדור הצעיר שנכנס לנעליהם.",
-    "ticker": "לוקס פראט, דראקו מאלפוי החדש של HBO, סיפר על השיחה והטיפים מטום פלטון",
-    "primary": "",
-    "check": "לוודא את הציטוטים המלאים של לוקס פראט מהריאיון המקורי שהעניק ל-Deadline"
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/harry-potter-draco-malfoy-lox-pratt-b3103919.html",
-     "title": "Draco Malfoy star reveals advice he got from Tom Felton ahead of new Potter series",
-     "published": "2026-12-16T15:24+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [],
-   "note": "אותה ידיעה כמו draco-felton-advice"
-  },
-  {
-   "cluster": "celebrity_wizards_canon",
-   "found": "2026-12-16T18:21+00:00",
-   "status": "dup",
-   "level": "ידיעה",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "חשיפה מעוררת עניין שלפיה אמנים מפורסמים מהעולם האמיתי ישולבו כקוסמים בקאנון של הסדרה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "celebrity_wizards_canon",
-    "title": "דייוויד בואי ודולי פרטון הופכים לקוסמים בסדרת הארי פוטר",
-    "sum": "הסדרה החדשה של HBO תשלב בתוך עולם הקוסמים דמויות אמיתיות מעולם התרבות של שנות התשעים, ובהן דייוויד בואי, דולי פרטון ופרינס, שיוצגו כקוסמים סודיים. לפי דיווח באתר Variety, המהלך נעשה באישור מנהלי העזבונות של האמנים. בנוסף, מחוץ לפונדק \"הקלחת הרותחת\" שמוביל לסמטת דיאגון יופיע פוסטר של סיבוב הופעות של להקת נירוונה, כחלק מחיבור העלילה להקשר התקופתי של אותן שנים.",
-    "ticker": "לפי דיווח ב-Variety: דייוויד בואי, פרינס ודולי פרטון ישולבו כקוסמים בסדרת HBO",
-    "primary": "",
-    "check": "לאמת מול הכתבה המקורית של Variety את אופן שילובם של המוזיקאים בעלילה ואישורי העזבונות"
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "PinkNews",
-     "url": "https://www.thepinknews.com/2026/12/16/hbo-harry-potter-dolly-parton-david-bowie/",
-     "title": "HBO Harry Potter anger as it makes David Bowie and Dolly Parton part of wizarding world",
-     "published": "2026-12-16T11:11+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "94.5 The Buzz",
-     "url": "https://thebuzz.iheart.com/featured/the-rod-ryan-show/content/2026-12-16-david-bowie-dolly-parton-and-prince-are-wizards-in-hbos-harry-potter-series/",
-     "title": "David Bowie, Dolly Parton, and Prince Are Wizards in HBO's \"Harry Potter\" Series",
-     "published": "2026-12-16T11:49+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "NewsBreak: Local News & Alerts",
-     "url": "https://www.newsbreak.com/comingsoon-1584027/5072259843079-harry-potter-tv-show-announces-shocking-twist-involving-david-bowie-dolly-parton-prince",
-     "title": "Harry Potter TV Show Announces Shocking Twist Involving David Bowie, Dolly Parton, & Prince",
-     "published": "2026-12-15T21:41+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "Far Out Magazine",
-     "url": "https://faroutmagazine.co.uk/david-bowie-dolly-parton-prince-secret-wizards-hbos-harry-potter/",
-     "title": "David Bowie, Dolly Parton and Prince are secret wizards in HBO’s ‘Harry Potter’",
-     "published": "2026-12-16T10:42+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [],
-   "note": "כנ\"ל"
-  },
-  {
-   "cluster": "season_count_split",
-   "found": "2026-12-16T18:21+00:00",
-   "status": "skipped",
-   "level": "דואר",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "ספקולציה המבוססת על ראיונות עבר לגבי אפשרות לפיצול ספרים ליותר משבע עונות.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "season_count_split",
-    "title": "יוצרי סדרת הארי פוטר של HBO בוחנים לפצל ספרים לכמה עונות",
-    "sum": "יוצרי סדרת הארי פוטר של HBO בוחנים אפשרות להפיק יותר משבע עונות על ידי פיצול הספרים לחלקים שונים. לפי דיווח ב-Mezha.ua, המהלך עשוי להאריך מעבר למתוכנן המקורי של שבע עונות לסדרה. עבור המעריצים, המשמעות היא אפשרות להעמקה רבה יותר בעלילות הספרים על המסך. הידיעה מגיעה מתוך דיווחים על התוכניות לפיתוח עיבוד הטלוויזיה החדש של HBO לסדרת הספרים.",
-    "ticker": "יוצרי סדרת הארי פוטר בוחנים לפצל ספרים לכמה עונות",
-    "primary": "https://mezha.ua/en/news/harry-potter-may-get-more-seasons-318294/",
-    "check": "לאמת מול הודעה רשמית של HBO האם הספרים אכן יפוצלו למספר עונות."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Mezha.ua",
-     "url": "https://mezha.ua/en/news/harry-potter-may-get-more-seasons-318294/",
-     "title": "More Than 7 Seasons: \"Harry Potter\" Series Creators Are Considering Splitting Books Into Multiple Parts",
-     "published": "2026-12-16T09:58+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [],
-   "note": "ספקולציה ממקור לא ראשוני"
-  },
-  {
    "cluster": "sign_language_stream",
    "found": "2026-12-16T18:21+00:00",
    "status": "expired",
@@ -2206,54 +2030,9 @@
    "note": "נכלל בחדר המורים"
   },
   {
-   "cluster": "mylod-interview",
-   "found": "2026-12-17T13:43+00:00",
-   "status": "new",
-   "level": "ידיעה",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "ראיון עומק חדש עם הבמאי הראשי מארק מילוד על משמעות הסדרה בעיניו.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "mylod-interview",
-    "title": "מארק מיילוד התייחס לחשיבותה של סדרת הארי פוטר בעולם",
-    "sum": "באינטראקציה תקשורתית, מארק מיילוד אמר כי הארי פוטר הוא כוח חיובי בעולם. הדברים משתלבים בהיערכות סביב הפקת סדרת הטלוויזיה של HBO. עבור קהילת המעריצים, ההתבטאות מספקת זווית ראייה ישירה של היוצרים על המורשת של הספר הראשון.",
-    "ticker": "מארק מיילוד אמר כי הארי פוטר הוא כוח חיובי בעולם",
-    "primary": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnF6ck10MXBUOVUzVThGbGhvWERCWVlpenJWSEVNSzloSGFIMUY3ZWY4M2pRNmpyckpPem5qMGhfTHRhRmFSVzV4QUhrS3FFa2tMV1VneG9tcGNMZENaZXRSblJ4cGczSTlLb0FLQWpyRVVXYjNOWkEwVFYxR0xNaUtTc3NNWkxvelFlNVdPMjc0Ym9SUHdTa25ySVVQaC1DU0ZsSkROMlZtdw?oc=5",
-    "check": "לוודא שהציטוט או הניסוח תואמים לחומר ושאין חריגה לספרים מתקדמים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Observer",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnF6ck10MXBUOVUzVThGbGhvWERCWVlpenJWSEVNSzloSGFIMUY3ZWY4M2pRNmpyckpPem5qMGhfTHRhRmFSVzV4QUhrS3FFa2tMV1VneG9tcGNMZENaZXRSblJ4cGczSTlLb0FLQWpyRVVXYjNOWkEwVFYxR0xNaUtTc3NNWkxvelFlNVdPMjc0Ym9SUHdTa25ySVVQaC1DU0ZsSkROMlZtdw?oc=5",
-     "title": "Mark Mylod: ‘Harry Potter is a force for good in the world’",
-     "published": "2026-12-17T05:39+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "Comic Book Resources",
-     "url": "https://www.cbr.com/mark-mylod-harry-potter-season-1-interview/",
-     "title": "Harry Potter Director Mark Mylod Teases Dedication to the Books, Anya Taylor-Joy & Kit Harington",
-     "published": "2026-12-19T17:09+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [],
-   "note": "עוד לא נקרא; לבדוק בריצת הבוקר",
-   "updated": "2026-12-19T17:52+00:00"
-  },
-  {
    "cluster": "ratings_nfl",
    "found": "2026-12-17T19:16+00:00",
-   "status": "new",
+   "status": "expired",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -2287,7 +2066,7 @@
   {
    "cluster": "set_visit_thr",
    "found": "2026-12-17T19:16+00:00",
-   "status": "new",
+   "status": "expired",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -2321,7 +2100,7 @@
   {
    "cluster": "pop_icons_lore",
    "found": "2026-12-17T19:16+00:00",
-   "status": "new",
+   "status": "expired",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -2355,7 +2134,7 @@
   {
    "cluster": "episode_schedule",
    "found": "2026-12-17T19:16+00:00",
-   "status": "new",
+   "status": "expired",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -2468,7 +2247,7 @@
   {
    "cluster": "frost_lithgow_interview",
    "found": "2026-12-17T19:16+00:00",
-   "status": "new",
+   "status": "expired",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -2502,7 +2281,7 @@
   {
    "cluster": "gardiner_mclaughlin",
    "found": "2026-12-17T19:16+00:00",
-   "status": "new",
+   "status": "expired",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -2528,74 +2307,6 @@
      "published": "2026-12-17T14:16+00:00",
      "via": "גוגל חדשות",
      "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": []
-  },
-  {
-   "cluster": "actor-cbeebies",
-   "found": "2026-12-18T02:41+00:00",
-   "status": "new",
-   "level": "דואר",
-   "scores": {
-    "new": 2,
-    "important": 0,
-    "interesting": 1
-   },
-   "why": "אייטם חביב על שחקני הסדרה המשתתפים בתוכנית ילדים, קטן מכדי לקבל יותר מזה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "actor-cbeebies",
-    "title": "פאפה אסידו יקרא סיפור לילדים ב-CBeebies בחג המולד",
-    "sum": "השחקן פאפה אסידו, המגלם את פרופסור סוורוס סנייפ בסדרת הפנטזיה החדשה של HBO, ישתתף בתוכנית הסיפורים לילדים CBeebies Bedtime Stories של ה-BBC. אסידו יקרא את הספר \"The Beginner's\" בערב חג המולד ויביא קסם חגיגי לצופים הצעירים. לצידו בתוכנית תשתתף גם כוכבת \"דוקטור הו\" קארן גילאן, שתקרא סיפור ב-18 בדצמבר.",
-    "ticker": "כוכב סדרת הארי פוטר פאפה אסידו יקרא סיפור חג מולד בתוכנית CBeebies",
-    "primary": "https://www.radiotimes.com/tv/sci-fi/karen-gillan-paapa-essiedu-cbeebies-bedtime-newsupdate/",
-    "check": "לוודא שפאפה אסידו אכן מקריא בערב חג המולד וששמו מנוקד נכון בעברית."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Radio Times",
-     "url": "https://www.radiotimes.com/tv/sci-fi/karen-gillan-paapa-essiedu-cbeebies-bedtime-newsupdate/",
-     "title": "Doctor Who legend Karen Gillan and new Harry Potter TV series star confirmed for CBeebies Bedtime Stories",
-     "published": "2026-12-18T00:01+00:00",
-     "via": "הזנת האתר",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": []
-  },
-  {
-   "cluster": "cast-sorting",
-   "found": "2026-12-18T02:41+00:00",
-   "status": "new",
-   "level": "ידיעה",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "סרטון רשמי מאחורי הקלעים שבו השחקנים חושפים את הבתים שלהם בהוגוורטס.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "cast-sorting",
-    "title": "צוות השחקנים של הארי פוטר נחשף לבית ההוגוורטס שלו",
-    "sum": "סרטון רשמי שפרסמה HBO בערוץ היוטיוב שלה חושף את בתיהם בהוגוורטס של צוות השחקנים בסדרת הארי פוטר. החשיפה מגיעה לקראת בכורת הסדרה המקורית הארי פוטר ואבן החכמים, העולה לשירות הסטרימינג HBO Max בחג המולד הקרוב. ההכרזה מעניקה למעריצים רגע קליל ומעניין סביב שיוך השחקנים לבתים השונים.",
-    "ticker": "צוות השחקנים של סדרת הארי פוטר ב-HBO מגלה לאיזה בית בהוגוורטס הוא שייך",
-    "primary": "https://www.youtube.com/shorts/Gh5kWczoAWw",
-    "check": "לוודא את שם פלטפורמת השידור המדויקת ומועד העלייה המדויק בסרטון היוטיוב."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "HBO (יוטיוב)",
-     "url": "https://www.youtube.com/shorts/Gh5kWczoAWw",
-     "title": "The Harry Potter cast shares which Hogwarts House they would be sorted into. #HarryPotterHBO",
-     "published": "2026-12-17T21:00+00:00",
-     "via": "יוטיוב",
-     "primary": true,
      "stats": null
     }
    ],
@@ -2754,6 +2465,443 @@
     }
    ],
    "note": "כבר באתר"
+  },
+  {
+   "cluster": "london-premiere",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "dup",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "אזהרה רשמית של HBO למעריצים להתרחק מהאירוע בעקבות האיומים והמחאות.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "london-premiere",
+    "title": "דיווח: HBO קוראת למעריצים להתרחק מהבכורה בלונדון",
+    "sum": "רשת HBO הזהירה מעריצים שלא להגיע לאירוע הבכורה בלונדון בעקבות מחאות מתוכננות, כך לפי כותרת באתר Hollywood PQ. במקביל לכך, דווח כי הסופרת ג'יי קיי רולינג אישרה כי לא תנכח באירוע. מדובר בהתפתחות משמעותית המעידה על המתיחות סביב השקת הפרויקט בבירה הבריטית.",
+    "ticker": "לפי דיווח ב-Hollywood PQ, רשת HBO ביקשה ממעריצים שלא להגיע לבכורה בלונדון",
+    "primary": "",
+    "check": "לוודא האם קיימת הודעה רשמית של HBO למעריצים, ולבדוק באילו ערוצים אישרה רולינג את היעדרותה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Hollywood PQ",
+     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN2lwU3F1RkY4TVRQUWl2VWdhVWU2Q2xjMWdFUDRVSjVZYkxILXktTlVZcE5RcURUOEdqSHZSNFBqNWFXX1hOdWQ1UERtd1FubnpUVlN2aWhkaDROYV9IVnBLaTY3X2lKdVAwbEdraWhxSE8waUZvNVBudFdIb01ZSXd1YnA5X0pXck1qS2NVYlRSdUc2X1FQcEhOWE9IdEljVmpuZm1xQVB4bnVfeFRLbmxLeEcyU0ZIYVlwZFdDVEY3aWpxcUZtTWJkMUZONHZuOUdWbTNxRU45U0ZS?oc=5",
+     "title": "HBO Warns Harry Potter Fans to Stay Away From London Premiere Following Protests as J.K. Rowling Confirms Her Absence",
+     "published": "2026-12-17T13:49+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "When In Manila",
+     "url": "https://www.wheninmanila.com/harry-potter-series-premieres-in-london-ahead-of-its-christmas-day-debut/",
+     "title": "“Harry Potter” Series Premieres in London Ahead of Its Christmas Day Debut",
+     "published": "2026-12-20T10:31+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "RTE.ie",
+     "url": "https://www.rte.ie/entertainment/2026/1217/1603212-toy-show-star-leo-earley-at-harry-potter-premiere/",
+     "title": "Toy Show star Leo Earley at Harry Potter premiere",
+     "published": "2026-12-20T10:12+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": [],
+   "updated": "2026-12-20T11:07+00:00",
+   "note": "הבכורה כבר באתר"
+  },
+  {
+   "cluster": "radcliffe_mclaughlin_advice",
+   "found": "2026-12-20T04:26+00:00",
+   "status": "dup",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "הארי פוטר החדש חושף את העצות והתמיכה שקיבל ישירות מדניאל רדקליף.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "radcliffe_mclaughlin_advice",
+    "title": "דומיניק מקלפלין חושף את העצות שקיבל מדניאל רדקליף",
+    "sum": "דומיניק מקלפלין, שנבחר לגלם את הארי פוטר בסדרה של HBO, סיפר בריאיון על מכתב תמיכה שקיבל מקודמו בתפקיד, דניאל רדקליף, מיד לאחר פרסום הליהוק. עבור המעריצים מדובר ברגע מובהק של העברת השרביט, שבו רדקליף בחר להרגיע את השחקן בן ה-12 ולהתמקד בהתמודדות מאחורי הקלעים. לדברי מקלפלין, רדקליף הפציר בו ליהנות מהתהליך, להתחבר עם חברים ולשמור על יחסים חמים עם אנשי הצוות שמלווים את ההפקה.",
+    "ticker": "מקלפלין בן ה-12 שיתף במכתב מרדקליף: להפיק הנאה מהדרך ולהיות נחמד לצוות",
+    "primary": "https://www.zoomtventertainment.com/web-series/dominic-mclaughlin-shares-daniel-radcliffe-advice-harry-potter-reboot-article-156695268",
+    "check": "לאמת את כלי התקשורת המקורי שבו התראיין מקלפלין ולוודא את גילו המדויק בעת קבלת המכתב"
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Zoom TV",
+     "url": "https://www.zoomtventertainment.com/web-series/dominic-mclaughlin-shares-daniel-radcliffe-advice-harry-potter-reboot-article-156695268",
+     "title": "Dominic McLaughlin Shares Advice Received from Daniel Radcliffe for New Harry Potter Series",
+     "published": "2026-12-18T13:47+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": [],
+   "note": "כפילות של ביקור רדקליף"
+  },
+  {
+   "cluster": "release-schedule",
+   "found": "2026-12-20T05:36+00:00",
+   "status": "dup",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 1
+   },
+   "why": "חשיפת לוח השידורים המלא של HBO לעונות הבאות מעבר לשגרת השנה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "release-schedule",
+    "title": "מנכ\"ל HBO קבע: העונות של הארי פוטר לא ישודרו במתכונת שנתית",
+    "sum": "מנכ\"ל HBO, קייסי בלויס, מסר ל-Variety כי הרשת אינה מתכננת לשדר עונה חדשה של \"הארי פוטר\" בכל שנה, אך שואפת לשמור על מרווח של פחות משנתיים בין עונה לעונה. עבור קהל המעריצים, המשמעות היא שההמתנה בין חלקי העלילה של שבעת הספרים תהיה גמישה וממושכת יותר מזו שהייתה בימי סרטי הקולנוע. לפי הדיווחים, הסדרה תעלה לראשונה ב-25 בדצמבר 2026 עם שני פרקי בכורה שישודרו ב-HBO וב-HBO Max, ויפתחו את עיבוד הספר הראשון.",
+    "ticker": "קייסי בלויס הבהיר: הסדרה תעלה ב-25 בדצמבר 2026, אך העונות לא ישודרו מדי שנה",
+    "primary": "",
+    "check": "לאמת את הציטוט המקורי של קייסי בלויס מתוך הריאיון ב-Variety ואת מועד עליית הפרקים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "bsinews.id",
+     "url": "https://bsinews.id/en/hbo-harry-potter-release-schedule",
+     "title": "HBO Sets Harry Potter Series Release Schedule Ahead of Christmas Debut",
+     "published": "2026-12-20T04:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Demokratis.co.id",
+     "url": "https://demokratis.co.id/en/hbo-harry-potter-release-schedule",
+     "title": "HBO Sets Harry Potter Season Schedule Beyond Annual Releases",
+     "published": "2026-12-20T03:05+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": [],
+   "note": "ציטוט ישן: Variety מ-30.3.2026 (בלויס בראיון ל-Times)"
+  },
+  {
+   "cluster": "rowling-books",
+   "found": "2026-12-20T05:36+00:00",
+   "status": "dup",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "הצהרה רשמית לכאורה על ספרים חדשים של רולינג ב-2027 (דורש אימות נוסף בשל מקורות צד שלישי).",
+   "spoiler": false,
+   "draft": {
+    "cluster": "rowling-books",
+    "title": "ג'יי קיי רולינג אישרה: שני ספרי הארי פוטר חדשים יגיעו ב-2027",
+    "sum": "לפי דיווח באתר Comic Book Resources, הסופרת ג'יי קיי רולינג אישרה כי שני ספרי \"הארי פוטר\" חדשים צפויים לראות אור במהלך שנת 2027. עבור קוראי הסדרה מדובר בבשורה מסקרנת על התרחבות עולם הקוסמים בספרות, במקביל לעבודה על העיבוד הטלוויזיוני החדש. נכון לעכשיו, הידיעה אינה כוללת פרטים נוספים על עלילת הספרים הצפויים או על הפורמט שבו יפורסמו.",
+    "ticker": "דיווח: ג'יי קיי רולינג אישרה כי שני ספרי הארי פוטר חדשים יראו אור ב-2027",
+    "primary": "",
+    "check": "לאמת היכן ומתי ג'יי קיי רולינג אישרה את הדברים, ומה מהות הספרים המוזכרים בדיווח של CBR."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Comic Book Resources",
+     "url": "https://www.cbr.com/jk-rowling-pocket-potter-book-releases-2027/",
+     "title": "J.K. Rowling Confirms Two New Harry Potter Books Coming in 2027",
+     "published": "2026-12-19T18:30+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": [],
+   "note": "הוכרז באוקטובר 2026 (Pocket Potters), לא חדש"
+  },
+  {
+   "cluster": "trio-casting-process",
+   "found": "2026-12-20T11:07+00:00",
+   "status": "dup",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "ראיון עומק חדש עם היוצרים על תהליך הליהוק המפרך של השלישייה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "trio-casting-process",
+    "title": "החיפוש אחר השלישייה: מעל 40 אלף ילדים נבחנו לסדרת HBO",
+    "sum": "תהליך האיתור של כוכבי סדרת \"הארי פוטר\" החדשה כלל בחינה של יותר מ-40 אלף מועמדים, לפי דיווח בעיתון הגרדיאן. עבור קהילת המעריצים מדובר בחשיפה ראשונה להיקף המאמצים העצום בדרך למציאת השחקנים שייכנסו לנעליהם של הארי, רון והרמיוני. לפי הדיווח, גורמים בענף ציינו כי שיטות איתור הכישרונות הצעירים עברו שינוי יסודי מאז ימי הסרטים המקוריים לקראת השקת הסדרה בחג המולד. בנוסף, חשבון הפייסבוק של abscbnNEWS התייחס לדבריהם של פרנצ'סקה גרדינר ומארק מיילוד בנוגע לבחירת השלישייה המובילה.",
+    "ticker": "דיווח בגרדיאן: עשרות אלפי מועמדים נבחנו לתפקידי הארי, רון והרמיוני בסדרה",
+    "primary": "",
+    "check": "לאמת את המקור לציטוט על 40 אלף הנבחנים והאם מדובר בנתון רשמי מטעם מלהקי ההפקה"
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Facebook",
+     "url": "https://www.facebook.com/abscbnNEWS/posts/francesca-gardiner-mark-mylod-on-picking-the-new-harry-ron-and-hermione/1825154562993125/",
+     "title": "Francesca Gardiner, Mark Mylod on picking the new 'Harry, Ron, and Hermione'",
+     "published": "2026-12-20T09:30+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/harry-potter-hbo-series-child-actors-casting-daniel-radcliffe-owen-cooper",
+     "title": "The magical - and gruelling - journey to find the next Daniel Radcliffe: ‘I think we stopped counting at 40,000’",
+     "published": "2026-12-20T10:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": [],
+   "note": "נתון 40 אלף נבחנים פורסם כבר באפריל 2026"
+  },
+  {
+   "cluster": "radcliffe-advice",
+   "found": "2026-12-20T11:07+00:00",
+   "status": "dup",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "הארי החדש (דומיניק מקלפלין) חושף את העצות שקיבל מדניאל רדקליף.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "radcliffe-advice",
+    "title": "הארי להארי: דניאל רדקליף העניק עצות לדומיניק מקלפלין",
+    "sum": "דומיניק מקלפלין, שנבחר לגלם את הארי פוטר בסדרה של HBO, חשף את העצות שקיבל מדניאל רדקליף, שגילם את הדמות בסרטים המקוריים, לפי דיווחים בהודו. רדקליף התייחס גם לשאלת מעורבותו בהפקה החדשה והבהיר שלא ירדוף כרוח רפאים את העיבוד המחודש. עבור מעריצים רבים, הקשר בין שני השחקנים מסמן מעין העברת שרביט רשמית לקראת הדור הבא של עולם הקוסמים.",
+    "ticker": "דניאל רדקליף העניק עצות למחליפו דומיניק מקלפלין לקראת סדרת הארי פוטר ב-HBO",
+    "primary": "",
+    "check": "לאמת את הציטוטים המדויקים מתוך הריאיון המקורי שבו דיבר מקלפלין על שיחתו עם רדקליף."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Hindustan Times",
+     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNdTFha3YzLWhqNzVoQkNkR0lSWXAzWWhGaUkzVWFoeG9oeS1jeUpVeEZsRVhwaDBlRUdjRkx3bWYwWnZydUl1dEl0RWxoenY1bG9fbEFzQ2VQdFlaVDV3WEEzeUtjZHRDRXAxUTI1SVlaa1g4R3VNbVZrY1Bjb0RZOHdrc0NvNGVRc0k4TDBBeHE0c21scFZrYUNYV2xSZzR3QVZjRUZ4Y2FhdFlvd0Q5WVpXaGoxRWhISjNDeUtPMWltWmJRX1BIOXpZbVRlQTc3UzRqVW1aRFlzd2tDZG1tMHNHOWlvLVRycWxXNWtsSnpyUnlmU2txR25fRXJ4Qm5PNVNQcE5HTzloLXdFT2dUUUlRaVQtM3FpTDFxLTU3WXN1ZzdtaktPcHZYWm7SAbICQVVfeXFMT05Vd0cweXNyTVBralFtYnRraUN6TTI4cVlNVjhDN2dtRFdkWWUtRkcyNjFIdmJrZjdsUFdnOFJVSk1ZS0Z5MlI2UkRuNFRsQjJJa3E5WHdoaXVlOXNDSmQya1N3T2FRSUVCcjZQN1RWZzdIeVZfODVSNGFJQ2FlUTFOTzBEQmp2TnRUb1h1QUdJaC1LOWNsV3pnUDU3d1EtSW9zRVlycjZkZHpSd0FmaTY4T1g2VmNPaFczeWhKdTlkOWtsZVZpVENrb2ktWjB0a1dnczczMlQ3bVR0YXIwUWJ3VnNJMjAxMmYxd2s1X3RBUDU0RFZ4dXVtTVVFaDhqOEhFUjNuYTN3LWZQckxyOW5TQkNsVTBXTkNJNExLRWVRcF9HaEdkSWVjblhfdFhHbjRn?oc=5",
+     "title": "New Harry Potter Dominic McLaughlin reveals OG Harry Daniel Radcliffe's advice to him | Web Series",
+     "published": "2026-12-18T12:03+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Outlook India",
+     "url": "https://www.outlookindia.com/art-entertainment/daniel-radcliffes-advice-to-new-harry-potter-star-dominic-and-why-he-wont-be-a-specter-in-the-reboot",
+     "title": "Daniel Radcliffe's Advice To New Harry Potter Star Dominic And Why He Won't Be A ‘Specter’ In The Reboot",
+     "published": "2026-12-18T14:58+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": [],
+   "note": "כפילות של ביקור רדקליף"
+  },
+  {
+   "cluster": "israel-coverage",
+   "found": "2026-12-20T11:07+00:00",
+   "status": "skipped",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "סיכום וכתבת השקה מרכזית באתר חדשות ישראלי (YNET) לקראת עליית הסדרה - זווית ישראלית חשובה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "israel-coverage",
+    "title": "כלי תקשורת בישראל מדווחים על עליית סדרת הארי פוטר",
+    "sum": "אתרי החדשות Ynet ו-ישראל היום פרסמו בימים האחרונים סקירות לקראת עליית סדרת הטלוויזיה החדשה של הארי פוטר ב-HBO. דיווחים אלו מציגים לקהל הישראלי את כל הפרטים המרכזיים על הפרויקט המסקרן שחוזר אל הוגוורטס. סיקור זה חשוב למעריצים המקומיים המבקשים להתעדכן בכל הפרטים לקראת שידור הסדרה.",
+    "ticker": "הכותרות בישראל נערכות לחזרת הארי פוטר למסך בסדרת הטלוויזיה החדשה",
+    "primary": "",
+    "check": "לוודא את נכונות הקישורים לכתבות המקור באתרים Ynet ו-ישראל היום לפני הפרסום."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "YNET",
+     "url": "https://www.ynet.co.il/entertainment/article/r1xor4neqe",
+     "title": "חוזרים להוגוורטס: כל מה שצריך לדעת על הסדרה החדשה של \"הארי פוטר\"",
+     "published": "2026-12-20T07:25+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "היום",
+     "url": "https://www.israelhayom.co.il/culture/tv/article/22100529",
+     "title": "הארי פוטר מגיע, אמילי נפרדת: 12 סדרות שעולות השבוע",
+     "published": "2026-12-20T07:50+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": [],
+   "note": "סקירות כלליות, אין חדש"
+  },
+  {
+   "cluster": "owner_tip_cast_not_read_books",
+   "found": "2026-12-20T17:35+00:00",
+   "status": "skipped",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "טיפ מאיתמר (הבעלים): ראיון שבו ג'ון לית'גו (דמבלדור) וניק פרוסט (האגריד) נשאלו על ציטוטים מהספרים, לא זיהו אותם, ואמרו שלא קראו את הספרים ולא צפו בסרטים. לדבריו גם פאפא אסיידו (סנייפ) אמר שלא קרא. לחפש את הראיון המקורי (וידאו או כתבה), לאמת מה בדיוק כל אחד אמר, ולהציע ידיעה לאישור.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "owner_tip_cast_not_read_books",
+    "title": "",
+    "sum": "",
+    "ticker": "",
+    "primary": "",
+    "check": "למצוא את הראיון המקורי; לאמת ציטוט מדויק לכל שחקן בנפרד"
+   },
+   "sources": [],
+   "embeds": [],
+   "note": "לא אומת: בכתבה של Geeks+Gamers מ-15.12 על תחרות הטריוויה (JOE) אין אמירה של לית'גו, פרוסט או אסיידו שלא קראו את הספרים – רק שלית'גו לא הכיר \"הורקרוקס\". נדרש הראיון המקורי"
+  },
+  {
+   "cluster": "mylod-interview",
+   "found": "2026-12-17T13:43+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "ראיון עומק חדש עם הבמאי הראשי מארק מילוד על משמעות הסדרה בעיניו.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "mylod-interview",
+    "title": "מארק מיילוד התייחס לחשיבותה של סדרת הארי פוטר בעולם",
+    "sum": "באינטראקציה תקשורתית, מארק מיילוד אמר כי הארי פוטר הוא כוח חיובי בעולם. הדברים משתלבים בהיערכות סביב הפקת סדרת הטלוויזיה של HBO. עבור קהילת המעריצים, ההתבטאות מספקת זווית ראייה ישירה של היוצרים על המורשת של הספר הראשון.",
+    "ticker": "מארק מיילוד אמר כי הארי פוטר הוא כוח חיובי בעולם",
+    "primary": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnF6ck10MXBUOVUzVThGbGhvWERCWVlpenJWSEVNSzloSGFIMUY3ZWY4M2pRNmpyckpPem5qMGhfTHRhRmFSVzV4QUhrS3FFa2tMV1VneG9tcGNMZENaZXRSblJ4cGczSTlLb0FLQWpyRVVXYjNOWkEwVFYxR0xNaUtTc3NNWkxvelFlNVdPMjc0Ym9SUHdTa25ySVVQaC1DU0ZsSkROMlZtdw?oc=5",
+    "check": "לוודא שהציטוט או הניסוח תואמים לחומר ושאין חריגה לספרים מתקדמים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Observer",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWnF6ck10MXBUOVUzVThGbGhvWERCWVlpenJWSEVNSzloSGFIMUY3ZWY4M2pRNmpyckpPem5qMGhfTHRhRmFSVzV4QUhrS3FFa2tMV1VneG9tcGNMZENaZXRSblJ4cGczSTlLb0FLQWpyRVVXYjNOWkEwVFYxR0xNaUtTc3NNWkxvelFlNVdPMjc0Ym9SUHdTa25ySVVQaC1DU0ZsSkROMlZtdw?oc=5",
+     "title": "Mark Mylod: ‘Harry Potter is a force for good in the world’",
+     "published": "2026-12-17T05:39+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    },
+    {
+     "name": "Comic Book Resources",
+     "url": "https://www.cbr.com/mark-mylod-harry-potter-season-1-interview/",
+     "title": "Harry Potter Director Mark Mylod Teases Dedication to the Books, Anya Taylor-Joy & Kit Harington",
+     "published": "2026-12-19T17:09+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": [],
+   "note": "עוד לא נקרא; לבדוק בריצת הבוקר",
+   "updated": "2026-12-19T17:52+00:00"
+  },
+  {
+   "cluster": "actor-cbeebies",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 2,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "אייטם חביב על שחקני הסדרה המשתתפים בתוכנית ילדים, קטן מכדי לקבל יותר מזה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "actor-cbeebies",
+    "title": "פאפה אסידו יקרא סיפור לילדים ב-CBeebies בחג המולד",
+    "sum": "השחקן פאפה אסידו, המגלם את פרופסור סוורוס סנייפ בסדרת הפנטזיה החדשה של HBO, ישתתף בתוכנית הסיפורים לילדים CBeebies Bedtime Stories של ה-BBC. אסידו יקרא את הספר \"The Beginner's\" בערב חג המולד ויביא קסם חגיגי לצופים הצעירים. לצידו בתוכנית תשתתף גם כוכבת \"דוקטור הו\" קארן גילאן, שתקרא סיפור ב-18 בדצמבר.",
+    "ticker": "כוכב סדרת הארי פוטר פאפה אסידו יקרא סיפור חג מולד בתוכנית CBeebies",
+    "primary": "https://www.radiotimes.com/tv/sci-fi/karen-gillan-paapa-essiedu-cbeebies-bedtime-newsupdate/",
+    "check": "לוודא שפאפה אסידו אכן מקריא בערב חג המולד וששמו מנוקד נכון בעברית."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Radio Times",
+     "url": "https://www.radiotimes.com/tv/sci-fi/karen-gillan-paapa-essiedu-cbeebies-bedtime-newsupdate/",
+     "title": "Doctor Who legend Karen Gillan and new Harry Potter TV series star confirmed for CBeebies Bedtime Stories",
+     "published": "2026-12-18T00:01+00:00",
+     "via": "הזנת האתר",
+     "primary": false,
+     "stats": null
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "cast-sorting",
+   "found": "2026-12-18T02:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "סרטון רשמי מאחורי הקלעים שבו השחקנים חושפים את הבתים שלהם בהוגוורטס.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "cast-sorting",
+    "title": "צוות השחקנים של הארי פוטר נחשף לבית ההוגוורטס שלו",
+    "sum": "סרטון רשמי שפרסמה HBO בערוץ היוטיוב שלה חושף את בתיהם בהוגוורטס של צוות השחקנים בסדרת הארי פוטר. החשיפה מגיעה לקראת בכורת הסדרה המקורית הארי פוטר ואבן החכמים, העולה לשירות הסטרימינג HBO Max בחג המולד הקרוב. ההכרזה מעניקה למעריצים רגע קליל ומעניין סביב שיוך השחקנים לבתים השונים.",
+    "ticker": "צוות השחקנים של סדרת הארי פוטר ב-HBO מגלה לאיזה בית בהוגוורטס הוא שייך",
+    "primary": "https://www.youtube.com/shorts/Gh5kWczoAWw",
+    "check": "לוודא את שם פלטפורמת השידור המדויקת ומועד העלייה המדויק בסרטון היוטיוב."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "HBO (יוטיוב)",
+     "url": "https://www.youtube.com/shorts/Gh5kWczoAWw",
+     "title": "The Harry Potter cast shares which Hogwarts House they would be sorted into. #HarryPotterHBO",
+     "published": "2026-12-17T21:00+00:00",
+     "via": "יוטיוב",
+     "primary": true,
+     "stats": null
+    }
+   ],
+   "embeds": []
   },
   {
    "cluster": "controversy-general",
@@ -3171,60 +3319,6 @@
     }
    ],
    "embeds": []
-  },
-  {
-   "cluster": "london-premiere",
-   "found": "2026-12-18T02:41+00:00",
-   "status": "dup",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "אזהרה רשמית של HBO למעריצים להתרחק מהאירוע בעקבות האיומים והמחאות.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "london-premiere",
-    "title": "דיווח: HBO קוראת למעריצים להתרחק מהבכורה בלונדון",
-    "sum": "רשת HBO הזהירה מעריצים שלא להגיע לאירוע הבכורה בלונדון בעקבות מחאות מתוכננות, כך לפי כותרת באתר Hollywood PQ. במקביל לכך, דווח כי הסופרת ג'יי קיי רולינג אישרה כי לא תנכח באירוע. מדובר בהתפתחות משמעותית המעידה על המתיחות סביב השקת הפרויקט בבירה הבריטית.",
-    "ticker": "לפי דיווח ב-Hollywood PQ, רשת HBO ביקשה ממעריצים שלא להגיע לבכורה בלונדון",
-    "primary": "",
-    "check": "לוודא האם קיימת הודעה רשמית של HBO למעריצים, ולבדוק באילו ערוצים אישרה רולינג את היעדרותה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Hollywood PQ",
-     "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN2lwU3F1RkY4TVRQUWl2VWdhVWU2Q2xjMWdFUDRVSjVZYkxILXktTlVZcE5RcURUOEdqSHZSNFBqNWFXX1hOdWQ1UERtd1FubnpUVlN2aWhkaDROYV9IVnBLaTY3X2lKdVAwbEdraWhxSE8waUZvNVBudFdIb01ZSXd1YnA5X0pXck1qS2NVYlRSdUc2X1FQcEhOWE9IdEljVmpuZm1xQVB4bnVfeFRLbmxLeEcyU0ZIYVlwZFdDVEY3aWpxcUZtTWJkMUZONHZuOUdWbTNxRU45U0ZS?oc=5",
-     "title": "HBO Warns Harry Potter Fans to Stay Away From London Premiere Following Protests as J.K. Rowling Confirms Her Absence",
-     "published": "2026-12-17T13:49+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "When In Manila",
-     "url": "https://www.wheninmanila.com/harry-potter-series-premieres-in-london-ahead-of-its-christmas-day-debut/",
-     "title": "“Harry Potter” Series Premieres in London Ahead of Its Christmas Day Debut",
-     "published": "2026-12-20T10:31+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "RTE.ie",
-     "url": "https://www.rte.ie/entertainment/2026/1217/1603212-toy-show-star-leo-earley-at-harry-potter-premiere/",
-     "title": "Toy Show star Leo Earley at Harry Potter premiere",
-     "published": "2026-12-20T10:12+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [],
-   "updated": "2026-12-20T11:07+00:00",
-   "note": "הבכורה כבר באתר"
   },
   {
    "cluster": "cast-defense",
@@ -4830,41 +4924,6 @@
    "embeds": []
   },
   {
-   "cluster": "radcliffe_mclaughlin_advice",
-   "found": "2026-12-20T04:26+00:00",
-   "status": "dup",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "הארי פוטר החדש חושף את העצות והתמיכה שקיבל ישירות מדניאל רדקליף.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "radcliffe_mclaughlin_advice",
-    "title": "דומיניק מקלפלין חושף את העצות שקיבל מדניאל רדקליף",
-    "sum": "דומיניק מקלפלין, שנבחר לגלם את הארי פוטר בסדרה של HBO, סיפר בריאיון על מכתב תמיכה שקיבל מקודמו בתפקיד, דניאל רדקליף, מיד לאחר פרסום הליהוק. עבור המעריצים מדובר ברגע מובהק של העברת השרביט, שבו רדקליף בחר להרגיע את השחקן בן ה-12 ולהתמקד בהתמודדות מאחורי הקלעים. לדברי מקלפלין, רדקליף הפציר בו ליהנות מהתהליך, להתחבר עם חברים ולשמור על יחסים חמים עם אנשי הצוות שמלווים את ההפקה.",
-    "ticker": "מקלפלין בן ה-12 שיתף במכתב מרדקליף: להפיק הנאה מהדרך ולהיות נחמד לצוות",
-    "primary": "https://www.zoomtventertainment.com/web-series/dominic-mclaughlin-shares-daniel-radcliffe-advice-harry-potter-reboot-article-156695268",
-    "check": "לאמת את כלי התקשורת המקורי שבו התראיין מקלפלין ולוודא את גילו המדויק בעת קבלת המכתב"
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Zoom TV",
-     "url": "https://www.zoomtventertainment.com/web-series/dominic-mclaughlin-shares-daniel-radcliffe-advice-harry-potter-reboot-article-156695268",
-     "title": "Dominic McLaughlin Shares Advice Received from Daniel Radcliffe for New Harry Potter Series",
-     "published": "2026-12-18T13:47+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [],
-   "note": "כפילות של ביקור רדקליף"
-  },
-  {
    "cluster": "sets-leavesden",
    "found": "2026-12-20T05:36+00:00",
    "status": "new",
@@ -4897,85 +4956,6 @@
     }
    ],
    "embeds": []
-  },
-  {
-   "cluster": "release-schedule",
-   "found": "2026-12-20T05:36+00:00",
-   "status": "dup",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 2,
-    "interesting": 1
-   },
-   "why": "חשיפת לוח השידורים המלא של HBO לעונות הבאות מעבר לשגרת השנה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "release-schedule",
-    "title": "מנכ\"ל HBO קבע: העונות של הארי פוטר לא ישודרו במתכונת שנתית",
-    "sum": "מנכ\"ל HBO, קייסי בלויס, מסר ל-Variety כי הרשת אינה מתכננת לשדר עונה חדשה של \"הארי פוטר\" בכל שנה, אך שואפת לשמור על מרווח של פחות משנתיים בין עונה לעונה. עבור קהל המעריצים, המשמעות היא שההמתנה בין חלקי העלילה של שבעת הספרים תהיה גמישה וממושכת יותר מזו שהייתה בימי סרטי הקולנוע. לפי הדיווחים, הסדרה תעלה לראשונה ב-25 בדצמבר 2026 עם שני פרקי בכורה שישודרו ב-HBO וב-HBO Max, ויפתחו את עיבוד הספר הראשון.",
-    "ticker": "קייסי בלויס הבהיר: הסדרה תעלה ב-25 בדצמבר 2026, אך העונות לא ישודרו מדי שנה",
-    "primary": "",
-    "check": "לאמת את הציטוט המקורי של קייסי בלויס מתוך הריאיון ב-Variety ואת מועד עליית הפרקים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "bsinews.id",
-     "url": "https://bsinews.id/en/hbo-harry-potter-release-schedule",
-     "title": "HBO Sets Harry Potter Series Release Schedule Ahead of Christmas Debut",
-     "published": "2026-12-20T04:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "Demokratis.co.id",
-     "url": "https://demokratis.co.id/en/hbo-harry-potter-release-schedule",
-     "title": "HBO Sets Harry Potter Season Schedule Beyond Annual Releases",
-     "published": "2026-12-20T03:05+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [],
-   "note": "ציטוט ישן: Variety מ-30.3.2026 (בלויס בראיון ל-Times)"
-  },
-  {
-   "cluster": "rowling-books",
-   "found": "2026-12-20T05:36+00:00",
-   "status": "dup",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "הצהרה רשמית לכאורה על ספרים חדשים של רולינג ב-2027 (דורש אימות נוסף בשל מקורות צד שלישי).",
-   "spoiler": false,
-   "draft": {
-    "cluster": "rowling-books",
-    "title": "ג'יי קיי רולינג אישרה: שני ספרי הארי פוטר חדשים יגיעו ב-2027",
-    "sum": "לפי דיווח באתר Comic Book Resources, הסופרת ג'יי קיי רולינג אישרה כי שני ספרי \"הארי פוטר\" חדשים צפויים לראות אור במהלך שנת 2027. עבור קוראי הסדרה מדובר בבשורה מסקרנת על התרחבות עולם הקוסמים בספרות, במקביל לעבודה על העיבוד הטלוויזיוני החדש. נכון לעכשיו, הידיעה אינה כוללת פרטים נוספים על עלילת הספרים הצפויים או על הפורמט שבו יפורסמו.",
-    "ticker": "דיווח: ג'יי קיי רולינג אישרה כי שני ספרי הארי פוטר חדשים יראו אור ב-2027",
-    "primary": "",
-    "check": "לאמת היכן ומתי ג'יי קיי רולינג אישרה את הדברים, ומה מהות הספרים המוזכרים בדיווח של CBR."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Comic Book Resources",
-     "url": "https://www.cbr.com/jk-rowling-pocket-potter-book-releases-2027/",
-     "title": "J.K. Rowling Confirms Two New Harry Potter Books Coming in 2027",
-     "published": "2026-12-19T18:30+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [],
-   "note": "הוכרז באוקטובר 2026 (Pocket Potters), לא חדש"
   },
   {
    "cluster": "lox-pratt-advice",
@@ -5171,50 +5151,6 @@
    "embeds": []
   },
   {
-   "cluster": "trio-casting-process",
-   "found": "2026-12-20T11:07+00:00",
-   "status": "dup",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "ראיון עומק חדש עם היוצרים על תהליך הליהוק המפרך של השלישייה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "trio-casting-process",
-    "title": "החיפוש אחר השלישייה: מעל 40 אלף ילדים נבחנו לסדרת HBO",
-    "sum": "תהליך האיתור של כוכבי סדרת \"הארי פוטר\" החדשה כלל בחינה של יותר מ-40 אלף מועמדים, לפי דיווח בעיתון הגרדיאן. עבור קהילת המעריצים מדובר בחשיפה ראשונה להיקף המאמצים העצום בדרך למציאת השחקנים שייכנסו לנעליהם של הארי, רון והרמיוני. לפי הדיווח, גורמים בענף ציינו כי שיטות איתור הכישרונות הצעירים עברו שינוי יסודי מאז ימי הסרטים המקוריים לקראת השקת הסדרה בחג המולד. בנוסף, חשבון הפייסבוק של abscbnNEWS התייחס לדבריהם של פרנצ'סקה גרדינר ומארק מיילוד בנוגע לבחירת השלישייה המובילה.",
-    "ticker": "דיווח בגרדיאן: עשרות אלפי מועמדים נבחנו לתפקידי הארי, רון והרמיוני בסדרה",
-    "primary": "",
-    "check": "לאמת את המקור לציטוט על 40 אלף הנבחנים והאם מדובר בנתון רשמי מטעם מלהקי ההפקה"
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/abscbnNEWS/posts/francesca-gardiner-mark-mylod-on-picking-the-new-harry-ron-and-hermione/1825154562993125/",
-     "title": "Francesca Gardiner, Mark Mylod on picking the new 'Harry, Ron, and Hermione'",
-     "published": "2026-12-20T09:30+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/20/harry-potter-hbo-series-child-actors-casting-daniel-radcliffe-owen-cooper",
-     "title": "The magical - and gruelling - journey to find the next Daniel Radcliffe: ‘I think we stopped counting at 40,000’",
-     "published": "2026-12-20T10:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [],
-   "note": "נתון 40 אלף נבחנים פורסם כבר באפריל 2026"
-  },
-  {
    "cluster": "boycott-protests",
    "found": "2026-12-20T11:07+00:00",
    "status": "new",
@@ -5376,50 +5312,6 @@
     }
    ],
    "embeds": []
-  },
-  {
-   "cluster": "radcliffe-advice",
-   "found": "2026-12-20T11:07+00:00",
-   "status": "dup",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "הארי החדש (דומיניק מקלפלין) חושף את העצות שקיבל מדניאל רדקליף.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "radcliffe-advice",
-    "title": "הארי להארי: דניאל רדקליף העניק עצות לדומיניק מקלפלין",
-    "sum": "דומיניק מקלפלין, שנבחר לגלם את הארי פוטר בסדרה של HBO, חשף את העצות שקיבל מדניאל רדקליף, שגילם את הדמות בסרטים המקוריים, לפי דיווחים בהודו. רדקליף התייחס גם לשאלת מעורבותו בהפקה החדשה והבהיר שלא ירדוף כרוח רפאים את העיבוד המחודש. עבור מעריצים רבים, הקשר בין שני השחקנים מסמן מעין העברת שרביט רשמית לקראת הדור הבא של עולם הקוסמים.",
-    "ticker": "דניאל רדקליף העניק עצות למחליפו דומיניק מקלפלין לקראת סדרת הארי פוטר ב-HBO",
-    "primary": "",
-    "check": "לאמת את הציטוטים המדויקים מתוך הריאיון המקורי שבו דיבר מקלפלין על שיחתו עם רדקליף."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Hindustan Times",
-     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNdTFha3YzLWhqNzVoQkNkR0lSWXAzWWhGaUkzVWFoeG9oeS1jeUpVeEZsRVhwaDBlRUdjRkx3bWYwWnZydUl1dEl0RWxoenY1bG9fbEFzQ2VQdFlaVDV3WEEzeUtjZHRDRXAxUTI1SVlaa1g4R3VNbVZrY1Bjb0RZOHdrc0NvNGVRc0k4TDBBeHE0c21scFZrYUNYV2xSZzR3QVZjRUZ4Y2FhdFlvd0Q5WVpXaGoxRWhISjNDeUtPMWltWmJRX1BIOXpZbVRlQTc3UzRqVW1aRFlzd2tDZG1tMHNHOWlvLVRycWxXNWtsSnpyUnlmU2txR25fRXJ4Qm5PNVNQcE5HTzloLXdFT2dUUUlRaVQtM3FpTDFxLTU3WXN1ZzdtaktPcHZYWm7SAbICQVVfeXFMT05Vd0cweXNyTVBralFtYnRraUN6TTI4cVlNVjhDN2dtRFdkWWUtRkcyNjFIdmJrZjdsUFdnOFJVSk1ZS0Z5MlI2UkRuNFRsQjJJa3E5WHdoaXVlOXNDSmQya1N3T2FRSUVCcjZQN1RWZzdIeVZfODVSNGFJQ2FlUTFOTzBEQmp2TnRUb1h1QUdJaC1LOWNsV3pnUDU3d1EtSW9zRVlycjZkZHpSd0FmaTY4T1g2VmNPaFczeWhKdTlkOWtsZVZpVENrb2ktWjB0a1dnczczMlQ3bVR0YXIwUWJ3VnNJMjAxMmYxd2s1X3RBUDU0RFZ4dXVtTVVFaDhqOEhFUjNuYTN3LWZQckxyOW5TQkNsVTBXTkNJNExLRWVRcF9HaEdkSWVjblhfdFhHbjRn?oc=5",
-     "title": "New Harry Potter Dominic McLaughlin reveals OG Harry Daniel Radcliffe's advice to him | Web Series",
-     "published": "2026-12-18T12:03+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "Outlook India",
-     "url": "https://www.outlookindia.com/art-entertainment/daniel-radcliffes-advice-to-new-harry-potter-star-dominic-and-why-he-wont-be-a-specter-in-the-reboot",
-     "title": "Daniel Radcliffe's Advice To New Harry Potter Star Dominic And Why He Won't Be A ‘Specter’ In The Reboot",
-     "published": "2026-12-18T14:58+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [],
-   "note": "כפילות של ביקור רדקליף"
   },
   {
    "cluster": "character-adaptation",
@@ -5599,50 +5491,6 @@
     }
    ],
    "embeds": []
-  },
-  {
-   "cluster": "israel-coverage",
-   "found": "2026-12-20T11:07+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "סיכום וכתבת השקה מרכזית באתר חדשות ישראלי (YNET) לקראת עליית הסדרה - זווית ישראלית חשובה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "israel-coverage",
-    "title": "כלי תקשורת בישראל מדווחים על עליית סדרת הארי פוטר",
-    "sum": "אתרי החדשות Ynet ו-ישראל היום פרסמו בימים האחרונים סקירות לקראת עליית סדרת הטלוויזיה החדשה של הארי פוטר ב-HBO. דיווחים אלו מציגים לקהל הישראלי את כל הפרטים המרכזיים על הפרויקט המסקרן שחוזר אל הוגוורטס. סיקור זה חשוב למעריצים המקומיים המבקשים להתעדכן בכל הפרטים לקראת שידור הסדרה.",
-    "ticker": "הכותרות בישראל נערכות לחזרת הארי פוטר למסך בסדרת הטלוויזיה החדשה",
-    "primary": "",
-    "check": "לוודא את נכונות הקישורים לכתבות המקור באתרים Ynet ו-ישראל היום לפני הפרסום."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "YNET",
-     "url": "https://www.ynet.co.il/entertainment/article/r1xor4neqe",
-     "title": "חוזרים להוגוורטס: כל מה שצריך לדעת על הסדרה החדשה של \"הארי פוטר\"",
-     "published": "2026-12-20T07:25+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "היום",
-     "url": "https://www.israelhayom.co.il/culture/tv/article/22100529",
-     "title": "הארי פוטר מגיע, אמילי נפרדת: 12 סדרות שעולות השבוע",
-     "published": "2026-12-20T07:50+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [],
-   "note": "סקירות כלליות, אין חדש"
   },
   {
    "cluster": "general-overview",
@@ -5971,71 +5819,139 @@
    "embeds": []
   },
   {
-   "cluster": "owner_tip_cast_not_read_books",
-   "found": "2026-12-20T17:35+00:00",
-   "status": "skipped",
-   "level": "כותרת",
+   "cluster": "john-lithgow-backlash",
+   "found": "2026-12-20T20:16+00:00",
+   "status": "new",
+   "level": "ידיעה",
    "scores": {
-    "new": 2,
+    "new": 1,
     "important": 1,
     "interesting": 2
    },
-   "why": "טיפ מאיתמר (הבעלים): ראיון שבו ג'ון לית'גו (דמבלדור) וניק פרוסט (האגריד) נשאלו על ציטוטים מהספרים, לא זיהו אותם, ואמרו שלא קראו את הספרים ולא צפו בסרטים. לדבריו גם פאפא אסיידו (סנייפ) אמר שלא קרא. לחפש את הראיון המקורי (וידאו או כתבה), לאמת מה בדיוק כל אחד אמר, ולהציע ידיעה לאישור.",
+   "why": "ג'ון לית'גו מגיב לראשונה ובאופן רשמי לביקורת הציבורית ולסערת רולינג סביב ליהוקו לדמבלדור.",
    "spoiler": false,
    "draft": {
-    "cluster": "owner_tip_cast_not_read_books",
-    "title": "",
-    "sum": "",
-    "ticker": "",
-    "primary": "",
-    "check": "למצוא את הראיון המקורי; לאמת ציטוט מדויק לכל שחקן בנפרד"
+    "cluster": "john-lithgow-backlash",
+    "title": "ג'ון לית'גו מצהיר שלא שקל לפרוש מהסדרה של HBO",
+    "sum": "השחקן ג'ון לית'גו, המגלם את פרופסור אלבוס דמבלדור בסדרת הטלוויזיה החדשה של HBO המבוססת על ספריה של ג'.ק. רולינג, הבהיר כי מעולם לא שקל לעזוב את הפרויקט עקב ביקורת. לדבריו, מרגע שהתחייב לתפקיד, הוא נשאר מחויב אליו לחלוטין. יוצרת הסדרה פרנצ'סקה גרדינר והשחקנים הנוספים, הכוללים את דומיניק מקלאפלין בתפקיד הארי פוטר, ערבלה סטנטון כהרמיוני גריינג'ר ואלייסטר סטאוט כרון וויזלי, נחשפו יחד עם הצצה מאחורי הקלעים לעונה הראשונה הנקראת הארי פוטר ואבן החכמים. הסדרה תעבד כל אחד משבעת הספרים לעונה נפרדת.",
+    "ticker": "ג'ון לית'גו מבהיר: לא שקלתי לעזוב את תפקיד דמבלדור בסדרת הארי פוטר של HBO",
+    "primary": "https://parade.com/news/john-lithgow-insists-never-considered-quitting-hbo-harry-potter-backlash-committed",
+    "check": "לוודא את גילו של השחקן ואת שמות יתר שחקני הליהוק הראשיים."
    },
-   "sources": [],
-   "embeds": [],
-   "note": "לא אומת: בכתבה של Geeks+Gamers מ-15.12 על תחרות הטריוויה (JOE) אין אמירה של לית'גו, פרוסט או אסיידו שלא קראו את הספרים – רק שלית'גו לא הכיר \"הורקרוקס\". נדרש הראיון המקורי"
+   "_material": null,
+   "sources": [
+    {
+     "name": "Parade Magazine",
+     "url": "https://parade.com/news/john-lithgow-insists-never-considered-quitting-hbo-harry-potter-backlash-committed",
+     "title": "John Lithgow Insists He Never Considered Quitting HBO’s ‘Harry Potter’ Over Backlash: ‘Once I Committed to It, I Committed to It’",
+     "published": "2026-12-20T17:58+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "excerpt": ""
+    },
+    {
+     "name": "Cinema Express",
+     "url": "https://www.cinemaexpress.com/english/news/2026/Dec/20/john-lithgow-on-hbos-harry-potter-there-was-this-brand-new-thread-of-harry-potter-that-had-never-been-dramatized",
+     "title": "John Lithgow on HBO's Harry Potter: 'There was this brand new thread of Harry Potter that had never been dramatized'",
+     "published": "2026-12-20T16:58+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null,
+     "excerpt": "Copied The makers of HBO's Harry Potter have unveiled a behind-the-scenes look at the first season of the upcoming series, titled Harry Potter and the Philosopher’s Stone , based on the UK name of the eponymous novel. \"Being brought into this fabulous project took my breath away. Everybody was thrilled. There was this brand new thread of Harry Potter that had never been dramatized,\" said John Lithgow, who stars as Hogwarts' headmaster Professor Albus Dumbledore. Meanwhile, creator Francesca Gardiner, said, \"With a story that is so beloved, the stakes are pretty high, aren’t they? At every stage of my life, I have read and reread these books. So I’m a proper Potter nerd.\" She added, \"We get the opportunity to be inside the girls’ dormitories, be inside the staff room, peer around the corner a little bit at other characters that populate this world. It means that we can pull out little moments, little Easter eggs for the fans. I think I will look back and just be astonished. I was lucky enough to be a part of it.\" The cast of the series includes Dominic McLaughlin as Harry Potter, Arabella Stanton as Hermione Granger, Alastair Stout as Ron Weasley, Janet McTeer as Minerva McGonagall, Paapa Essiedu as Severus Snape, Nick Frost as Rubeus Hagrid, Rory Wilmot as Neville Longbottom, and Lox Pratt as Draco Malfoy. The upcoming series is set to premiere on JioHotstar on Christmas Day. View this post on Instagram A post shared by Harry Potter (@harrypotter)"
+    },
+    {
+     "name": "Female First",
+     "url": "https://www.femalefirst.co.uk/celebrity/john-lithgow-confident-can-play-dumbledore-almost-90-1455482.html",
+     "title": "John Lithgow confident he can play Dumbledore until he's almost 90",
+     "published": "2026-12-20T20:01+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "excerpt": "John Lithgow is determined to \"make it\" to the end of the Harry Potter TV series. John Lithgow will be almmost 90 when Harry Potter finishes filming The veteran actor plays Hogwarts headmaster Albus Dumbledore in the new HBO adaptation of JK Rowling's beloved books, but at 81, he is considerably older than Richard Harris, who was 70 when he first appeared in the role in Harry Potter and the Philosopher's Stone, and Michael Gambon, who was 63 when he made his debut in the part after Harris passed away. However, neither John nor the producers have any doubts about his ability to pull off the demanding role in the series, which will feature one of the seven books per season. He told The Sunday Times' Culture magazine: \"Oh my God, I didn’t even know that. \"You pass 80 and you don’t get a lot of job offers. This takes me almost to the age of 90. I didn’t think, ‘I’ll never make it to that old.’ They had faith that I still had plenty of pep and all the skills I needed to learn all my lines and not bump into the furniture. \"Acting is plenty of exercise, and I swim and I walk. I just did four months on Broadway in the most taxing role of my career [playing Roald Dahl in Giant]. I lost 15lb — I was in amazing shape by the end of that. So I’m going to make it, I’ve just decided.\" Lead director Mark Mylod insisted: \"John Lithgow is going to outlive all of us.\" Showrunner Francesca Gardiner added: \"He’s so sprightly! \"I don’t know if you can see my boots. These are the same boots that Dumbledore wears. So he’s not only doing everything with complete gusto, he’s also doing it in slim high heels.\" In preparing for his performance, John has \"paid no attention\" to the versions of Dumbledore played by Harris and Gambon. He said: \"I saw the first half of the first film — that’s all I wanted to see. I didn’t want to be informed by them — Gambon is an idol of mine. We have the same birthday [19 October]. When I discovered that, I thought, ‘Whoa, there’s something here.’\" For the movies"
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "אינסטגרם",
+     "url": "https://www.instagram.com/reel/DhGR3dLRwc3",
+     "text": "View this post on Instagram A post shared by Harry Potter (@harrypotter)",
+     "account": "@harrypotter"
+    }
+   ]
+  },
+  {
+   "cluster": "kit-harington-season2",
+   "found": "2026-12-20T20:16+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "הבמאי מספק התייחסות ראשונה לתפקידו של קיט הרינגטון בעונה 2.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "kit-harington-season2",
+    "title": "לפי דיווח: במאי 'הארי פוטר' התייחס לתפקיד של קיט הרינגטון בעונה 2",
+    "sum": "לפי דיווח באתר ScreenRant מדצמבר 2026, במאי סדרת הטלוויזיה של 'הארי פוטר' סיפק התייחסות ראשונית לתפקידו של קיט הרינגטון בעונה השנייה. על פי הדיווח, ההתייחסות קושרת את השחקן לדמותו של גילדרוי לוקהרט ולבמאי מארק מיילוד לקראת המשך הסדרה. בשלב זה לא נמסרו פרטים רשמיים נוספים או אישור מטעם ההפקה בנוגע לליהוק המדובר.",
+    "ticker": "לפי דיווח ב-ScreenRant: במאי 'הארי פוטר' התייחס לתפקיד של קיט הרינגטון בעונה השנייה",
+    "primary": "",
+    "check": "יש לאמת את תוכן דבריו המלאים של הבמאי מארק מיילוד ולוודא האם קיט הרינגטון אכן מועמד או לוהק לתפקיד לוקהרט על ידי HBO."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "url": "https://screenrant.com/harry-potter-season-2-kit-harington-gilderoy-lockhart-mark-mylod/",
+     "title": "Kit Harington’s Harry Potter Season 2 Role Gets Early Verdict From Director",
+     "published": "2026-12-20T14:36+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "excerpt": "Add on Google Sign in Sign in now Close TV Submenu TV News TV Features TV Reviews Network TV Movies Submenu Movie News Movie Features Movie Reviews Gaming Submenu GTA 6 Gaming News Gaming Guides Gaming Reviews Comics Books Interviews Sign in Newsletter Add on Google Array Copyright © 2026 screenrant.com --> Menu Like Follow Followed Thread More Action MCU Hub 2026 Screen Awards Winter Movie Preview Winter TV Preview Exclusives Best on Streaming SR Database Network TV Schedule Add on Google Sign in Sign in now MCU Hub 2026 Screen Awards Winter Movie Preview Winter TV Preview Exclusives Best on Streaming SR Database Network TV Schedule Close Kit Harington’s Harry Potter Season 2 Role Gets Early Verdict From Director Kit Harington at the 2026 Disney Upfront Kit Harington at the 2026 Disney Upfront By Rianna de Bono-Smith Published Dec 20, 2026, 9:36 AM EST Rianna is the Movie News Editor for ScreenRant. After earning her BA in Film Studies, she began her career as an entertainment writer, contributing to several publications before joining ScreenRant. Her dissertation on the impact of streaming on traditional cinema sharpened her focus on the ever-evolving world of film and media. With 10 years in the industry, Rianna continues to cover the stories she loves while also advocating for awareness and representation of rare disabilities, such as Moebius Syndrome, which she lives with. Sign in to your ScreenRant account Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap Kit Harington's role in Harry Potter season 2 gets an early verdict. HBO is starting its Harry Potter adaptation with season 1 titled Harry Potter and the Philosopher's Stone , based on the 1997 novel. It is developed by showrunner Francesca Gardiner, with Mark Mylod directing and Hans Zimmer composing the score for the magical series. Eight episodes of Harry Potter "
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "johnny-flynn-lucius",
+   "found": "2026-12-20T20:16+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "הצצה ראשונה לתלבושת ולדמות של ג'וני פלין בתור ליוסיוס מאלפוי.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "johnny-flynn-lucius",
+    "title": "הצצה ראשונה לג'וני פלין בתור ליושיוס מאלפוי ב-HBO",
+    "sum": "חשבון הרשת @FantasyUpdated פרסם מראה ראשון של השחקן ג'וני פלין בתפקיד ליושיוס מאלפוי לצד לוקס פראט כדראקו מאלפוי בסדרת הארי פוטר של HBO. הפרסום מציג את השחקנים בהתאמה לדמויות המוכרות מעולם הקסמים. הפרויקט החדש מבוסס על הספר הראשון בסדרה, הארי פוטר ואבן החכמים.",
+    "ticker": "תיעוד ראשון ברשת: ג'וני פלין כליושיוס מאלפוי בסדרת הארי פוטר של HBO",
+    "primary": "",
+    "check": "לאמת את אמינות התמונה שפורסמה ברשת ואת אישורו הרשמי של האתר המקור."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Digg",
+     "url": "https://digg.com/entertainment/0ng9gpm7",
+     "title": "TheScreenPulse shares a ‘first look’ at Johnny Flynn as Lucius Malfoy",
+     "published": "2026-12-20T17:16+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "excerpt": "Digg Toggle Sidebar Home Technology Gaming Entertainment World & Business Science Sports AI Home Home Technology Technology Gaming Gaming Entertainment Entertainment World & Business World & Business Science Science Sports Sports AI AI Home Home Technology Technology Gaming Gaming Entertainment Entertainment World & Business World & Business Science Science Sports Sports AI AI TheScreenPulse shares a ‘first look’ at Johnny Flynn as Lucius Malfoy · Digg Entertainment Report TheScreenPulse shares a ‘first look’ at Johnny Flynn as Lucius Malfoy ComicBook bills its post as a first look at Johnny Flynn in HBO’s Harry Potter adaptation. digg it 55 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 FU FP YA 7 Sources , , TLDR TheScreenPulse and ComicBook have shared what they describe as a first look at Johnny Flynn as Lucius Malfoy in HBO’s Harry Potter series. ComicBook names the project Harry Potter and the Philosopher’s Stone. 214 likes Image: @FantasyUpdated on X 3h ago first seen 3h ago 214 likes 2 comments 13 saves 26 reposts 2 comments 13 saves 26 reposts Featured Source 7 Sources @FantasyUpdated First look at Johnny Flynn as Lucius Malfoy alongside Lox Pratt as Draco Malfoy in HBO’s ‘HARRY POTTER’. Premieres December 25 on HBO and HBO Max. 3h @portalhpotterbr 🚨NOVAS IMAGENS OFICIAS DA SÉRIE HARRY POTTER!!! Finalmente, podemos ver Lucius Malfoy caracterizado pela primeira vez na série! 3h @yamilVII Why tf did they make Lucius Malfoy look like Albert Wesker 🤦🏽 the more I see of this show the more I'm like why \"fix\" things that Arent broken why not just expand on things you haven't shown in the movies and keep everything from the movies the Same and just add new sets etc 3h MM SC CO CC and 4 more 7 Sources @FantasyUpdated First look at Johnny Flynn as Lucius Malfoy alongside Lox Pratt as Draco Malfoy in HBO’s ‘HARRY POTTER’. Premieres December 25 on HBO and HBO Max. 3h @portalhpotterbr 🚨NOVAS IMAGENS OFICIAS DA SÉRIE HARRY POTTER!!! Finalmente, podemos ver Lucius Malfoy caracte"
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "Emma Watson sparks outrage with 'bitter' gesture towards new Hermione actress ahead of HBO Harry Potter debut",
-   "source": "GB News",
-   "why": "דיווח משוכפל על אותה סערת רשת סביב הפוסט של אמה ווטסון."
-  },
-  {
-   "title": "Sarah Little",
-   "source": "TVLine",
-   "why": "דף כתב ללא כל תוכן עיתונאי."
-  },
-  {
-   "title": "HBO’s Harry Potter starts with two episodes on Christmas Day",
-   "source": "UrduPoint",
-   "why": "ידיעה ממוחזרת על שידור שני פרקים בבכורה שכבר מופיעה באתר."
-  },
-  {
-   "title": "Lahore Bridal Couture Week: Who’s on the final-day lineup?",
-   "source": "UrduPoint",
-   "why": "אירוע אופנה בפקיסטן שאינו קשור להארי פוטר."
-  },
-  {
-   "title": "Umera Ahmed to release Dar-e-Nijaat novel after TV finale",
-   "source": "UrduPoint",
-   "why": "חדשות ספרותיות מפקיסטן שאינן קשורות לעולם הארי פוטר."
-  },
-  {
-   "title": "Paapa Essiedu's Snape Receives Roaring Applause at HBO Harry Potter Premiere",
-   "source": "AOL.com",
-   "why": "כבר דווח בהרחבה על התשואות לסנייפ בבכורה בלונדון."
-  },
-  {
-   "title": "Weekend Watch: One reason why you shouldn't hate Avengers: Doomsday (yet).",
-   "source": "Mamamia",
-   "why": "עוסק בסרטי מארוול ואינו קשור לסדרה או לעולם הארי פוטר."
-  },
-  {
-   "title": "Nadia Afgan on why Shadaan Gujri’s popularity surprised her",
-   "source": "UrduPoint",
-   "why": "לא קשור כלל להארי פוטר."
-  },
   {
    "title": "Tori Spelling remembers her 90210 TV dad Michael Durrell",
    "source": "UrduPoint",
@@ -6295,7 +6211,47 @@
    "title": "The Rookie Season 9: Release Date, Trailer, Cast Changes and How to Watch",
    "source": "Readers Fusion",
    "why": "עוסק בסדרה אחרת לחלוטין (The Rookie)."
+  },
+  {
+   "title": "40 Things I Discovered Behind the Scenes of HBO’s New Harry Potter Series (Wait, Dolly Parton Was a Witch?!)",
+   "source": "Capsule NZ",
+   "why": "סיכום מאחורי הקלעים שממחזר מידע שכבר דווח על דולי פרטון."
+  },
+  {
+   "title": "Harry Potter and Fantastic Beasts Movies, Ranked",
+   "source": "Silver Screen Riot",
+   "why": "דירוג סרטים ישן שלא קשור לסדרת הטלוויזיה של HBO."
+  },
+  {
+   "title": "John Lithgow declares 'genius is genius' as he defends 'Harry Potter' role",
+   "source": "Geo News",
+   "why": "כותרת חוזרת הממחזרת את אותן אמירות של ג'ון לית'גו שכבר דווחו."
+  },
+  {
+   "title": "Harry Potter actor reveals he'd never quit TV series - amid JK Rowling backlash",
+   "source": "The Sun",
+   "why": "דיווח צהובוני נוסף על אותה אמירה של לית'גו בהתייחס לחרם על רולינג."
+  },
+  {
+   "title": "Aussie sports club calls for Hollywood boycott",
+   "source": "The Daily Telegraph",
+   "why": "קריאה שולית לחרם באוסטרליה שאינה קשורה ישירות להפקת הסדרה."
+  },
+  {
+   "title": "Death in Paradise full cast list for Christmas Special 2026 starring Don Gilet",
+   "source": "North Wales Chronicle",
+   "why": "כתבה על סדרה אחרת לחלוטין (Death in Paradise)."
+  },
+  {
+   "title": "Happu Ki Ultan Paltan Cast Real Names, Episode Timing and Salary",
+   "source": "ReadersFusion",
+   "why": "סדרה הודית לא קשורה."
+  },
+  {
+   "title": "'Yellowstone' & 'Marshals' Are Good, but This 10-Episode Crime Thriller Is a #1 Streaming Hit",
+   "source": "MovieWeb",
+   "why": "כתבה על סדרת מתח שאינה קשורה להארי פוטר."
   }
  ],
- "updated": "2026-12-20T17:29+00:00"
+ "updated": "2026-12-20T20:16+00:00"
 }
