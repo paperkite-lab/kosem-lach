@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>פרומפטר</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#000;color:#fff;font-family:-apple-system,"SF Hebrew","Noto Sans Hebrew",Arial,sans-serif;overflow:hidden;overscroll-behavior:none}
+video#cam{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1);background:#111}
+body.nomirror video#cam{transform:none}
+#prompt{position:fixed;top:env(safe-area-inset-top);left:0;right:0;height:var(--ph,34vh);overflow:hidden;
+  background:linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.55));-webkit-mask-image:linear-gradient(#000 70%,transparent)}
+#scroll{padding:18px 22px 60vh;will-change:transform}
+#scroll p{font-size:var(--fs,30px);line-height:1.35;font-weight:700;margin-bottom:.9em;text-shadow:0 1px 3px #000}
+#scroll p.cam{color:#e2a53c}
+#marker{position:fixed;top:calc(env(safe-area-inset-top) + 18px);right:4px;width:4px;height:calc(var(--fs,30px)*1.35);background:#e2a53c;border-radius:2px;opacity:.8}
+#bar{position:fixed;left:0;right:0;bottom:0;padding:12px 14px calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:10px;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+button{font:inherit;color:#fff;background:rgba(40,40,40,.8);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 12px;font-size:15px}
+#rec{width:74px;height:74px;border-radius:50%;background:transparent;border:4px solid #fff;padding:0;display:flex;align-items:center;justify-content:center}
+#rec i{display:block;width:56px;height:56px;border-radius:50%;background:#e5383b;transition:.2s}
+body.recording #rec i{width:28px;height:28px;border-radius:6px}
+.side{display:flex;flex-direction:column;gap:8px;min-width:92px}
+#time{position:fixed;top:calc(env(safe-area-inset-top) + var(--ph,34vh) + 8px);left:12px;font-size:14px;background:rgba(229,56,59,.9);padding:3px 9px;border-radius:8px;display:none;direction:ltr}
+body.recording #time{display:block}
+#count{position:fixed;inset:0;display:none;align-items:center;justify-content:center;font-size:140px;font-weight:800;color:#e2a53c;text-shadow:0 4px 20px #000}
+#panel,#done{position:fixed;inset:0;background:rgba(10,12,15,.96);display:none;flex-direction:column;padding:calc(20px + env(safe-area-inset-top)) 18px calc(20px + env(safe-area-inset-bottom));gap:12px;overflow:auto}
+#panel.open,#done.open{display:flex}
+textarea{flex:1;min-height:40vh;width:100%;background:#1b2128;color:#fff;border:1px solid #333;border-radius:12px;padding:12px;font:inherit;font-size:17px;line-height:1.5}
+label{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:16px}
+input[type=range]{flex:1}
+h2{font-size:20px;color:#e2a53c}
+.hint{font-size:14px;color:#bab1a9;line-height:1.5}
+#preview{width:100%;max-height:55vh;border-radius:12px;background:#000}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row button{flex:1}
+.gold{background:#e2a53c;color:#1b2128;border:0;font-weight:700}
+#err{position:fixed;inset:0;display:none;align-items:center;justify-content:center;text-align:center;padding:30px;font-size:18px;line-height:1.6;background:#111}
+</style>
+</head>
+<body>
+<video id="cam" playsinline autoplay muted></video>
+<div id="prompt"><div id="scroll"></div></div>
+<div id="marker"></div>
+<div id="time">00:00</div>
+<div id="count"></div>
+<div id="bar">
+  <div class="side"><button id="pause">⏸ עצירה</button><button id="restart">⟲ להתחלה</button></div>
+  <button id="rec" aria-label="הקלטה"><i></i></button>
+  <div class="side"><button id="faster">מהר יותר</button><button id="slower">לאט יותר</button><button id="settings">⚙ הגדרות</button></div>
+</div>
+
+<div id="panel">
+  <h2>הגדרות</h2>
+  <label>גודל טקסט <input type="range" id="fs" min="20" max="54" step="1"></label>
+  <label>מהירות <input type="range" id="sp" min="10" max="120" step="1"></label>
+  <label>גובה אזור הטקסט <input type="range" id="ph" min="20" max="60" step="1"></label>
+  <label>מראה (תמונת מראה בתצוגה) <input type="checkbox" id="mir"></label>
+  <p class="hint">כל שורה היא משפט. שורה שמתחילה ב־# מופיעה בזהב, לסימון קטע שמצלמים עם הפנים.</p>
+  <textarea id="txt"></textarea>
+  <div class="row"><button id="reset">טקסט מקורי</button><button class="gold" id="close">שמירה וחזרה</button></div>
+</div>
+
+<div id="done">
+  <h2>ההקלטה מוכנה</h2>
+  <video id="preview" playsinline controls></video>
+  <p class="hint">"שמירה" פותחת את תפריט השיתוף של הטלפון: בוחרים "שמירת סרטון" והוא נכנס לתמונות. אפשר גם לשלוח משם ישר לצ'אט.</p>
+  <div class="row"><button class="gold" id="save">שמירה</button><button id="dl">הורדה לקבצים</button></div>
+  <div class="row"><button id="again">הקלטה חדשה</button></div>
+</div>
+<div id="err"></div>
+
+<script>
+const DEFAULT=`# תראו את האוצר החדש שלי.
+# בניתי אתר. קוראים לו "קוסם לך?", והוא עוקב אחרי סדרת הארי פוטר החדשה של HBO, בעברית.
+הנה מה יש בו.
+למעלה יש ספירה לאחור לבכורה, וכותרת ראשית שמתחלפת כל יום.
+ברצועת "דואר ינשופים" רצים העדכונים האחרונים.
+ב"שורה התחתונה" רואים מה אוהבים בסדרה, על מה מתלוננים, ומה עוד לא ידוע.
+יש מד התלהבות לכל טריילר, ואתם יכולים להצביע ולתת ציון בעצמכם.
+בעמוד הביקורות: מה המבקרים בעולם כותבים, בעד ונגד, עם מקורות.
+בעמוד הליהוקים: מי מגלם את מי, ואיך הבחירה התקבלה.
+ציר הזמן מסדר הכול, מההכרזה ועד הבכורה.
+ומי שלא מכיר בכלל, מתחיל כאן: הדמויות והמושגים, בלי ספוילרים.
+# והכול מתעדכן כמה פעמים ביום. הקישור בפרופיל. קוסם לך?`;
+const $=id=>document.getElementById(id);
+const store={get(k,d){try{const v=localStorage.getItem('pp_'+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('pp_'+k,JSON.stringify(v))}catch(e){}}};
+let S={txt:store.get('txt',DEFAULT),fs:store.get('fs',30),sp:store.get('sp',38),ph:store.get('ph',34),mir:store.get('mir',true)};
+let y=0,playing=false,last=0,stream=null,rec=null,chunks=[],blob=null,t0=0,timer=null;
+function render(){
+  const sc=$('scroll');sc.innerHTML='';
+  S.txt.split('\n').map(s=>s.trim()).filter(Boolean).forEach(l=>{const p=document.createElement('p');if(l.startsWith('#')){p.className='cam';l=l.replace(/^#\s*/,'')}p.textContent=l;sc.appendChild(p)});
+  document.documentElement.style.setProperty('--fs',S.fs+'px');
+  document.documentElement.style.setProperty('--ph',S.ph+'vh');
+  document.body.classList.toggle('nomirror',!S.mir);
+  apply();
+}
+function apply(){$('scroll').style.transform=`translateY(${-y}px)`}
+function loop(ts){if(playing){const dt=last?(ts-last)/1000:0;y+=S.sp*dt;const max=$('scroll').scrollHeight-40;if(y>max){y=max}apply()}last=ts;requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+function setPlay(v){playing=v;$('pause').textContent=v?'⏸ עצירה':'▶ המשך'}
+$('pause').onclick=()=>setPlay(!playing);
+$('restart').onclick=()=>{y=0;apply()};
+$('faster').onclick=()=>{S.sp=Math.min(120,S.sp+6);store.set('sp',S.sp)};
+$('slower').onclick=()=>{S.sp=Math.max(10,S.sp-6);store.set('sp',S.sp)};
+// drag text to adjust position
+let dragY=null;$('prompt').addEventListener('touchstart',e=>{dragY=e.touches[0].clientY},{passive:true});
+$('prompt').addEventListener('touchmove',e=>{if(dragY===null)return;const ny=e.touches[0].clientY;y=Math.max(0,y-(ny-dragY));dragY=ny;apply()},{passive:true});
+$('prompt').addEventListener('touchend',()=>dragY=null);
+// settings
+$('settings').onclick=()=>{$('fs').value=S.fs;$('sp').value=S.sp;$('ph').value=S.ph;$('mir').checked=S.mir;$('txt').value=S.txt;$('panel').classList.add('open')};
+$('close').onclick=()=>{S.fs=+$('fs').value;S.sp=+$('sp').value;S.ph=+$('ph').value;S.mir=$('mir').checked;S.txt=$('txt').value;['fs','sp','ph','mir','txt'].forEach(k=>store.set(k,S[k]));$('panel').classList.remove('open');render()};
+$('reset').onclick=()=>{$('txt').value=DEFAULT};
+// camera
+async function startCam(){
+  try{
+    stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user',width:{ideal:1920},height:{ideal:1080},frameRate:{ideal:30}},audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:true}});
+    $('cam').srcObject=stream;
+  }catch(e){$('err').style.display='flex';$('err').textContent='אין גישה למצלמה. צריך לאשר גישה למצלמה ולמיקרופון (בהגדרות הטלפון ← ספארי ← מצלמה ומיקרופון), ואז לרענן את העמוד.'}
+}
+function pickType(){const t=['video/mp4;codecs=avc1,mp4a','video/mp4','video/webm;codecs=vp9,opus','video/webm'];return t.find(x=>window.MediaRecorder&&MediaRecorder.isTypeSupported(x))||''}
+async function countdown(){const c=$('count');c.style.display='flex';for(const n of [3,2,1]){c.textContent=n;await new Promise(r=>setTimeout(r,800))}c.style.display='none'}
+$('rec').onclick=async()=>{
+  if(rec&&rec.state==='recording'){rec.stop();return}
+  if(!stream)return;
+  await countdown();
+  chunks=[];const type=pickType();
+  rec=new MediaRecorder(stream,type?{mimeType:type,videoBitsPerSecond:10000000,audioBitsPerSecond:192000}:{});
+  rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};
+  rec.onstop=()=>{document.body.classList.remove('recording');setPlay(false);clearInterval(timer);
+    blob=new Blob(chunks,{type:rec.mimeType||type||'video/mp4'});$('preview').src=URL.createObjectURL(blob);$('done').classList.add('open')};
+  rec.start(1000);document.body.classList.add('recording');t0=Date.now();
+  timer=setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);$('time').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},500);
+  setPlay(true);
+};
+function fname(){const ext=(blob.type.includes('mp4')?'mp4':'webm');const d=new Date();return `prompter-${d.getMonth()+1}-${d.getDate()}-${d.getHours()}${String(d.getMinutes()).padStart(2,'0')}.${ext}`}
+$('save').onclick=async()=>{const f=new File([blob],fname(),{type:blob.type});
+  if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]})}catch(e){}}else $('dl').click()};
+$('dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=fname();document.body.appendChild(a);a.click();a.remove()};
+$('again').onclick=()=>{$('done').classList.remove('open');y=0;apply()};
+render();startCam();
+</script>
+</body>
+</html>
