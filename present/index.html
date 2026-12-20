@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>מצב הצגה</title>
+<style>
+  html,body{margin:0;height:100%;background:#1b2128;overflow:hidden;font-family:system-ui,sans-serif}
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:block}
+  #go{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
+      background:rgba(27,33,40,.92);color:#f3ead8;z-index:2;cursor:pointer;text-align:center}
+  #go b{font-size:28px;color:#e2a53c}
+  #go span{font-size:16px;opacity:.8;line-height:1.6}
+  body.full #go{display:none}
+  body.idle, body.idle iframe{cursor:none}
+</style>
+</head>
+<body>
+<iframe id="f" src="../"></iframe>
+<div id="go"><b>לחץ כאן למסך מלא</b><span>ליציאה: Esc<br>לחזרה למסך מלא אחרי יציאה: לחץ שוב או מקש F</span></div>
+<script>
+const f=document.getElementById('f'),go=document.getElementById('go'),b=document.body;
+function full(){(document.documentElement.requestFullscreen||document.documentElement.webkitRequestFullscreen).call(document.documentElement)}
+go.onclick=full;
+document.addEventListener('fullscreenchange',()=>b.classList.toggle('full',!!document.fullscreenElement));
+document.addEventListener('webkitfullscreenchange',()=>b.classList.toggle('full',!!document.webkitFullscreenElement));
+// hide scrollbar + cursor inside the site
+let t;
+function idle(){b.classList.remove('idle');try{f.contentDocument.documentElement.style.cursor=''}catch(e){}
+  clearTimeout(t);t=setTimeout(()=>{b.classList.add('idle');try{f.contentDocument.documentElement.style.cursor='none'}catch(e){}},1500)}
+f.onload=()=>{try{const d=f.contentDocument,s=d.createElement('style');
+  s.textContent='html{scrollbar-width:none}::-webkit-scrollbar{display:none}*{cursor:inherit}';
+  d.head.appendChild(s);
+  d.addEventListener('mousemove',idle);
+  d.addEventListener('keydown',e=>{if((e.key==='f'||e.key==='כ')&&!document.fullscreenElement&&!/INPUT|TEXTAREA/.test(e.target.tagName))full()});
+  // keep internal links inside the frame
+  d.querySelectorAll('a[target=_blank]').forEach(a=>{if(a.host===location.host)a.removeAttribute('target')});
+}catch(e){}};
+document.addEventListener('mousemove',idle);
+</script>
+</body>
+</html>
