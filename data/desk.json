@@ -1,343 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "sign_language_stream",
-   "found": "2026-12-16T18:21+00:00",
-   "status": "expired",
-   "level": "ידיעה",
-   "scores": {
-    "new": 2,
-    "important": 2,
-    "interesting": 1
-   },
-   "why": "עדכון חשוב על דרכי הצפייה: הסדרה תכלול ערוץ הזרמה מונגש בשפת סימנים במקביל לשידור.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "sign_language_stream",
-    "title": "סדרת הארי פוטר של HBO תעלה עם גרסאות לשפת סימנים",
-    "sum": "HBO אישרה כי שני הפרקים הראשונים של הארי פוטר ואבן החכמים יעלו לשידור ב-25 בדצמבר 2026. לצד זאת, גרסאות בשפת סימנים אמריקאית ובריטית יהיו זמינות בשווקים נבחרים כבר מהבכורה. ששת הפרקים הנותרים ישוחררו מדי שבוע לאחר מכן. המהלך מאפשר לנגישות רבה יותר של הסדרה עבור קהלים שונים לצפות בהרפתקאותיו של הילד שנשאר בחיים. הפרטים פורסמו בדיווחים על לוח השידור והנגישות של הסדרה החדשה.",
-    "ticker": "סדרת הארי פוטר תעלה בבכורה עם גרסאות בשפת סימנים",
-    "primary": "https://www.televisual.com/news/harry-potter-tv-series-to-be-streamed-in-sign-language/",
-    "check": "לאמת אילו שווקים נבחרים יקבלו את גרסאות שפת הסימנים הבריטית והאמריקאית."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Televisual",
-     "url": "https://www.televisual.com/news/harry-potter-tv-series-to-be-streamed-in-sign-language/",
-     "title": "Harry Potter TV series to be streamed in sign language",
-     "published": "2026-12-16T10:15+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "KarloBag.eu",
-     "url": "https://karlobag.eu/en/entertainment/hbo-s-new-harry-potter-series-with-american-and-british-sign-language-versions-a-hev7r/",
-     "title": "Harry Potter: HBO series with ASL and BSL at its debut",
-     "published": "2026-12-16T10:32+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [],
-   "note": "לא אומת: הדפים לא נפתחו ולא נמצאה הודעה רשמית; לבדוק שוב"
-  },
-  {
-   "cluster": "london-premiere",
-   "found": "2026-12-17T00:35+00:00",
-   "status": "used",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "דיווח מקיף מאירוע הבכורה העולמי החגיגי בלונדון ותגובות הקהל באולם.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "london-premiere",
-    "title": "הקסם מתחיל מחדש: בכורת הסדרה נערכה בלונדון",
-    "sum": "צוות השחקנים והיוצרים של סדרת הטלוויזיה של HBO התכנס ביום רביעי בכיכר לסטר בלונדון להקרנת הבכורה העולמית של \"הארי פוטר ואבן החכמים\". השחקנים הצעירים דומיניק מקלאפלין (הארי פוטר), אראבלה סטנטון (הרמיוני גריינג'ר) ואלאסטר סטאוט (רון וויזלי) צעדו יחד על השטיח האדום, לצד כוכבים ותיקים כמו ג'ון לית'גו שמגלם את פרופסור אלבוס דמבלדור ופאפה אסיידו בתפקיד פרופסור סוורוס סנייפ. הנוכחים באירוע צפו בשני הפרקים הראשונים, כשלפי דיווח ב-MuggleNet, התגובות הראשוניות ברשתות החברתיות היו חיוביות במיוחד ושיבחו בעיקר את ליהוק השלישייה המרכזית. הסדרה תעלה לשידור רשמי ב-HBO וב-HBO Max ב-25 בדצמבר עם שני פרקי הבכורה.",
-    "ticker": "הבכורה העולמית של סדרת הארי פוטר מבית HBO התקיימה בלונדון",
-    "primary": "",
-    "check": "לוודא את מועדי שידור הפרקים הבאים (שבועי מ-3 בינואר) וזמינות השידור בישראל במקביל ל-HBO Max."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Variety",
-     "url": "https://variety.com/2026/tv/global/harry-potter-london-premiere-paapa-essiedu-snape-1236973705/",
-     "title": "HBO’s ‘Harry Potter’ Enchants London With Magical World Premiere as Crowd Cheers for Paapa Essiedu’s Snape",
-     "published": "2026-12-16T21:31+00:00",
-     "via": "הזנת האתר",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "MuggleNet",
-     "url": "https://mugglenet.com/2026/12/hbo-harry-potter-london-premiere-red-carpet-photos/",
-     "title": "“Harry Potter” HBO Series Premieres in London: See the Red Carpet Photos",
-     "published": "2026-12-16T21:37+00:00",
-     "via": "הזנת האתר",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "Latin Times",
-     "url": "https://www.latintimes.com/hbo-estrena-serie-harry-potter-londres-nuevo-trio-602910",
-     "title": "El nuevo Harry Potter, Ron y Hermione debutan juntos en la alfombra roja de Londres",
-     "published": "2026-12-16T22:02+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "Yahoo",
-     "url": "https://www.yahoo.com/entertainment/tv/article/the-cast-of-hbos-harry-potter-and-the-philosophers-stone-arrives-in-style-at-the-london-premiere-184506623.html",
-     "title": "The cast of HBO's 'Harry Potter and the Philosopher's Stone' arrives in style at the London premiere",
-     "published": "2026-12-16T19:53+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "Forbes",
-     "url": "https://www.forbes.com/sites/timlammers/2026/12/16/photos-stars-arrive-at-harry-potter-tv-series-red-carpet-premiere/",
-     "title": "Photos: Stars Arrive At ‘Harry Potter’ TV Series Red Carpet Premiere",
-     "published": "2026-12-16T20:08+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "The Mirror",
-     "url": "https://www.mirror.co.uk/3am/celebrity-news/gallery/harry-potter-london-premiere-hbo-37985813",
-     "title": "Harry Potter HBO series' young stars lead arrivals at premiere as protestors try to disrupt",
-     "published": "2026-12-16T21:17+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "azcentral.com and The Arizona Republic",
-     "url": "https://www.azcentral.com/picture-gallery/entertainment/tv-streaming/2026/12/16/harry-potter-hbo-tv-series-world-premiere-red-carpet-photos/93269718007/",
-     "title": "'Harry Potter' stars conjure up red carpet magic at London premiere: Photos",
-     "published": "2026-12-16T22:37+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "The Times",
-     "url": "https://www.thetimes.com/culture/film/article/harry-potter-hbo-series-premiere-leicester-square-fs0bt6wlq",
-     "title": "New Harry Potter stars arrive at premiere — without JK Rowling",
-     "published": "2026-12-16T20:45+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "UA.NEWS",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOWRfYlBQd2k1ajN0b2lMamQ3NnR4ak5oTElJSDl3UW8xLW5WY0FmSDFxOUpkcnpnMzBxUVVST2xOTEsyV21ZMmdrMm1rU0ZDcFhNd3NKamozX2tzNnBqOG1RWktrU0xxcUhVUGE1YWRxeE9VRHBlaEYteF8tbnNoaDQ1U2N3aUdqemJ6aUNpemVxcUlFTDJVdlRpb3Z4eXVnUWdZWVh3?oc=5",
-     "title": "World premiere of HBO’s Harry Potter series held in London — Variety",
-     "published": "2026-12-16T21:43+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [],
-   "note": "בהצעה לאישור 17.12"
-  },
-  {
-   "cluster": "mclaughlin-radcliffe-meeting",
-   "found": "2026-12-17T00:35+00:00",
-   "status": "expired",
-   "level": "ידיעה",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "הארי פוטר החדש מספר לראשונה על המפגש המרגש והשיחה שערך עם דניאל רדקליף.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "mclaughlin-radcliffe-meeting",
-    "title": "הארי פוגש את הארי: דומיניק מקלאפלין שוחח עם דניאל רדקליף",
-    "sum": "דומיניק מקלאפלין, שנכנס לנעליו של הארי פוטר בעיבוד הטלוויזיוני החדש של HBO, סיפר על המפגש שלו עם כוכב הסרטים המקורי, דניאל רדקליף. בריאיון לרשת BBC שנערך על השטיח האדום בבכורה בלונדון, התייחס השחקן הצעיר לשיחות ולעצות שקיבל מקודמו בתפקיד. יחד איתו שיתף גם אלאסטר סטאוט, שמגלם את רון וויזלי, על החלפת הרשמים מול רופרט גרינט.",
-    "ticker": "דומיניק מקלאפלין, הארי פוטר החדש, שיתף על השיחה עם דניאל רדקליף",
-    "primary": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
-    "check": "לוודא ציטוטים מלאים מדבריו של דומיניק מקלאפלין מתוך קטע הווידאו של ה-BBC שטרם תומלל במלואו."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "BBC Entertainment",
-     "url": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
-     "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
-     "published": "2026-12-16T19:41+00:00",
-     "via": "הזנת האתר",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [],
-   "note": "לא אומת: דף BBC לא נפתח; לבדוק שוב"
-  },
-  {
-   "cluster": "first-reactions",
-   "found": "2026-12-17T00:35+00:00",
-   "status": "used",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 2,
-    "interesting": 1
-   },
-   "why": "רשמים ותגובות ראשונות שעולות ברשת בעקבות הקרנת הבכורה של שני הפרקים הראשונים.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "first-reactions",
-    "title": "תגובות ראשונות לסדרת הארי פוטר של HBO נחשפות",
-    "sum": "לפי דיווח באתר ScreenRant, תגובות ראשונות לעונת הבכורה של סדרת הארי פוטר החלו להתפרסם לאחר הקרנת הבכורה שנערכה בלונדון. הצופים שזכו לראות את הפרקים הראשונים באירוע המיוחד שיתפו את חוות דעתם על העיבוד הטלוויזיוני החדש לספר \"הארי פוטר ואבן החכמים\". הביקורות והרשמים הראשונים מעוררים עניין רב בקרב הקהל לקראת עליית הסדרה למסכים בסוף החודש.",
-    "ticker": "רשמים ראשונים מהעונה הראשונה של סדרת הארי פוטר עלו לרשת",
-    "primary": "",
-    "check": "לוודא מה בדיוק נכתב בביקורות המלאות באתר ScreenRant, שכן הכתבה המקורית נקטעה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "url": "https://screenrant.com/hbo-harry-potter-season-1-first-reactions/",
-     "title": "HBO’s Harry Potter Season 1 First Reactions Are In",
-     "published": "2026-12-16T22:38+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [],
-   "note": "בהצעה לאישור 17.12"
-  },
-  {
-   "cluster": "premiere-protests",
-   "found": "2026-12-17T00:35+00:00",
-   "status": "used",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "פעילי זכויות טרנס הפגינו ושיבשו את השטיח האדום בבכורה העולמית בלונדון.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "premiere-protests",
-    "title": "מחאה נגד ג'יי. קיי. רולינג מחוץ לבכורת הסדרה בלונדון",
-    "sum": "קבוצת מפגינים למען זכויות טרנסג'נדרים מחתה ביום רביעי מחוץ לאולם שבו נערכה הבכורה העולמית של סדרת הארי פוטר בכיכר לסטר בלונדון. הסופרת ג'יי. קיי. רולינג לא נכחה באירוע, אך המפגינים התאספו שעות לפני הגעת השחקנים וקראו קריאות מחאה נגדה. על פי סרטון שפורסם בחשבון ה-X של מגזין The Hollywood Reporter (@THR), המפגינים צעקו קריאות בגנות עמדותיה של הסופרת, בעוד צוות השחקנים צעד אל תוך המתחם.",
-    "ticker": "מפגינים למען זכויות טרנסג'נדרים מחו מחוץ לבכורת הארי פוטר בלונדון",
-    "primary": "https://x.com/THR/status/2133239397025759512",
-    "check": "לוודא האם היו תקריות חריגות או תגובה רשמית מצד הפקת HBO או משטרת לונדון בנוגע למחאה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://www.hollywoodreporter.com/tv/tv-news/jk-rowling-protestors-harry-potter-world-premiere-1236778185/",
-     "title": "Trans Rights Protesters Crash ‘Harry Potter’ World Premiere",
-     "published": "2026-12-16T20:22+00:00",
-     "via": "גוגל חדשות",
-     "primary": true,
-     "stats": null
-    },
-    {
-     "name": "USA Today",
-     "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/16/harry-potter-premiere-protest-jk-rowling-hbo/93267617007/",
-     "title": "Protesters condemn J.K. Rowling at 'Harry Potter' world premiere",
-     "published": "2026-12-16T23:25+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "Fox News",
-     "url": "https://www.foxnews.com/media/transgender-activists-target-hbo-harry-potter-series-premiere-over-jk-rowlings-views",
-     "title": "Transgender activists target HBO 'Harry Potter' series premiere over JK Rowling's views",
-     "published": "2026-12-16T20:37+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "Them",
-     "url": "https://www.them.us/entertainment/tv-and-movies/harry-potter-tv-show-protest",
-     "title": "Protesters Crash London’s ‘Harry Potter’ TV Premiere: “Transgender Blood on Your Hands”",
-     "published": "2026-12-16T19:44+00:00",
-     "via": "גוגל חדשות",
-     "primary": true,
-     "stats": null
-    },
-    {
-     "name": "Geo News",
-     "url": "https://www.geo.tv/latest/695374-3-hbos-harry-potter-world-premiere-met-by-trans-rights-protest-in-london",
-     "title": "HBO's Harry Potter world premiere met by trans rights protest in London",
-     "published": "2026-12-16T21:40+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    },
-    {
-     "name": "NewsBreak: Local News & Alerts",
-     "url": "https://www.newsbreak.com/daily-mail-560402/5074740282269-cast-and-crew-react-to-protest-at-harry-potter-tv-series-premiere",
-     "title": "Cast and crew react to protest at Harry Potter TV series premiere",
-     "published": "2026-12-16T21:15+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null
-    }
-   ],
-   "embeds": [
-    {
-     "platform": "X",
-     "url": "https://x.com/THR/status/2133280614866460824",
-     "text": "A #HarryPotter cast for a new generation. The star-studded ensemble from HBO’s TV series adaptation on the stage at the world premiere in London. pic.twitter.com/MKp1RizIxv — The Hollywood Reporter (@THR) December 16, 2026",
-     "account": "@THR",
-     "name": "The Hollywood Reporter"
-    },
-    {
-     "platform": "X",
-     "url": "https://x.com/THR/status/2133239397025759512",
-     "text": "Transgender rights protestors have crashed the #HarryPotter premiere hours before the event is due to start in London’s Leicester Square. They are currently chanting “J.K. Rowling has blood on her hands.” pic.twitter.com/khnhFrSHi4 — The Hollywood Reporter (@THR) December 16, 2026",
-     "account": "@THR",
-     "name": "The Hollywood Reporter"
-    },
-    {
-     "platform": "X",
-     "url": "https://twitter.com/DEADLINE/status/2133246484305043862",
-     "text": "Protestors chant “trans rights are human rights” outside HBO’s ‘Harry Potter and the Philosopher’s Stone’ world premiere in London pic.twitter.com/vMoGgqUqWK — Deadline (@DEADLINE) December 16, 2026",
-     "account": "@DEADLINE",
-     "name": "Deadline"
-    },
-    {
-     "platform": "X",
-     "url": "https://twitter.com/THR/status/2133239397025759512",
-     "text": "Transgender rights protestors have crashed the #HarryPotter premiere hours before the event is due to start in London’s Leicester Square. They are currently chanting “J.K. Rowling has blood on her hands.” pic.twitter.com/khnhFrSHi4 — The Hollywood Reporter (@THR) December 16, 2026",
-     "account": "@THR",
-     "name": "The Hollywood Reporter"
-    },
-    {
-     "platform": "X",
-     "url": "https://twitter.com/alexritman/status/2133236709940674649",
-     "text": "Harry Potter world premiere red carpet doesn’t open for 10 mins but there’s a loud protest in Leicester Square already shouting “Trans rights are human rights” pic.twitter.com/c3JufAlTqd — Alex Ritman (@alexritman) December 16, 2026",
-     "account": "@alexritman",
-     "name": "Alex Ritman"
-    }
-   ],
-   "note": "בהצעה לאישור 17.12"
-  },
-  {
    "cluster": "draco-felton-advice",
    "found": "2026-12-17T00:35+00:00",
    "status": "expired",
@@ -5869,6 +5532,16 @@
      "primary": false,
      "stats": null,
      "excerpt": "John Lithgow is determined to \"make it\" to the end of the Harry Potter TV series. John Lithgow will be almmost 90 when Harry Potter finishes filming The veteran actor plays Hogwarts headmaster Albus Dumbledore in the new HBO adaptation of JK Rowling's beloved books, but at 81, he is considerably older than Richard Harris, who was 70 when he first appeared in the role in Harry Potter and the Philosopher's Stone, and Michael Gambon, who was 63 when he made his debut in the part after Harris passed away. However, neither John nor the producers have any doubts about his ability to pull off the demanding role in the series, which will feature one of the seven books per season. He told The Sunday Times' Culture magazine: \"Oh my God, I didn’t even know that. \"You pass 80 and you don’t get a lot of job offers. This takes me almost to the age of 90. I didn’t think, ‘I’ll never make it to that old.’ They had faith that I still had plenty of pep and all the skills I needed to learn all my lines and not bump into the furniture. \"Acting is plenty of exercise, and I swim and I walk. I just did four months on Broadway in the most taxing role of my career [playing Roald Dahl in Giant]. I lost 15lb — I was in amazing shape by the end of that. So I’m going to make it, I’ve just decided.\" Lead director Mark Mylod insisted: \"John Lithgow is going to outlive all of us.\" Showrunner Francesca Gardiner added: \"He’s so sprightly! \"I don’t know if you can see my boots. These are the same boots that Dumbledore wears. So he’s not only doing everything with complete gusto, he’s also doing it in slim high heels.\" In preparing for his performance, John has \"paid no attention\" to the versions of Dumbledore played by Harris and Gambon. He said: \"I saw the first half of the first film — that’s all I wanted to see. I didn’t want to be informed by them — Gambon is an idol of mine. We have the same birthday [19 October]. When I discovered that, I thought, ‘Whoa, there’s something here.’\" For the movies"
+    },
+    {
+     "name": "AOL.com",
+     "url": "https://www.aol.com/articles/john-lithgow-stands-firm-commitment-175854000.html",
+     "title": "John Lithgow Stands Firm on Commitment to HBO’s ‘Harry Potter’ Series Amid Backlash",
+     "published": "2026-12-20T17:58+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "excerpt": "Home San Anto..., TX San Antonio, TX Local News Subscriptions Animals Entertainment Finance Food Games Health Home & Garden News Shopping Style Travel True Crime Back Finance Finance Banking Business News Estate & Retirement Planning Loans & Mortgages Back News News Business Lighter Side Politics Science & Tech Sports Weather Menu 24/7 Help For premium support please call: Sign in Mail 24/7 Help For premium support please call: Mail Sign in Home San Anto..., TX San Antonio, TX Local News Subscriptions Animals Entertainment Finance Food Games Health Home & Garden News Shopping Style Travel True Crime Back Finance Finance Banking Business News Estate & Retirement Planning Loans & Mortgages Back News News Business Lighter Side Politics Science & Tech Sports Weather Sign in Home San Anto..., TX San Antonio, TX Local News Subscriptions Animals Entertainment Finance Food Games Health Home & Garden News Shopping Style Travel True Crime Back Finance Finance Banking Business News Estate & Retirement Planning Loans & Mortgages Back News News Business Lighter Side Politics Science & Tech Sports Weather John Lithgow Stands Firm on Commitment to HBO’s ‘Harry Potter’ Series Amid Backlash 2 Share Gladys Altamarino Sun, December 20, 2026 at 5:58 PM UTC (Getty Images) John Lithgow has firmly dismissed reports that he considered leaving HBO’s forthcoming Harry Potter series. The 81-year-old actor, who stars as Albus Dumbledore in the series, addressed the speculation in an interview with The Sunday Times Culture , where he explained his reasons for joining the adaptation despite the controversy surrounding the franchise and author J.K. Rowling . “No. Once I committed to it, I committed to it,” Lithgow said when asked whether he had considered withdrawing. “I simply felt there are reasons to say no to this, but the reasons to say yes were far, far more compelling.” The actor also joked about his plans for the show’s lengthy production schedule. With the adaptation expected to span all"
     }
    ],
    "embeds": [
@@ -5878,7 +5551,8 @@
      "text": "View this post on Instagram A post shared by Harry Potter (@harrypotter)",
      "account": "@harrypotter"
     }
-   ]
+   ],
+   "updated": "2026-12-20T23:49+00:00"
   },
   {
    "cluster": "kit-harington-season2",
@@ -5949,24 +5623,184 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "lucius-malfoy-first-look",
+   "found": "2026-12-20T23:49+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "חשיפה ראשונה של דמות מרכזית (לוציוס מאלפוי) בעונה הראשונה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "lucius-malfoy-first-look",
+    "title": "הצצה ראשונה: לוציוס מאלפוי בסדרת הארי פוטר של HBO",
+    "sum": "לפי דיווח באתר ScreenRant, נחשף מראה ראשון של דמותו של לוציוס מאלפוי לקראת העונה הראשונה של סדרת \"הארי פוטר\" ב-HBO. הדיווח מקשר לתפקיד את השחקן ג'וני פלין. עבור קהילת המעריצים מדובר בעדות ראשונה לעיצוב דמותו של ראש משפחת מאלפוי בעיבוד הטלוויזיוני החדש.",
+    "ticker": "נחשפה הצצה ראשונה לדמותו של לוציוס מאלפוי בסדרה של HBO, לפי דיווח ב-ScreenRant",
+    "primary": "",
+    "check": "לוודא האם התמונה פורסמה באופן רשמי מטעם HBO או שמדובר בהדלפה, ולאמת את ליהוקו של ג'וני פלין."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "url": "https://screenrant.com/harry-potter-season-1-lucius-malfoy-johnny-flynn-first-look/",
+     "title": "Harry Potter Season 1 Unveils First Look At Lucius Malfoy",
+     "published": "2026-12-20T19:19+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "excerpt": "Add on Google Sign in Sign in now Close TV Submenu TV News TV Features TV Reviews Network TV Movies Submenu Movie News Movie Features Movie Reviews Gaming Submenu GTA 6 Gaming News Gaming Guides Gaming Reviews Comics Books Interviews Sign in Newsletter Add on Google Array Copyright © 2026 screenrant.com --> Menu Like Follow Followed Thread More Action MCU Hub 2026 Screen Awards Winter Movie Preview Winter TV Preview Exclusives Best on Streaming SR Database Network TV Schedule Add on Google Sign in Sign in now MCU Hub 2026 Screen Awards Winter Movie Preview Winter TV Preview Exclusives Best on Streaming SR Database Network TV Schedule Close Harry Potter Season 1 Unveils First Look At Lucius Malfoy Lucius Malfoy holding an orb in Harry Potter and the Order of the Phoenix By Rianna de Bono-Smith Published Dec 20, 2026, 2:19 PM EST Rianna is the Movie News Editor for ScreenRant. After earning her BA in Film Studies, she began her career as an entertainment writer, contributing to several publications before joining ScreenRant. Her dissertation on the impact of streaming on traditional cinema sharpened her focus on the ever-evolving world of film and media. With 10 years in the industry, Rianna continues to cover the stories she loves while also advocating for awareness and representation of rare disabilities, such as Moebius Syndrome, which she lives with. Sign in to your ScreenRant account Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap Harry Potter season 1 brings iconic characters to life again. The Harry Potter franchise is full of intriguing, complex, and magical characters from the original Harry Potter novels to the Fantastic Beasts prequels. The core trio includes Harry Potter, Hermione Granger, and Ron Weasley, as the story of the boy wizard who survived Lord Voldemort is told throughout seven novels, eight Warner Br"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "hbo-adaptation-details",
+   "found": "2026-12-20T23:49+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "כתבה על סצנות חדשות שהסדרה תחקור, מבוסס על מידע שכבר דווח חלקית.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "hbo-adaptation-details",
+    "title": "סדרת הארי פוטר של HBO תכלול סצנות שנחתכו מהסרטים",
+    "sum": "לפי דיווח באתר Collider, העיבוד הטלוויזיוני החדש של HBO ל\"הארי פוטר\" יציג סצנות מתוך הספרים שהושמטו מסדרת הסרטים המקורית. בדיווח מוזכרים גם השחקנים בל פאולי ודניאל ריגבי בהקשר לפרויקט. השבתם של קטעים וסצנות מהספרים היא אחד הנושאים המצופים ביותר בקרב קוראי הסדרה לקראת הריבוט.",
+    "ticker": "סדרת הארי פוטר של HBO תחקור סצנות שנחתכו מהסרטים, לפי דיווח ב-Collider",
+    "primary": "",
+    "check": "לאמת אילו סצנות מתוכננות להיכלל ומהו מעמדם הרשמי של בל פאולי ודניאל ריגבי בהפקה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Collider",
+     "url": "https://collider.com/harry-potter-series-new-scenes-bel-powley-daniel-rigby/",
+     "title": "HBO’s ‘Harry Potter’ Reboot Will Explore Scenes the Original Films Left Behind",
+     "published": "2026-12-20T21:45+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "excerpt": "Add on Google Sign in Sign in now Close Movies Submenu Movie News Movie Features TV Submenu TV News TV Features Music Gaming Screenings Collider Signature Streaming Guides Submenu Netflix Amazon Disney+ Max Hulu Apple TV+ Lists Reality TV Reviews Interviews FYC Trailers Videos Got A Pitch? Sign in Newsletter Add on Google Array Copyright © 2026 collider.com --> Menu Like Follow Followed Listen Thread More Action 2026 Screen Awards Videos Collider Signature Screenings 2027 Movie Releases What to Watch Reviews FYC Quizzes Got A Pitch? Add on Google Sign in Sign in now 2026 Screen Awards Videos Collider Signature Screenings 2027 Movie Releases What to Watch Reviews FYC Quizzes Got A Pitch? Close HBO’s ‘Harry Potter’ Reboot Will Explore Scenes the Original Films Left Behind Images from Harry Potter Season 1 on HBO HBO By Jake Hodges Published Dec 20, 2026, 4:45 PM EST Senior Collider author Jake Hodges has spent his life obsessing over the film and TV industry. By earning a first-class degree in screen studies and a Master's degree in scriptwriting from Bath Spa University, he has certificates to prove it. A part-time screenwriter and director of award-winning shorts and a full-time journalist with more than 4,000 articles in his back pocket, covering everything from British television to major Hollywood releases, Jake fine-tunes his love for everything film and television daily. Sign in to your Collider account Like Like follow Follow followed Followed Listen Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap 25 years after Daniel Radcliffe , Emma Watson , and Rupert Grint were first sorted into Gryffindor, it's nearly time for Dominic McLaughlin , Alastair Stout , and Arabella Stanton to take over as the Golden Trio ( Harry, Ron, and Hermione ) in HBO's new Harry Potter adaptation . On December 25, in the first two episodes of the upcoming series, the doors to Hogwart"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "spinoff-ideas",
+   "found": "2026-12-20T23:49+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 2,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "כתבת רשימות והשערות מעריצים ללא חדשות אמיתיות מצד HBO.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "spinoff-ideas",
+    "title": "הצעות לספין-אוף: 5 סדרות מעולם הארי פוטר ש-HBO צריכה להפיק",
+    "sum": "באתר ScreenRant פורסמה רשימת הצעות לחמש סדרות ספין-אוף מעולם \"הארי פוטר\" שראוי כי רשת HBO תפתח לצד הסדרה הראשית. הרשימה נכתבה על ידי אנג'ל שו ומציגה רעיונות להרחבת עולם הקוסמים על המסך הקטן. מדובר בטור דעה והמלצות בלבד ולא בדיווח על פרויקטים רשמיים שנמצאים כעת בפיתוח.",
+    "ticker": "באתר ScreenRant מציעים 5 סדרות ספין-אוף מעולם הארי פוטר ש-HBO צריכה לעשות",
+    "primary": "",
+    "check": "לוודא שהידיעה מוגדרת כטור דעה והמלצות של הכותבת ולא כפרויקטים רשמיים של HBO."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "url": "https://screenrant.com/harry-potter-spinoff-shows-hbo-should-make/",
+     "title": "5 Harry Potter Spinoff Series HBO Should Make",
+     "published": "2026-12-20T23:45+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "excerpt": "Add on Google Sign in Sign in now Close TV Submenu TV News TV Features TV Reviews Network TV Movies Submenu Movie News Movie Features Movie Reviews Gaming Submenu GTA 6 Gaming News Gaming Guides Gaming Reviews Comics Books Interviews Sign in Newsletter Add on Google Array Copyright © 2026 screenrant.com --> Menu Like Follow Followed Listen Thread More Action MCU Hub 2026 Screen Awards Winter Movie Preview Winter TV Preview Exclusives Best on Streaming SR Database Network TV Schedule Add on Google Sign in Sign in now MCU Hub 2026 Screen Awards Winter Movie Preview Winter TV Preview Exclusives Best on Streaming SR Database Network TV Schedule Close 5 Harry Potter Spinoff Series HBO Should Make By Angel Shaw Published Dec 20, 2026, 6:45 PM EST Angel Shaw is a Lead Writer and Critic on ScreenRant's TV team, covering new-release and classic TV shows across all major streaming platforms. She has been a writer with ScreenRant since 2022 and specializes in Harry Potter, The Lord of the Rings, and fantasy. Angel holds a bachelor's degree in language interpreting and is passionate about all things culture and communication—especially in how it relates to popular media throughout history (from Shakespeare to Friends to Game of Thrones). Sign in to your ScreenRant account Like Like follow Follow followed Followed Listen Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap It seems more likely than not that HBO will eventually get to work on some Harry Potter spinoff projects. While Warner Bros Discovery decided to start by remaking the central story with a seasonal television format, it's been noted since early in the process that this may not be all. After all, Harry Potter is a consistently massive franchise, and it's unlikely that HBO will sit back following the success of its TV remake without attempting to expand the story or deliver the sorts of projects fans have been aski"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "major-villain-casting",
+   "found": "2026-12-20T23:49+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "דיווח על חזרה של שחקן לתפקיד נבל מרכזי בסדרה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "major-villain-casting",
+    "title": "דיווח: ג'וני פלין לוהק לתפקיד לוציוס מאלפוי בסדרה של HBO",
+    "sum": "לפי דיווח באתר FandomWire, השחקן ג'וני פלין (ששיחק ב-\"MobLand\") מצטרף לעיבוד של HBO ל\"הארי פוטר\" בתור לוציוס מאלפוי. מדובר באחת מדמויות הנבלים הבולטות בעולם הקוסמים, ולכן ליהוקה מושך עניין רב בקרב המעריצים. הפרסום מתאר את הליהוק כסגור, אך טרם נמסרה הודעה רשמית בעניין מצד HBO.",
+    "ticker": "ג'וני פלין מלוהק לתפקיד לוציוס מאלפוי בסדרה של HBO, לפי דיווח ב-FandomWire",
+    "primary": "",
+    "check": "לאמת האם יצא אישור רשמי מ-HBO או מנציגיו של ג'וני פלין בדבר ליהוקו לדמות."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "FandomWire",
+     "url": "https://fandomwire.com/mobland-johnny-flynn-harry-potter-lucius-malfoy/",
+     "title": "MobLand’s Best Villain Officially Returns This Week as Major Harry Potter Villain",
+     "published": "2026-12-20T21:31+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "excerpt": ""
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "rowan-williams-rowling",
+   "found": "2026-12-20T23:49+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 2,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "ביקורת חיצונית על ג'יי קיי רולינג שאינה קשורה ישירות להפקת הסדרה עצמה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "rowan-williams-rowling",
+    "title": "רואן ויליאמס מבקר את ג'יי. קיי. רולינג ומעורר דיון סביב סדרת HBO",
+    "sum": "לפי דיווח באתר cwibc.co.id, הארכיבישוף מקנטרברי לשעבר, רואן ויליאמס, מתח ביקורת על עמדותיה של ג'יי. קיי. רולינג במאמר שפורסם במגזין \"ניו סטייטסמן\". ויליאמס טען כי גישתה של הסופרת העמיקה את השסע בנושא זכויות טרנסג'נדרים והגנה על נשים, ותהה מדוע אנשים שחווים סטיגמה מודרים מהכנסת האורחים החמה והליברלית של הוגוורטס. דבריו עוררו התנגדות בקרב תיאולוגים והפנו שוב את תשומת הלב למחלוקת הציבורית שמלווה את הסופרת. הוויכוח המחודש מתעורר ברקע העבודה על העיבוד הטלוויזיוני של \"הארי פוטר\" מבית HBO וקבלת הפנים לקראת עלייתו למסך.",
+    "ticker": "לפי דיווח ב-cwibc.co.id, רואן ויליאמס ביקר את רולינג על רקע הפקת סדרת HBO",
+    "primary": "",
+    "check": "לוודא את פרסום המאמר המקורי של רואן ויליאמס במגזין The New Statesman ואת מועד פרסומו המדויק."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "cwibc.co.id",
+     "url": "https://cwibc.co.id/en/williams-rowling-harry-potter-debate",
+     "title": "Rowan Williams Criticizes Rowling as Harry Potter Debate Deepens",
+     "published": "2026-12-20T22:11+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "excerpt": "U.S. News World News Politics Business Finance Technology Entertainment Sports Health Science Lifestyle Education Home World News Rowan Williams Criticizes Rowling as Harry Potter Debate Deepens Rowan Williams Criticizes Rowling as Harry Potter Debate Deepens Neng Ajeng Published Dec 21, 2026 - 05:11 31 Reads Last Update Dec 21, 2026 - 05:11 Share WhatsApp Rowan Williams questioned why stigmatized people should suddenly be excluded from Hogwarts' warm, liberal hospitality. Getty Images Europe/David Levenson. Smallest Font Largest Font A dispute over transgender rights and women's protections has intensified around the Harry Potter franchise after former Archbishop of Canterbury Rowan Williams criticized JK Rowling's position, drawing objections from theologians and renewed attention to the cultural controversy surrounding the author's views. In an article published by The New Statesman, Williams argued that Rowling's approach had widened divisions between supporters of transgender rights and those concerned about women's welfare. His remarks appeared amid continuing disagreements over the author's public campaigning and the reception of the upcoming HBO television adaptation. Williams questioned why people facing discrimination should lose their connection to the inclusive values associated with the fictional Hogwarts community. He also suggested that the controversy had alienated readers who previously identified with the moral themes of Rowling's books. Williams wrote: \"Rowling's own absolutism on the issue has greatly reinforced the idea that most of the advocacy for trans rights is innately incompatible with a serious commitment to the welfare of vulnerable women. And this absolutist binary opposition has deeply alienated just those whose moral instincts owe so much to the world of her novels – and who cannot see why one particular category of disadvantaged or stigmatised people should suddenly be excluded from the warm liberal hospitality of Hogwarts at its bes"
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "Tori Spelling remembers her 90210 TV dad Michael Durrell",
-   "source": "UrduPoint",
-   "why": "עוסק בשחקנים אחרים ובסדרות ישנות אחרות."
-  },
-  {
-   "title": "Mitti De Baway episode 25 delayed: What viewers know",
-   "source": "UrduPoint",
-   "why": "עוסק בסדרה פקיסטנית שאינה קשורה."
-  },
-  {
-   "title": "Is King a two-part film? Shah Rukh Khan leaves it open",
-   "source": "UrduPoint",
-   "why": "עוסק בסרט בוליוודי של שאה רוח חאן."
-  },
   {
    "title": "Imran Khan coaches his romantic rival in Adhure Hum Adhure Tum",
    "source": "UrduPoint",
@@ -6251,7 +6085,22 @@
    "title": "'Yellowstone' & 'Marshals' Are Good, but This 10-Episode Crime Thriller Is a #1 Streaming Hit",
    "source": "MovieWeb",
    "why": "כתבה על סדרת מתח שאינה קשורה להארי פוטר."
+  },
+  {
+   "title": "14 Worst ‘Harry Potter’ Villains, Ranked From Insufferable to Downright Evil",
+   "source": "TV Insider",
+   "why": "כתבת דירוג ישנה וכללית על נבלי הזיכיון שאינה קשורה לסדרת HBO."
+  },
+  {
+   "title": "Harry Potter Officially Brings Back Free LEGO Set Until December 24",
+   "source": "Comic Book Resources",
+   "why": "מבצע מסחרי על מוצרי לגו שאינו קשור לסדרת הטלוויזיה."
+  },
+  {
+   "title": "'There was only one choice': Bond 26 producer delighted with the casting of Robert Pattinson as the next 007",
+   "source": "Yahoo News Canada",
+   "why": "ידיעה על ליהוק לסרטי ג'יימס בונד שאינה קשורה להארי פוטר."
   }
  ],
- "updated": "2026-12-20T20:16+00:00"
+ "updated": "2026-12-20T23:49+00:00"
 }
