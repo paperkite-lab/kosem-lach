@@ -4665,7 +4665,7 @@
   {
    "cluster": "hogwarts-staff-room",
    "found": "2026-12-18T10:00+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -4694,12 +4694,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נכלל בחדר המורים"
   },
   {
    "cluster": "castle-design",
    "found": "2026-12-18T10:00+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -4728,7 +4729,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מקור לא ראשוני יחיד"
   },
   {
    "cluster": "trio-auditions",
@@ -4767,7 +4769,7 @@
   {
    "cluster": "sign-language",
    "found": "2026-12-18T10:00+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -4796,7 +4798,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לא נפתח – גישה חסומה"
   },
   {
    "cluster": "potions-set",
@@ -5054,7 +5057,7 @@
   {
    "cluster": "official-podcast",
    "found": "2026-12-19T17:52+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5083,7 +5086,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פורסם: פודקאסט רשמי (ממתין לאישור)"
   },
   {
    "cluster": "release-shift",
@@ -5469,7 +5473,7 @@
   {
    "cluster": "budget-analysis",
    "found": "2026-12-19T17:52+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5498,7 +5502,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "כבר כוסה"
   },
   {
    "cluster": "harry-character",
@@ -5546,7 +5551,7 @@
   {
    "cluster": "companion-series",
    "found": "2026-12-19T17:52+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5575,12 +5580,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נכלל בפודקאסט"
   },
   {
    "cluster": "book-changes-room",
    "found": "2026-12-19T17:52+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -5618,7 +5624,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פורסם: חדר מורים (ממתין לאישור)"
   },
   {
    "cluster": "cast-favorites",
@@ -5691,7 +5698,7 @@
   {
    "cluster": "untold-stories",
    "found": "2026-12-19T17:52+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -5727,7 +5734,8 @@
      "text": "View this post on Instagram A post shared by Harry Potter (@harrypotter)",
      "account": "@harrypotter"
     }
-   ]
+   ],
+   "note": "נכלל בחדר המורים; מקור ראשוני לא נפתח"
   },
   {
    "cluster": "controversy-watch",
@@ -5984,7 +5992,7 @@
   {
    "cluster": "hogwarts-sets",
    "found": "2026-12-19T21:39+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6022,7 +6030,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נכלל בחדר המורים"
   },
   {
    "cluster": "audiobooks",
