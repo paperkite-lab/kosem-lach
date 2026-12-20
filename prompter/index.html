@@ -116,7 +116,7 @@ $('reset').onclick=()=>{$('txt').value=DEFAULT};
 // camera
 async function startCam(){
   try{
-    stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user',width:{ideal:1920},height:{ideal:1080},frameRate:{ideal:30}},audio:{echoCancellation:false,noiseSuppression:false,autoGainControl:true}});
+    stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user',width:{ideal:1920},height:{ideal:1080},frameRate:{ideal:30}},audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
     $('cam').srcObject=stream;
   }catch(e){$('err').style.display='flex';$('err').textContent='אין גישה למצלמה. צריך לאשר גישה למצלמה ולמיקרופון (בהגדרות הטלפון ← ספארי ← מצלמה ומיקרופון), ואז לרענן את העמוד.'}
 }
