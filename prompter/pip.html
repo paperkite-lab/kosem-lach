@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>פרומפטר צף</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#1b2128;color:#f2f0ee;font-family:-apple-system,"SF Hebrew",Arial,sans-serif;padding:calc(18px + env(safe-area-inset-top)) 16px 40px;line-height:1.5}
+h1{color:#e2a53c;font-size:24px;margin-bottom:6px}
+p.lead{color:#bab1a9;font-size:15px;margin-bottom:18px}
+.card{background:#242c35;border-radius:14px;padding:12px;margin-bottom:16px}
+.card h2{font-size:17px;margin-bottom:8px}
+video{width:100%;border-radius:10px;background:#000;display:block}
+button{margin-top:10px;width:100%;font:inherit;font-size:16px;font-weight:700;padding:12px;border-radius:12px;border:0;background:#e2a53c;color:#1b2128}
+ol{padding-right:20px;font-size:15px;color:#d8d2cc}
+ol li{margin-bottom:6px}
+</style>
+</head>
+<body>
+<h1>פרומפטר צף</h1>
+<p class="lead">הטקסט רץ בחלון קטן מעל אפליקציית המצלמה הרגילה, כך שאפשר לצלם במצב קולנועי.</p>
+<div class="card">
+<ol>
+<li>בוחרים מהירות ולוחצים "חלון צף".</li>
+<li>הסרטון מתכווץ לחלון קטן. גוררים אותו לחלק העליון של המסך, קרוב למצלמת הסלפי.</li>
+<li>פותחים את המצלמה, בוחרים מצב קולנועי ומצלמת סלפי, ומתחילים להקליט.</li>
+<li>בחלון הצף לוחצים נגינה. יש ספירה לאחור של 3 שניות, ואז הטקסט מתחיל לרוץ. לחיצה על החלון מציגה עצירה ודילוג אחורה וקדימה.</li>
+</ol>
+</div>
+<div class="card"><h2>איטי (כדקה וחצי)</h2><video id="v1" src="tp-slow.mp4" playsinline controls preload="metadata"></video><button data-v="v1">חלון צף</button></div>
+<div class="card"><h2>בינוני (כ־75 שניות)</h2><video id="v2" src="tp-medium.mp4" playsinline controls preload="metadata"></video><button data-v="v2">חלון צף</button></div>
+<div class="card"><h2>מהיר (כדקה)</h2><video id="v3" src="tp-fast.mp4" playsinline controls preload="metadata"></video><button data-v="v3">חלון צף</button></div>
+<script>
+document.querySelectorAll('button[data-v]').forEach(b=>b.onclick=async()=>{
+  const v=document.getElementById(b.dataset.v);
+  try{
+    if(v.webkitSupportsPresentationMode&&v.webkitSupportsPresentationMode('picture-in-picture')){await v.play();v.pause();v.webkitSetPresentationMode('picture-in-picture');}
+    else if(document.pictureInPictureEnabled){await v.play();v.pause();await v.requestPictureInPicture();}
+    else alert('החלון הצף לא נתמך כאן. אפשר לנגן את הסרטון ולגרור אותו מהמסך המלא.');
+  }catch(e){}
+});
+</script>
+</body>
+</html>
