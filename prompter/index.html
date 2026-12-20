@@ -66,7 +66,7 @@ h2{font-size:20px;color:#e2a53c}
 <div id="done">
   <h2>ההקלטה מוכנה</h2>
   <video id="preview" playsinline controls></video>
-  <p class="hint">"שמירה" פותחת את תפריט השיתוף של הטלפון: בוחרים "שמירת סרטון" והוא נכנס לתמונות. אפשר גם לשלוח משם ישר לצ'אט.</p>
+  <p class="hint">ההשמעה כאן יוצאת מהרמקול הרגיל של הטלפון. "שמירה" פותחת את תפריט השיתוף של הטלפון: בוחרים "שמירת סרטון" והוא נכנס לתמונות. אפשר גם לשלוח משם ישר לצ'אט.</p>
   <div class="row"><button class="gold" id="save">שמירה</button><button id="dl">הורדה לקבצים</button></div>
   <div class="row"><button id="again">הקלטה חדשה</button></div>
 </div>
@@ -130,7 +130,7 @@ $('rec').onclick=async()=>{
   rec=new MediaRecorder(stream,type?{mimeType:type,videoBitsPerSecond:10000000,audioBitsPerSecond:192000}:{});
   rec.ondataavailable=e=>{if(e.data&&e.data.size)chunks.push(e.data)};
   rec.onstop=()=>{document.body.classList.remove('recording');setPlay(false);clearInterval(timer);
-    blob=new Blob(chunks,{type:rec.mimeType||type||'video/mp4'});$('preview').src=URL.createObjectURL(blob);$('done').classList.add('open')};
+    blob=new Blob(chunks,{type:rec.mimeType||type||'video/mp4'});if(stream){stream.getTracks().forEach(t=>t.stop());stream=null;$('cam').srcObject=null}$('preview').src=URL.createObjectURL(blob);$('done').classList.add('open')};
   rec.start(1000);document.body.classList.add('recording');t0=Date.now();
   timer=setInterval(()=>{const s=Math.floor((Date.now()-t0)/1000);$('time').textContent=String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')},500);
   setPlay(true);
@@ -139,7 +139,7 @@ function fname(){const ext=(blob.type.includes('mp4')?'mp4':'webm');const d=new 
 $('save').onclick=async()=>{const f=new File([blob],fname(),{type:blob.type});
   if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]})}catch(e){}}else $('dl').click()};
 $('dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=fname();document.body.appendChild(a);a.click();a.remove()};
-$('again').onclick=()=>{$('done').classList.remove('open');y=0;apply()};
+$('again').onclick=()=>{$('preview').pause();$('done').classList.remove('open');y=0;apply();startCam()};
 render();startCam();
 </script>
 </body>
