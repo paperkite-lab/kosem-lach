@@ -1209,9 +1209,14 @@ const AB="https://abacus.jasoncameron.dev",ABNS="kosem-lach-hbo";
   /* hour-HH = visits by Israeli hour (00-23), to learn when readers come */
   hit("hour-"+new Intl.DateTimeFormat("en-GB",{timeZone:"Asia/Jerusalem",hour:"2-digit",hourCycle:"h23"}).format(new Date()));
   const r=document.referrer,ua=navigator.userAgent;
-  const src=/WhatsApp/i.test(ua)?"whatsapp":/FBAN|FBAV|Instagram/i.test(ua)?"facebook":!r?"direct":/google\./.test(r)?"google":/facebook\.|fb\./.test(r)?"facebook":/whatsapp/.test(r)?"whatsapp":/t\.co|twitter|x\.com/.test(r)?"x":/reddit/.test(r)?"reddit":"other";
+  /* ?s=<tag> marks our own links (fb = Facebook profile, fbr = Facebook reel, ig = Instagram bio, igs = Instagram story) */
+  let tag="";try{tag=(new URLSearchParams(location.search).get("s")||"").toLowerCase();if(!/^[a-z0-9-]{1,12}$/.test(tag))tag=""}catch(e){}
+  const src=tag?"link-"+tag:/WhatsApp/i.test(ua)?"whatsapp":/Instagram/i.test(ua)?"instagram":/FBAN|FBAV/i.test(ua)?"facebook":!r?"direct":/google\./.test(r)?"google":/facebook\.|fb\./.test(r)?"facebook":/whatsapp/.test(r)?"whatsapp":/t\.co|twitter|x\.com/.test(r)?"x":/reddit/.test(r)?"reddit":"other";
   hit("from-"+src);
- }}
+ }
+ /* drop the ?s= tag from the address bar, so shared links stay clean */
+ try{const u=new URL(location.href);if(u.searchParams.has("s")){u.searchParams.delete("s");history.replaceState(null,"",u.pathname+u.search+u.hash)}}catch(e){}
+}
 const vhash=s=>{let h=0;for(const c of String(s))h=(h*31+c.codePointAt(0))>>>0;return h.toString(36)};
 let myVotes={};try{myVotes=JSON.parse(localStorage.getItem("hp-votes")||"{}")||{}}catch(e){}
 const vCounts={};
