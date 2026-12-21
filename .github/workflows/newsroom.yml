@@ -8,6 +8,10 @@ on:
         description: "רק סורקים, בלי ג'מיני (בדיקה)"
         type: boolean
         default: false
+      force_instagram:
+        description: "לסרוק אינסטגרם גם אם נסרק בשמונה השעות האחרונות (עולה כסף ב-Apify)"
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency: newsroom
@@ -21,6 +25,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          INSTAGRAM: ${{ inputs.force_instagram && 'force' || 'auto' }}
         run: python3 tools/newsroom/newsroom.py ${{ inputs.no_ai && '--no-ai' || '' }}
       - name: שמירה
         if: ${{ !inputs.no_ai }}

@@ -166,12 +166,21 @@ def youtube(state):
     return out
 
 
-def instagram():
+def instagram(state):
     if not APIFY:
         log("instagram: אין APIFY_TOKEN, מדלג"); return []
-    # המסלול החינמי של Apify הוא 5 דולר בחודש: אינסטגרם נסרק רק 3 פעמים ביום (או בהרצה ידנית)
-    if os.environ.get("GITHUB_EVENT_NAME") == "schedule" and NOW.hour not in (5, 13, 19):
-        return []
+    # המסלול החינמי של Apify הוא 5 דולר בחודש: אינסטגרם נסרק לכל היותר פעם ב-8 שעות (כ-3 ביום),
+    # בכל סוג הרצה (מתוזמנת או ידנית). INSTAGRAM=force עוקף את המגבלה בהרצה ידנית.
+    # (בעבר נבדקה שעה קבועה, אבל GitHub מאחר בהרצות המתוזמנות ולכן הסריקה כמעט לא קרתה.)
+    last = state.get("instagram_last")
+    if os.environ.get("INSTAGRAM") != "force" and last:
+        try:
+            if NOW - datetime.fromisoformat(last) < timedelta(hours=8):
+                log("instagram: נסרק ב-" + last + ", מדלג"); return []
+        except Exception:
+            pass
+    state["instagram_last"] = NOW.isoformat(timespec="minutes")
+    log("instagram: סורק", len(SOURCES["instagram"]["accounts"]), "חשבונות")
     accts = SOURCES["instagram"]["accounts"]
     body = json.dumps({"directUrls": [f"https://www.instagram.com/{a}/" for a in accts],
                        "resultsType": "posts", "resultsLimit": 3, "onlyPostsNewerThan": "2 days"}).encode()
@@ -290,7 +299,7 @@ def read_article(item):
 
 
 def collect(state):
-    raw = feeds() + youtube(state) + instagram() + google_news()
+    raw = feeds() + youtube(state) + instagram(state) + google_news()
     seen_links, seen_keys = set(state.get("seen_links", [])), set(state.get("seen_keys", []))
     fresh, keys = [], set()
     for x in raw:
