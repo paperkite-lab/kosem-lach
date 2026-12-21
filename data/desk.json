@@ -2723,7 +2723,7 @@
   {
    "cluster": "bts-set",
    "found": "2026-12-18T02:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -2752,7 +2752,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "כפילות/כבר באתר או ידיעה משנית"
   },
   {
    "cluster": "cast-interviews",
@@ -2918,7 +2919,7 @@
   {
    "cluster": "villain-casting",
    "found": "2026-12-18T02:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -2947,7 +2948,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "הכתבה לא נפתחה; עצת רולינג ללוקס פראט – מקור משני בלבד"
   },
   {
    "cluster": "rowling-sales",
@@ -3054,7 +3056,7 @@
   {
    "cluster": "potions-set",
    "found": "2026-12-18T10:00+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -3089,12 +3091,13 @@
      "url": "https://www.youtube.com/embed/UpDmhue74C8",
      "text": ""
     }
-   ]
+   ],
+   "note": "כפילות/כבר באתר או ידיעה משנית"
   },
   {
    "cluster": "lithgow-dumbledore",
    "found": "2026-12-18T10:00+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -3123,7 +3126,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותו סיפור כמו לית'גו"
   },
   {
    "cluster": "stanton-premiere-fashion",
@@ -3520,7 +3524,7 @@
   {
    "cluster": "first-reactions",
    "found": "2026-12-19T17:52+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -3581,12 +3585,13 @@
      "account": "@Dawid_Muszynski",
      "name": "Dawid Muszynski"
     }
-   ]
+   ],
+   "note": "כפילות/כבר באתר או ידיעה משנית"
   },
   {
    "cluster": "malfoy-character",
    "found": "2026-12-19T17:52+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -3615,7 +3620,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "כפילות/כבר באתר או ידיעה משנית"
   },
   {
    "cluster": "age-problem",
@@ -4126,7 +4132,7 @@
   {
    "cluster": "draco-malfoy",
    "found": "2026-12-19T21:39+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -4155,7 +4161,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "כפילות/כבר באתר או ידיעה משנית"
   },
   {
    "cluster": "food-hogwarts",
@@ -4364,7 +4371,7 @@
   {
    "cluster": "sets_count",
    "found": "2026-12-20T04:26+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -4393,7 +4400,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "כפילות/כבר באתר או ידיעה משנית"
   },
   {
    "cluster": "cameos_backlash",
@@ -4589,7 +4597,7 @@
   {
    "cluster": "sets-leavesden",
    "found": "2026-12-20T05:36+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -4618,12 +4626,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "כפילות/כבר באתר או ידיעה משנית"
   },
   {
    "cluster": "lox-pratt-advice",
    "found": "2026-12-20T05:36+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -4652,7 +4661,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "כפילות/כבר באתר או ידיעה משנית"
   },
   {
    "cluster": "brand-collabs",
@@ -5090,7 +5100,7 @@
   {
    "cluster": "lithgow-interview",
    "found": "2026-12-20T11:07+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5119,7 +5129,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותו סיפור כמו לית'גו"
   },
   {
    "cluster": "academic-analysis",
@@ -5192,7 +5203,7 @@
   {
    "cluster": "cast-dumbledore-hagrid",
    "found": "2026-12-20T16:18+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5221,12 +5232,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותו סיפור כמו לית'גו"
   },
   {
    "cluster": "dumbledore-backlash",
    "found": "2026-12-20T16:18+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5264,7 +5276,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותו סיפור כמו לית'גו"
   },
   {
    "cluster": "hermione-books",
@@ -5337,7 +5350,7 @@
   {
    "cluster": "director-interview",
    "found": "2026-12-20T16:18+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -5366,12 +5379,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לא נפתח – גישה חסומה"
   },
   {
    "cluster": "malfoy-advice",
    "found": "2026-12-20T16:18+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5409,7 +5423,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "כפילות/כבר באתר או ידיעה משנית"
   },
   {
    "cluster": "casting-new-actor",
@@ -5449,7 +5464,7 @@
   {
    "cluster": "john-lithgow-rowling",
    "found": "2026-12-20T17:29+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5479,12 +5494,13 @@
      "excerpt": "ladbible homepage Home News UK US World Ireland Australia Science Crime Weather Entertainment Celebrity TV Film Music Gaming Netflix Disney Sport Technology Travel Lifestyle Money Originals FFS PRODUCTIONS Say Maaate to a Mate Daily Ladness UOKM8? FreeToBe Citizen Reef Videos Categories Home > Entertainment > Celebrity Published 14:05 20 Dec 2026 GMT John Lithgow said he never considered quitting Harry Potter show over JK Rowling backlash He said he had 'far more compelling' reasons to say yes to the TV show John Lithgow has said he plans to live until 90 so he can play Dumbledore all the way through the run for the new Harry Potter TV show. The 81-year-old actor has been cast as the Hogwarts headmaster in HBO's TV version of the stories about a boy who learns he's a wizard and goes to school. Speaking to The Sunday Times , he said he'd 'decided' he was going to live until he was at least 90 so he could play Dumbledore for the whole thing, and insisted that he is 'committed to it'. The show has come in for criticism over creator JK Rowling, with director of the first two Harry Potter movies Chris Columbus previously saying that he finds their legacy is now 'slightly tainted' . Lithgow said he saw reasons to turn down Harry Potter but decided to stay, explaining: \"Once I committed to it I committed to it. I simply felt there are reasons to say no to this, but the reasons to say yes were far, far more compelling.\" He said that he'd never met Rowling, who is an executive producer on the series, but would be 'interested' in doing so and said that 'genius is genius'. Lithgow has previously spoken on the backlash to taking the role of Dumbledore, telling The Sunday Times last year that 'no one complained' when he'd played Roald Dahl in Giant , since the author had been antisemitic, and he hadn't expected such criticism for appearing in Harry Potter . He'd shared that among those who'd been in touch with him over his casting was 'a very good friend' with a transgender daug"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותו סיפור כמו לית'גו"
   },
   {
    "cluster": "john-lithgow-backlash",
    "found": "2026-12-20T20:16+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5552,7 +5568,8 @@
      "account": "@harrypotter"
     }
    ],
-   "updated": "2026-12-20T23:49+00:00"
+   "updated": "2026-12-20T23:49+00:00",
+   "note": "לית'גו – ממתין לאישור (21.12)"
   },
   {
    "cluster": "kit-harington-season2",
@@ -5592,7 +5609,7 @@
   {
    "cluster": "johnny-flynn-lucius",
    "found": "2026-12-20T20:16+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -5622,12 +5639,13 @@
      "excerpt": "Digg Toggle Sidebar Home Technology Gaming Entertainment World & Business Science Sports AI Home Home Technology Technology Gaming Gaming Entertainment Entertainment World & Business World & Business Science Science Sports Sports AI AI Home Home Technology Technology Gaming Gaming Entertainment Entertainment World & Business World & Business Science Science Sports Sports AI AI TheScreenPulse shares a ‘first look’ at Johnny Flynn as Lucius Malfoy · Digg Entertainment Report TheScreenPulse shares a ‘first look’ at Johnny Flynn as Lucius Malfoy ComicBook bills its post as a first look at Johnny Flynn in HBO’s Harry Potter adaptation. digg it 55 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 FU FP YA 7 Sources , , TLDR TheScreenPulse and ComicBook have shared what they describe as a first look at Johnny Flynn as Lucius Malfoy in HBO’s Harry Potter series. ComicBook names the project Harry Potter and the Philosopher’s Stone. 214 likes Image: @FantasyUpdated on X 3h ago first seen 3h ago 214 likes 2 comments 13 saves 26 reposts 2 comments 13 saves 26 reposts Featured Source 7 Sources @FantasyUpdated First look at Johnny Flynn as Lucius Malfoy alongside Lox Pratt as Draco Malfoy in HBO’s ‘HARRY POTTER’. Premieres December 25 on HBO and HBO Max. 3h @portalhpotterbr 🚨NOVAS IMAGENS OFICIAS DA SÉRIE HARRY POTTER!!! Finalmente, podemos ver Lucius Malfoy caracterizado pela primeira vez na série! 3h @yamilVII Why tf did they make Lucius Malfoy look like Albert Wesker 🤦🏽 the more I see of this show the more I'm like why \"fix\" things that Arent broken why not just expand on things you haven't shown in the movies and keep everything from the movies the Same and just add new sets etc 3h MM SC CO CC and 4 more 7 Sources @FantasyUpdated First look at Johnny Flynn as Lucius Malfoy alongside Lox Pratt as Draco Malfoy in HBO’s ‘HARRY POTTER’. Premieres December 25 on HBO and HBO Max. 3h @portalhpotterbr 🚨NOVAS IMAGENS OFICIAS DA SÉRIE HARRY POTTER!!! Finalmente, podemos ver Lucius Malfoy caracte"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותו סיפור, בלי מקור ראשוני"
   },
   {
    "cluster": "lucius-malfoy-first-look",
    "found": "2026-12-20T23:49+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -5657,7 +5675,8 @@
      "excerpt": "Add on Google Sign in Sign in now Close TV Submenu TV News TV Features TV Reviews Network TV Movies Submenu Movie News Movie Features Movie Reviews Gaming Submenu GTA 6 Gaming News Gaming Guides Gaming Reviews Comics Books Interviews Sign in Newsletter Add on Google Array Copyright © 2026 screenrant.com --> Menu Like Follow Followed Thread More Action MCU Hub 2026 Screen Awards Winter Movie Preview Winter TV Preview Exclusives Best on Streaming SR Database Network TV Schedule Add on Google Sign in Sign in now MCU Hub 2026 Screen Awards Winter Movie Preview Winter TV Preview Exclusives Best on Streaming SR Database Network TV Schedule Close Harry Potter Season 1 Unveils First Look At Lucius Malfoy Lucius Malfoy holding an orb in Harry Potter and the Order of the Phoenix By Rianna de Bono-Smith Published Dec 20, 2026, 2:19 PM EST Rianna is the Movie News Editor for ScreenRant. After earning her BA in Film Studies, she began her career as an entertainment writer, contributing to several publications before joining ScreenRant. Her dissertation on the impact of streaming on traditional cinema sharpened her focus on the ever-evolving world of film and media. With 10 years in the industry, Rianna continues to cover the stories she loves while also advocating for awareness and representation of rare disabilities, such as Moebius Syndrome, which she lives with. Sign in to your ScreenRant account Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap Harry Potter season 1 brings iconic characters to life again. The Harry Potter franchise is full of intriguing, complex, and magical characters from the original Harry Potter novels to the Fantastic Beasts prequels. The core trio includes Harry Potter, Hermione Granger, and Ron Weasley, as the story of the boy wizard who survived Lord Voldemort is told throughout seven novels, eight Warner Br"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לא נפתח מקור ראשוני: הכתבה לא מציינת מקור רשמי לתמונה"
   },
   {
    "cluster": "hbo-adaptation-details",
@@ -5732,7 +5751,7 @@
   {
    "cluster": "major-villain-casting",
    "found": "2026-12-20T23:49+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -5762,7 +5781,8 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פלין כבר באתר; אין הודעה רשמית חדשה"
   },
   {
    "cluster": "rowan-williams-rowling",
