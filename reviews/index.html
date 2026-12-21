@@ -358,6 +358,16 @@ html[data-theme="dark"] {
   html main > section.section.fit.latest-sec { padding-block: clamp(28px, 5vw, 56px) 0; }
   .latest-sec .latest { max-width: none; }
   .ln { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: start; background: var(--surface); border-radius: var(--r-lg); padding: clamp(22px, 3.4vw, 44px); }
+  #worth.empty { display: none !important; }
+  .worth { max-width: 760px; display: grid; gap: 10px; padding: clamp(20px, 3vw, 36px); border: 1px solid var(--line-strong); border-radius: var(--r-lg); background: var(--surface); }
+  .worth__q { margin: 0; font: 500 clamp(20px, 2.2vw, 26px)/1.2 var(--font-display); color: var(--muted); }
+  .worth__a { margin: 0; font: 500 clamp(34px, 5.4vw, 62px)/1.05 var(--font-display); letter-spacing: -.015em; color: var(--ink); text-wrap: balance; }
+  .worth__score { display: flex; align-items: center; gap: 12px; font: 500 14px/1.3 var(--font-text); color: var(--muted); }
+  #worthV { white-space: nowrap; }
+  .worth__bar { flex: 1 1 auto; max-width: 220px; height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
+  .worth__bar i { display: block; height: 100%; border-radius: inherit; background: var(--accent); }
+  .worth__why { margin: 4px 0 0; font: 400 var(--t-body)/1.55 var(--font-text); color: var(--ink); max-width: 60ch; }
+  .worth__why:empty { display: none; }
   .ln__kick { display: flex; gap: 12px; align-items: baseline; margin: 0 0 10px; font: 600 13px/1.3 var(--font-text); color: var(--accent); }
   .ln__kick time { font: 500 12px/1 var(--font-mono); color: var(--muted); }
   .ln__h { margin: 0 0 12px; font: 500 clamp(28px, 3.6vw, 46px)/1.12 var(--font-display); letter-spacing: -.01em; color: var(--ink); text-wrap: balance; }
@@ -485,6 +495,18 @@ html[data-theme="dark"] {
     </div>
   </section>
 
+  <section class="section fit worth-sec" data-view="home" id="worth" aria-labelledby="worthH">
+    <div class="wrap">
+      <article class="worth">
+        <p class="ln__kick"><span id="worthK"></span></p>
+        <h2 class="worth__q" id="worthH">שווה לראות?</h2>
+        <p class="worth__a" id="worthA"></p>
+        <div class="worth__score"><span class="worth__bar" aria-hidden="true"><i id="worthBar"></i></span><span id="worthV"></span></div>
+        <p class="worth__why" id="worthWhy"></p>
+        <a class="ln__more" href="#episodes">לכל הביקורות על הפרק <span aria-hidden="true">←</span></a>
+      </article>
+    </div>
+  </section>
   <section class="section fit latest-sec" data-view="home" id="latest" aria-labelledby="leadH">
     <div class="wrap ln">
       <article class="ln__lead" id="lnLead">
@@ -712,7 +734,8 @@ const METER = [
  {t:"הטיזר הראשון",d:"25.3",v:50,u:"https://www.gamesradar.com/entertainment/fantasy-shows/harry-potter-hbo-tv-teaser-trailer/"}
 ];
 const EPISODES = [
- /* n, Israel air date, v (0-100 editorial verdict, null until reviews), title, sum, pro, con, src, book (what differs from the book; optional) */
+ /* n, Israel air date, v (0-100 editorial verdict, null until reviews), title, sum, pro, con, src, book (what differs from the book; optional),
+    ans (optional, 1-4 words: the answer to "שווה לראות?"), why (optional, one spoiler-free sentence for that card) */
  {n:1,air:"שישי 25.12, 10:00",v:null,t:"",sum:"",pro:"",con:"",src:[]},
  {n:2,air:"שישי 25.12, 10:00",v:null,t:"",sum:"",pro:"",con:"",src:[]},
  {n:3,air:"שני 4.1, 03:00",v:null,t:"",sum:"",pro:"",con:"",src:[]},
@@ -1276,7 +1299,13 @@ const drawList=()=>{const n=q.trim().toLowerCase();
  const r=$("reset");if(r)r.onclick=()=>{topic="הכול";q="";$("q").value="";drawChips();drawList()}};
 $("topics").onclick=e=>{const b=e.target.closest("[data-t]");if(!b)return;topic=b.dataset.t;try{localStorage.setItem("hp-filter",JSON.stringify({topic}))}catch(e){}drawChips();drawList()};
 $("q").oninput=e=>{q=e.target.value;drawList()};
-drawWatch();drawChips();drawList();
+/* "שווה לראות?": the newest aired episode that has a verdict v; ans/why come from EPISODES, else a default answer from v */
+const drawWorth=()=>{const W=$("worth");if(!W)return;const a=airedN();const ep=EPISODES.filter(e=>e.n<=a&&typeof e.v==="number").pop();
+ W.classList.toggle("empty",!ep);if(!ep)return;const v=Math.max(0,Math.min(100,Math.round(ep.v)));
+ const ans=ep.ans||(v>=75?"כן, שווה.":v>=60?"כן, עם הסתייגות.":v>=45?"תלוי מה אתם מחפשים.":"אפשר לחכות לפרק הבא.");
+ $("worthK").textContent="פרק "+ep.n+(ep.t?": "+ep.t:"");$("worthA").textContent=ans;$("worthBar").style.width=v+"%";
+ $("worthV").textContent="ציון הביקורות: "+v+" מתוך 100";$("worthWhy").textContent=ep.why||""};
+drawWatch();drawWorth();drawChips();drawList();
 
 /* open one review row by its exact title (used by the news bar, the headline button and "עוד חדשות") */
 function openItem(go){topic="הכול";q="";$("q").value="";drawChips();drawList();
