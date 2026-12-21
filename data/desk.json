@@ -3191,7 +3191,8 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-19T21:39+00:00"
+   "updated": "2026-12-19T21:39+00:00",
+   "note": "לא נפתח – גישה חסומה"
   },
   {
    "cluster": "cast-interviews",
@@ -3283,7 +3284,7 @@
   {
    "cluster": "stanton-premiere-fashion",
    "found": "2026-12-18T10:00+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -3312,7 +3313,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שיווק, רשימה או לא קשור – לא ידיעה"
   },
   {
    "cluster": "industry-news",
@@ -3428,7 +3430,7 @@
   {
    "cluster": "countdown",
    "found": "2026-12-19T17:52+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -3457,12 +3459,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ספירה לאחור / תאריך בכורה ידוע – אין חדש"
   },
   {
    "cluster": "release-shift",
    "found": "2026-12-19T17:52+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -3500,7 +3503,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "חזרה על לוח השידור הידוע"
   },
   {
    "cluster": "premieres-comparison",
@@ -3849,12 +3853,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לא נפתח – גישה חסומה"
   },
   {
    "cluster": "controversy-watch",
    "found": "2026-12-19T21:39+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -3892,7 +3897,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שיווק, רשימה או לא קשור – לא ידיעה"
   },
   {
    "cluster": "bts-secrets",
@@ -3940,7 +3946,7 @@
   {
    "cluster": "merch-collectibles",
    "found": "2026-12-19T21:39+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -3978,7 +3984,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שיווק, רשימה או לא קשור – לא ידיעה"
   },
   {
    "cluster": "snape-essiedu",
@@ -4017,7 +4024,7 @@
   {
    "cluster": "fan-engagement",
    "found": "2026-12-19T21:39+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -4055,7 +4062,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שיווק, רשימה או לא קשור – לא ידיעה"
   },
   {
    "cluster": "trio-cast",
@@ -4094,7 +4102,7 @@
   {
    "cluster": "audiobooks",
    "found": "2026-12-19T21:39+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -4123,7 +4131,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שיווק, רשימה או לא קשור – לא ידיעה"
   },
   {
    "cluster": "rowling-finances",
@@ -4181,7 +4190,7 @@
   {
    "cluster": "food-hogwarts",
    "found": "2026-12-19T21:39+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -4210,7 +4219,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שיווק, רשימה או לא קשור – לא ידיעה"
   },
   {
    "cluster": "title_naming",
@@ -4249,7 +4259,7 @@
   {
    "cluster": "max_feature",
    "found": "2026-12-20T04:26+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -4278,7 +4288,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שיווק, רשימה או לא קשור – לא ידיעה"
   },
   {
    "cluster": "times_set_visit",
@@ -4385,7 +4396,7 @@
   {
    "cluster": "cameos_backlash",
    "found": "2026-12-20T04:26+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -4422,7 +4433,8 @@
      "account": "@PopBase",
      "name": "Pop Base"
     }
-   ]
+   ],
+   "note": "המחאה בבכורה כבר באתר (16.12)"
   },
   {
    "cluster": "lox_pratt_profile",
@@ -4576,7 +4588,7 @@
   {
    "cluster": "brand-collabs",
    "found": "2026-12-20T05:36+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -4618,7 +4630,8 @@
      "text": "View this post on Instagram A post shared by Oxford Street (@oxfordstreetw1)",
      "account": "@oxfordstreetw1"
     }
-   ]
+   ],
+   "note": "שיווק, רשימה או לא קשור – לא ידיעה"
   },
   {
    "cluster": "rowling-controversy",
@@ -4667,7 +4680,7 @@
   {
    "cluster": "whatsapp-features",
    "found": "2026-12-20T05:36+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -4696,7 +4709,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שיווק, רשימה או לא קשור – לא ידיעה"
   },
   {
    "cluster": "book-details",
@@ -4932,7 +4946,7 @@
   {
    "cluster": "release-date",
    "found": "2026-12-20T11:07+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -4970,7 +4984,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ספירה לאחור / תאריך בכורה ידוע – אין חדש"
   },
   {
    "cluster": "cast-profiles",
@@ -5043,7 +5058,7 @@
   {
    "cluster": "general-overview",
    "found": "2026-12-20T16:18+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -5072,7 +5087,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שיווק, רשימה או לא קשור – לא ידיעה"
   },
   {
    "cluster": "hermione-books",
@@ -5111,7 +5127,7 @@
   {
    "cluster": "fantastic-beasts",
    "found": "2026-12-20T16:18+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -5140,12 +5156,13 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שיווק, רשימה או לא קשור – לא ידיעה"
   },
   {
    "cluster": "casting-new-actor",
    "found": "2026-12-20T17:29+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -5175,12 +5192,13 @@
      "excerpt": "');border:none;width:68px;height:48px;transition:filter .1s cubic-bezier(0,0,.2,1);position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}lite-youtube:hover>.lty-playbtn,lite-youtube .lty-playbtn:focus{filter:none}lite-youtube.lyt-activated{cursor:unset}lite-youtube.lyt-activated:before,lite-youtube.lyt-activated>.lty-playbtn{opacity:0;pointer-events:none}.lyt-visually-hidden{clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;width:1px;height:1px;position:absolute;overflow:hidden}*,:after,:before,::backdrop{box-sizing:border-box;border:0 solid;margin:0;padding:0}::file-selector-button{box-sizing:border-box;border:0 solid;margin:0;padding:0}html,:host{-webkit-text-size-adjust:100%;tab-size:4;line-height:1.5;font-family:var(--default-font-family,ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\");font-feature-settings:var(--default-font-feature-settings,normal);font-variation-settings:var(--default-font-variation-settings,normal);-webkit-tap-highlight-color:transparent}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;-webkit-text-decoration:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-family:var(--default-mono-font-family,ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace);font-feature-settings:var(--default-mono-font-feature-settings,normal);font-variation-settings:var(--default-mono-font-variation-settings,normal);font-size:1em}small{font-size:80%}sub,sup{vertical-align:baseline;font-size:75%;line-height:0;position:relative}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}:-moz-focusring{outline:auto}progress{vertical-align:baseline}summary{display:list-item}ol,ul,menu{list-style:none}img,sv"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "דיווח אזורי בלי פרטים על הדמות – לא ידיעה"
   },
   {
    "cluster": "kit-harington-season2",
    "found": "2026-12-20T20:16+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5210,7 +5228,8 @@
      "excerpt": "Add on Google Sign in Sign in now Close TV Submenu TV News TV Features TV Reviews Network TV Movies Submenu Movie News Movie Features Movie Reviews Gaming Submenu GTA 6 Gaming News Gaming Guides Gaming Reviews Comics Books Interviews Sign in Newsletter Add on Google Array Copyright © 2026 screenrant.com --> Menu Like Follow Followed Thread More Action MCU Hub 2026 Screen Awards Winter Movie Preview Winter TV Preview Exclusives Best on Streaming SR Database Network TV Schedule Add on Google Sign in Sign in now MCU Hub 2026 Screen Awards Winter Movie Preview Winter TV Preview Exclusives Best on Streaming SR Database Network TV Schedule Close Kit Harington’s Harry Potter Season 2 Role Gets Early Verdict From Director Kit Harington at the 2026 Disney Upfront Kit Harington at the 2026 Disney Upfront By Rianna de Bono-Smith Published Dec 20, 2026, 9:36 AM EST Rianna is the Movie News Editor for ScreenRant. After earning her BA in Film Studies, she began her career as an entertainment writer, contributing to several publications before joining ScreenRant. Her dissertation on the impact of streaming on traditional cinema sharpened her focus on the ever-evolving world of film and media. With 10 years in the industry, Rianna continues to cover the stories she loves while also advocating for awareness and representation of rare disabilities, such as Moebius Syndrome, which she lives with. Sign in to your ScreenRant account Like Like follow Follow followed Followed Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap Kit Harington's role in Harry Potter season 2 gets an early verdict. HBO is starting its Harry Potter adaptation with season 1 titled Harry Potter and the Philosopher's Stone , based on the 1997 novel. It is developed by showrunner Francesca Gardiner, with Mark Mylod directing and Hans Zimmer composing the score for the magical series. Eight episodes of Harry Potter "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "הרינגטון כלוקהארט כבר באתר; ההתייחסות של מיילוד לא נפתחה"
   },
   {
    "cluster": "hbo-adaptation-details",
@@ -5250,7 +5269,7 @@
   {
    "cluster": "spinoff-ideas",
    "found": "2026-12-20T23:49+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -5280,7 +5299,8 @@
      "excerpt": "Add on Google Sign in Sign in now Close TV Submenu TV News TV Features TV Reviews Network TV Movies Submenu Movie News Movie Features Movie Reviews Gaming Submenu GTA 6 Gaming News Gaming Guides Gaming Reviews Comics Books Interviews Sign in Newsletter Add on Google Array Copyright © 2026 screenrant.com --> Menu Like Follow Followed Listen Thread More Action MCU Hub 2026 Screen Awards Winter Movie Preview Winter TV Preview Exclusives Best on Streaming SR Database Network TV Schedule Add on Google Sign in Sign in now MCU Hub 2026 Screen Awards Winter Movie Preview Winter TV Preview Exclusives Best on Streaming SR Database Network TV Schedule Close 5 Harry Potter Spinoff Series HBO Should Make By Angel Shaw Published Dec 20, 2026, 6:45 PM EST Angel Shaw is a Lead Writer and Critic on ScreenRant's TV team, covering new-release and classic TV shows across all major streaming platforms. She has been a writer with ScreenRant since 2022 and specializes in Harry Potter, The Lord of the Rings, and fantasy. Angel holds a bachelor's degree in language interpreting and is passionate about all things culture and communication—especially in how it relates to popular media throughout history (from Shakespeare to Friends to Game of Thrones). Sign in to your ScreenRant account Like Like follow Follow followed Followed Listen Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap It seems more likely than not that HBO will eventually get to work on some Harry Potter spinoff projects. While Warner Bros Discovery decided to start by remaking the central story with a seasonal television format, it's been noted since early in the process that this may not be all. After all, Harry Potter is a consistently massive franchise, and it's unlikely that HBO will sit back following the success of its TV remake without attempting to expand the story or deliver the sorts of projects fans have been aski"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שיווק, רשימה או לא קשור – לא ידיעה"
   },
   {
    "cluster": "rowan-williams-rowling",
@@ -5360,7 +5380,8 @@
      "excerpt": "');}.sharing.social-icon-svg .twitter-icon:before{background-image: url('data:image/svg+xml, Twitter ');}header .search-icon.social-icon-svg:after{background-image: url('data:image/svg+xml, ');}header .search-icon.social-icon-svg:hover:after{background-image: url('data:image/svg+xml, ');}.social-links.social-icon-svg .facebook-icon:after {background-image: url('data:image/svg+xml, Facebook ');}.social-links.social-icon-svg > li:hover .facebook-icon:after {background-image: url('data:image/svg+xml, Facebook ');}.social-links.social-icon-svg .twitter-icon:after {background-image: url('data:image/svg+xml, Twitter ');}.social-links.social-icon-svg > li:hover .twitter-icon:after {background-image: url('data:image/svg+xml, Twitter ');}.social-links.social-icon-svg .instagram-icon:after {background-image: url('data:image/svg+xml, Instagram ');}.social-links.social-icon-svg > li:hover .instagram-icon:after {background-image: url('data:image/svg+xml, Instagram ');}header ul.social-links.social-icon-svg,header .search-icon.social-icon-svg{height:100%}footer .footer-template-1 .social.social-icon-svg{display:flex;column-gap:13px}@media screen and ( max-width:768px ){footer .footer-template-1 .social.social-icon-svg{justify-content:center}}header .search-icon.social-icon-svg:after,header ul.social-links.social-icon-svg li a:after{content:'';width:18px;height:18px;background-size:contain;background-repeat:no-repeat;background-position:center}.social-share-dropdown .social-share-icon{width:15px;height:15px}footer div.social.social-icon-svg a:after,footer ul.social.social-icon-svg li a:after,ul.sharing.social-icon-svg li a:before,.social-share-dropdown .social-share-icon:after{content:'';width:15px;height:15px;background-size:contain;background-repeat:no-repeat;background-position:center}footer div.social.social-icon-svg a:after,footer ul.social.social-icon-svg li a:after{display:block;margin:7.5px}header .search-icon.social-icon-svg:after,.social-share-dropdown .social-share-icon"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לא נפתח – גישה חסומה"
   },
   {
    "cluster": "collider-mistake",
@@ -5400,7 +5421,7 @@
   {
    "cluster": "campaign-launch",
    "found": "2026-12-21T06:14+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5430,12 +5451,13 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ספירה לאחור / תאריך בכורה ידוע – אין חדש"
   },
   {
    "cluster": "lithgow-dumbledore",
    "found": "2026-12-21T06:14+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5465,7 +5487,8 @@
      "excerpt": "Home Seattle, WA Seattle, WA Local News Subscriptions Animals Entertainment Finance Food Games Health Home & Garden News Shopping Style Travel True Crime Back Finance Finance Banking Business News Estate & Retirement Planning Loans & Mortgages Back News News Business Lighter Side Politics Science & Tech Sports Weather Menu 24/7 Help For premium support please call: Sign in Mail 24/7 Help For premium support please call: Mail Sign in Home Seattle, WA Seattle, WA Local News Subscriptions Animals Entertainment Finance Food Games Health Home & Garden News Shopping Style Travel True Crime Back Finance Finance Banking Business News Estate & Retirement Planning Loans & Mortgages Back News News Business Lighter Side Politics Science & Tech Sports Weather Sign in Home Seattle, WA Seattle, WA Local News Subscriptions Animals Entertainment Finance Food Games Health Home & Garden News Shopping Style Travel True Crime Back Finance Finance Banking Business News Estate & Retirement Planning Loans & Mortgages Back News News Business Lighter Side Politics Science & Tech Sports Weather John Lithgow Calls His Role as Dumbledore in HBO's Harry Potter Series One of His Best 0 Share Carly Silva Mon, December 21, 2026 at 12:41 AM UTC (Simon Ackerman &sol; Getty Images) John Lithgow has worn many hats throughout his decades-long career in Hollywood. He’s played a range of notable characters, from Dr. Dick Solomon in 3rd Rock from the Sun , to Lord Farquaad in Shrek , to the Trinity Killer in Dexter , and even Winston Churchill in The Crown . But there’s one role for Lithgow that seems to be resonating with the actor on a profound level: his latest performance as none other than Professor Albus Dumbledore from Harry Potter . Lithgow plays the wise Hogwarts headmaster in the new HBO adaptation of J.K. Rowling ‘s Harry Potter series, and he recently ventured to say that the role is among one of the “best roles” of his entire career. In a new interview with Entertainment Tonight , the 81-year-"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לית'גו כבר באתר (21.12)"
   },
   {
    "cluster": "statesman-comparison",
@@ -5505,7 +5528,7 @@
   {
    "cluster": "lithgow-frost-interview",
    "found": "2026-12-21T06:14+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5535,12 +5558,13 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לית'גו כבר באתר (21.12)"
   },
   {
    "cluster": "rowling-new-books-2027",
    "found": "2026-12-21T06:14+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -5590,7 +5614,8 @@
      "excerpt": "Home Entertainment Harry Potter to get 2 new books in 2027: Professor McGonagall and Weasley twins set to return Harry Potter to get 2 new books in 2027: Professor McGonagall and Weasley twins set to return Mahima Pandey Last Updated: December 21, 2026, 10:16 IST Summarise Share Share J.K. Rowling’s new illustrated Pocket Potters guides will revisit two Hogwarts favourites, adding to the Wizarding World’s growing list of releases as HBO prepares to bring the franchise back to television this Christmas. For a franchise whose original book series concluded in 2007, the calendar is looking unusually busy For Harry Potter fans, there is always another reason to return to Hogwarts. In 2027, two familiar faces will get their own little corner of the wizarding world: the formidable Professor Minerva McGonagall and the prank-loving Weasley twins, Fred and George. J.K. Rowling has announced two new titles in the Pocket Potters: Little Guides to the Harry Potter Stories collection. Pocket Potters: Professor McGonagall and Pocket Potters: Fred and George Weasley are scheduled to be published in the UK on February 23, 2027. These are not new novels or sequels to the original series. Instead, they are illustrated companion guides that revisit characters and moments readers already know. The announcement arrives just days before the franchise makes its television comeback, giving the Harry Potter universe another wave of attention as it approaches a new generation of viewers. The two 32-page hardcover books will bring together illustrations, memorable lines, character trivia and details that fans may have missed in the original stories. They are designed for younger readers discovering the series, while offering longtime followers a chance to revisit some of its most recognisable characters. The McGonagall edition, illustrated by Natalie Smillie, explores the Hogwarts professor’s place in the wizarding world. Readers can revisit questions such as why she buys Harry a broomstick, "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ישן – Bloomsbury הכריזה על שני ספרי Pocket Potters כבר ב-9.11.2026; לא הכרזה חדשה של רולינג"
   },
   {
    "cluster": "korean-netizens-praise",
@@ -5665,7 +5690,7 @@
   {
    "cluster": "ott-releases-dec",
    "found": "2026-12-21T06:14+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -5695,7 +5720,8 @@
      "excerpt": "Copied Quick Read AI generated summary, newsroom reviewed Christmas week is loading up your watchlist. The new OTT releases this week (December 21-27, 2026) kick off with Imran Khan's comeback rom-com Adhure Hum Adhure Tum and Emily in Paris Season 6 on Netflix, before HBO's Harry Potter and the Philosopher's Stone arrives on JioHotstar on Christmas Day. Shilpa Shetty hosts the dating show Pyaar Ka Pressure Cooker, while One Night Only, Untold: One Giant Upset and Oz Pearlman: Magic Of The Mind add romance, sport and mind games. Police Police Season 2, Brad Pitt's The Further Mis-Adventures Of Cliff Booth, Tantara Part 3, Haiwaan: The Exclusive Cut and The Åre Murders Season 2 complete the list. Here is where to watch all 12. Imran Khan returns in this romantic comedy directed by Danish Aslam. He plays Raghav Dhawan, a former cricket star who becomes a coach, only to find himself caught in a complicated situation involving his estranged wife and the captain of his team. Bhumi Pednekar and Gurfateh Pirzada also star. Lily Collins returns as Emily Cooper for another chapter of the romantic comedy. The new season follows her professional ambitions and complicated relationships as she faces important decisions about her future in Paris. Philippine Leroy-Beaulieu, Ashley Park and Lucas Bravo reprise their roles. HBO revisits the beginning of J.K. Rowling's fantasy saga with a new television adaptation. Dominic McLaughlin plays Harry Potter, alongside Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley. The eight-episode series begins with two episodes on Christmas Day. Hosted by Shilpa Shetty, this relationship reality show brings 10 unmarried couples together to test their compatibility and commitment. Karan Veer Mehra joins as the house host, while the participants navigate relationship challenges over seven weeks. Directed by Will Gluck, this romantic comedy follows Allie and Owen, two strangers searching for genuine love in a city where single peop"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ספירה לאחור / תאריך בכורה ידוע – אין חדש"
   },
   {
    "cluster": "faz-german-review",
@@ -5765,7 +5791,8 @@
      "excerpt": "Search Query for Search the web Search with Yahoo Scout Search the web Skip to main Home News Finance Sports More Mail Search the web Search with Yahoo Scout Movies Return to Homepage Entertainment: Frankie Valli dies 'Doomsday' sets records Chalamet's AI plea Emilie Kiser welcomes baby Ethan Klein's alleged affair Avengers: Doomsday' reviews Holiday hate-watches 'Dune: Part Three' reviews 'Doomsday' Easter eggs Timberlake-Biel tensions Follow Why ‘Harry Potter’ Season 1 Reviews Won’t Appear Until Opening Day Tim Lammers, Contributor Updated Mon, December 21, 2026 at 1:04 AM UTC 5 min read Add Yahoo as a preferred source to see more of our stories on Google. Arabella Stanton, Dominic Monaghan and Alistair Stout in \"Harry Potter and the Philosopher's Stone.\" Harry Potter and the Philosopher's Stone's first few episodes have been seen by s elect journalists, but critics will not have access to the show based on author J.K. Rowling's first novel about the \"The Boy Who Lived\" until it official premieres. Debut on cable's HBO and streaming on HBO Max on Friday, Harry Potter and the Philosopher's Stone marks the first screen project based on Rowling's blockbuster book series since the release of the eighth and last feature in the film saga — Harry Potter and the Deathly Hollows Part II — which was released on July 15, 2011. Photos: Stars Arrive At 'Harry Potter' TV Series Red Carpet Premiere The first feature about the boy wizard, Harry Potter and the Sorcerer's Stone (which was retitled from the name of the first book and film in the UK, The Philosopher's Stone ), premiered just over 25 years ago, on Nov. 16. 2001. Harry Potter studio Warner Bros. is taking extra precautions to preserve the secrecy of the show by limiting access of the series to a few select individuals. Dominic McLaughlin in \"Harry Potter and the Philosopher's Stone.\" Casey Bloys — whose Warner Bros. title has changed from Chairman and CEO, HBO and HBO Max Content to Co-Chair and Chief Creative Officer "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לא נפתח – גישה חסומה"
   }
  ],
  "dropped": [
