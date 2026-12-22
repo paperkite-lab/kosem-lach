@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont
 W, H, FPS, LEAD, TAIL = 720, 540, 24, 3, 4
 import re, sys
 N = sys.argv[1]  # מספר הסרטון, 3 או 4
-SPEEDS = {"3": {"fast": 85, "medium": 98, "slow": 115}, "4": {"fast": 36, "medium": 44, "slow": 54}}[N]
+SPEEDS = {"3": {"fast": 85, "medium": 98, "slow": 115}, "4": {"fast": 38, "medium": 46, "slow": 56}}[N]
 s = open("prompter/index.html", encoding="utf-8").read()
 lines = [l.strip() for l in re.search(r'\n' + N + r':`(.*?)`', s, re.S).group(1).split('\n') if l.strip()]
 F = "/usr/share/fonts/truetype/google-fonts/ofl/opensans/OpenSans[wdth,wght].ttf"
