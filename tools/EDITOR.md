@@ -28,6 +28,7 @@ REJECTING A STORY (owner's order, 22.12.2026, after a real failure: four scenes 
 - "skipped" needs "opened" (the address you read, or "excerpt") and a "note" with the reason.
 - If an article repeats a known story but holds one new fact, the new fact is the story.
 - A scene, character or plot line that is not in the book, or a change from the book, told by HBO or the creators, is headline material: level "כותרת".
+- desk_check.py warns when the desk is older than 4 hours (a green newsroom run can still mean that Gemini did not answer and nothing was ranked). Then the desk is not a basis for "אין חדש": run your own searches (up to 6) and tell the owner in one line.
 - desk_check.py enforces these fields and fails the run without them.
 - A story whose note starts with "ממתין לאישור" was already sent to the owner in another conversation: do not propose it again and do not mark it; just remind him in one line.
 

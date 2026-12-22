@@ -351,15 +351,15 @@ def collect(state):
 def gemini(models, prompt):
     body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                        "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}).encode()
-    for attempt in range(4):
+    for attempt in range(6):
         model = models[attempt % len(models)]
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
-            r = json.loads(fetch(url, body, {"Content-Type": "application/json", "x-goog-api-key": KEY}, timeout=150))
+            r = json.loads(fetch(url, body, {"Content-Type": "application/json", "x-goog-api-key": KEY}, timeout=90))
             log("answered by", model)
             return json.loads(r["candidates"][0]["content"]["parts"][0]["text"])
         except Exception as e:
-            log("gemini", model, "failed:", str(e)[:200]); time.sleep(10)
+            log("gemini", model, "failed:", str(e)[:200]); time.sleep(15 * (attempt + 1) if attempt < 5 else 0)
     return None
 
 
@@ -542,7 +542,28 @@ def main():
         if stories is None:
             # תקלה זמנית אצל גוגל: הפריטים לא סומנו כנראו, אז הם ייבדקו שוב בריצה הבאה.
             # מתריעים (ריצה אדומה ומייל) רק אחרי 3 כישלונות רצופים, כדי לא להציף במיילים.
+            # בינתיים לא מחכים לו: מה שרשת הביטחון מזהה כחידוש לעומת הספר נכנס לדסק מיד, בלי דירוג ובלי טיוטה.
             state["gemini_fails"] = state.get("gemini_fails", 0) + 1
+            urgent = []
+            for x in fresh:
+                safety_net(x)
+                if (x.get("desk") or {}).get("level") == "כותרת":
+                    urgent.append(x)
+            known = {y["url"] for s in desk["stories"] for y in s["sources"]}
+            for x in urgent:
+                if x["link"] in known:
+                    continue
+                desk["stories"].append({"cluster": "net-" + re.sub(r"\W+", "-", x["title"].lower())[:40].strip("-"),
+                    "found": NOW.isoformat(timespec="minutes"), "status": "new", "level": "כותרת", "scores": {},
+                    "why": "רשת ביטחון, בלי דירוג (ג'מיני לא ענה)", "spoiler": False, "draft": {}, "_material": None,
+                    "sources": [{"name": x["source"], "url": x["link"], "title": x["title"], "published": x["published"],
+                                 "via": x["via"], "primary": bool(x.get("primary")), "stats": x.get("stats"),
+                                 "tier": tier_of(x["link"], x["source"]), "excerpt": (x.get("excerpt") or "")[:2000]}],
+                    "embeds": x.get("embeds", [])})
+                state["seen_links"] = (state.get("seen_links", []) + [x["link"]])[-3000:]
+                state["seen_keys"] = (state.get("seen_keys", []) + [key_of(x["title"])])[-3000:]
+            log("רשת הביטחון הכניסה:", len(urgent))
+            save(DESK, desk)
             save(STATE, state)
             if state["gemini_fails"] >= 3:
                 sys.exit(f"ג'מיני לא עונה כבר {state['gemini_fails']} ריצות ברציפות")
