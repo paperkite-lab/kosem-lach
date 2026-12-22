@@ -18,7 +18,7 @@ concurrency: newsroom
 jobs:
   newsroom:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - name: סורקים, דסק וכתב
