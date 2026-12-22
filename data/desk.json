@@ -3491,7 +3491,7 @@
    ],
    "embeds": [],
    "updated": "2026-12-19T21:39+00:00",
-   "note": "לא נפתח – גישה חסומה"
+   "note": "לא נפתח – גישה חסומה; לא אומת במקור ראשוני"
   },
   {
    "cluster": "cast-interviews",
@@ -4005,7 +4005,7 @@
     }
    ],
    "embeds": [],
-   "note": "לא נפתח – גישה חסומה"
+   "note": "לא נפתח – גישה חסומה; לא אומת במקור ראשוני"
   },
   {
    "cluster": "bts-secrets",
@@ -4378,7 +4378,7 @@
   {
    "cluster": "emma_watson_throwback",
    "found": "2026-12-20T04:26+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -4420,7 +4420,8 @@
      "account": "@Spattergroit900",
      "name": "Spattergroit"
     }
-   ]
+   ],
+   "note": "לא חדשות על הסדרה"
   },
   {
    "cluster": "stanton_watson_contact",
@@ -4666,7 +4667,7 @@
   {
    "cluster": "marketing-uber",
    "found": "2026-12-20T11:07+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -4695,7 +4696,8 @@
      "stats": null
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שיתוף פעולה שיווקי"
   },
   {
    "cluster": "character-adaptation",
@@ -4947,12 +4949,12 @@
     }
    ],
    "embeds": [],
-   "note": "לא נפתח – גישה חסומה"
+   "note": "לא נפתח – גישה חסומה; לא אומת במקור ראשוני"
   },
   {
    "cluster": "collider-mistake",
    "found": "2026-12-21T06:14+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -4982,7 +4984,8 @@
      "excerpt": "Add on Google Sign in Sign in now Close Movies Submenu Movie News Movie Features TV Submenu TV News TV Features Music Gaming Screenings Collider Signature Streaming Guides Submenu Netflix Amazon Disney+ Max Hulu Apple TV+ Lists Reality TV Reviews Interviews FYC Trailers Videos Got A Pitch? Sign in Newsletter Add on Google Array Copyright © 2026 collider.com --> Menu Like Follow Followed Listen Thread More Action 2026 Screen Awards Videos Collider Signature Screenings 2027 Movie Releases What to Watch Reviews FYC Quizzes Got A Pitch? Add on Google Sign in Sign in now 2026 Screen Awards Videos Collider Signature Screenings 2027 Movie Releases What to Watch Reviews FYC Quizzes Got A Pitch? Close ‘Harry Potter’ Already Made Its Biggest Mistake on the HBO Series Ron (Alastair Stout), Harry (Dominic McLaughlin, and Hermione (Arabella Stanton) in Harry Potter Image via HBO By Amanda M. Castro Published Dec 20, 2026, 8:11 PM EST Amanda M. Castro is a Network TV writer at Collider and a New York–based journalist whose work has appeared in Newsweek, where she is an Associate Editor, and The U.S. Sun, where she previously served as a Senior Consumer Reporter. She specializes in network television coverage, delivering sharp, thoughtful analysis of long-running procedural hits and ambitious new dramas across broadcast TV. At Collider, Amanda explores character arcs, storytelling trends, and the cultural impact of network series that keep audiences tuning in week after week. Born and raised in Puerto Rico, Amanda is bilingual and holds a degree in Communication, Film, and Media Studies from the University of New Haven. Generate a summary of this story Like Like follow Follow followed Followed Listen Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap Plenty of reasons exist to make you skeptical about HBO 's upcoming Harry Potter series. Remaking a franchise with eight successful "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "דעה/קליקבייט"
   },
   {
    "cluster": "statesman-comparison",
@@ -5022,7 +5025,7 @@
   {
    "cluster": "korean-netizens-praise",
    "found": "2026-12-21T06:14+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5052,7 +5055,8 @@
      "excerpt": "English Login Homepage Topic News Political System Destination Event Travel Happy Vietnam Enterprise Product Heritage Museum Figure Multimedia Data Home Thời sự Culture – Society Who among the cast of the Harry Potter TV series received the most praise from Korean netizens? HHTO - Recently, the first season of the \"Harry Potter\" television series premiered in the United Kingdom. Naturally, the cast, from child actors to adults, attracted widespread attention from audiences worldwide. 0 Recently, HBO's Harry Potter series had its premiere in London, ready to bring magic to the world once again when the film officially premieres this Christmas. Despite the typical rainy weather of the United Kingdom , the film's large cast, from child actors to adults, were all present. The most talked-about aspect is undoubtedly the trio playing Harry Potter – Ron Weasley, Hermione Granger, and others. It's clear that the three have grown up considerably since they were first announced as the main characters in the Harry Potter television series. Dominic McLaughlin has clearly grown much taller since the day he was first introduced to the world as the new Harry Potter. Consequently, Dominic McLaughlin is also said to look more and more like Harry Potter from the books. Arabella Stanton looked lovely in her green dress. She was praised for her intelligent eyes and calm demeanor, truly \"very Hermione.\" Alastair Stout, who plays Ron Weasley, has adorable chubby cheeks. His bright red hair stands out. One of the particular compliments audiences have given to the casting team of the Harry Potter television series is their effort in finding the perfect members of the Weasley family. It must be said that when standing together, they truly look like brothers. Alongside her \"older brothers\" Ruari Spooner (playing Percy Weasley), Tristan Harland, and Gabriel Harland (playing the twins Fred and George Weasley), the youngest sister, Ginny, played by Gracie Cochrane, also appears. Unfortunately, "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "תגובות גולשים, ללא מידע חדש"
   },
   {
    "cluster": "premiere-gathering",
@@ -5158,12 +5162,12 @@
     }
    ],
    "embeds": [],
-   "note": "לא נפתח – גישה חסומה"
+   "note": "לא נפתח – גישה חסומה; לא אומת במקור ראשוני"
   },
   {
    "cluster": "radcliffe-cursed-child",
    "found": "2026-12-21T23:14+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5229,7 +5233,8 @@
      "url": "https://www.youtube.com/embed/id1ovjbg_bg",
      "text": ""
     }
-   ]
+   ],
+   "note": "לא על הסדרה (הילד המקולל)"
   },
   {
    "cluster": "mkteer-trans-rowling",
@@ -5294,7 +5299,8 @@
      "excerpt": "Add on Google Sign in Sign in now Close Movies Submenu Movie News Movie Features TV Submenu TV News TV Features Music Gaming Screenings Collider Signature Streaming Guides Submenu Netflix Amazon Disney+ Max Hulu Apple TV+ Lists Reality TV Reviews Interviews FYC Trailers Videos Got A Pitch? Sign in Newsletter Add on Google Array Copyright © 2026 collider.com --> Menu Like Follow Followed Listen Thread More Action 2026 Screen Awards Videos Collider Signature Screenings 2027 Movie Releases What to Watch Reviews FYC Quizzes Got A Pitch? Add on Google Sign in Sign in now 2026 Screen Awards Videos Collider Signature Screenings 2027 Movie Releases What to Watch Reviews FYC Quizzes Got A Pitch? Close HBO’s ‘Harry Potter’ Star Addresses J.K. Rowling Controversy Ahead of Christmas Premiere Professor McGonagall (Janet McTeer) looks less than impressed in Harry Potter and the Philosopher's Stone. Image via HBO By Jake Hodges Published Dec 21, 2026, 4:00 PM EST Senior Collider author Jake Hodges has spent his life obsessing over the film and TV industry. By earning a first-class degree in screen studies and a Master's degree in scriptwriting from Bath Spa University, he has certificates to prove it. A part-time screenwriter and director of award-winning shorts and a full-time journalist with more than 4,000 articles in his back pocket, covering everything from British television to major Hollywood releases, Jake fine-tunes his love for everything film and television daily. Sign in to your Collider account Like Like follow Follow followed Followed Listen Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap The doors to Hogwarts open again this week , as HBO finally debuts its adaptation of J.K. Rowling 's Harry Potter novels. The first two episodes of The Philosopher's Stone will be made available on December 25, with early responses from those lucky enough to attend the World Prem"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לא נפתח – גישה חסומה; לא אומת במקור ראשוני"
   },
   {
    "cluster": "making-magic-doc",
@@ -5359,7 +5365,8 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לא נפתח – גישה חסומה; לא אומת במקור ראשוני"
   },
   {
    "cluster": "bts-featurettes-hogs",
@@ -5489,7 +5496,7 @@
   {
    "cluster": "countdown-fluff",
    "found": "2026-12-21T23:14+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -5523,7 +5530,8 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פרומו שגרתי ללא מידע"
   },
   {
    "cluster": "watch-guide-schedule",
@@ -5644,7 +5652,7 @@
   {
    "cluster": "hasbro-toys",
    "found": "2026-12-21T23:14+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -5694,7 +5702,8 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מרצ'נדייז"
   },
   {
    "cluster": "cast-familiar-faces",
@@ -5760,7 +5769,7 @@
   {
    "cluster": "lego-merch",
    "found": "2026-12-21T23:14+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -5790,12 +5799,13 @@
      "excerpt": "Posted in: Collectibles , LEGO | Tagged: harry potter , lego LEGO celebrates 10 years of BrickHeadz with a new 380-piece Harry Potter set inspired by the new and upcoming HBO series. LEGO is celebrating 10 years of its BrickHeadz line with a little magic from the Wizarding World! Three familiar faces from Hogwarts are getting the BrickHeadz treatment with a new Harry, Draco, and Hagrid figure set inspired by the upcoming HBO Original Harry Potter series. Whether you're a Gryffindor at heart or have a little Slytherin spirit, this new trio is ready to bring some wizarding charm to your collection. The 380-piece set features Harry Potter, Draco Malfoy, and Rubeus Hagrid, each recreated in LEGO's signature stylized BrickHeadz design. Harry Potter and Draco are both sporting their distinctive Hogwarts sweaters and come equipped with their wands, while Hagrid arrives with his iconic pink umbrella. With the new HBO series bringing the magical world of Harry Potter back into the spotlight, this BrickHeadz trio is a fun way to celebrate the franchise's next chapter while looking back at three of its most recognizable characters. Whether you're ready for the next Wizarding World Journey or a fan of the classic, this is a fun set either way, priced at $24.99. Fans can be on the lookout for this set dropping at the beginning of 2027. \"Celebrate 3 iconic Harry Potter™ characters with this Harry, Draco and Hagrid™ Figures playset, for wizarding fans ages 10 and up. With details based on the HBO Original series, Draco Malfoy™ and Harry Potter wear their distinctive Hogwarts™ sweaters and hold wands, while Hagrid™ comes with his signature pink umbrella. Recreate favorite scenes or display these Harry Potter figures on your shelf or desk. Makes a great gift for kids who love building sets and magic. Set contains 380 pieces.\" Enjoyed this? Please share on social media!"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מרצ'נדייז"
   },
   {
    "cluster": "skydance-promo",
    "found": "2026-12-21T23:14+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -5825,12 +5835,13 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "קידום מכירות"
   },
   {
    "cluster": "critical-essay-reboot",
    "found": "2026-12-21T23:14+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -5860,7 +5871,8 @@
      "excerpt": "Science Life Business Journal News Trends and Top Stories By Location Meeting, Grants & Events Biotech Cancer COVID Clinical Trials Diabetes Genetics Infectious Disease Neuro Obesity Women's Health View all Medicine Channels Chemistry Climate Science Dinosaurs DOE Science News Engineering Materials Science Physics Space View all Science Channels Behavioral Science Education Government History Politics Social Media View all Life Channels Economics Wall Street In the Workplace Women in Business View all Business Channels Cell (journal) JAMA Journal of Experimental Medicine Nature (journal) NEJM Neurology (journal) PLoS View all Journal Channels Editor's Picks Popular with Readers Stories Getting News Coverage View all Trends and Top Stories Afghanistan News African News China News Cuba News Europe News Germany News Gulf of Mexico India/Pakistan News Iraq News View all by Location Channels Grant Funded News Medical Meetings Newswise Live - Event in Progress Newswise Live - Expert Spotlight Newswise Live - Events Scientific Meetings View all Meeting, Grants & Events Channels Sign up for the wires and see archived wires \"You get out of it what you put in,” says Sadie Grace, A30, of the Harry Potter world, including the new HBO TV series. Twenty-five years ago, a story that needs not be named began with Vernon Dursley of 4 Privet Drive, glaring at the strangers popping up all over the town of Little Whinging—whispering, weirdly dressed, mysteriously joyful. Not long after, on a visit to England, Tufts professor Susan Napier was stunned when a friend’s 10-year-old passed on meeting the cast of Cats because his nose was in a book— Harry Potter and the Chamber of Secrets . “J.K. Rowling had created an amazing magical world that also existed on the interfaces of our own,” said Napier, who sped through the book—the second in the series—and then read the first one with her 10-year-old daughter. “Magic is all around you. It could be anywhere. And for kids, this was such a great "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מאמר דעה"
   },
   {
    "cluster": "early-reactions",
@@ -5930,7 +5942,8 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לא נפתח – גישה חסומה; לא אומת במקור ראשוני"
   },
   {
    "cluster": "streaming-metrics-rumor",
@@ -6035,7 +6048,8 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לא נפתח – גישה חסומה; לא אומת במקור ראשוני"
   }
  ],
  "dropped": [
