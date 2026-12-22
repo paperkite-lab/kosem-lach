@@ -26,7 +26,8 @@ APIFY = os.environ.get("APIFY_TOKEN", "")
 DESK_MODELS = ["gemini-flash-lite-latest", "gemini-flash-latest"]
 WRITER_MODELS = ["gemini-flash-latest", "gemini-flash-lite-latest"]
 MAX_AGE = timedelta(hours=48)
-MAX_ARTICLES = 25
+MAX_ARTICLES = 40
+READ_BUDGET = 420  # שניות לקריאת כתבות לפני הדירוג
 UA = {"User-Agent": "Mozilla/5.0 (compatible; kosem-lach-newsroom/2.0; +https://paperkite-lab.github.io/kosem-lach/)"}
 NOW = datetime.now(timezone.utc)
 KW = [k.lower() for k in SOURCES["keywords"]]
@@ -382,6 +383,9 @@ DESK_PROMPT = """אתה דסק הקליטה של מערכת חדשות בעבר�
 - "interesting" (מעניין): מפתיע, מרגש, מאחורי הקלעים, שיחת מעריצים, פוסט של רולינג/יוצר/שחקן, זווית ישראלית.
 
 כלל: ידיעה ראויה רק אם לפחות שניים מהשלושה גדולים מ-0.
+דרג לפי תוכן הכתבה ("teaser"), לא לפי הכותרת: כתבה שנשמעת כמו השקה או מדריך יכולה להכיל פרט חדש.
+סצנה, דמות או עלילה שלא היו בספר, או שינוי מהספר, שיוצרי הסדרה או HBO מסרו = "important" 2 ו-"level" "כותרת", אלא אם אותה סצנה עצמה כבר באתר.
+"כבר באתר" פירושו שאותה עובדה עצמה מופיעה שם, לא רק אותו נושא כללי.
 פרסומי שגרה של HBO שלא מוסרים מידע (סרטוני אווירה כמו אח בוערת/Yule Log, גרפיקות ספירה לאחור, קישוטים) — "לא".
 כתבת דעה, רשימה, מדריך צפייה או סיכום בלי מידע חדש — לכל היותר "ידיעה", ולרוב "דואר".
 דיווח שמסתמך על "מקורות" או "לפי דיווח" בלי הודעה רשמית — ציין זאת ב-why.
@@ -429,10 +433,35 @@ WRITER_PROMPT = """אתה כתב באתר מעריצים ישראלי על סד�
 """
 
 
+# רשת ביטחון (22.12.2026): חידוש בעלילה לעומת הספר הוא תמיד "כותרת", גם אם המודל דירג נמוך או פסל.
+# בודקים את הכותרת, ובגוף הכתבה רק ניסוחים חד-משמעיים.
+CHANGE_TITLE = re.compile(r"new scenes?|adds? scenes?|scenes? (?:hbo|the books?|not in)|(?:not|never|aren.t|weren.t) in the books?|what (?:the )?books? didn|books?[- ]plus"
+                          r"|(?:changes?|departs?|differs?) from the books?|new (?:storylines?|subplots?)|סצנות? חדש|לא (?:היו|היה|הופיעו?) בספר|שינוי(?:ים)? מהספר|עלילות? חדש", re.I)
+CHANGE_TEXT = re.compile(r"books?[- ]plus|scenes? (?:that )?(?:aren.t|weren.t|not|never) in the (?:book|novel)|phone book", re.I)
+
+
+def safety_net(x):
+    d = x.setdefault("desk", {})
+    if "potter" not in (x["title"] + (x.get("excerpt") or "")).lower() and "פוטר" not in x["title"]:
+        return
+    if CHANGE_TITLE.search(x["title"]) or CHANGE_TEXT.search(x.get("excerpt") or ""):
+        if d.get("level") not in ("קריטי", "כותרת"):
+            d["why"] = "רשת ביטחון: תוספת או שינוי לעומת הספר. " + (d.get("why") or "")
+            d["level"] = "כותרת"
+            d["cluster"] = d.get("cluster") or "book-additions"
+
+
 def desk_and_write(fresh, waiting=(), done=()):
+    # קודם קוראים את הכתבות ורק אחר כך מדרגים: כותרת לבדה מסתירה חדשות.
+    t0 = time.time()
+    for x in fresh[:MAX_ARTICLES]:
+        if time.time() - t0 > READ_BUDGET:
+            log("נגמר הזמן לקריאת כתבות"); break
+        read_article(x)
+    log("נקראו כתבות:", sum(1 for x in fresh if x.get("excerpt")), "מתוך", len(fresh[:MAX_ARTICLES]))
     site = "\n".join("- " + t for t in site_titles())
     brief = [{"i": n, "title": x["title"], "source": x["source"], "via": x["via"],
-              "teaser": (x.get("teaser") or x.get("excerpt") or "")[:300],
+              "teaser": (x.get("excerpt") or x.get("teaser") or "")[:900],
               "embeds": [f'{e["platform"]} {e.get("account", "")}' for e in x.get("embeds", [])]}
              for n, x in enumerate(fresh[:40])]
     verdicts = gemini(DESK_MODELS, DESK_PROMPT.replace("{SITE}", site)
@@ -445,9 +474,8 @@ def desk_and_write(fresh, waiting=(), done=()):
             fresh[int(v["i"])]["desk"] = {k: v.get(k) for k in ("new", "important", "interesting", "level", "cluster", "spoiler", "why")}
         except Exception:
             pass
-    passing = [x for x in fresh if (x.get("desk") or {}).get("level") in ("קריטי", "כותרת", "ידיעה", "דואר")]
-    for x in passing[:MAX_ARTICLES]:
-        read_article(x)
+    for x in fresh:
+        safety_net(x)
     groups = {}
     for x in fresh:
         d = x.get("desk") or {}
