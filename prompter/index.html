@@ -73,21 +73,26 @@ h2{font-size:20px;color:#e2a53c}
 <div id="err"></div>
 
 <script>
-const DEFAULT=`הסדרה של הארי פוטר עולה עוד שלושה ימים. הנה כל מה שצריך לדעת לפני.
-מתי? ביום שישי, 25 בדצמבר, בעשר בבוקר. בישראל צופים ב־HBO Max. שני פרקים בבת אחת.
-אחר כך פרק בכל שבוע, בלילה שבין ראשון לשני, עד פרק הסיום ב־8 בפברואר. בסך הכול שמונה פרקים.
-אפשר לצפות בדיבוב לעברית, או באנגלית עם כתוביות.
-מי משחק? דומיניק מקלפלין הוא הארי, ארבלה סטנטון היא הרמיוני, ואלסטיר סטאוט הוא רון.
-ג'ון לית'גו הוא דמבלדור, פאפא אסיידו הוא סנייפ, וניק פרוסט הוא האגריד.
-מה שונה מהסרטים? פיבס, הרוח שנחתכה מכל הסרטים, חוזר. רייבנקלו מקבל בחזרה את העיט מהספר. ויש סצנות שלא היו אפילו בספר.
-הילדים קרובים לגיל הדמויות בספר, והמוזיקה חדשה לגמרי, של הנס צימר, בלי המנגינה המוכרת.
-ויש גם ויכוח: ג'יי קיי רולינג היא מפיקה בסדרה, ובגלל עמדותיה בנושא טרנסג'נדרים חלק מהקהל קורא להחרים אותה. אחרים מתנגדים לחרם.
-ואתם? צופים כבר ביום הבכורה, או מחכים לביקורות? כתבו לי בתגובות.
-כל הביקורות, בעברית, בקישור בפרופיל. קוסם לך?`;
+const SCRIPTS={
+3:`בפרק הראשון של הארי פוטר, הארי לובש חולצה עם מספרים. הם נראים סתם. הם לא. תכף תבינו.
+הסדרה עולה ביום שישי. הנה ההכנה שלכם, בחמישה צעדים ובלי ספוילרים.
+אחת. תפנו זמן. שישי, עשר בבוקר, ב־HBO Max. שני פרקים ברצף, שעתיים ושמונה דקות. ואחר כך פרק בכל שבוע.
+ותחשבו על זה: שלושת הפרקים הראשונים לבדם ארוכים בחצי שעה מכל הסרט הראשון. ואחריהם יש עוד חמישה.
+שתיים. תכירו את הפנים. דומיניק מק־לוֹך־לין הוא הארי. ארבלה סְטֶנטן, הרמיוני. אָליסטר סטאוט, רון.
+ג'ון לית'־גו הוא דמבלדור, ופָּאפֶּה אֶסי־אֵיי־דו הוא סנייפ.
+ועל ג'נט מק־טִיר, מקגונגל, תסתכלו טוב. החולצה שלה בסצנה הראשונה נתפרה מאותו בד שלבשה מגי סמית' בסרט הראשון.
+שלוש. תניחו לסרטים בצד. כאן אנחנו עמוק בשנות התשעים, עם קלטות וידאו ופוסטר של נירוונה. פיבס, שנחתך מכל הסרטים, סוף סוף כאן. ולפעמים נראה את המורים גם כשהארי לא בחדר.
+ארבע. תצודו פרטים. חותמת סגולה על המכתב מהוגוורטס, בדיוק כמו בספר. שולחן שתקוע על התקרה, ממתיחה שאף אחד לא טרח לתקן.
+והחולצה של הארי? עשרים ושש, שש, תשעים ושבע. היום שבו הספר הראשון יצא לאור.
+חמש. תבחרו עם מי לראות. ואם יש לידכם מישהו שעוד לא מכיר, תסתכלו עליו רגע. בשבילו זאת הפעם הראשונה בהוגוורטס.
+אז עם מי אתם רואים? תייגו אותו. קוסם לך?`
+};
+const Q=new URLSearchParams(location.search).get('v'),V=SCRIPTS[Q]?Q:'3',DEFAULT=SCRIPTS[V],TK='txt_'+V;
+document.querySelectorAll('[data-s]').forEach(x=>x.classList.toggle('gold',x.dataset.s===V));
 const $=id=>document.getElementById(id);
 const store={get(k,d){try{const v=localStorage.getItem('pp_'+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('pp_'+k,JSON.stringify(v))}catch(e){}}};
-if(store.get('base','')!==DEFAULT){store.set('txt',DEFAULT);store.set('base',DEFAULT)}
-let S={txt:store.get('txt',DEFAULT),fs:store.get('fs',30),sp:store.get('sp',38),ph:store.get('ph',34),mir:store.get('mir',true)};
+if(store.get('base_'+V,'')!==DEFAULT){store.set(TK,DEFAULT);store.set('base_'+V,DEFAULT)}
+let S={txt:store.get(TK,DEFAULT),fs:store.get('fs',30),sp:store.get('sp',38),ph:store.get('ph',34),mir:store.get('mir',true)};
 let y=0,playing=false,last=0,stream=null,rec=null,chunks=[],blob=null,t0=0,timer=null;
 function render(){
   const sc=$('scroll');sc.innerHTML='';
@@ -111,7 +116,7 @@ $('prompt').addEventListener('touchmove',e=>{if(dragY===null)return;const ny=e.t
 $('prompt').addEventListener('touchend',()=>dragY=null);
 // settings
 $('settings').onclick=()=>{$('fs').value=S.fs;$('sp').value=S.sp;$('ph').value=S.ph;$('mir').checked=S.mir;$('txt').value=S.txt;$('panel').classList.add('open')};
-$('close').onclick=()=>{S.fs=+$('fs').value;S.sp=+$('sp').value;S.ph=+$('ph').value;S.mir=$('mir').checked;S.txt=$('txt').value;['fs','sp','ph','mir','txt'].forEach(k=>store.set(k,S[k]));$('panel').classList.remove('open');render()};
+$('close').onclick=()=>{S.fs=+$('fs').value;S.sp=+$('sp').value;S.ph=+$('ph').value;S.mir=$('mir').checked;S.txt=$('txt').value;['fs','sp','ph','mir','txt'].forEach(k=>store.set(k==='txt'?TK:k,S[k]));$('panel').classList.remove('open');render()};
 $('reset').onclick=()=>{$('txt').value=DEFAULT};
 // camera
 async function startCam(){

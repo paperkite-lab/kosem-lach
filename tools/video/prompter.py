@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""בונה את שלושת סרטוני הפרומפטר הצף (prompter/tp-*.mp4) מתוך DEFAULT שב-prompter/index.html.
-הרצה מתיקיית המאגר: python3 tools/video/prompter.py   (אחר כך להעלות את ?v= ב-pip.html)"""
+"""בונה את שלושת סרטוני הפרומפטר הצף (prompter/tp3-*.mp4, tp4-*.mp4) מתוך SCRIPTS שב-prompter/index.html.
+הרצה מתיקיית המאגר: python3 tools/video/prompter.py 4   (אחר כך להעלות את ?v= ב-pip.html)"""
 import subprocess, numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
 W, H, FPS, LEAD, TAIL = 720, 540, 24, 3, 4
-SPEEDS = {"fast": 63, "medium": 80, "slow": 100}
+import re, sys
+N = sys.argv[1]  # מספר הסרטון, 3 או 4
+SPEEDS = {"3": {"fast": 85, "medium": 98, "slow": 115}, "4": {"fast": 36, "medium": 44, "slow": 54}}[N]
 s = open("prompter/index.html", encoding="utf-8").read()
-a = s.index("const DEFAULT=`") + 15
-lines = [l.strip() for l in s[a:s.index("`;", a)].split("\n") if l.strip()]
+lines = [l.strip() for l in re.search(r'\n' + N + r':`(.*?)`', s, re.S).group(1).split('\n') if l.strip()]
 F = "/usr/share/fonts/truetype/google-fonts/ofl/opensans/OpenSans[wdth,wght].ttf"
 def font(size):
     f = ImageFont.truetype(F, size); f.set_variation_by_axes([100, 700] if f.get_variation_axes()[0]["name"] in (b"Width", "Width") else [700, 100]); return f
@@ -30,7 +31,7 @@ def count(n):
     return cv2.cvtColor(np.array(i), cv2.COLOR_RGB2BGR)
 nums = {n: count(n) for n in (3, 2, 1)}
 for name, dur in SPEEDS.items():
-    p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-an", "-c:v", "libx264", "-crf", "24", "-pix_fmt", "yuv420p", "-movflags", "+faststart", f"prompter/tp-{name}.mp4"], stdin=subprocess.PIPE)
+    p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-an", "-c:v", "libx264", "-crf", "24", "-pix_fmt", "yuv420p", "-movflags", "+faststart", f"prompter/tp{N}-{name}.mp4"], stdin=subprocess.PIPE)
     for i in range(dur * FPS):
         t = i / FPS
         off = dist * min(1, max(0, (t - LEAD) / (dur - LEAD - TAIL)))
