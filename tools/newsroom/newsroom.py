@@ -272,6 +272,32 @@ def gn_decode(link):
     return u.group(1) if u else ""
 
 
+def article_text(page):
+    """טקסט הכתבה בלבד: בלי קוד, תפריטים, כותרות עליונות ותחתונות, ורק תגי <p> אמיתיים (לא <path> או <picture>)."""
+    page = re.sub(r"<!--.*?-->", " ", page, flags=re.S)
+    page = re.sub(r"<(script|style|svg|noscript|nav|header|footer|aside|form|button|template)\b[^>]*>.*?</\1\s*>", " ", page, flags=re.S | re.I)
+
+    def body(chunk):
+        ps = [text_of(x) for x in re.findall(r"<p(?:\s[^>]*)?>(.*?)</p\s*>", chunk, flags=re.S | re.I)]
+        out = []
+        for t in ps:
+            if len(t) > 40 and t not in out and not re.search(r"[{};]\s*[\w-]+\s*:|function\s*\(|var\(--", t):
+                out.append(t)
+        return " ".join(out)
+    arts = [body(a) for a in re.findall(r"<article\b[^>]*>(.*?)</article\s*>", page, flags=re.S | re.I)]
+    best = max(arts, key=len, default="")
+    return best if len(best) > 400 else body(page)
+
+
+def tier_of(url):
+    """דרגת אמינות של אתר לפי sources.json: א, ב, סינדיקציה (לפי הכלי המקורי) או ג."""
+    host = urllib.parse.urlparse(url or "").netloc.lower()
+    for name, hosts in SOURCES.get("tiers", {}).items():
+        if any(host == h or host.endswith("." + h) for h in hosts):
+            return name
+    return "ג"
+
+
 def read_article(item):
     """שולף טקסט ופוסטים מוטמעים מהכתבה עצמה."""
     if item.get("via") in ("יוטיוב", "אינסטגרם"):
@@ -289,9 +315,7 @@ def read_article(item):
         page = fetch(item["link"], timeout=25).decode("utf-8", "ignore")
     except Exception as e:
         log("article failed:", item["source"], str(e)[:80]); return
-    paras = [text_of(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", page, flags=re.S | re.I)]
-    body = " ".join(p for p in paras if len(p) > 40)
-    item["excerpt"] = body[:3000]
+    item["excerpt"] = article_text(page)[:3000]
     em = embeds(page)
     if em:
         item["embeds"] = em
@@ -372,6 +396,9 @@ DESK_PROMPT = """אתה דסק הקליטה של מערכת חדשות בעבר�
 כבר באתר (כותרות אחרונות):
 {SITE}
 
+סיפורים שכבר ממתינים בדסק (אם המועמד הוא אותו אירוע, השתמש בדיוק באותו "cluster", גם אם הכותרת מנוסחת אחרת):
+{OPEN}
+
 מועמדים:
 {ITEMS}
 """
@@ -394,13 +421,14 @@ WRITER_PROMPT = """אתה כתב באתר מעריצים ישראלי על סד�
 """
 
 
-def desk_and_write(fresh):
+def desk_and_write(fresh, waiting=()):
     site = "\n".join("- " + t for t in site_titles())
     brief = [{"i": n, "title": x["title"], "source": x["source"], "via": x["via"],
               "teaser": (x.get("teaser") or x.get("excerpt") or "")[:300],
               "embeds": [f'{e["platform"]} {e.get("account", "")}' for e in x.get("embeds", [])]}
              for n, x in enumerate(fresh[:40])]
-    verdicts = gemini(DESK_MODELS, DESK_PROMPT.replace("{SITE}", site).replace("{ITEMS}", json.dumps(brief, ensure_ascii=False)))
+    verdicts = gemini(DESK_MODELS, DESK_PROMPT.replace("{SITE}", site)
+                      .replace("{OPEN}", "\n".join(f'- {s["cluster"]}: {(s.get("draft") or {}).get("title", "") or (s["sources"] or [{}])[0].get("title", "")}' for s in waiting) or "אין").replace("{ITEMS}", json.dumps(brief, ensure_ascii=False)))
     if verdicts is None:
         return None
     for v in verdicts:
@@ -437,6 +465,7 @@ def desk_and_write(fresh):
                     "_material": None if by.get(c) else next(m for m in material if m["cluster"] == c),
                     "sources": [{"name": x["source"], "url": x["link"], "title": x["title"], "published": x["published"],
                                  "via": x["via"], "primary": bool(x.get("primary")), "stats": x.get("stats"),
+                                 "tier": "א" if x["via"] in ("יוטיוב", "אינסטגרם") and x.get("primary") else tier_of(x["link"]),
                                  "excerpt": (x.get("excerpt") or "")[:2000]} for x in xs],
                     "embeds": [e for x in xs for e in x.get("embeds", [])]})
     return out
@@ -471,7 +500,7 @@ def main():
     desk = load(DESK, {"stories": [], "dropped": []})
     fresh = fresh[:40]  # השאר נשאר לריצה הבאה
     if fresh:
-        stories = desk_and_write(fresh)
+        stories = desk_and_write(fresh, [s for s in desk["stories"] if s["status"] == "new"])
         if stories is None:
             # תקלה זמנית אצל גוגל: הפריטים לא סומנו כנראו, אז הם ייבדקו שוב בריצה הבאה.
             # מתריעים (ריצה אדומה ומייל) רק אחרי 3 כישלונות רצופים, כדי לא להציף במיילים.
