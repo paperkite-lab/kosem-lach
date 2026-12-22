@@ -146,7 +146,7 @@ html[data-theme="dark"] {
   .acc .chev { width: 18px; height: 18px; color: var(--muted); transition: transform .2s; }
   .acc details[open] .chev { transform: rotate(180deg); }
   .acc .body { padding: 0 var(--s-1) var(--s-6) var(--s-1); padding-inline-start: calc(9px + var(--s-3) + var(--s-1)); display: grid; gap: var(--s-4); }
-  .acc .sum { margin: 0; max-width: 34rem; }
+  .acc .sum { margin: 0; max-width: 34rem; white-space: pre-line; }
   .pc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-5); }
   .pc p { margin: 0; color: var(--muted); font-size: var(--t-small); max-width: 60ch; }
   .pc b { display: block; color: var(--ink); font-weight: 500; margin-bottom: var(--s-1); }
@@ -761,18 +761,18 @@ html[data-theme="dark"] {
 <script>
 {
 /* ===== DATA – the daily update edits only this block ===== */
-const UPDATED = "22.12.2026, 06:51";
+const UPDATED = "22.12.2026, 18:37";
 /* TICKER: "דואר ינשופים" – the running news bar under the menu, newest first, 5–8 lines.
    d: "D.M"; t: one precise, self-contained Hebrew sentence (who + what, no vague teasers); go: the exact t of the ITEMS row it opens. */
 const TICKER = [
+ {d:"22.12",t:"ארבע סצנות שלא היו בספר ייכנסו לעונה הראשונה של הארי פוטר",go:"ארבע סצנות שלא היו בספר ייכנסו לעונה הראשונה של הארי פוטר"},
  {d:"22.12",t:"סדרה על הסדרה: HBO תעלה שמונה פרקים תיעודיים על יצירת הארי פוטר",go:"סדרה על הסדרה: HBO תעלה שמונה פרקים תיעודיים על יצירת הארי פוטר"},
  {d:"22.12",t:"סנייפ מגלה: עונה 2 כבר באמצע הצילומים",go:"סנייפ מגלה: עונה 2 כבר באמצע הצילומים"},
  {d:"22.12",t:"כמה זמן לפנות ביום שישי? שני הפרקים הראשונים: שעתיים ושמונה דקות",go:"כמה זמן לפנות ביום שישי? שני הפרקים הראשונים: שעתיים ושמונה דקות"},
  {d:"22.12",t:"דמבלדור החדש לא ראה את הסרטים: \"צפיתי בחצי מהראשון ועצרתי\"",go:"דמבלדור החדש לא ראה את הסרטים: \"צפיתי בחצי מהראשון ועצרתי\""},
  {d:"22.12",t:"מקגונגל החדשה גידלה חתול כדי להתכונן לתפקיד",go:"מקגונגל החדשה גידלה חתול כדי להתכונן לתפקיד"},
  {d:"21.12",t:"לית'גו, דמבלדור של הסדרה: מעולם לא שקלתי לפרוש בגלל המחלוקת על רולינג",go:"לית'גו, דמבלדור של הסדרה: מעולם לא שקלתי לפרוש בגלל המחלוקת על רולינג"},
- {d:"21.12",t:"הצצה ראשונה: ג'וני פלין כלוציוס מאלפוי בטיזר החדש של HBO",go:"הצצה ראשונה: ג'וני פלין כלוציוס מאלפוי בטיזר החדש של HBO"},
- {d:"20.12",t:"חדר מורים בהוגוורטס: ההפקה בנתה חלל שלא נראה בסרטים",go:"חדר מורים בהוגוורטס: ההפקה בנתה חלל שלא נראה בסרטים"}
+ {d:"21.12",t:"הצצה ראשונה: ג'וני פלין כלוציוס מאלפוי בטיזר החדש של HBO",go:"הצצה ראשונה: ג'וני פלין כלוציוס מאלפוי בטיזר החדש של HBO"}
 ];
 const UPDATES = [
  ["22.12.2026","HBO תעלה ב-29 בדצמבר סדרה תיעודית על יצירת הסדרה. פאפא אסיידו, סנייפ, סיפר שעונה 2 כבר באמצע הצילומים, ופורסמו אורכי שלושת הפרקים הראשונים."],
@@ -821,7 +821,7 @@ const EVENTS = [
 /* Expected but undated: [text, when] */
 const SOON = [["שם השחקן שיגלם את וולדמורט הבוגר","לא הוכרז"]];
 /* Optional headline for one day of big news: {d:"D.M.YYYY", h:"...", p:"..."}; null = automatic */
-const HEADLINE = {d:"22.12.2026",h:"סדרה על הסדרה: HBO תעלה שמונה פרקים תיעודיים על יצירת הארי פוטר",p:"הסדרה התיעודית תעלה ב-HBO Max ב-29 בדצמבר, ארבעה ימים אחרי הבכורה.",go:"סדרה על הסדרה: HBO תעלה שמונה פרקים תיעודיים על יצירת הארי פוטר"};
+const HEADLINE = {d:"22.12.2026",h:"ארבע סצנות שלא היו בספר ייכנסו לעונה הראשונה של הארי פוטר",p:"היוצרים הלכו לרגעים שהספר רק רמז עליהם, מבית משפחת וויזלי ועד חג המולד של דראקו.",go:"ארבע סצנות שלא היו בספר ייכנסו לעונה הראשונה של הארי פוטר"};
 /* Glossary: terms that get a tap-to-explain popup in reviews and cast. Key = exact text as written in the reviews; value = one short plain sentence. */
 const GLOSS = {
  "Variety":"מגזין אמריקאי ותיק שמסקר את תעשיית הבידור.",
@@ -868,6 +868,11 @@ const GLOSS = {
 /* ITEMS may carry ep:N (a review of episode N). Such rows stay hidden behind the "no spoilers" switch until the reader marks episode N as watched. */
 const TOPICS = ["הכול","טריילרים וקליפים","ליהוקים","היוצרים וההבטחות","מוזיקה","מחלוקת רולינג","שינויים מהספר","מאחורי הקלעים","בתקשורת בישראל"];
 const ITEMS = [
+ {tp:"שינויים מהספר",d:"22.12.2026",s:"info",t:"ארבע סצנות שלא היו בספר ייכנסו לעונה הראשונה של הארי פוטר",
+  sum:"זהירות, ספוילרים קלים. הסדרה נשארת נאמנה לספר, אבל מוסיפה לו רגעים חדשים. ארבעה מהם כבר ידועים:\n• הארי מתגנב בלילה לטלפון ציבורי, מתקשר לכל הפוטרים בספר הטלפונים ושואל אם הכירו את לילי וג'יימס.\n• מקגונגל מגיעה בעצמה לבית של הרמיוני ומוסרת להוריה המוגלגים את המכתב מהוגוורטס.\n• רון מופיע לראשונה במחילה, עם כל המשפחה, עוד לפני הרכבת להוגוורטס.\n• דראקו חוזר הביתה לחג המולד. לפי הבמאי מרק מיילוד, רואים שם צד פגיע שכמעט אין בספרים.\nשלוש הראשונות צפויות כבר בבכורה, ביום שישי.",
+  pro:"",
+  con:"",
+  src:[["פוטרקאסט – ארבע הסצנות החדשות","https://www.facebook.com/pottercast.podcast"],["tbreak – הסצנות שהסדרה מוסיפה","https://tbreak.com/hbo-harry-potter-series-new-scenes/"],["Campaign Middle East – הסדרה והספר","https://campaignme.com/hbo-original-harry-potter-and-the-philosophers-stone-opens-doors-to-a-books-plus-hogwarts-on-christmas-day/"]]},
  {tp:"מאחורי הקלעים",d:"22.12.2026",s:"info",t:"סדרה על הסדרה: HBO תעלה שמונה פרקים תיעודיים על יצירת הארי פוטר",
   sum:"HBO Max הודיעה על סדרה תיעודית בת שמונה פרקים, שתראה איך נבנתה העונה הראשונה: האולפנים, האומנים והעבודה על כל פרק. היא תעלה ב-29 בדצמבר, ארבעה ימים אחרי הבכורה. שמה Making Magic. עוד לא פורסם אם היא תעלה באותו יום גם בישראל.",
   pro:"למי שאוהב לדעת איך עושים קסמים.",
