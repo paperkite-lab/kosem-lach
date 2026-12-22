@@ -195,7 +195,10 @@
    "israelhayom.co.il",
    "walla.co.il",
    "globes.co.il",
-   "themarker.com"
+   "themarker.com",
+   "calcalist.co.il",
+   "makorrishon.co.il",
+   "usmagazine.com"
   ],
   "ב": [
    "collider.com",
@@ -234,7 +237,8 @@
    "serialkillers.co.il",
    "srugim.co.il",
    "inn.co.il",
-   "ice.co.il"
+   "ice.co.il",
+   "timeout.co.il"
   ],
   "סינדיקציה": [
    "yahoo.com",
@@ -242,6 +246,79 @@
    "aol.co.uk",
    "msn.com",
    "newsbreak.com"
+  ]
+ },
+ "tier_names": {
+  "א": [
+   "Variety",
+   "Deadline",
+   "The Hollywood Reporter",
+   "TheWrap",
+   "IndieWire",
+   "Entertainment Weekly",
+   "People.com",
+   "People",
+   "Vanity Fair",
+   "Esquire",
+   "GQ",
+   "Rolling Stone",
+   "AP News",
+   "Reuters",
+   "BBC",
+   "The Guardian",
+   "The Observer",
+   "The Times",
+   "The New York Times",
+   "The Washington Post",
+   "The Independent",
+   "The Telegraph",
+   "CNN",
+   "CBS News",
+   "TVLine",
+   "Us Weekly",
+   "הארץ",
+   "YNET",
+   "mako",
+   "כאן 11",
+   "ישראל היום",
+   "וואלה",
+   "גלובס",
+   "כלכליסט",
+   "TheMarker",
+   "מקור ראשון"
+  ],
+  "ב": [
+   "Collider",
+   "ScreenRant",
+   "IGN",
+   "MuggleNet",
+   "The Leaky Cauldron",
+   "Radio Times",
+   "Comic Book Resources",
+   "ComicBook.com",
+   "ComicBookMovie.com",
+   "GamesRadar+",
+   "SlashFilm",
+   "SuperHeroHype",
+   "ComingSoon.net",
+   "Digital Spy",
+   "NME",
+   "Newsweek",
+   "Forbes",
+   "Parade Magazine",
+   "PinkNews",
+   "GAMINGbible",
+   "טיים אאוט",
+   "סרוגים",
+   "ערוץ 7"
+  ],
+  "סינדיקציה": [
+   "Yahoo",
+   "Yahoo News UK",
+   "AOL.com",
+   "AOL.co.uk",
+   "MSN",
+   "NewsBreak: Local News & Alerts"
   ]
  }
 }

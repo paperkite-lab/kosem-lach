@@ -100,7 +100,7 @@
      "via": "גוגל חדשות",
      "primary": false,
      "stats": null,
-     "tier": "ג"
+     "tier": "ב"
     }
    ],
    "embeds": [],
@@ -171,7 +171,7 @@
      "via": "גוגל חדשות",
      "primary": false,
      "stats": null,
-     "tier": "ג"
+     "tier": "סינדיקציה"
     }
    ],
    "embeds": []
@@ -2115,7 +2115,7 @@
      "primary": false,
      "stats": null,
      "excerpt": "",
-     "tier": "ג"
+     "tier": "א"
     }
    ],
    "embeds": [
@@ -2677,7 +2677,7 @@
      "via": "גוגל חדשות",
      "primary": false,
      "stats": null,
-     "tier": "ג"
+     "tier": "א"
     },
     {
      "name": "The Post NZ",
@@ -3595,7 +3595,7 @@
      "primary": false,
      "stats": null,
      "excerpt": "",
-     "tier": "ג"
+     "tier": "ב"
     },
     {
      "name": "ScreenRant",
@@ -3606,7 +3606,7 @@
      "primary": false,
      "stats": null,
      "excerpt": "",
-     "tier": "ג"
+     "tier": "ב"
     },
     {
      "name": "ComingSoon.net",
@@ -3617,7 +3617,7 @@
      "primary": false,
      "stats": null,
      "excerpt": "",
-     "tier": "ג"
+     "tier": "ב"
     }
    ],
    "embeds": [],
@@ -3778,7 +3778,7 @@
      "primary": false,
      "stats": null,
      "excerpt": "",
-     "tier": "ג"
+     "tier": "ב"
     }
    ],
    "embeds": [
@@ -3880,7 +3880,7 @@
      "primary": false,
      "stats": null,
      "excerpt": "",
-     "tier": "ג"
+     "tier": "סינדיקציה"
     }
    ],
    "embeds": [
@@ -3923,7 +3923,7 @@
      "primary": false,
      "stats": null,
      "excerpt": "",
-     "tier": "ג"
+     "tier": "ב"
     }
    ],
    "embeds": [],
@@ -3960,7 +3960,7 @@
      "primary": false,
      "stats": null,
      "excerpt": "",
-     "tier": "ג"
+     "tier": "ב"
     }
    ],
    "embeds": [],
@@ -3997,7 +3997,7 @@
      "primary": false,
      "stats": null,
      "excerpt": "",
-     "tier": "ג"
+     "tier": "ב"
     }
    ],
    "embeds": [],
@@ -4034,7 +4034,7 @@
      "primary": false,
      "stats": null,
      "excerpt": "",
-     "tier": "ג"
+     "tier": "ב"
     }
    ],
    "embeds": [],
@@ -4612,7 +4612,7 @@
      "via": "גוגל חדשות",
      "primary": false,
      "stats": null,
-     "tier": "ג"
+     "tier": "א"
     },
     {
      "name": "Comic Book Resources",
@@ -4910,7 +4910,7 @@
      "via": "גוגל חדשות",
      "primary": false,
      "stats": null,
-     "tier": "ג"
+     "tier": "א"
     }
    ],
    "embeds": []
@@ -5181,7 +5181,7 @@
      "primary": false,
      "stats": null,
      "excerpt": "",
-     "tier": "ג"
+     "tier": "ב"
     }
    ],
    "embeds": []
@@ -5655,7 +5655,7 @@
   {
    "cluster": "janet-mcteer-rowling",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -5726,7 +5726,7 @@
      "via": "גוגל חדשות",
      "primary": false,
      "stats": null,
-     "tier": "ג",
+     "tier": "א",
      "excerpt": "Janet McTeer , one of the stars of HBO’s new Harry Potter television series , is showing her support for the transgender community. In a Friday, December 18, interview with The Guardian , the Tony winner, 65, acknowledged calls to boycott the upcoming adaptation in light of author J.K. Rowling ’s controversial views on gender identity . “It’s a very emotional issue,” said McTeer, who plays Hogwarts deputy headmistress Professor Minerva McGonagall, the role originated by Maggie Smith in the Harry Potter movies. “My support for the trans community, I think, has been pretty obvious both in my life, even though I’m a very private person, and in the work that I’ve done. I’ve been pretty clear about what my views are in that sense and that I’m deeply supportive.” She added, “I just kept coming back to the books and how wonderful they are and how much they mean to the children who read them and to the children that I know and who have grown up and remained these massive fans. And so it was the stories and the characters and the people who wanted to make this series. That was what made me want to do it.” Rowling’s divisive views have clouded the Harry Potter TV series, which was first announced in 2023. The author is an executive producer on the show, the first season of which will adapt her first novel, Harry Potter and the Philosopher’s Stone . Most recently, trans rights activists crashed the world premiere of the new HBO series in London’s Leicester Square on Wednesday, December 16. Protesters held signs that read, “Stop funding Rowling’s hate” and “You’re afraid of the wrong 1 percent.” A person with a megaphone led the chant, “J.K. Rowling‘s got blood on her hands.” (Rowling did not attend the event.) Harry Potter stars newcomers Dominic McLaughlin , Arabella Stanton and Alastair Stout star in the key roles of Harry Potter and his friends Hermione Granger and Ron Weasley, respectively. The cast also includes John Lithgow as Hogwarts headmaster Professor Albus Dumbledo"
     },
     {
@@ -5785,7 +5785,8 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותו סיפור כמו mcteer-trans-support"
   },
   {
    "cluster": "trading-cards-drop",
@@ -6194,7 +6195,7 @@
      "via": "גוגל חדשות",
      "primary": false,
      "stats": null,
-     "tier": "ג",
+     "tier": "א",
      "excerpt": ""
     }
    ],
@@ -6230,7 +6231,7 @@
      "via": "גוגל חדשות",
      "primary": false,
      "stats": null,
-     "tier": "ג",
+     "tier": "ב",
      "excerpt": ""
     }
    ],
@@ -6266,7 +6267,7 @@
      "via": "גוגל חדשות",
      "primary": false,
      "stats": null,
-     "tier": "ג",
+     "tier": "א",
      "excerpt": ""
     }
    ],
@@ -6275,7 +6276,7 @@
   {
    "cluster": "rowling-new-books",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -6302,7 +6303,7 @@
      "via": "גוגל חדשות",
      "primary": false,
      "stats": null,
-     "tier": "ג",
+     "tier": "א",
      "excerpt": ""
     },
     {
@@ -6313,11 +6314,12 @@
      "via": "גוגל חדשות",
      "primary": false,
      "stats": null,
-     "tier": "ג",
+     "tier": "א",
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ספרוני Pocket Potters, הוכרזו באוקטובר"
   },
   {
    "cluster": "korean-fans-praise",

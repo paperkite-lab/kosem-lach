@@ -289,12 +289,17 @@ def article_text(page):
     return best if len(best) > 400 else body(page)
 
 
-def tier_of(url):
+def tier_of(url, name=""):
     """דרגת אמינות של אתר לפי sources.json: א, ב, סינדיקציה (לפי הכלי המקורי) או ג."""
     host = urllib.parse.urlparse(url or "").netloc.lower()
-    for name, hosts in SOURCES.get("tiers", {}).items():
+    if host == "news.google.com":  # הקישור לא פוענח: מזהים לפי שם הכלי
+        for t, names in SOURCES.get("tier_names", {}).items():
+            if (name or "").strip().lower() in [x.lower() for x in names]:
+                return t
+        return "ג"
+    for t, hosts in SOURCES.get("tiers", {}).items():
         if any(host == h or host.endswith("." + h) for h in hosts):
-            return name
+            return t
     return "ג"
 
 
@@ -399,6 +404,9 @@ DESK_PROMPT = """אתה דסק הקליטה של מערכת חדשות בעבר�
 סיפורים שכבר ממתינים בדסק (אם המועמד הוא אותו אירוע, השתמש בדיוק באותו "cluster", גם אם הכותרת מנוסחת אחרת):
 {OPEN}
 
+כבר טופלו בדסק בימים האחרונים (אם המועמד הוא אותו אירוע בלי עובדה חדשה: "new" = 0 ו-"level" = "לא"):
+{DONE}
+
 מועמדים:
 {ITEMS}
 """
@@ -421,14 +429,15 @@ WRITER_PROMPT = """אתה כתב באתר מעריצים ישראלי על סד�
 """
 
 
-def desk_and_write(fresh, waiting=()):
+def desk_and_write(fresh, waiting=(), done=()):
     site = "\n".join("- " + t for t in site_titles())
     brief = [{"i": n, "title": x["title"], "source": x["source"], "via": x["via"],
               "teaser": (x.get("teaser") or x.get("excerpt") or "")[:300],
               "embeds": [f'{e["platform"]} {e.get("account", "")}' for e in x.get("embeds", [])]}
              for n, x in enumerate(fresh[:40])]
     verdicts = gemini(DESK_MODELS, DESK_PROMPT.replace("{SITE}", site)
-                      .replace("{OPEN}", "\n".join(f'- {s["cluster"]}: {(s.get("draft") or {}).get("title", "") or (s["sources"] or [{}])[0].get("title", "")}' for s in waiting) or "אין").replace("{ITEMS}", json.dumps(brief, ensure_ascii=False)))
+                      .replace("{OPEN}", "\n".join(f'- {s["cluster"]}: {(s.get("draft") or {}).get("title", "") or (s["sources"] or [{}])[0].get("title", "")}' for s in waiting) or "אין")
+                      .replace("{DONE}", "\n".join("- " + ((s.get("draft") or {}).get("title", "") or s["cluster"]) for s in done) or "אין").replace("{ITEMS}", json.dumps(brief, ensure_ascii=False)))
     if verdicts is None:
         return None
     for v in verdicts:
@@ -465,7 +474,7 @@ def desk_and_write(fresh, waiting=()):
                     "_material": None if by.get(c) else next(m for m in material if m["cluster"] == c),
                     "sources": [{"name": x["source"], "url": x["link"], "title": x["title"], "published": x["published"],
                                  "via": x["via"], "primary": bool(x.get("primary")), "stats": x.get("stats"),
-                                 "tier": "א" if x["via"] in ("יוטיוב", "אינסטגרם") and x.get("primary") else tier_of(x["link"]),
+                                 "tier": "א" if x["via"] in ("יוטיוב", "אינסטגרם") and x.get("primary") else tier_of(x["link"], x["source"]),
                                  "excerpt": (x.get("excerpt") or "")[:2000]} for x in xs],
                     "embeds": [e for x in xs for e in x.get("embeds", [])]})
     return out
@@ -500,7 +509,8 @@ def main():
     desk = load(DESK, {"stories": [], "dropped": []})
     fresh = fresh[:40]  # השאר נשאר לריצה הבאה
     if fresh:
-        stories = desk_and_write(fresh, [s for s in desk["stories"] if s["status"] == "new"])
+        stories = desk_and_write(fresh, [s for s in desk["stories"] if s["status"] == "new"],
+                                 [s for s in desk["stories"] if s["status"] in ("used", "dup", "skipped")][-70:])
         if stories is None:
             # תקלה זמנית אצל גוגל: הפריטים לא סומנו כנראו, אז הם ייבדקו שוב בריצה הבאה.
             # מתריעים (ריצה אדומה ומייל) רק אחרי 3 כישלונות רצופים, כדי לא להציף במיילים.
