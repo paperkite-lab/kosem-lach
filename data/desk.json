@@ -3148,7 +3148,7 @@
   {
    "cluster": "hbo-adaptation-details",
    "found": "2026-12-20T23:49+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -3180,8 +3180,10 @@
     }
    ],
    "embeds": [],
-   "note": "לא נפתח: הוחזר בבדק הבית של 22.12, לקרוא את הכתבה ולחפש סצנות חדשות ועובדות שעוד לא באתר",
-   "updated": "2026-12-22T16:03+00:00"
+   "note": "אותה עובדה כבר באתר: ארבע הסצנות",
+   "updated": "2026-12-22T16:03+00:00",
+   "opened": "excerpt",
+   "same_as": "ארבע סצנות שלא היו בספר ייכנסו לעונה הראשונה של הארי פוטר"
   },
   {
    "cluster": "rowan-williams-rowling",
@@ -5223,7 +5225,7 @@
   {
    "cluster": "boycott-protests",
    "found": "2026-12-20T11:07+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5263,12 +5265,14 @@
      "tier": "ג"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ממתין לאישור (נשלח 22.12, 19:50): קוואדבול אוסטרליה",
+   "opened": "https://www.thepinknews.com/2026/12/20/harry-potter-boycott-2026/"
   },
   {
    "cluster": "future-seasons-casting",
    "found": "2026-12-20T11:07+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5298,7 +5302,9 @@
      "tier": "ג"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "FandomWire הוא דרגה ג, ציטוט מ-CBR על אניה טיילור-ג׳וי בלי פרט חדש; נבדק בחיפוש",
+   "opened": "https://fandomwire.com/harry-potter-mark-mylod-addresses-anya-taylor-joy-reunion/"
   },
   {
    "cluster": "golden-trio-buzzfeed",
@@ -5426,7 +5432,7 @@
   {
    "cluster": "first_look_creatures",
    "found": "2026-12-22T04:09+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5470,7 +5476,9 @@
      "url": "https://www.youtube.com/embed/cXRfPFtQ1Vg",
      "text": ""
     }
-   ]
+   ],
+   "note": "ממתין לאישור (נשלח 22.12, 19:50): פנג ונורברט",
+   "opened": "https://www.superherohype.com/tv/719777-hbo-harry-potter-hagrid-pet-dragon-fang-first-look"
   },
   {
    "cluster": "parton_backlash",
@@ -5630,7 +5638,7 @@
   {
    "cluster": "radcliffe-future",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "used",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -5661,7 +5669,9 @@
      "excerpt": "New Movies, Movie Trailers, TV, Digital, Blu-ray & Video Game News! Daniel Radcliffe has made his stance clear on reprising the role of Harry Potter . The British actor has ruled out appearing as the titular hero in the Broadway production of Harry Potter and the Cursed Child . His latest comments follow the announcement that Rupert Grint will return as Ron Weasley. During an appearance on The Sam Roberts Show , Radcliffe said he was happy to see Grint and Tom Felton reprise their roles from the films in the stage play. However, he also confirmed he had no interest in joining them. “No, I’m good,” he said. “Very, very happy for Tom and Rupert. Tom has had a great time doing it. I don’t want to be Harry again. I just don’t have the desire.” Although Harry Potter and the Cursed Child has been running for nearly a decade, Radcliffe revealed that he has never seen it. “I feel like sitting in an audience full of very excited Harry Potter fans watching me watch the show is not my idea of a relaxing evening out,” he added. “But I’ve heard it’s great.” Why Daniel Radcliffe is ready to pass the Harry Potter legacy to a new generation Radcliffe added that he is glad a different actor will portray Harry Potter for a new generation. “I’m actually delighted that when my kid grows and is into Harry Potter, he can watch a version that is not me,” Radcliffe said earlier this year. “I feel like watching it with your dad would be less cool. It would take you out of it… And that means that at some point there will be somebody else to answer all the Harry Potter questions and I can pass that on to them too.” Dominic McLaughlin will take over the role of Harry Potter in HBO’s upcoming reboot of the franchise. Alastair Stout will star as Ron Weasley, while Arabella Stanton plays Hermione Granger. The first season is part of HBO’s plan to adapt the seven books over the course of a decade. Harry Potter and the Philosopher’s Stone will debut on HBO Max on December 25, 2026, with its first t"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ממתין לאישור (נשלח 22.12, 19:50): רדקליף",
+   "opened": "https://www.enstarz.com/articles/247190/20261222/daniel-radcliffe-rules-out-harry-potter-return.htm"
   },
   {
    "cluster": "season-1-predictions",
@@ -5702,7 +5712,7 @@
   {
    "cluster": "radcliffe-return",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -5733,7 +5743,10 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותה עובדה כמו radcliffe-future",
+   "opened": "search",
+   "same_as": "radcliffe-future"
   },
   {
    "cluster": "child-welfare-rules",
