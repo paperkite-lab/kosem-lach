@@ -3290,7 +3290,7 @@
   {
    "cluster": "mcteer-trans-support",
    "found": "2026-12-21T06:14+00:00",
-   "status": "used",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -3333,7 +3333,7 @@
     }
    ],
    "embeds": [],
-   "note": "ממתין לאישור (22.12)"
+   "note": "לא אושר (22.12)"
   },
   {
    "cluster": "statesman-comparison",
@@ -3621,7 +3621,7 @@
     }
    ],
    "embeds": [],
-   "note": "ממתין לאישור (22.12)"
+   "note": "פורסם (22.12)"
   },
   {
    "cluster": "bts-featurettes-hogs",
@@ -3964,7 +3964,7 @@
     }
    ],
    "embeds": [],
-   "note": "ממתין לאישור (22.12)"
+   "note": "פורסם (22.12)"
   },
   {
    "cluster": "streaming-metrics-rumor",
@@ -4038,7 +4038,7 @@
     }
    ],
    "embeds": [],
-   "note": "ממתין לאישור (22.12)"
+   "note": "פורסם (22.12)"
   },
   {
    "cluster": "actor_movie_anecdote",
@@ -4214,7 +4214,7 @@
     }
    ],
    "embeds": [],
-   "note": "ממתין לאישור (22.12)"
+   "note": "פורסם (22.12)"
   },
   {
    "cluster": "lithgow_movies",
@@ -4251,7 +4251,7 @@
     }
    ],
    "embeds": [],
-   "note": "ממתין לאישור (22.12)"
+   "note": "פורסם (22.12)"
   },
   {
    "cluster": "mclaughlin_casting",
