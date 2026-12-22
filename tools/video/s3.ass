@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: B,Bona Nova SC,220,&H00F2F0EE,&H00F2F0EE,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,5,0,0,0,-1
+Style: S,Noto Sans Hebrew Medium,46,&H00BAB1A9,&H00BAB1A9,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,-1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.15,0:00:07.00,B,,0,0,0,,{\pos(500,820)\clip(1000,550,1000,1050)\t(0,700,0.8,\clip(120,550,1000,1050))}‏קוסם לך?
+Dialogue: 1,0:00:00.75,0:00:07.00,B,,0,0,0,,{\an7\pos(0,0)\c&H3CA5E2&\clip(760,860,760,960)\t(0,520,0.7,\clip(240,860,770,960))\p1}m 263 930 b 420 955 600 955 740 905 b 600 942 420 942 263 930{\p0}
+Dialogue: 2,0:00:01.25,0:00:07.00,B,,0,0,0,,{\an5\pos(758,899)\c&H3CA5E2&\fscx0\fscy0\t(0,170,\fscx297\fscy297\frz-25)\t(170,380,\fscx212\fscy212\frz0)\t(800,1970,\fscx117\fscy117\frz25\alpha&H99&)\t(1970,2360,\fscx237\fscy237\frz0\alpha&H00&)\t(2360,3400,\fscx212\fscy212)\t(3400,4570,\fscx117\fscy117\frz25\alpha&H99&)\t(4570,4960,\fscx237\fscy237\frz0\alpha&H00&)\t(4960,6000,\fscx212\fscy212)\p1}m 12 0 l 14.4 9.6 l 24 12 l 14.4 14.4 l 12 24 l 9.6 14.4 l 0 12 l 9.6 9.6{\p0}
+Dialogue: 2,0:00:01.40,0:00:07.00,B,,0,0,0,,{\an5\pos(778,827)\c&H4AB6EC&\fscx0\fscy0\t(0,170,\fscx171\fscy171\frz-25)\t(170,380,\fscx122\fscy122\frz0)\t(700,1600,\fscx67\fscy67\frz25\alpha&H99&)\t(1600,1900,\fscx137\fscy137\frz0\alpha&H00&)\t(1900,2700,\fscx122\fscy122)\t(2700,3600,\fscx67\fscy67\frz25\alpha&H99&)\t(3600,3900,\fscx137\fscy137\frz0\alpha&H00&)\t(3900,4700,\fscx122\fscy122)\t(4700,5600,\fscx67\fscy67\frz25\alpha&H99&)\t(5600,5900,\fscx137\fscy137\frz0\alpha&H00&)\t(5900,6700,\fscx122\fscy122)\p1}m 12 0 l 14.4 9.6 l 24 12 l 14.4 14.4 l 12 24 l 9.6 14.4 l 0 12 l 9.6 9.6{\p0}
+Dialogue: 2,0:00:01.50,0:00:07.00,B,,0,0,0,,{\an5\pos(821,783)\c&H1A79B8&\fscx0\fscy0\t(0,170,\fscx126\fscy126\frz-25)\t(170,380,\fscx90\fscy90\frz0)\t(800,2195,\fscx50\fscy50\frz25\alpha&H99&)\t(2195,2660,\fscx101\fscy101\frz0\alpha&H00&)\t(2660,3900,\fscx90\fscy90)\t(3900,5295,\fscx50\fscy50\frz25\alpha&H99&)\t(5295,5760,\fscx101\fscy101\frz0\alpha&H00&)\t(5760,7000,\fscx90\fscy90)\p1}m 12 0 l 14.4 9.6 l 24 12 l 14.4 14.4 l 12 24 l 9.6 14.4 l 0 12 l 9.6 9.6{\p0}
+Dialogue: 2,0:00:01.60,0:00:07.00,B,,0,0,0,,{\an5\pos(802,963)\c&H5EC3F2&\fscx0\fscy0\t(0,170,\fscx102\fscy102\frz-25)\t(170,380,\fscx73\fscy73\frz0)\t(1000,2080,\fscx40\fscy40\frz25\alpha&H99&)\t(2080,2440,\fscx82\fscy82\frz0\alpha&H00&)\t(2440,3400,\fscx73\fscy73)\t(3400,4480,\fscx40\fscy40\frz25\alpha&H99&)\t(4480,4840,\fscx82\fscy82\frz0\alpha&H00&)\t(4840,5800,\fscx73\fscy73)\p1}m 12 0 l 14.4 9.6 l 24 12 l 14.4 14.4 l 12 24 l 9.6 14.4 l 0 12 l 9.6 9.6{\p0}
+Dialogue: 1,0:00:00.10,0:00:07.00,S,,0,0,0,,{\fad(350,0)\pos(540,560)\fnNoto Sans Hebrew ExtraBold\fs64\c&HF2F0EE&}‏הסדרה החדשה של הארי פוטר
+Dialogue: 1,0:00:00.30,0:00:07.00,S,,0,0,0,,{\fad(350,0)\pos(540,640)\fs46\c&HBAB1A9&}‏עולה ב־25 בדצמבר ב־HBO
+Dialogue: 1,0:00:01.70,0:00:07.00,S,,0,0,0,,{\fad(300,0)\pos(540,1075)\fs46\c&HF2F0EE&}‏כל החדשות, הביקורות והליהוקים
+Dialogue: 1,0:00:01.85,0:00:07.00,S,,0,0,0,,{\fad(300,0)\pos(540,1135)\fs46\c&HF2F0EE&}‏במקום אחד, בעברית
