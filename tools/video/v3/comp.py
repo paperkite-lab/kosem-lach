@@ -1,7 +1,7 @@
 import cv2,numpy as np,json,math,subprocess,sys
 W,H,F=1080,1920,30; B='/home/claude/video3/b/'
 SEG=json.load(open('/home/claude/video3/take2/seg.json')); CAP=json.load(open(B+'caps.json')); ROW=json.load(open(B+'rows.json'))
-VT=sum(s[1] for s in SEG); OUT0=VT; SIG=66; LOGO=int(4.0*F); TOT=VT+SIG+LOGO
+VT=sum(s[1] for s in SEG); INS=60; INA=2389; TT=int(105.6*F); SIG=100; LOGO=TT-VT-SIG-INS; TOT=VT+SIG+LOGO
 only=[float(x) for x in sys.argv[1:]]   # פריימים לבדיקה
 smap=np.zeros(VT,int); piece=np.zeros(VT,int)
 for i,(s,n,t) in enumerate(SEG): smap[t:t+n]=np.arange(s,s+n); piece[t:t+n]=i
@@ -47,7 +47,7 @@ def sig(n):
     t=n/F; cur=LI[5].copy(); x0,x1,y0,y1=bb[5]; ym=(y0+y1)//2
     for a,b,ts,d in((y0,ym,.25,.95),(ym,y1,1.25,.4)):
         x=int(x1-(x1-x0)*min(1,max(0,(t-ts)/d))); cur[a:b,x:x1]=LI[6][a:b,x:x1]
-    return zoom(cur,540,1180-60*ease(t/2),1.28-.1*ease(t/2.1),Z)
+    return zoom(cur,540,1180-60*ease(t/2.2),1.28-.13*ease(t/3.3),Z)
 # --- כרטיסים
 CT=[31.2,33.36,35.46,37.5,39.42,41.95]; POS=[(500,800,-6),(590,850,5),(490,900,-3),(585,810,7),(500,870,-7),(560,850,2)]; CA,CB=31.1,44.55
 def put(fr,c,cx,cy,ang,s,lift):
@@ -125,11 +125,25 @@ def src(n):
 lg=cv2.VideoCapture(B+'logo.mp4')
 wr=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s','1080x1920','-r','30','-i','-','-c:v','libx264','-crf','17','-preset','veryfast','-pix_fmt','yuv420p',B+'pic.mp4'],stdin=subprocess.PIPE)
 prev=None
-for n in range(TOT):
+rg=np.random.default_rng(8); K=150; an=rg.uniform(0,2*np.pi,K); sp=rg.uniform(120,980,K); px=540+rg.uniform(-400,400,K); py=770+rg.uniform(-60,60,K); sz=rg.uniform(5,19,K); lf=rg.uniform(.7,2.1,K); ph=rg.uniform(0,6.28,K)
+def burst(base,k):
+    t=k/F; pop=.07*math.exp(-t*7); fr=zoom(base,540,790,1.0+.045*(t/2)+pop); L=np.zeros((H,W,3),np.uint8)
+    for i in range(K):
+        if t>lf[i]: continue
+        q=(1-math.exp(-2.6*t))/2.6; x=px[i]+math.cos(an[i])*sp[i]*q*1.5; y=py[i]+math.sin(an[i])*sp[i]*q*1.5+60*t*t; a=(1-t/lf[i])*(.65+.35*math.sin(ph[i]+t*13)); z=sz[i]*(.6+.6*a); c=tuple(int(v*a) for v in((110,205,255) if i%3 else (200,240,255)))
+        pts=np.array([[x+math.cos(j*math.pi/4+.2*ph[i])*(z if j%2==0 else z*.24),y+math.sin(j*math.pi/4+.2*ph[i])*(z if j%2==0 else z*.24)] for j in range(8)]); cv2.fillPoly(L,[np.round(pts*16).astype(np.int32)],c,cv2.LINE_AA,4)
+    g=cv2.resize(cv2.GaussianBlur(cv2.resize(L,(W//4,H//4),interpolation=cv2.INTER_AREA),(0,0),7),(W,H)); fr=cv2.add(cv2.add(fr,L),cv2.convertScaleAbs(g,alpha=2.2))
+    e=math.exp(-t*4.2); 
+    if e>.03: fr=cv2.add(fr,cv2.convertScaleAbs(GL,alpha=.85*e))
+    return fr
+yy_,xx_=np.mgrid[0:H,0:W]; GL=np.exp(-(((xx_-540)/520.)**2+((yy_-770)/330.)**2)); GL=(GL[:,:,None]*np.array([95,175,235])).astype(np.uint8)
+for n in range(VT+SIG+LOGO):
     fr=frame(n,src)
     if fr is None:
         fr=lg.read()[1]; j=n-VT-SIG
         if j<10: fr=cv2.addWeighted(prev,1-(j+1)/11,fr,(j+1)/11,0)
     elif n<VT+SIG: prev=fr
     wr.stdin.write(np.ascontiguousarray(fr).tobytes())
+    if n==INA:
+        for k in range(INS): wr.stdin.write(burst(fr,k).tobytes())
 wr.stdin.close(); wr.wait(); rd.kill(); print('frames',TOT,TOT/F)

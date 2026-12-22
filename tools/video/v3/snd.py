@@ -1,10 +1,10 @@
 import numpy as np,scipy.io.wavfile as w,subprocess,sys,os
 from scipy.signal import butter,sosfilt,fftconvolve
-R=48000; VT=94.3667; TOT=VT+2.2+4.0; N=int(TOT*R); rng=np.random.default_rng(3)
+R=48000; VT=94.3667; TOT=105.6; N=int(TOT*R); rng=np.random.default_rng(3)
 bp=lambda x,a,b,o=2:sosfilt(butter(o,[a,b],'band',fs=R,output='sos'),x)
 fx=np.zeros((N,2)); n_=lambda d:np.arange(int(d*R))/R
 def add(t,x,g=1.,pan=0.):
-    i=int(t*R); x=x[:max(0,N-i)]
+    t+=2.0*(t>79.6); i=int(t*R); x=x[:max(0,N-i)]
     if x.ndim==1: x=np.stack([x*(1-max(0,pan)),x*(1+min(0,pan))],1)
     fx[i:i+len(x)]+=g*x
 def rev(x,d=1.6,m=.35):
@@ -48,10 +48,10 @@ for tt in(52.55,56.7): t=n_(.33); add(tt,bp(rng.normal(size=len(t)),500,7000)*(r
 add(64.55,rev(swish(.4),1,.3),.12); add(65.3,magic(1.2),.13)
 add(72.5,rev(swish(.35),1,.25),.13); add(72.93,rev(S(),.6,.2),.34); add(74.38,rev(S(),.6,.2),.36); add(76.75,rev(swish(.7,250,1800),1.6,.4),.13); add(77.5,sparkle(True,26,1.1),.15)
 add(94.2,rev(swish(.35),1,.25),.13); add(94.62,pen([(.12,.03)]*6),.10); add(95.62,pen([(.1,.03)]*3),.10)
-add(96.45,magic(.9),.2); add(97.75,sparkle(True,18,.6),.10)
+add(77.75,magic(1.5),.10); add(97.45,magic(.9),.2)
 w.write('fx.wav',R,(np.clip(fx,-1,1)*32767).astype(np.int16))
 subprocess.run('ffmpeg -v error -y -i /home/claude/video3/take2/cut.wav -af "highpass=f=75,equalizer=f=250:t=q:w=1.1:g=-1.5,equalizer=f=2800:t=q:w=1:g=3,treble=g=3:f=6000,acompressor=threshold=-24dB:ratio=2.6:attack=6:release=130:makeup=3,deesser=i=0.2,loudnorm=I=-15:TP=-2:LRA=6" -ar 48000 -ac 1 voice.wav',shell=True,check=True)
-_,v=w.read('voice.wav'); v=v/32768; v=np.pad(v,(0,max(0,N-len(v))))[:N]
+_,v=w.read('voice.wav'); v=v/32768; k=int(2390/30*R); v=np.concatenate([v[:k],np.zeros(2*R),v[k:]]); v=np.pad(v,(0,max(0,N-len(v))))[:N]; w.write('voice2.wav',R,(np.clip(v,-1,1)*32767).astype(np.int16))
 mix=fx*.9+v[:,None]
 if len(sys.argv)>1:
     _,m=w.read(sys.argv[1]); m=m/32768; mix=mix+m[:N]
