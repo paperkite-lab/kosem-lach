@@ -1,76 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "showrunner-statement",
-   "found": "2026-12-18T02:41+00:00",
-   "status": "expired",
-   "level": "ידיעה",
-   "scores": {
-    "new": 2,
-    "important": 2,
-    "interesting": 1
-   },
-   "why": "הצהרה רשמית של שואוורנר הסדרה על האופי השנוי במחלוקת של הריבוט.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "showrunner-statement",
-    "title": "גרדינר בבכורה: סדרת הארי פוטר נועדה לחבר ולא לפלג",
-    "sum": "שואוראנרית סדרת הארי פוטר של HBO, פרנצ'סקה גרדינר, אמרה בבכורה בלונדון כי ההפקה \"נועדה לחבר בין אנשים, לא לפלג\", לפי דיווח ב-EDGE Media Network. גרדינר ציינה כי היא מודעת לרגישויות, אך הדגישה כי הוגוורטס הוא מקום שמתאים לכולם וכי הסדרה נעשתה באהבה. הדברים נאמרו בעת שמחוץ לאולם התאספה קבוצה של כעשרה מפגינים למען זכויות טרנסג'נדרים, אשר מחו על עמדותיה של ג'יי קיי רולינג.",
-    "ticker": "שואוראנרית הסדרה בבכורה: הוגוורטס מיועד לכולם והיצירה נועדה לאחד",
-    "primary": "",
-    "check": "לאמת את ציטוטי השואוראנרית מול סוכנות הידיעות רויטרס או הדיילי מייל."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "EDGE Media Network",
-     "url": "https://www.edgemedianetwork.com/story/172984/hbos-harry-potter-showrunner-insists-divisive-reboot-is-for-everyone",
-     "title": "HBO’s 'Harry Potter' Showrunner Insists Divisive Reboot Is “For Everyone”",
-     "published": "2026-12-17T17:56+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג"
-    }
-   ],
-   "embeds": []
-  },
-  {
-   "cluster": "series-choices",
-   "found": "2026-12-18T02:41+00:00",
-   "status": "expired",
-   "level": "ידיעה",
-   "scores": {
-    "new": 2,
-    "important": 2,
-    "interesting": 1
-   },
-   "why": "דיון על בחירה אמנותית שנויה במחלוקת שהסדרה עלולה לשחזר מהסרטים.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "series-choices",
-    "title": "ב-HBO שוקלים: הספר האחרון של הארי פוטר יפוצל לכמה עונות",
-    "sum": "סדרת הארי פוטר של HBO אינה שוללת פיצול של עיבוד הספר השביעי למספר עונות, לפי דיווח באתר IGN. לפי הדיווח, ההפקה תבחן אפשרות כזו במידה והתסריטאים ירגישו שיש בכך צורך אמיתי. בנוסף צוין כי עלות הפקת העונה הראשונה של הסדרה מוערכת בכ-200 מיליון דולר.",
-    "ticker": "דיווח: HBO עשויה לפצל את עיבוד הספר האחרון של הארי פוטר לכמה עונות",
-    "primary": "",
-    "check": "לאמת את הדיווח מול גורמים רשמיים ב-HBO לגבי פיצול עונות ותקציב העונה הראשונה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "IGN",
-     "url": "https://me.ign.com/en/harry-potter-the-series/250662/hbos-harry-potter-series-could-repeat-one-of-the-films-most-controversial-gimmicks",
-     "title": "HBO's Harry Potter Series Could Repeat One of the Films' Most Controversial Gimmicks",
-     "published": "2026-12-16T08:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב"
-    }
-   ],
-   "embeds": []
-  },
-  {
    "cluster": "villain-casting",
    "found": "2026-12-18T02:41+00:00",
    "status": "skipped",
@@ -4583,6 +4513,190 @@
    "note": "לא על הסדרה"
   },
   {
+   "cluster": "janet-mcteer-rowling",
+   "found": "2026-12-22T04:32+00:00",
+   "status": "dup",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "שחקנית מקגונגל החדשה מתייחסת בפומבי למחלוקת סביב רולינג.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "janet-mcteer-rowling",
+    "title": "ג'נט מקטיר מביעה תמיכה בקהילה הטרנסית ומסבירה למה הצטרפה לסדרה",
+    "sum": "השחקנית ג'נט מקטיר, שתגלם את פרופסור מינרווה מקגונגל בסדרה של HBO, התייחסה לראשונה לסערה סביב ג'יי קיי רולינג בריאיון שהעניקה לעיתון הגרדיאן. מקטיר הבהירה כי היא תומכת באופן עמוק בקהילה הטרנסג'נדרית וציינה כי עמדה זו ניכרת בחייה האישיים ובעבודתה המקצועית לאורך השנים. כשנשאלה על החלטתה להשתתף בפרויקט חרף המחלוקת הציבורית, הסבירה כי אהבתה לספרים והחשיבות שלהם עבור הקוראים הצעירים הן שהכריעו את הכף.",
+    "ticker": "ג'נט מקטיר (מקגונגל) מביעה תמיכה בקהילה הטרנסית ומסבירה את הצטרפותה לסדרה",
+    "primary": "https://www.geo.tv/latest/695966-harry-potter-new-mcgonagall-actress-weighs-in-on-jk-rowling-controversy",
+    "check": "לאמת את מועד פרסום הראיון המקורי בגרדיאן ואת הציטוטים המדויקים של מקטיר ופאפה אסיידו."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Geo News",
+     "url": "https://www.geo.tv/latest/695966-harry-potter-new-mcgonagall-actress-weighs-in-on-jk-rowling-controversy",
+     "title": "'Harry Potter' new McGonagall actress weighs in on J.K. Rowling controversy",
+     "published": "2026-12-21T13:55+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Another new Harry Potter actress has weighed in on the controversy surrounding author J.K. Rowling. Janet McTeer, who is taking over from Maggie Smith as the new Professor Miverva McGonagall in HBO’s new Harry Potter series, declared she is “deeply supportive” of the transgender community in a new interview with The Guardian on Friday, December 18. “It’s a very emotional issue,” McTeer, 65, said before noting that her support for the community has been evident throughout her personal life and professional work. READ MORE: Is J.K. Rowling boycotting the 'Harry Potter' premiere? The Tony and Golden Globe winner said her decision ultimately came down to her affection for the books. “I just kept coming back to the books and how wonderful they are and how much they mean to the children who read them,” she explained. Rowling's views on gender identity have remained a point of controversy since HBO announced the adaptation in 2023. The writer is also an executive producer on the series. The debate resurfaced at the show's London premiere on December 16, when transgender rights activists protested Rowling's involvement. Rowling did not attend the premiere. McTeer isn't the only cast member to address the issue. Paapa Essiedu, who plays Severus Snape, previously voiced support for the rights and dignity of trans people. Bel Powley, who portrays Petunia Dursley, also said she disagrees with Rowling's views while expressing her love for the Harry Potter books. The first season of Harry Potter is set to premiere on December 25 on HBO and HBO Max. READ MORE: John Lithgow declares 'genius is genius' as he defends 'Harry Potter' role"
+    },
+    {
+     "name": "Netflix Junkie",
+     "url": "https://www.netflixjunkie.com/hollywood-news-its-a-very-emotional-issue-janet-mcteer-shows-support-for-trans-community-ahead-of-harry-potter-debut/",
+     "title": "“It’s a Very Emotional Issue,” – Janet McTeer Shows Support for Trans Community Ahead of ‘Harry Potter’ Debut",
+     "published": "2026-12-21T07:30+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Arrives at the GREAT British Film Reception LOS ANGELES - FEB 24: Janet McTeer arrives at the GREAT British Film Reception at the British Consul Generals Residence on February 24, 2012 in Los Angeles, CA. Los Angeles CA USA Janet McTeer has clarified her stance on the transgender community ahead of the release of HBO’s Harry Potter series. Now, as many know, the actress has long been vocal about her support for the transgender community. And that may lead to questions about her involvement in the series. So, ahead of the show’s premiere, McTeer opened up about why she decided to join the show and her stance on supporting the transgender community. Janet McTeer, in her interview with The Guardian, was asked whether she had considered that her involvement in the show might raise questions about her stance on the transgender community. As many know, Harry Potter author J.K. Rowling has made c************ comments about the community. McTeer, who is part of the cast of HBO’s Harry Potter series, explained that she remains supportive of the transgender community. “My support for the trans community, I think, has been pretty obvious both in my life, even though I’m a very private person, and in the work that I’ve done. I’ve been pretty clear about what my views are in that sense, and that I’m deeply supportive.” Caption: Harry Potter Credits: Lara Cornell/HBO Speaking about her decision to join the show during the interview , the actress discussed what the Harry Potter books mean for the children who read them. She recalled that the readers' love for the books and characters, along with the enthusiasm surrounding the adaptation of the novels into a series, were among the reasons she wanted to be part of the project. McTeer, who will play Professor Minerva McGonagall in the series, however, is not the only cast member to address the matter. 3 Reasons HBO’s ‘Harry Potter’ Is Worth Another Trip to Hogwarts The other cast members of the show have also opened up about their vi"
+    },
+    {
+     "name": "Dailyhunt",
+     "url": "https://m.dailyhunt.in/news/india/english/the+telegraph-epaper-thtlgrph/harry+potter+series+cast+member+defies+jk+rowling+says+she+supports+trans+community-newsid-n737388210?listname",
+     "title": "'Harry Potter' series cast member defies JK Rowling, says she supports trans community",
+     "published": "2026-12-21T11:40+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "W ith HBO's series only days away from its Christmas debut, Janet McTeer, who plays Professor Minerva McGonagall in this adaptation, has weighed in on the debate surrounding author J.K. Rowling's views on gender identity. In a recent interview, the actress discussed her backing for the transgender community along with her reasons for joining the show. \"It's a very emotional issue,\" she told \"My support for the trans community, I think, has been pretty obvious both in my life, even though I'm a very private person, and in the work that I've done. I've been pretty clear about what my views are in that sense, and that I'm deeply supportive\". The actress also cited the example of her 2011 film . Set in 19th-century Ireland, the picture cast Janet as a woman living as a man. Janet is not the sole member of the ensemble to comment on the controversy. Paapa Essiedu, cast as Severus Snape, had put his name to an open letter supporting transgender, non-binary, and intersex individuals prior to his casting becoming public knowledge. When pressed him on Rowling, he said, \"I don't want to talk about Jo at all.\" \"I believe, in my bones, that trans people, queer people, people of all creeds and colour have got the right to be treated with respect and dignity and safety at all times-whether they're in the workplace, whether they're at home or in the street, whatever. That's what I believe, and that's the way that I choose to live my life,\" he added. Back in May, Rowling posted on X that she lacked the authority to dismiss an actor and \"wouldn't exercise it if I did,\" while adding her view that nobody ought to forfeit their livelihood over legally protected beliefs differing from her own. HBO's is set to launch globally on December 25, with its inaugural two episodes arriving on Christmas Day. Subsequent episodes will roll out on a weekly schedule until February 7."
+    },
+    {
+     "name": "Yahoo News UK",
+     "url": "https://uk.news.yahoo.com/harry-potters-janet-mcteer-voices-110506993.html",
+     "title": "Harry Potter's Janet McTeer Voices 'Deep Support' For Trans Community Amid JK Rowling Backlash",
+     "published": "2026-12-21T11:05+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "סינדיקציה",
+     "excerpt": "Harry Potter star Janet McTeer has insisted that she remains an ally to the trans community, despite her involvement in the controversial franchise. McTeer is due to play Hogwarts professor Minerva McGonagall in the new TV adaptation of JK Rowling 's children's books, the first season of which premieres later this week. Due to Rowling's involvement as an executive producer, the show has already been met with backlash in the lead-up to its release, with protesters demonstrating at the series' London premiere last week . Janet McTeer as Professor McGonagall in the TV adaptation of Harry Potter HBO Rowling has become a divisive figure in recent years due to her own commentary on issues relating to transgender people, which has included deliberately and repeatedly misgendering trans public figures, and donating tens of thousands of pounds to a campaign group which raised the initial legal challenge that led to the UK Supreme Court's ruling that the legal definition of a woman should include only those assigned female at birth last year. As part of a new interview with The Guardian , McTeer was asked if the potential controversy due to Rowling's participation in the series was something she \"thought about\" when signing up. \"It's a very emotional issue,\" she responded. \"My support for the trans community, I think, has been pretty obvious both in my life, even though I'm a very private person, and in the work that I've done.\" She continued: \"I've been pretty clear about what my views are in that sense, and that I'm deeply supportive [of the trans community].\" Of agreeing to appear in the Harry Potter series, McTeer reasoned: \"I just kept coming back to the books and how wonderful they are, and how much they mean to the children who read them, and to the children that I know and who have grown up and remained these massive fans. \"And so it was the stories and the characters, and the people who wanted to make this series. That was what made me want to do it.\" Multiple Harry "
+    },
+    {
+     "name": "Us Weekly",
+     "url": "https://www.usmagazine.com/celebrity-news/news/harry-potters-janet-mcteer-deeply-supportive-of-trans-people/",
+     "title": "‘Harry Potter’ TV Actress Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community",
+     "published": "2026-12-21T15:06+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": "Janet McTeer , one of the stars of HBO’s new Harry Potter television series , is showing her support for the transgender community. In a Friday, December 18, interview with The Guardian , the Tony winner, 65, acknowledged calls to boycott the upcoming adaptation in light of author J.K. Rowling ’s controversial views on gender identity . “It’s a very emotional issue,” said McTeer, who plays Hogwarts deputy headmistress Professor Minerva McGonagall, the role originated by Maggie Smith in the Harry Potter movies. “My support for the trans community, I think, has been pretty obvious both in my life, even though I’m a very private person, and in the work that I’ve done. I’ve been pretty clear about what my views are in that sense and that I’m deeply supportive.” She added, “I just kept coming back to the books and how wonderful they are and how much they mean to the children who read them and to the children that I know and who have grown up and remained these massive fans. And so it was the stories and the characters and the people who wanted to make this series. That was what made me want to do it.” Rowling’s divisive views have clouded the Harry Potter TV series, which was first announced in 2023. The author is an executive producer on the show, the first season of which will adapt her first novel, Harry Potter and the Philosopher’s Stone . Most recently, trans rights activists crashed the world premiere of the new HBO series in London’s Leicester Square on Wednesday, December 16. Protesters held signs that read, “Stop funding Rowling’s hate” and “You’re afraid of the wrong 1 percent.” A person with a megaphone led the chant, “J.K. Rowling‘s got blood on her hands.” (Rowling did not attend the event.) Harry Potter stars newcomers Dominic McLaughlin , Arabella Stanton and Alastair Stout star in the key roles of Harry Potter and his friends Hermione Granger and Ron Weasley, respectively. The cast also includes John Lithgow as Hogwarts headmaster Professor Albus Dumbledo"
+    },
+    {
+     "name": "Reality Tea",
+     "url": "https://www.realitytea.com/2026/12/21/harry-potter-janet-mcteer-jk-rowling-trans-rights-views/",
+     "title": "HBO’s ‘Harry Potter’ Star Janet McTeer Distances Herself From J.K. Rowling’s Views",
+     "published": "2026-12-21T16:23+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Home » Celebrities » HBO’s ‘Harry Potter’ Star Janet McTeer Distances Herself From J.K. Rowling’s Views Janet McTeer has addressed the controversy surrounding her involvement in HBO’s upcoming Harry Potter adaptation. The actress reaffirmed her support for the transgender community amid criticism of the project. She also explained why the books and characters ultimately convinced her to participate. In an interview with The Guardian , McTeer discussed the scrutiny facing the new series. J.K. Rowling, whose views on gender have attracted accusations of transphobia, serves as an executive producer. Rowling has denied those accusations, while the project has faced calls for boycotts. McTeer was asked whether she had considered the controversy before accepting the role of Professor Minerva McGonagall. She acknowledged that the issue was emotionally charged. However, she emphasized that her personal position on transgender rights was clear. “It’s a very emotional issue,” McTeer said. “My support for the trans community, I think, has been pretty obvious both in my life, even though I’m a very private person, and in the work that I’ve done.” She also referenced her role in the 2011 film “Albert Nobbs.” The actress explained that her decision ultimately came down to the material. She remembered the books’ significance to generations of young readers. The opportunity to bring those stories to a new audience also appealed to her. “I just kept coming back to the books and how wonderful they are,” she explained. McTeer also praised the children who grew up loving the franchise. She said the stories, characters and creative team motivated her involvement. The controversy has affected others associated with the adaptation. Some directors reportedly declined opportunities to work on the production. Open letters have also urged cast members to reconsider their participation. McTeer, meanwhile, is preparing to play one of Hogwarts’ most recognizable professors. She succeeds Maggie S"
+    },
+    {
+     "name": "primetimer.com",
+     "url": "https://www.primetimer.com/features/my-support-for-the-trans-community-janet-mcteer-reaffirms-stance-amid-j-k-rowling-controversy-over-hbo-s-harry-potter-series",
+     "title": "“My support for the trans community”: Janet McTeer reaffirms stance amid J.K. Rowling controversy over HBO’s ‘Harry Potter’ series",
+     "published": "2026-12-21T19:22+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": ""
+    },
+    {
+     "name": "Soap Central",
+     "url": "https://www.soapcentral.com/shows/it-s-emotional-issue-harry-potter-s-new-mcgonagall-addresses-views-trans-rights-amid-j-k-rowling-s-controversy",
+     "title": "\"It’s a very emotional issue\": Harry Potter's new McGonagall addresses her views on trans rights amid J.K. Rowling's controversy",
+     "published": "2026-12-21T10:45+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "The new McGonagall in the Harry Potter HBO series, Janet McTeer, has opened up about her views on trans rights amid J.K. Rowling's controversy. During an interview with The Guardian , Janet McTeer, who plays Professor Minerva McGonagall in the upcoming Harry Potter series, was asked if she had considered the controversy surrounding J.K. Rowling before joining the show. McTeer noted that her support for the trans community was something she had expressed through both her life and acting roles. Speaking about trans rights, Janet McTeer said during an interview with The Guardian that she has shown her support for the trans community through both her personal life and the work she has done as an actor. She played Hubert Page in the 2011 film Albert Nobbs. In the movie, her character dressed and lived as a man in 19th-century Ireland. She added that she has been open about her views on the subject, even though she is a very private person. She added that her love for the Harry Potter books was one of the main reasons she wanted to join the series. McTeer told The Guardian she had seen how much the books meant to children, including many she knew who had grown up reading them and were still big fans. She also liked the stories, the characters and the people working on the new series. Along with McTeer, Paapa Essiedu has also shown his support for the trans community. The actor, who will play Severus Snape in the new Harry Potter series, signed a petition asking the UK entertainment industry to protect trans people. Essiedu told Vanity Fair that he strongly believes trans and queer people, along with people from all backgrounds, deserve respect, dignity and safety wherever they are, whether at work, at home or in public. J.K. Rowling first faced backlash in June 2020 after mocking the phrase \"people who menstruate\" in a tweet. She later shared her views in more detail, saying that biological sex should not be ignored and that she supported trans people's right to live as t"
+    },
+    {
+     "name": "Daily Times",
+     "url": "https://dailytimes.com.pk/1599752/janet-mcteer-voices-support-for-transgender-community-amid-rowling-debate/",
+     "title": "Janet McTeer voices support for transgender community amid Rowling debate",
+     "published": "2026-12-21T14:22+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Janet McTeer has spoken out in support of the transgender community amid ongoing controversy surrounding Harry Potter author J.K. Rowling. The 65-year-old actress is taking over the role of Professor Minerva McGonagall from the late Maggie Smith in HBO’s upcoming television adaptation. In an interview with The Guardian , published on December 18, McTeer described herself as “deeply supportive” of transgender people. She also said the issue carries significant emotional weight. McTeer explained that her support for the community has remained clear throughout her personal life and professional career. However, her decision to join the series ultimately came down to her affection for the original books. She said she kept returning to the stories and their importance to young readers. The actress highlighted how much the books mean to children who discover them. Read more : Arif Habib proposes community stakes to safeguard mining projects Rowling’s views on gender identity have sparked debate since HBO announced the television adaptation in 2023. The author also serves as an executive producer on the upcoming series. The controversy resurfaced during the show’s London premiere on December 16. Transgender rights activists protested Rowling’s involvement, while the author did not attend the event. McTeer is not the first cast member to address the issue publicly. Paapa Essiedu, who plays Severus Snape, previously expressed support for transgender people’s rights and dignity. Bel Powley, who portrays Petunia Dursley, also distanced herself from Rowling’s views. However, she said she continues to love the Harry Potter books. The new series will introduce audiences to a fresh cast portraying the beloved characters from Rowling’s novels. McTeer takes on the role of McGonagall, previously played by Maggie Smith in the film franchise. The first season of Harry Potter is scheduled to premiere on December 25 on HBO and HBO Max."
+    },
+    {
+     "name": "Epicstream",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdllPdDYwek9sa3lndGpWLUpHalpDMjR2ZERUNnh2OWFiOTZXX1BXNXU3MC1xYk8xc0VmeFJxNS1sWXBqM2hOMjBWOFhFcU9ZTE5RcGpBTTN0RTdDM0EycTlqNVdkUFRGOXoyR0hzTXN1X2Nzb0JYUkNFa2xvbGh0eldSeWhjY2dGM3JOckhZbTVLa2FGREZxMnplNjJ5d0M5T3o5a2xBdlQ1YXg4NUhraEJJNUgtLWlRdldSeDU5VWdRMzZ5X1lGbll6M3pEZw?oc=5",
+     "title": "Harry Potter Star Janet McTeer Backs Trans Community",
+     "published": "2026-12-21T16:42+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": ""
+    }
+   ],
+   "embeds": [],
+   "note": "אותו סיפור כמו mcteer-trans-support"
+  },
+  {
+   "cluster": "rowling-new-books",
+   "found": "2026-12-22T04:32+00:00",
+   "status": "dup",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "הצהרה רשמית חדשה על שני ספרים חדשים של רולינג על מקגונגל והתאומים וויזלי.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "rowling-new-books",
+    "title": "ג'יי קיי רולינג מוציאה שני ספרים חדשים על מקגונגל והוויזלים",
+    "sum": "ג'יי קיי רולינג תפרסם שני ספרים חדשים מעולם הארי פוטר שיעסקו בפרופסור מקגונגל ובפרד וג'ורג' וויזלי. הפרסום החדש מעשיר את עולם הקוסמים ומעניק למעריצים הזדמנות לצלול לעברן של דמויות אהובות ומוכרות היטב. הספרים צפויים להרחיב את הידע על הדמויות המרכזיות מסדרת הספרים המקורית.",
+    "ticker": "שני ספרים חדשים מעולם הארי פוטר על מקגונגל והתאומים וויזלי בדרך",
+    "primary": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzZFVKVGlPOVBQNWVzS01aRElFakNTN0N4ZWZ2Zk5Bc1RoTFRnMXY1Z0NqbG1KQ1NXTHhydzRqS0FNZE8wTS1KZTZST2tKNVpyX1hvUkpRU3dxZTZRRDdWcVRETU9HZm04NWc?oc=5",
+    "check": "לוודא את תאריכי ההוצאה המדויקים של הספרים ואת שמותיהם הרשמיים באנגלית ובעברית."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "מקור ראשון",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzZFVKVGlPOVBQNWVzS01aRElFakNTN0N4ZWZ2Zk5Bc1RoTFRnMXY1Z0NqbG1KQ1NXTHhydzRqS0FNZE8wTS1KZTZST2tKNVpyX1hvUkpRU3dxZTZRRDdWcVRETU9HZm04NWc?oc=5",
+     "title": "הארי פוטר: ג'יי קיי רולינג מוציאה שני ספרים חדשים על מקגונגל והתאומים וויזלי",
+     "published": "2026-12-21T14:01+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": ""
+    },
+    {
+     "name": "כאן 11",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IOFF6eE16cmp6aEN1bzNqVDJxaDdrQmVNbGdGUEIyeFdFRF9sS2VyT2l0RkpmZ1pJOGtPOFd4azlBZkJtckNzMWlhdnNGS0pfbDZlTEVjMFgyMHhKS3c2cUlFdHF1dw?oc=5",
+     "title": "\"פרופסור מקגונגל\" ו\"פרד וג'ורג' וויזלי\": ג'יי. קיי. רולינג תפרסם שני ספרים חדשים מעולם הארי פוטר",
+     "published": "2026-12-21T12:12+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": ""
+    }
+   ],
+   "embeds": [],
+   "note": "ספרוני Pocket Potters, הוכרזו באוקטובר"
+  },
+  {
    "cluster": "mylod-interview",
    "found": "2026-12-17T13:43+00:00",
    "status": "new",
@@ -5446,9 +5560,21 @@
      "stats": null,
      "tier": "ג",
      "excerpt": "Join over 9000 global opinion formers by subscribing to Fathom's influential Weekly Newsletter A Cage Goes in Search of a Bird: The A Priori of Antisemitism Israel and Palestine do not need each other to be fake: Achieving historical continuity without historical monopoly On the Road in the Eastern Negev: An Election Chronicle Before Egyptian patriotism and Zionism became opposites: The forgotten world of Mourad Farag Is the Left Still on the Left?"
+    },
+    {
+     "name": "Bloomberg.com",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/hbo-s-harry-potter-tv-series-is-a-high-stakes-streaming-gamble",
+     "title": "HBO’s ‘Harry Potter’ TV Series is a High-Stakes Streaming Gamble",
+     "published": "2026-12-22T11:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "updated": "2026-12-22T11:40+00:00"
   },
   {
    "cluster": "radcliffe-future",
@@ -5653,142 +5779,6 @@
    "embeds": []
   },
   {
-   "cluster": "janet-mcteer-rowling",
-   "found": "2026-12-22T04:32+00:00",
-   "status": "dup",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "שחקנית מקגונגל החדשה מתייחסת בפומבי למחלוקת סביב רולינג.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "janet-mcteer-rowling",
-    "title": "ג'נט מקטיר מביעה תמיכה בקהילה הטרנסית ומסבירה למה הצטרפה לסדרה",
-    "sum": "השחקנית ג'נט מקטיר, שתגלם את פרופסור מינרווה מקגונגל בסדרה של HBO, התייחסה לראשונה לסערה סביב ג'יי קיי רולינג בריאיון שהעניקה לעיתון הגרדיאן. מקטיר הבהירה כי היא תומכת באופן עמוק בקהילה הטרנסג'נדרית וציינה כי עמדה זו ניכרת בחייה האישיים ובעבודתה המקצועית לאורך השנים. כשנשאלה על החלטתה להשתתף בפרויקט חרף המחלוקת הציבורית, הסבירה כי אהבתה לספרים והחשיבות שלהם עבור הקוראים הצעירים הן שהכריעו את הכף.",
-    "ticker": "ג'נט מקטיר (מקגונגל) מביעה תמיכה בקהילה הטרנסית ומסבירה את הצטרפותה לסדרה",
-    "primary": "https://www.geo.tv/latest/695966-harry-potter-new-mcgonagall-actress-weighs-in-on-jk-rowling-controversy",
-    "check": "לאמת את מועד פרסום הראיון המקורי בגרדיאן ואת הציטוטים המדויקים של מקטיר ופאפה אסיידו."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Geo News",
-     "url": "https://www.geo.tv/latest/695966-harry-potter-new-mcgonagall-actress-weighs-in-on-jk-rowling-controversy",
-     "title": "'Harry Potter' new McGonagall actress weighs in on J.K. Rowling controversy",
-     "published": "2026-12-21T13:55+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Another new Harry Potter actress has weighed in on the controversy surrounding author J.K. Rowling. Janet McTeer, who is taking over from Maggie Smith as the new Professor Miverva McGonagall in HBO’s new Harry Potter series, declared she is “deeply supportive” of the transgender community in a new interview with The Guardian on Friday, December 18. “It’s a very emotional issue,” McTeer, 65, said before noting that her support for the community has been evident throughout her personal life and professional work. READ MORE: Is J.K. Rowling boycotting the 'Harry Potter' premiere? The Tony and Golden Globe winner said her decision ultimately came down to her affection for the books. “I just kept coming back to the books and how wonderful they are and how much they mean to the children who read them,” she explained. Rowling's views on gender identity have remained a point of controversy since HBO announced the adaptation in 2023. The writer is also an executive producer on the series. The debate resurfaced at the show's London premiere on December 16, when transgender rights activists protested Rowling's involvement. Rowling did not attend the premiere. McTeer isn't the only cast member to address the issue. Paapa Essiedu, who plays Severus Snape, previously voiced support for the rights and dignity of trans people. Bel Powley, who portrays Petunia Dursley, also said she disagrees with Rowling's views while expressing her love for the Harry Potter books. The first season of Harry Potter is set to premiere on December 25 on HBO and HBO Max. READ MORE: John Lithgow declares 'genius is genius' as he defends 'Harry Potter' role"
-    },
-    {
-     "name": "Netflix Junkie",
-     "url": "https://www.netflixjunkie.com/hollywood-news-its-a-very-emotional-issue-janet-mcteer-shows-support-for-trans-community-ahead-of-harry-potter-debut/",
-     "title": "“It’s a Very Emotional Issue,” – Janet McTeer Shows Support for Trans Community Ahead of ‘Harry Potter’ Debut",
-     "published": "2026-12-21T07:30+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Arrives at the GREAT British Film Reception LOS ANGELES - FEB 24: Janet McTeer arrives at the GREAT British Film Reception at the British Consul Generals Residence on February 24, 2012 in Los Angeles, CA. Los Angeles CA USA Janet McTeer has clarified her stance on the transgender community ahead of the release of HBO’s Harry Potter series. Now, as many know, the actress has long been vocal about her support for the transgender community. And that may lead to questions about her involvement in the series. So, ahead of the show’s premiere, McTeer opened up about why she decided to join the show and her stance on supporting the transgender community. Janet McTeer, in her interview with The Guardian, was asked whether she had considered that her involvement in the show might raise questions about her stance on the transgender community. As many know, Harry Potter author J.K. Rowling has made c************ comments about the community. McTeer, who is part of the cast of HBO’s Harry Potter series, explained that she remains supportive of the transgender community. “My support for the trans community, I think, has been pretty obvious both in my life, even though I’m a very private person, and in the work that I’ve done. I’ve been pretty clear about what my views are in that sense, and that I’m deeply supportive.” Caption: Harry Potter Credits: Lara Cornell/HBO Speaking about her decision to join the show during the interview , the actress discussed what the Harry Potter books mean for the children who read them. She recalled that the readers' love for the books and characters, along with the enthusiasm surrounding the adaptation of the novels into a series, were among the reasons she wanted to be part of the project. McTeer, who will play Professor Minerva McGonagall in the series, however, is not the only cast member to address the matter. 3 Reasons HBO’s ‘Harry Potter’ Is Worth Another Trip to Hogwarts The other cast members of the show have also opened up about their vi"
-    },
-    {
-     "name": "Dailyhunt",
-     "url": "https://m.dailyhunt.in/news/india/english/the+telegraph-epaper-thtlgrph/harry+potter+series+cast+member+defies+jk+rowling+says+she+supports+trans+community-newsid-n737388210?listname",
-     "title": "'Harry Potter' series cast member defies JK Rowling, says she supports trans community",
-     "published": "2026-12-21T11:40+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "W ith HBO's series only days away from its Christmas debut, Janet McTeer, who plays Professor Minerva McGonagall in this adaptation, has weighed in on the debate surrounding author J.K. Rowling's views on gender identity. In a recent interview, the actress discussed her backing for the transgender community along with her reasons for joining the show. \"It's a very emotional issue,\" she told \"My support for the trans community, I think, has been pretty obvious both in my life, even though I'm a very private person, and in the work that I've done. I've been pretty clear about what my views are in that sense, and that I'm deeply supportive\". The actress also cited the example of her 2011 film . Set in 19th-century Ireland, the picture cast Janet as a woman living as a man. Janet is not the sole member of the ensemble to comment on the controversy. Paapa Essiedu, cast as Severus Snape, had put his name to an open letter supporting transgender, non-binary, and intersex individuals prior to his casting becoming public knowledge. When pressed him on Rowling, he said, \"I don't want to talk about Jo at all.\" \"I believe, in my bones, that trans people, queer people, people of all creeds and colour have got the right to be treated with respect and dignity and safety at all times-whether they're in the workplace, whether they're at home or in the street, whatever. That's what I believe, and that's the way that I choose to live my life,\" he added. Back in May, Rowling posted on X that she lacked the authority to dismiss an actor and \"wouldn't exercise it if I did,\" while adding her view that nobody ought to forfeit their livelihood over legally protected beliefs differing from her own. HBO's is set to launch globally on December 25, with its inaugural two episodes arriving on Christmas Day. Subsequent episodes will roll out on a weekly schedule until February 7."
-    },
-    {
-     "name": "Yahoo News UK",
-     "url": "https://uk.news.yahoo.com/harry-potters-janet-mcteer-voices-110506993.html",
-     "title": "Harry Potter's Janet McTeer Voices 'Deep Support' For Trans Community Amid JK Rowling Backlash",
-     "published": "2026-12-21T11:05+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "סינדיקציה",
-     "excerpt": "Harry Potter star Janet McTeer has insisted that she remains an ally to the trans community, despite her involvement in the controversial franchise. McTeer is due to play Hogwarts professor Minerva McGonagall in the new TV adaptation of JK Rowling 's children's books, the first season of which premieres later this week. Due to Rowling's involvement as an executive producer, the show has already been met with backlash in the lead-up to its release, with protesters demonstrating at the series' London premiere last week . Janet McTeer as Professor McGonagall in the TV adaptation of Harry Potter HBO Rowling has become a divisive figure in recent years due to her own commentary on issues relating to transgender people, which has included deliberately and repeatedly misgendering trans public figures, and donating tens of thousands of pounds to a campaign group which raised the initial legal challenge that led to the UK Supreme Court's ruling that the legal definition of a woman should include only those assigned female at birth last year. As part of a new interview with The Guardian , McTeer was asked if the potential controversy due to Rowling's participation in the series was something she \"thought about\" when signing up. \"It's a very emotional issue,\" she responded. \"My support for the trans community, I think, has been pretty obvious both in my life, even though I'm a very private person, and in the work that I've done.\" She continued: \"I've been pretty clear about what my views are in that sense, and that I'm deeply supportive [of the trans community].\" Of agreeing to appear in the Harry Potter series, McTeer reasoned: \"I just kept coming back to the books and how wonderful they are, and how much they mean to the children who read them, and to the children that I know and who have grown up and remained these massive fans. \"And so it was the stories and the characters, and the people who wanted to make this series. That was what made me want to do it.\" Multiple Harry "
-    },
-    {
-     "name": "Us Weekly",
-     "url": "https://www.usmagazine.com/celebrity-news/news/harry-potters-janet-mcteer-deeply-supportive-of-trans-people/",
-     "title": "‘Harry Potter’ TV Actress Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community",
-     "published": "2026-12-21T15:06+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "א",
-     "excerpt": "Janet McTeer , one of the stars of HBO’s new Harry Potter television series , is showing her support for the transgender community. In a Friday, December 18, interview with The Guardian , the Tony winner, 65, acknowledged calls to boycott the upcoming adaptation in light of author J.K. Rowling ’s controversial views on gender identity . “It’s a very emotional issue,” said McTeer, who plays Hogwarts deputy headmistress Professor Minerva McGonagall, the role originated by Maggie Smith in the Harry Potter movies. “My support for the trans community, I think, has been pretty obvious both in my life, even though I’m a very private person, and in the work that I’ve done. I’ve been pretty clear about what my views are in that sense and that I’m deeply supportive.” She added, “I just kept coming back to the books and how wonderful they are and how much they mean to the children who read them and to the children that I know and who have grown up and remained these massive fans. And so it was the stories and the characters and the people who wanted to make this series. That was what made me want to do it.” Rowling’s divisive views have clouded the Harry Potter TV series, which was first announced in 2023. The author is an executive producer on the show, the first season of which will adapt her first novel, Harry Potter and the Philosopher’s Stone . Most recently, trans rights activists crashed the world premiere of the new HBO series in London’s Leicester Square on Wednesday, December 16. Protesters held signs that read, “Stop funding Rowling’s hate” and “You’re afraid of the wrong 1 percent.” A person with a megaphone led the chant, “J.K. Rowling‘s got blood on her hands.” (Rowling did not attend the event.) Harry Potter stars newcomers Dominic McLaughlin , Arabella Stanton and Alastair Stout star in the key roles of Harry Potter and his friends Hermione Granger and Ron Weasley, respectively. The cast also includes John Lithgow as Hogwarts headmaster Professor Albus Dumbledo"
-    },
-    {
-     "name": "Reality Tea",
-     "url": "https://www.realitytea.com/2026/12/21/harry-potter-janet-mcteer-jk-rowling-trans-rights-views/",
-     "title": "HBO’s ‘Harry Potter’ Star Janet McTeer Distances Herself From J.K. Rowling’s Views",
-     "published": "2026-12-21T16:23+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Home » Celebrities » HBO’s ‘Harry Potter’ Star Janet McTeer Distances Herself From J.K. Rowling’s Views Janet McTeer has addressed the controversy surrounding her involvement in HBO’s upcoming Harry Potter adaptation. The actress reaffirmed her support for the transgender community amid criticism of the project. She also explained why the books and characters ultimately convinced her to participate. In an interview with The Guardian , McTeer discussed the scrutiny facing the new series. J.K. Rowling, whose views on gender have attracted accusations of transphobia, serves as an executive producer. Rowling has denied those accusations, while the project has faced calls for boycotts. McTeer was asked whether she had considered the controversy before accepting the role of Professor Minerva McGonagall. She acknowledged that the issue was emotionally charged. However, she emphasized that her personal position on transgender rights was clear. “It’s a very emotional issue,” McTeer said. “My support for the trans community, I think, has been pretty obvious both in my life, even though I’m a very private person, and in the work that I’ve done.” She also referenced her role in the 2011 film “Albert Nobbs.” The actress explained that her decision ultimately came down to the material. She remembered the books’ significance to generations of young readers. The opportunity to bring those stories to a new audience also appealed to her. “I just kept coming back to the books and how wonderful they are,” she explained. McTeer also praised the children who grew up loving the franchise. She said the stories, characters and creative team motivated her involvement. The controversy has affected others associated with the adaptation. Some directors reportedly declined opportunities to work on the production. Open letters have also urged cast members to reconsider their participation. McTeer, meanwhile, is preparing to play one of Hogwarts’ most recognizable professors. She succeeds Maggie S"
-    },
-    {
-     "name": "primetimer.com",
-     "url": "https://www.primetimer.com/features/my-support-for-the-trans-community-janet-mcteer-reaffirms-stance-amid-j-k-rowling-controversy-over-hbo-s-harry-potter-series",
-     "title": "“My support for the trans community”: Janet McTeer reaffirms stance amid J.K. Rowling controversy over HBO’s ‘Harry Potter’ series",
-     "published": "2026-12-21T19:22+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    },
-    {
-     "name": "Soap Central",
-     "url": "https://www.soapcentral.com/shows/it-s-emotional-issue-harry-potter-s-new-mcgonagall-addresses-views-trans-rights-amid-j-k-rowling-s-controversy",
-     "title": "\"It’s a very emotional issue\": Harry Potter's new McGonagall addresses her views on trans rights amid J.K. Rowling's controversy",
-     "published": "2026-12-21T10:45+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "The new McGonagall in the Harry Potter HBO series, Janet McTeer, has opened up about her views on trans rights amid J.K. Rowling's controversy. During an interview with The Guardian , Janet McTeer, who plays Professor Minerva McGonagall in the upcoming Harry Potter series, was asked if she had considered the controversy surrounding J.K. Rowling before joining the show. McTeer noted that her support for the trans community was something she had expressed through both her life and acting roles. Speaking about trans rights, Janet McTeer said during an interview with The Guardian that she has shown her support for the trans community through both her personal life and the work she has done as an actor. She played Hubert Page in the 2011 film Albert Nobbs. In the movie, her character dressed and lived as a man in 19th-century Ireland. She added that she has been open about her views on the subject, even though she is a very private person. She added that her love for the Harry Potter books was one of the main reasons she wanted to join the series. McTeer told The Guardian she had seen how much the books meant to children, including many she knew who had grown up reading them and were still big fans. She also liked the stories, the characters and the people working on the new series. Along with McTeer, Paapa Essiedu has also shown his support for the trans community. The actor, who will play Severus Snape in the new Harry Potter series, signed a petition asking the UK entertainment industry to protect trans people. Essiedu told Vanity Fair that he strongly believes trans and queer people, along with people from all backgrounds, deserve respect, dignity and safety wherever they are, whether at work, at home or in public. J.K. Rowling first faced backlash in June 2020 after mocking the phrase \"people who menstruate\" in a tweet. She later shared her views in more detail, saying that biological sex should not be ignored and that she supported trans people's right to live as t"
-    },
-    {
-     "name": "Daily Times",
-     "url": "https://dailytimes.com.pk/1599752/janet-mcteer-voices-support-for-transgender-community-amid-rowling-debate/",
-     "title": "Janet McTeer voices support for transgender community amid Rowling debate",
-     "published": "2026-12-21T14:22+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Janet McTeer has spoken out in support of the transgender community amid ongoing controversy surrounding Harry Potter author J.K. Rowling. The 65-year-old actress is taking over the role of Professor Minerva McGonagall from the late Maggie Smith in HBO’s upcoming television adaptation. In an interview with The Guardian , published on December 18, McTeer described herself as “deeply supportive” of transgender people. She also said the issue carries significant emotional weight. McTeer explained that her support for the community has remained clear throughout her personal life and professional career. However, her decision to join the series ultimately came down to her affection for the original books. She said she kept returning to the stories and their importance to young readers. The actress highlighted how much the books mean to children who discover them. Read more : Arif Habib proposes community stakes to safeguard mining projects Rowling’s views on gender identity have sparked debate since HBO announced the television adaptation in 2023. The author also serves as an executive producer on the upcoming series. The controversy resurfaced during the show’s London premiere on December 16. Transgender rights activists protested Rowling’s involvement, while the author did not attend the event. McTeer is not the first cast member to address the issue publicly. Paapa Essiedu, who plays Severus Snape, previously expressed support for transgender people’s rights and dignity. Bel Powley, who portrays Petunia Dursley, also distanced herself from Rowling’s views. However, she said she continues to love the Harry Potter books. The new series will introduce audiences to a fresh cast portraying the beloved characters from Rowling’s novels. McTeer takes on the role of McGonagall, previously played by Maggie Smith in the film franchise. The first season of Harry Potter is scheduled to premiere on December 25 on HBO and HBO Max."
-    },
-    {
-     "name": "Epicstream",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdllPdDYwek9sa3lndGpWLUpHalpDMjR2ZERUNnh2OWFiOTZXX1BXNXU3MC1xYk8xc0VmeFJxNS1sWXBqM2hOMjBWOFhFcU9ZTE5RcGpBTTN0RTdDM0EycTlqNVdkUFRGOXoyR0hzTXN1X2Nzb0JYUkNFa2xvbGh0eldSeWhjY2dGM3JOckhZbTVLa2FGREZxMnplNjJ5d0M5T3o5a2xBdlQ1YXg4NUhraEJJNUgtLWlRdldSeDU5VWdRMzZ5X1lGbll6M3pEZw?oc=5",
-     "title": "Harry Potter Star Janet McTeer Backs Trans Community",
-     "published": "2026-12-21T16:42+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [],
-   "note": "אותו סיפור כמו mcteer-trans-support"
-  },
-  {
    "cluster": "trading-cards-drop",
    "found": "2026-12-22T04:32+00:00",
    "status": "new",
@@ -5970,9 +5960,21 @@
      "stats": null,
      "tier": "ג",
      "excerpt": "The best argument for making Harry Potter and the Philosopher’s Stone into an eight-episode season is the school part. In J.K. Rowling’s first novel, Harry has a mystery to solve, but he also has to figure out whom to sit with and what to do when a classmate he finds annoying turns out to be right. A movie can get Harry to Hogwarts in a hurry. Television has a chance to show how a place that strange becomes somewhere a kid feels at home. Showrunner Francesca Gardiner has Dominic McLaughlin as Harry Potter, Alastair Stout as Ron Weasley and Arabella Stanton as Hermione Granger. For the new trio, one of the more interesting challenges is playing the stretch when these kids aren’t quite friends yet. Readers may already think of them as inseparable; the characters don’t have that advantage. An extra scene from the book is worth keeping if it changes how Harry sees the person across the table. If it’s there mostly so fans can recognize it, eight episodes could make for a long school year. As of December 21, 2026, no episodes have been released to the public. HBO has scheduled a two-episode premiere for December 25 on HBO and HBO Max. This is a research-based look at the adaptation’s premise, not a verdict on the performances or the season."
+    },
+    {
+     "name": "Collider",
+     "url": "https://collider.com/harry-potter-hbo-series-episode-3-release-date-january-2027/",
+     "title": "HBO’s ‘Harry Potter’ Series Officially Premieres in 3 Days, but the Next Episode Won’t Arrive Until 2027",
+     "published": "2026-12-22T10:30+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "We'd imagine there are going to be quite a few households in which the children are going to be absolutely furious on Christmas morning when they're woken up at some ungodly hour by their parents. It's been 25 years since Daniel Radcliffe first made his way through the wall between platforms nine and ten at King's Cross Station, which is a particularly unpleasant thing to have to write when you consider how many of us were roughly the same age as Radcliffe at the time. And while there's been an awful lot of discussion about whether or not we actually needed another adaptation of J.K. Rowling 's Harry Potter books , we'd be fascinated to know just how many of those who were vehemently opposed to the idea will be sitting down to watch it on Friday. HBO's Harry Potter and the Philosopher's Stone will officially premiere in three days' time, with the first two episodes of the series arriving on HBO Max at midnight PT/3 a.m. ET on Christmas Day. However, if you were working on the assumption that you'd be spending the remainder of your Fridays in the company of Dominic McLaughlin , Arabella Stanton , and Alastair Stout , HBO has other plans for Harry, Hermione, and Ron . The third episode of Harry Potter and the Philosopher's Stone will be released on Sunday, January 3, 2027 , at 8 p.m. ET, with the remaining five episodes airing weekly in the same time slot through February 7. Rather amusingly, given where Harry Potter comes from, it's the British who are getting the considerably worse end of this particular deal. While viewers in the United Kingdom will be able to sit down and watch the first two episodes at a perfectly civilized 8 a.m. on Christmas morning, they'll subsequently have to stay up until 1 a.m. on a Monday to see what Harry's been getting up to at school. Those of you on the West Coast, meanwhile, will be able to watch each new episode on HBO Max at 5 p.m. on Sundays, three hours before it airs on HBO's West Coast feed. Harry Potter and the Philosopher's S"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "updated": "2026-12-22T11:40+00:00"
   },
   {
    "cluster": "ott-releases-week",
@@ -6274,54 +6276,6 @@
    "embeds": []
   },
   {
-   "cluster": "rowling-new-books",
-   "found": "2026-12-22T04:32+00:00",
-   "status": "dup",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "הצהרה רשמית חדשה על שני ספרים חדשים של רולינג על מקגונגל והתאומים וויזלי.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "rowling-new-books",
-    "title": "ג'יי קיי רולינג מוציאה שני ספרים חדשים על מקגונגל והוויזלים",
-    "sum": "ג'יי קיי רולינג תפרסם שני ספרים חדשים מעולם הארי פוטר שיעסקו בפרופסור מקגונגל ובפרד וג'ורג' וויזלי. הפרסום החדש מעשיר את עולם הקוסמים ומעניק למעריצים הזדמנות לצלול לעברן של דמויות אהובות ומוכרות היטב. הספרים צפויים להרחיב את הידע על הדמויות המרכזיות מסדרת הספרים המקורית.",
-    "ticker": "שני ספרים חדשים מעולם הארי פוטר על מקגונגל והתאומים וויזלי בדרך",
-    "primary": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzZFVKVGlPOVBQNWVzS01aRElFakNTN0N4ZWZ2Zk5Bc1RoTFRnMXY1Z0NqbG1KQ1NXTHhydzRqS0FNZE8wTS1KZTZST2tKNVpyX1hvUkpRU3dxZTZRRDdWcVRETU9HZm04NWc?oc=5",
-    "check": "לוודא את תאריכי ההוצאה המדויקים של הספרים ואת שמותיהם הרשמיים באנגלית ובעברית."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "מקור ראשון",
-     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzZFVKVGlPOVBQNWVzS01aRElFakNTN0N4ZWZ2Zk5Bc1RoTFRnMXY1Z0NqbG1KQ1NXTHhydzRqS0FNZE8wTS1KZTZST2tKNVpyX1hvUkpRU3dxZTZRRDdWcVRETU9HZm04NWc?oc=5",
-     "title": "הארי פוטר: ג'יי קיי רולינג מוציאה שני ספרים חדשים על מקגונגל והתאומים וויזלי",
-     "published": "2026-12-21T14:01+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "א",
-     "excerpt": ""
-    },
-    {
-     "name": "כאן 11",
-     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IOFF6eE16cmp6aEN1bzNqVDJxaDdrQmVNbGdGUEIyeFdFRF9sS2VyT2l0RkpmZ1pJOGtPOFd4azlBZkJtckNzMWlhdnNGS0pfbDZlTEVjMFgyMHhKS3c2cUlFdHF1dw?oc=5",
-     "title": "\"פרופסור מקגונגל\" ו\"פרד וג'ורג' וויזלי\": ג'יי. קיי. רולינג תפרסם שני ספרים חדשים מעולם הארי פוטר",
-     "published": "2026-12-21T12:12+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "א",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [],
-   "note": "ספרוני Pocket Potters, הוכרזו באוקטובר"
-  },
-  {
    "cluster": "korean-fans-praise",
    "found": "2026-12-22T04:32+00:00",
    "status": "new",
@@ -6356,99 +6310,116 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "snpe-lags-understanding",
+   "found": "2026-12-22T11:40+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "דיווח על כך ששחקן סנייפ מתקשה להבין את סיפור הרקע – ידיעה מעניינית מאחורי הקלעים.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "snpe-lags-understanding",
+    "title": "פאפה אסידו הודה שלא הבן את עלילת הספרים של הארי פוטר",
+    "sum": "השחקן פאפה אסידו, המגלם את סוורוס סנייפ בסדרת הארי פוטר של HBO, ספג ביקורת ברשתות החברתיות לאחר שהודה כי קרא את הספר האחרון במהירות ולא הבין לגמרי את עלילתו. לדבריו, הוא מעולם לא צפה בסרטים בצעירותו ואף הופתע לגלות על מותו של דמבלדור. המשתמש אלכסנדר ביקר בחשבון ה-X שלו את חוסר ההיכרות של השחקנים עם הספרים.",
+    "ticker": "לפי דיווח ב-The Tab, שחקן סנייפ בסדרת HBO הודה שלא הבין את סיפור הארי פוטר",
+    "primary": "",
+    "check": "לוודא את הציטוט המדויק מראיון Vanity Fair ואת התגובות הרשמיות אם יהיו."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Tab",
+     "url": "https://thetab.com/2026/12/22/hbo-snape-actor-dragged-as-he-admits-he-doesnt-even-understand-the-harry-potter-story",
+     "title": "HBO Snape actor dragged as he admits he doesn’t even understand the Harry Potter story",
+     "published": "2026-12-22T11:20+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "‘I still don’t think I really know what happens’ The actor who plays Severus Snape in the new HBO Harry Potter series is being absolutely slammed online as he has admitted that he doesn’t even understand the novels. HBO has completely remade Harry Potter with a whole new cast, and the first two episodes are dropping really soon now, on Christmas Day. People have been slating the cast over the past few weeks for not knowing basic trivia about the franchise, like what Voldemort’s real name is and not knowing what a Horcrux is . It’s embarrassing, really. Now, Paapa Essiedu, who plays Snape, is getting the brunt of it after literally admitting that he skimmed through the final book and doesn’t understand it. He told Vanity Fair : “To be honest, I never watched the movies when I was younger. I still don’t think I really know what happens in Deathly Hallows because I read it so quickly that it didn’t really seep in. I was like, ‘This s*it is complicated as hell, man. Dumbledore’s dead? What the f*ck?'” Please this is so embarassing. Did any of those actors even read the books ? It‘s so doomed. — alexander (@bildfrequenz) December 21, 2026 People are absolutely fuming on Twitter, with one person writing: “Please this is so embarassing. Did any of those actors even read the books? It‘s so doomed.” Someone else said: “Snape is one of the major players in the series. If his actor doesn’t understand what is going on how is he supposed to act it out properly?” This isn’t the only thing that’s annoying people, either. In another View this post on Instagram A post shared by JOE (@joe_co_uk) He’s also being slammed for a comment he made about Snape’s character in an official HBO interview, which people are claiming isn’t accurate at all. He said: “His [Snape’s] intelligence is such that there can be a little bit of impatience with people that aren’t quite on his level… So he has very high standards in his classroom.” But Snape isn’t just impatient and misunderstood. He’s a narcis"
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "X",
+     "url": "https://x.com/bildfrequenz/status/2135103233286898076",
+     "text": "Please this is so embarassing. Did any of those actors even read the books ? It‘s so doomed. — alexander (@bildfrequenz) December 21, 2026",
+     "account": "@bildfrequenz",
+     "name": "alexander"
+    },
+    {
+     "platform": "אינסטגרם",
+     "url": "https://www.instagram.com/reel/Dg54-ehNvc2",
+     "text": "data-instgrm-permalink=\"https://www.instagram.com/reel/Dg54-ehNvc2/?utm_source=ig_embed&amp;utm_campaign=loading\""
+    }
+   ]
+  },
+  {
+   "cluster": "lg-hbo-campaign",
+   "found": "2026-12-22T11:40+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "קמפיין שיווקי עולמי משותף ל-LG ו-HBO לקראת הסדרה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "lg-hbo-campaign",
+    "title": "-LG ו-HBO פתחו בקמפיין עולמי לרגל השקת סדרת הארי פוטר",
+    "sum": "חברות LG Electronics ו-HBO Max הודיעו על השקת קמפיין עולמי סביב סדרת הארי פוטר החדשה העולה בבכורה בחג המולד. הקמפיין כולל שלטי חוצות דיגיטליים בטיימס סקוור ובפיקדילי, תכנים מותאמים בשירות LG Gallery+ ואפשרות אינטראקציה קולית בטלוויזיות נבחרות. לדברי כריס ג'ו מ-LG, שיתוף הפעולה נועד לקרב את הקהל לסיפורים האהובים עליהם.",
+    "ticker": "קמפיין עולמי משותף ל-LG ו-HBO לקראת עליית סדרת הארי פוטר בחג המולד",
+    "primary": "https://www.afaqs.com/news/advertising/lg-hbo-max-launch-global-campaign-for-new-harry-potter-series-12936864",
+    "check": "לוודא אילו דגמי טלוויזיות בישראל תומכים בפועל בחוויית החיפוש הקולי."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "afaqs!",
+     "url": "https://www.afaqs.com/news/advertising/lg-hbo-max-launch-global-campaign-for-new-harry-potter-series-12936864",
+     "title": "LG & HBO Max launch global campaign for new Harry Potter series",
+     "published": "2026-12-22T11:05+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "LG Electronics and HBO Max have launched a global campaign around the new HBO Original Series ‘Harry Potter and the Philosopher’s Stone’, which is set to premiere during the Christmas 2026 season. The campaign will run across digital and physical platforms, including outdoor displays in Times Square and Piccadilly, themed content on LG Gallery+, voice-based interactions on select LG Smart TVs, social media and retail activations. The partnership also focuses on the series’ availability on LG Smart TVs through HBO Max in more than 100 countries. The campaign highlights the viewing experience on LG OLED televisions, which support Dolby Vision and Dolby Atmos. As part of the campaign, LG Gallery+ will feature curated images and visual content based on settings from the series. Select LG Smart TV users will also be able to access a ‘Ready for Hogwarts’ discovery experience through the television’s voice interface. Commenting on the partnership, Chris Jo, head of the webOS Platform Business Center at the LG Media Entertainment Solution Company, said: “At LG, we believe great technology is most meaningful when it brings audiences closer to the stories they love. Harry Potter has built an extraordinary connection with generations of fans around the world. Together with HBO, we are creating new ways to experience that magic, combining extraordinary storytelling with the user experience that can make every moment at Hogwarts feel even more immersive at home.” The first season of ‘Harry Potter and the Philosopher’s Stone’ will comprise eight episodes. The series is scheduled to debut on HBO with two episodes during Christmas 2026 and will stream exclusively on HBO Max."
+    },
+    {
+     "name": "GMA Network",
+     "url": "https://www.gmanetwork.com/lifestyle/news/142539/the-magic-of-harry-potter-comes-to-life-in-a-new-global-campaign/story",
+     "title": "The magic of Harry Potter comes to life in a new global campaign",
+     "published": "2026-12-22T11:03+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": ""
+    },
+    {
+     "name": "astig.ph",
+     "url": "https://astig.ph/lg-oled-hbo-max-harry-potter-series-2026/",
+     "title": "You can now bring Hogwarts into your living room with LG’s new Harry Potter experience",
+     "published": "2026-12-22T07:52+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "SEOUL, South Korea (Dec 2026): Potterheads are getting an early Christmas gift as the wizarding world makes its way to home screens just in time for the premiere of the new HBO original series. LG Electronics and HBO Max have joined forces for a global holiday campaign centered around Harry Potter and the Philosopher’s Stone. The first season of the series debuts on Christmas 2026 with a two-episode premiere on HBO, and will stream exclusively on HBO Max. A magical upgrade for your TV Pinoy fans looking to re-enter Hogwarts can get an upgraded viewing experience using LG OLED TVs, which run on the α (Alpha) 11 processor 4K Gen 3. The setup features Dolby Vision and Dolby Atmos support to deliver vivid visuals and immersive sound. Bring Hogwarts to your walls and controls The collaboration brings dedicated features to select LG Smart TVs. Users can access LG Gallery+ to display curated photography and dynamic visual concepts inspired by iconic locations from the series. Additionally, viewers can activate the \"Ready for Hogwarts\" voice interaction feature on select models to explore interactive content and discovery experiences created specifically for fans. The campaign also extends beyond the screen with digital display takeovers in Times Square and Piccadilly alongside retail activations. Philippine availability and local roll-out details for these specific TV feature updates have not yet been announced. entertainment , Harry Potter , hbo max , launch , LG , LG OLED , promotion , Smart TVs What's Your Reaction? Wakeke 0 Wakeke BULOK! 0 BULOK! Aww :( 0 Aww :( ASTIG! 0 ASTIG! AMP#*@! 0 AMP#*@! Nyeam! 0 Nyeam!"
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "Harry Potter actor reveals he'd never quit TV series - amid JK Rowling backlash",
-   "source": "The Sun",
-   "why": "דיווח צהובוני נוסף על אותה אמירה של לית'גו בהתייחס לחרם על רולינג."
-  },
-  {
-   "title": "Aussie sports club calls for Hollywood boycott",
-   "source": "The Daily Telegraph",
-   "why": "קריאה שולית לחרם באוסטרליה שאינה קשורה ישירות להפקת הסדרה."
-  },
-  {
-   "title": "Death in Paradise full cast list for Christmas Special 2026 starring Don Gilet",
-   "source": "North Wales Chronicle",
-   "why": "כתבה על סדרה אחרת לחלוטין (Death in Paradise)."
-  },
-  {
-   "title": "Happu Ki Ultan Paltan Cast Real Names, Episode Timing and Salary",
-   "source": "ReadersFusion",
-   "why": "סדרה הודית לא קשורה."
-  },
-  {
-   "title": "'Yellowstone' & 'Marshals' Are Good, but This 10-Episode Crime Thriller Is a #1 Streaming Hit",
-   "source": "MovieWeb",
-   "why": "כתבה על סדרת מתח שאינה קשורה להארי פוטר."
-  },
-  {
-   "title": "14 Worst ‘Harry Potter’ Villains, Ranked From Insufferable to Downright Evil",
-   "source": "TV Insider",
-   "why": "כתבת דירוג ישנה וכללית על נבלי הזיכיון שאינה קשורה לסדרת HBO."
-  },
-  {
-   "title": "Harry Potter Officially Brings Back Free LEGO Set Until December 24",
-   "source": "Comic Book Resources",
-   "why": "מבצע מסחרי על מוצרי לגו שאינו קשור לסדרת הטלוויזיה."
-  },
-  {
-   "title": "'There was only one choice': Bond 26 producer delighted with the casting of Robert Pattinson as the next 007",
-   "source": "Yahoo News Canada",
-   "why": "ידיעה על ליהוק לסרטי ג'יימס בונד שאינה קשורה להארי פוטר."
-  },
-  {
-   "title": "The Gilded Age Finale Introduces Peter Gallagher as Agnes Love Interest",
-   "source": "cwibc.co.id",
-   "why": "לא קשור להארי פוטר (סדרה אחרת - The Gilded Age)."
-  },
-  {
-   "title": "Resident Evil 2026 Cast and Character Guide: Who Plays Who",
-   "source": "ReadersFusion",
-   "why": "לא קשור להארי פוטר (Resident Evil)."
-  },
-  {
-   "title": "One Chicago Cast Who Left: Every Fire, Med and P.D. Exit",
-   "source": "Readers Fusion",
-   "why": "לא קשור להארי פוטר (One Chicago)."
-  },
-  {
-   "title": "The Sticks on Netflix: Release Date, Cast, Trailer and Plot",
-   "source": "ReadersFusion",
-   "why": "לא קשור להארי פוטר."
-  },
-  {
-   "title": "Jumanji: Open World: Release Date, Cast, Trailer and the Move to Christmas Day",
-   "source": "Readers Fusion",
-   "why": "לא קשור להארי פוטר (ג'ומנג'י)."
-  },
-  {
-   "title": "Love Island Australia 2026: Cast, Start Date, Where to Watch",
-   "source": "ReadersFusion",
-   "why": "לא קשור להארי פוטר."
-  },
-  {
-   "title": "Indian Idol 16 Contestants with Photos, Popular Questions & Key Highlights",
-   "source": "ReadersFusion",
-   "why": "לא קשור להארי פוטר."
-  },
-  {
-   "title": "Chicago Fire Cast: Season 15 Characters and Who Plays Who at Firehouse 51",
-   "source": "Readers Fusion",
-   "why": "לא קשור להארי פוטר."
-  },
-  {
-   "title": "Ginny & Georgia Season 4 on Netflix: Release Date, Cast, Plot and How to Watch",
-   "source": "Readers Fusion",
-   "why": "לא קשור להארי פוטר."
-  },
-  {
-   "title": "The Pitt Season 3 Release Time: When Episodes Drop and the Full Schedule",
-   "source": "ReadersFusion",
-   "why": "לא קשור להארי פוטר."
-  },
   {
    "title": "Love Is Blind Boston Cast (Season 11): All 30 Singles with Photos, Ages and Jobs",
    "source": "ReadersFusion",
@@ -6658,7 +6629,97 @@
    "title": "כבר לא צר מאוד: הגשר שבין נמל תל אביב למתחם רידינג יבנה מחדש",
    "source": "טיים אאוט",
    "why": "חדשות מקומיות מתל אביב שאינן קשורות כלל להארי פוטר."
+  },
+  {
+   "title": "Here's when the 'Harry Potter' series releases on HBO",
+   "source": "KHOU",
+   "why": "נושא אי-חזרתו של רדקליף כבר דווח ומוצה מספר פעמים."
+  },
+  {
+   "title": "HBO's Harry Potter Stars Weigh In on J.K. Rowling’s Views",
+   "source": "Newsweek",
+   "why": "נושא עמדות השחקנים כלפי רולינג כבר דווח ונדון בהרחבה באתר."
+  },
+  {
+   "title": "Hasbro Unveils ‘Harry Potter’ Action Figures Inspired by New HBO Trio, Arriving in 2027",
+   "source": "Inside the Magic",
+   "why": "ליין בובות של האסברו כבר הוצג ודווח בדסק."
+  },
+  {
+   "title": "Harry Potter HBO Max series: December 25 premiere and doubts",
+   "source": "Around Prague",
+   "why": "חזרה על תאריך הבכורה ב-25 בדצמבר שכבר ידוע ופורסם."
+  },
+  {
+   "title": "‘Harry Potter and the Philosopher’s Stone’ release schedule: When do new episodes air?",
+   "source": "Lifestyle Asia Hong Kong",
+   "why": "לוח שידורים שכבר פורסם וטופל."
+  },
+  {
+   "title": "Why Daniel Radcliffe Won't Portray Harry Potter Again",
+   "source": "Tempo.co English",
+   "why": ""
+  },
+  {
+   "title": "Will Daniel Radcliffe Be Back As Harry Potter Again?",
+   "source": "Esquire India",
+   "why": "כתבה נוספת על אותה השמועה שנדחתה."
+  },
+  {
+   "title": "I dont want to be Harry again, says Harry Potter fame Daniel Radcliffe",
+   "source": "The Tribune",
+   "why": "ציטוט נוסף של רדקליף שכבר דווח."
+  },
+  {
+   "title": "Malfoy and Ron Return to the 'Harry Potter' Stage, but Daniel Radcliffe Says, \"I Don't Want to Be Harry Again\"",
+   "source": "씨네플레이",
+   "why": "דיווח מקוריאן טיימס על דבריו של רדקליף שכבר כוסו."
+  },
+  {
+   "title": "John Lithgow Calls Dumbledore One of the Best Roles of His Career",
+   "source": "AOL.com",
+   "why": "הצהרה של ג'ון לית'גו על תפקידו שכבר פורסמה."
+  },
+  {
+   "title": "A show about the show: HBO will detail the making of the new “Harry Potter”",
+   "source": "iXBT.games",
+   "why": "הסדרה התיעודית על מאחורי הקלעים כבר דווחה בהרחבה."
+  },
+  {
+   "title": "'The Gilded Age' Season 4 Finale Explained by Cast: What's Next for Marian, Larry & the Russells?",
+   "source": "TV Insider",
+   "why": "עוסק בסדרה אחרת ('The Gilded Age') ואינו קשור להארי פוטר."
+  },
+  {
+   "title": "David Lynch's 18-Episode Thriller Masterpiece Is the Strangest Show on TV",
+   "source": "Collider",
+   "why": "עוסק ביצירה של דייוויד לינץ' ואינו קשור להארי פוטר."
+  },
+  {
+   "title": "New OTT Releases This Week (December 21 to 27, 2026): Adhure Hum Adhure Tum, Pehla Pyaar Doosri Baar, Vrushakarma and More",
+   "source": "Sacnilk",
+   "why": "סקירת שחרורי סטרימינג כלליים שאינם רלוונטיים ספציפיים להארי פוטר."
+  },
+  {
+   "title": "Where to Watch the Harry Potter TV Series in South Africa – Release Date and Episode Schedule",
+   "source": "GLITCHED",
+   "why": "מדריך צפייה לדרום אפריקה שאינו מוסיף מידע חדש."
+  },
+  {
+   "title": "JK Rowling to release 2 new 'Harry Potter' books in 2027: Here's what fans can expect",
+   "source": "Khaleej Times",
+   "why": "הודעת רולינג על ספרים חדשים ב-2027 כבר טופלה בדסק."
+  },
+  {
+   "title": "יחזור לגלם את הארי פוטר? דניאל רדקליף שם סוף לשמועות",
+   "source": "סרוגים",
+   "why": "גרסה עברית לידיעה על רדקליף שכבר דווחה וטופלה."
+  },
+  {
+   "title": "יש תאריך: שני ספרים חדשים בסדרת הארי פוטר בדרך",
+   "source": "כיפה",
+   "why": "דיווח נוסף בעברית על ספריה החדשים של רולינג שכבר פורסמו."
   }
  ],
- "updated": "2026-12-22T04:32+00:00"
+ "updated": "2026-12-22T11:40+00:00"
 }
