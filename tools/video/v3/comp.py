@@ -45,7 +45,7 @@ def lst(t,s):
     return zoom(cur,540+16*u,880+(cy-880)*u,1.03+.2*u+.02*(t-a),Z)
 def sig(n):
     t=n/F; cur=LI[5].copy(); x0,x1,y0,y1=bb[5]; ym=(y0+y1)//2
-    for a,b,ts,d in((y0,ym,.25,.95),(ym,y1,1.25,.4)):
+    for a,b,ts,d in((y0,y1,.35,1.0),):
         x=int(x1-(x1-x0)*min(1,max(0,(t-ts)/d))); cur[a:b,x:x1]=LI[6][a:b,x:x1]
     return zoom(cur,540,1180-60*ease(t/2.2),1.28-.13*ease(t/3.3),Z)
 # --- כרטיסים

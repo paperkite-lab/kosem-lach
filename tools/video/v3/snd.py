@@ -47,7 +47,7 @@ d=4.4; t=n_(d); hs=bp(rng.normal(size=len(t)),1500,9000)*.05*(1+.4*np.sin(t*5));
 for tt in(52.55,56.7): t=n_(.33); add(tt,bp(rng.normal(size=len(t)),500,7000)*(rng.random(len(t)//400+1).repeat(400)[:len(t)]>.35)*np.exp(-t*5),.13)
 add(64.55,rev(swish(.4),1,.3),.12); add(65.3,magic(1.2),.13)
 add(72.5,rev(swish(.35),1,.25),.13); add(72.93,rev(S(),.6,.2),.34); add(74.38,rev(S(),.6,.2),.36); add(76.75,rev(swish(.7,250,1800),1.6,.4),.13); add(77.5,sparkle(True,26,1.1),.15)
-add(94.2,rev(swish(.35),1,.25),.13); add(94.62,pen([(.12,.03)]*6),.10); add(95.62,pen([(.1,.03)]*3),.10)
+add(94.2,rev(swish(.35),1,.25),.13); add(94.72,pen([(.15,.05)]*5),.11)
 add(77.75,magic(1.5),.10); add(97.45,magic(.9),.2)
 w.write('fx.wav',R,(np.clip(fx,-1,1)*32767).astype(np.int16))
 subprocess.run('ffmpeg -v error -y -i /home/claude/video3/take2/cut.wav -af "highpass=f=75,equalizer=f=250:t=q:w=1.1:g=-1.5,equalizer=f=2800:t=q:w=1:g=3,treble=g=3:f=6000,acompressor=threshold=-24dB:ratio=2.6:attack=6:release=130:makeup=3,deesser=i=0.2,loudnorm=I=-15:TP=-2:LRA=6" -ar 48000 -ac 1 voice.wav',shell=True,check=True)
