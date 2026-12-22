@@ -28,7 +28,7 @@ jobs:
           INSTAGRAM: ${{ inputs.force_instagram && 'force' || 'auto' }}
         run: python3 tools/newsroom/newsroom.py ${{ inputs.no_ai && '--no-ai' || '' }}
       - name: שמירה
-        if: ${{ !inputs.no_ai }}
+        if: ${{ always() && !inputs.no_ai }}
         run: |
           git config user.name "kosem-lach-newsroom"
           git config user.email "paperkite-lab@users.noreply.github.com"

@@ -563,6 +563,8 @@ def main():
                 state["seen_links"] = (state.get("seen_links", []) + [x["link"]])[-3000:]
                 state["seen_keys"] = (state.get("seen_keys", []) + [key_of(x["title"])])[-3000:]
             log("רשת הביטחון הכניסה:", len(urgent))
+            # כל השאר מוצגים לעורך כרשימה גולמית, כדי שיעבור עליהם בעצמו
+            desk["raw"] = [{"title": x["title"], "source": x["source"], "url": x["link"], "excerpt": (x.get("excerpt") or "")[:600]} for x in fresh]
             save(DESK, desk)
             save(STATE, state)
             if state["gemini_fails"] >= 3:
@@ -570,6 +572,7 @@ def main():
             print(f"::warning::ג'מיני לא ענה (פעם {state['gemini_fails']} ברציפות), ננסה בריצה הבאה")
             return
         state["gemini_fails"] = 0
+        desk["raw"] = []
         old = {s["cluster"]: s for s in desk["stories"]}
         for s in stories:
             if s["cluster"] in old and old[s["cluster"]]["status"] == "new":

@@ -8,6 +8,11 @@ S = [s for s in ALL if s["status"] == "new"]
 from datetime import datetime, timezone
 _upd = json.load(open(os.path.join(root, "data", "desk.json"), encoding="utf-8"))["updated"]
 _age = (datetime.now(timezone.utc) - datetime.fromisoformat(_upd)).total_seconds() / 3600
+_raw = json.load(open(os.path.join(root, "data", "desk.json"), encoding="utf-8")).get("raw") or []
+if _raw:
+    print(f"ג'מיני לא דירג {len(_raw)} ידיעות. לעבור עליהן בעצמך (desk.json, השדה raw):")
+    for x in _raw:
+        print("  *", x["source"], "|", x["title"])
 if _age > 4:
     print(f"אזהרה: הדסק לא התעדכן כבר {_age:.0f} שעות. אסור להסתמך עליו: לחפש חדשות בעצמך ולדווח על התקלה לאיתמר.")
 # בדיקת פסילות (מ-22.12.2026): כפילות חייבת להצביע על ידיעה קיימת באתר, ופסילה חייבת לומר שהכתבה נקראה.
