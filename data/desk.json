@@ -1,114 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "lox-pratt-advice",
-   "found": "2026-12-20T05:36+00:00",
-   "status": "dup",
-   "level": "ידיעה",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "שחקן מאלפ mencionado חושף עצות שקיבל מג'יי קיי רולינג לגבי דמותו.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "lox-pratt-advice",
-    "title": "לוקס פראט חושף: קיבלתי מג'יי קיי רולינג עצות לגילום דראקו",
-    "sum": "השחקן לוקס פראט, שמגלם את דראקו מאלפוי בסדרה של HBO, סיפר בריאיון ל-Deadline כי ג'יי קיי רולינג ביקרה בסט הצילומים ושוחחה עמו על הדמות ועל הספרים. המפגש העניק לפראט תובנות לגבי אישיותו של דראקו, כולל השפעת משפחתו ויחסיו המורכבים עם אביו, לוציוס מאלפוי. פראט תיאר את השיחה ואמר: \"היא הגיעה לסט ושוחחנו נהדר על כל הספרים, והיא ממש מבריקה\".",
-    "ticker": "לוקס פראט סיפר כי ג'יי קיי רולינג ביקרה בסט והדריכה אותו לגבי דמותו של דראקו",
-    "primary": "",
-    "check": "לאמת את פרסום הריאיון המקורי עם לוקס פראט באתר Deadline ואת הציטוטים המדויקים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Peradaban.id",
-     "url": "https://peradaban.id/en/lox-pratt-rowling-draco-advice",
-     "title": "Lox Pratt Reveals J.K. Rowling's Advice for HBO Harry Potter",
-     "published": "2026-12-19T03:23+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג"
-    }
-   ],
-   "embeds": [],
-   "note": "כפילות/כבר באתר או ידיעה משנית"
-  },
-  {
-   "cluster": "lithgow-interview",
-   "found": "2026-12-20T11:07+00:00",
-   "status": "used",
-   "level": "ידיעה",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "ג'ון לית'גו מספר שלא שקל מעולם לפרוש מהסדרה, ראיון מעניין עם שחקן מפתח.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "lithgow-interview",
-    "title": "ג'ון לית'גו אומר שלא שקל לפרוש מסדרת הארי פוטר",
-    "sum": "השחקן ג'ון לית'גו הצהיר כי מעולם לא עלתה בראשו האפשרות לעזוב את הסדרה של HBO על רקע המחלוקת סביב ג'יי קיי רולינג. אמירה זו חשובה למעריצים המודאגים מיציבות צוות השחקנים לאור המחלוקות הציבוריות סביב יוצרת הסדרה. הדברים נאמרו בעקבות דיווח שעלה בדיילי מייל.",
-    "ticker": "ג'ון לית'גו מבהיר: לא שקלתי לעזוב את סדרת הארי פוטר של HBO",
-    "primary": "https://www.dailymail.com/tvshowbiz/article-16383397/Harry-Potter-star-John-Lithgow-says-never-considered-quitting-TV-series-JK-Rowling-backlash-insists-genius-genius.html",
-    "check": "לוודא שצירוף המילים או הציטוט מתוך ראיון המקור מדויקים לפי מדיניות המערכת."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Daily Mail",
-     "url": "https://www.dailymail.com/tvshowbiz/article-16383397/Harry-Potter-star-John-Lithgow-says-never-considered-quitting-TV-series-JK-Rowling-backlash-insists-genius-genius.html",
-     "title": "Harry Potter's John Lithgow says he never considered quitting series",
-     "published": "2026-12-20T10:29+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג"
-    }
-   ],
-   "embeds": [],
-   "note": "אותו סיפור כמו לית'גו"
-  },
-  {
-   "cluster": "cast-dumbledore-hagrid",
-   "found": "2026-12-20T16:18+00:00",
-   "status": "used",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "ראיון חדש עם ליתגואו ופרוסט על תפקידיהם בסדרה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "cast-dumbledore-hagrid",
-    "title": "ג'ון לית'גו וניק פרוסט מדברים על תפקידי דמבלדור והאגריד",
-    "sum": "השחקנים ג'ון לית'גו וניק פרוסט התייחסו לגילום הדמויות של אלבוס דמבלדור ורובאוס האגריד בסדרה החדשה, בסרטון שעלה בעמוד הפייסבוק של ABS-CBN News. עבור קהל המעריצים, הדברים מציעים הצצה מוקדמת לגישתם של השניים לשתיים מהדמויות האהובות ביותר בהוגוורטס. ההתייחסות של השחקנים מגיעה במסגרת העבודה על העיבוד הטלוויזיוני של HBO.",
-    "ticker": "ג'ון לית'גו וניק פרוסט התייחסו לגילום דמבלדור והאגריד בסדרה של HBO",
-    "primary": "https://www.facebook.com/abscbnNEWS/videos/john-lithgow-nick-frost-on-playing-dumbledore-hagrid-in-new-harry-potter-series/1074872602290123/",
-    "check": "לאמת מתוך הסרטון האם מדובר בהכרזת ליהוק רשמית ומאושרת של השחקנים או בהתייחסות לרעיונות ולשמועות."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Facebook",
-     "url": "https://www.facebook.com/abscbnNEWS/videos/john-lithgow-nick-frost-on-playing-dumbledore-hagrid-in-new-harry-potter-series/1074872602290123/",
-     "title": "ABS-CBN News. . John Lithgow, Nick Frost on playing Dumbledore, Hagrid in new 'Harry Potter' series",
-     "published": "2026-12-20T14:30+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג"
-    }
-   ],
-   "embeds": [],
-   "note": "אותו סיפור כמו לית'גו"
-  },
-  {
    "cluster": "dumbledore-backlash",
    "found": "2026-12-20T16:18+00:00",
    "status": "used",
@@ -4578,6 +4470,228 @@
    "opened": "חיפוש: רצף הפתיחה"
   },
   {
+   "cluster": "creators-interview",
+   "found": "2026-12-19T17:52+00:00",
+   "status": "skipped",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "ראיון עומק מרתק עם צוות ההפקה על האתגרים בעבודה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "creators-interview",
+    "title": "כוכבי הסדרה של HBO מדברים: הצצה בלעדית מאחורי הקלעים בליבסדן",
+    "sum": "כוכבי סדרת הארי פוטר החדשה של HBO שיתפו בראיון ל-The Independent על החוויות מצילומי הפרויקט באולפני ליבסדן סמוך ללונדון. השחקנים פאפה אסיידו וניק פרוסט התייחסו לתהליך החיפוש המורכב אחר הליהוק של הארי, וכן לתחושות לקראת החזרה למסך לאחר 15 שנה. בנוסף, עלו בראיונות התייחסויות לסערה הציבורית סביב עמדותיה של ג'יי קיי רולינג.",
+    "ticker": "כוכבי סדרת הארי פוטר של HBO מתראיינים לראשונה מאתר הצילומים בליבסדן",
+    "primary": "https://www.independent.co.uk/arts-entertainment/tv/features/harry-potter-interview-paapa-essiedu-nick-frost-hbo-b3103987.html",
+    "check": "לוודא את מועד העלייה המדויק המוזכר בכתבה והקשר הציטוטים של פאפה אסיידו וניק פרוסט"
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/arts-entertainment/tv/features/harry-potter-interview-paapa-essiedu-nick-frost-hbo-b3103987.html",
+     "title": "Inside HBO’s epic Harry Potter series: ‘I knew this project would swallow me whole’",
+     "published": "2026-12-19T06:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א"
+    },
+    {
+     "name": "@harrypotter (אינסטגרם)",
+     "url": "https://www.instagram.com/p/DhO7kKkht5l/",
+     "title": "Attention, class. Meet the Professors of Hogwarts in behind-the-scenes interviews with the ensemble bringing them to life. #HarryPotterHBO",
+     "published": "2026-12-22T02:00+00:00",
+     "via": "אינסטגרם",
+     "primary": true,
+     "stats": {
+      "likes": 94986,
+      "comments": 421,
+      "views": null
+     },
+     "tier": "א",
+     "excerpt": ""
+    },
+    {
+     "name": "HBO (יוטיוב)",
+     "url": "https://www.youtube.com/watch?v=F04TNn7_T7U",
+     "title": "Paapa Essiedu & Luke Thallon Get To Know | Harry Potter and the Philosopher's Stone | HBO Max",
+     "published": "2026-12-22T21:03+00:00",
+     "via": "יוטיוב",
+     "primary": true,
+     "stats": null,
+     "tier": "א",
+     "excerpt": ""
+    }
+   ],
+   "embeds": [],
+   "updated": "2026-12-22T23:57+00:00",
+   "note": "נקרא העתק מ-8.12 של ריאיון פאפא ופרוסט: אין בו עובדה חדשה מאז; הכתבה המקורית ב-Independent לא נפתחה",
+   "opened": "https://www.gdnonline.com/Details/1415209"
+  },
+  {
+   "cluster": "times_trio_interview",
+   "found": "2026-12-20T04:26+00:00",
+   "status": "expired",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ראיון מקיף ב'טיימס' עם שלושת השחקנים הראשיים על העבודה על הסט.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "times_trio_interview",
+    "title": "השלישייה החדשה מדברת: הארי, הרמיוני ורון בראיון ראשון",
+    "sum": "השחקנים הצעירים שמגלמים את הארי, הרמיוני ורון בסדרת הטלוויזיה של HBO התראיינו ודיברו בקולם על הפרויקט, לפי דיווח בעיתון הטיימס. הריאיון מציב לראשונה את שלושת הכוכבים המובילים בחזית ומעניק הצצה לחוויותיהם בכניסה לנעלי הדמויות האהובות. מדובר ברגע מרגש עבור קהילת המעריצים שעוקבת בדריכות אחר הליהוקים החדשים.",
+    "ticker": "שחקני השלישייה המובילה של סדרת הארי פוטר מתראיינים לראשונה לטיימס",
+    "primary": "https://www.thetimes.com/culture/tv-radio/article/the-new-harry-hermione-and-ron-in-their-own-words-p2v9kr7sm",
+    "check": "לוודא את שמותיהם המלאים של שלושת השחקנים הצעירים מתוך גוף הכתבה של הטיימס."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Times",
+     "url": "https://www.thetimes.com/culture/tv-radio/article/the-new-harry-hermione-and-ron-in-their-own-words-p2v9kr7sm",
+     "title": "The new Harry, Hermione and Ron — in their own words",
+     "published": "2026-12-19T22:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "book-details",
+   "found": "2026-12-20T05:36+00:00",
+   "status": "expired",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "התייחסות למשפט של דולורס אמברידג' מהספרים שלא הופיע בסרטים (רלוונטי לקראת הסדרה הנאמנה למקור).",
+   "spoiler": false,
+   "draft": {
+    "cluster": "book-details",
+    "title": "אימלדה סטונטון חוזרת לגלם את אמברידג' עבור מתקן חדש באורלנדו",
+    "sum": "השחקנית אימלדה סטונטון הצטלמה לסצנות חדשות עבור האטרקציה של יוניברסל באורלנדו, שבהן היא מגלמת מחדש את דולורס אמברידג' במהלך משפטה במשרד הקסמים, כך דווח באתר Sortir à Paris לפי AlloCiné. הסצנה מציגה אירוע שלא הופיע בסרטי הקולנוע, שבו אמברידג' עומדת לדין לאחר נפילת וולדמורט ונידונה למאסר עולם באזקבאן ללא סוהרסנים. המבקרים במתקן לוקחים חלק פעיל בהליך המשפטי ונדרשים למנוע ממנה להימלט.",
+    "ticker": "אימלדה סטונטון שבה לגלם את אמברידג' בסצנות משפט עבור מתקן יוניברסל באורלנדו",
+    "primary": "",
+    "check": "לאמת את תאריך פתיחת המתקן ביוניברסל אורלנדו והודעה רשמית מטעם פארק השעשועים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Sortir à Paris",
+     "url": "https://www.sortiraparis.com/he/tachbivim/sedrat-colnoa-festival/articles/361911-h-ry-pwtr-mh-lh-bgwrlh-sl-dwlwrs-mbrydg-hry-hsrtym",
+     "title": "הארי פוטר: המשפט של דולורס אמברידג' שהסרטים לא מציגים",
+     "published": "2026-12-18T23:23+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "laila-barwick-pansy",
+   "found": "2026-12-22T19:36+00:00",
+   "status": "skipped",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "חשיפת רקע מעניינת על הליהוק של לילה בארוויק כפנסי פרקינסון וזהותה התאילנדית-בריטית.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "laila-barwick-pansy",
+    "title": "ליילה בארוויק לוהקה לתפקיד פנסי פרקינסון בסדרת הארי פוטר",
+    "sum": "השחקנית הבריטית-תאילנדית ליילה בארוויק תגלם את פנסי פרקינסון מבית סלית'רין בסדרת הארי פוטר של HBO, לפי דיווח באתר Thaiger. בארוויק כתבה ביום ההכרזה כי היא מרגישה \"בת מזל להפליא\" ונרגשת להצטרף לבית סלית'רין. לפי הדיווח, היא השחקנית היחידה מבין שמונת התלמידים שלוהקו לסלית'רין שלא שובצה לנבחרת הקווידיץ' של הבית.",
+    "ticker": "ליילה בארוויק תגלם את פנסי פרקינסון מסלית'רין בסדרת הארי פוטר של HBO",
+    "primary": "",
+    "check": "לאמת את פרסום הליהוק המקורי באתר HarryPotter.com ואת הציטוט בחשבונה של בארוויק."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Thaiger",
+     "url": "https://thethaiger.com/thai-life/entertainment/laila-barwick-pansy-parkinson-hbo-harry-potter",
+     "title": "Laila Barwick brings Thai heritage to HBO’s Harry Potter as Pansy Parkinson",
+     "published": "2026-12-22T13:24+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Thai viewers will have one of their own to look for when HBO’s Harry Potter series opens on Friday, 25 December. Laila Barwick, a Thai-British actor, plays Pansy Parkinson, the sharp-tongued Slytherin who follows Draco Malfoy through all seven books. The first two episodes of Harry Potter and the Philosopher’s Stone go out at 3pm Thailand time on HBO and HBO Max. The other six follow every Monday at 8am from 4 January to 8 February 2027. Barwick was named on 5 March 2026, when HarryPotter.com announced the students joining each Hogwarts house. Eight new Slytherins were listed, and she was the only one not cast in the house Quidditch team. Her agency profile, The Nation reported, lists her ethnicity as British and Thai and her base as Greater London. She shows both the Thai and British flags in her Instagram bio, and on the day of the casting she wrote that she felt “incredibly lucky” and was excited to join Slytherin. The news travelled fast at home, where Thai outlets were running her photos within days. Koktail magazine told Thai fans they finally had a Slytherin to root for, however mean the character. Pansy is by far her biggest part, and her IMDb page lists only two small film roles before it. She played a daughter in a farmhouse scene in The Pope’s Exorcist (2023), the Russell Crowe horror film. In Young Woman and the Sea (2024), Disney’s film about Channel swimmer Gertrude Ederle, she was a young girl in a butcher’s shop. She also played Arabella in the 2024 short film Travelling Past and has a small part in Extra Geography (2026). Before the screen work came the stage. BroadwayWorld listed her among the stage performers in the new student cast, with a credit in the musical Once. Pansy is a pure-blood Slytherin in Harry’s year and one of Draco’s closest friends. She makes her first appearance at the flying lesson in the first book, mocking Parvati Patil for sticking up for Neville Longbottom just before Draco snatches Neville’s Remembrall. She gets nastier as"
+    }
+   ],
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "הליהוק הוכרז כבר ב-5.3.2026 לפי הקטע; לא חדש"
+  },
+  {
+   "cluster": "early-reviews-praise",
+   "found": "2026-12-22T19:36+00:00",
+   "status": "dup",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "שבחים ראשונים של מבקרים שטוענים שהסדרה עולה על הסרטים.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "early-reviews-praise",
+    "title": "הסדרה החדשה גורפת שבחים ראשונים לאחר הקרנת הבכורה בלונדון",
+    "sum": "הסדרה החדשה של HBO זכתה לתגובות חיוביות מצד מבקרים ומעריצים שצפו בשני הפרקים הראשונים, לפי דיווח ב-NewsBreak המצטט את The Mirror. הבכורה העולמית נערכה ביום רביעי, 16 בדצמבר, בלונדון, לקראת עליית שני הפרקים הראשונים לשידור ביום חג המולד. העונה הראשונה תתמקד בעלילת הספר 'הארי פוטר ואבן החכמים', כחלק מתוכנית לעבד ספר שלם בכל עונה.",
+    "ticker": "תגובות ראשונות משבחות את שני פרקי הפתיחה של סדרת הארי פוטר מבית HBO",
+    "primary": "",
+    "check": "לאמת את התאריך המדויק של אירוע הבכורה בלונדון ואת תוכן הביקורות הראשונות"
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://www.newsbreak.com/the-mirror-us-1900780/5085359286231-divisive-harry-potter-hbo-series-surpasses-films-as-critics-share-early-reactions",
+     "title": "Divisive Harry Potter HBO series 'surpasses films' as critics share early reactions",
+     "published": "2026-12-22T15:57+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "סינדיקציה",
+     "excerpt": "The Mirror is one of the oldest and most trusted news brands in the UK and we have now launched in the USA. Since 1903 we have brought words and pictures from the most important world events to millions of readers - and we continue in our commitment to doing that. We will bring you the very best in news, entertainment and sport worldwide to bring our award-winning journalism and distinct perspective to the USA. We proudly champion issues that matter to individuals. Whether it be giving a voice to those who can’t speak for themselves or holding those in power to account, our first thought is always you - the reader. The new Harry Potter series on HBO has been met with positive reviews from critics and fans who have seen the first two episodes. The Harry Potter TV reboot is premiering on Christmas Day with two episodes. Set to stream on HBO , the hotly anticipated show is based on the controversial J.K. Rowling's book series of the boy wizard. This time around, the series will adapt a book each season, and the first season is based on the 1997 book Harry Potter And The Philosopher's Stone. The world premiere of the Harry Potter TV series took place on Wednesday, December 16, at London's Leicester Square. At the premiere, the first two episodes were shown and people have shared their reactions of said episodes. So far, the response those has been positive. • Daniel Radcliffe rules out Harry Potter return as he has 'no desire' to reprise role • Protests erupt outside London premiere of Harry Potter series after JK Rowling's anti-trans comments Collider editor-in-chief Steven Weintraub wrote on X (formerly Twitter), \"I've seen the first two episodes and they're excellent.\" He also added that Harry Potter fans are going to be \"very happy.\" Brazilian digital creator Thiego Novais, who makes Harry Potter content also posted on X, \"They did it. The first two episodes of the 'Harry Potter' series have come to life off the pages of the books.\" He went on to praise cast specifi"
+    },
+    {
+     "name": "Thaiger",
+     "url": "https://thethaiger.com/thai-life/entertainment/hbo-harry-potter-series-behind-the-scenes-facts",
+     "title": "20 behind-the-scenes facts about HBO’s Harry Potter before it premieres",
+     "published": "2026-12-22T23:29+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "HBO’s Harry Potter series opens on Friday, 25 December, when the first two episodes of Harry Potter and the Philosopher’s Stone go out at 3pm Thailand time on HBO and HBO Max. The first season runs to eight episodes. The first audience saw them at the world premiere at the Odeon Luxe in London’s Leicester Square on 16 December. Steven Weintraub of Collider wrote that the two episodes were “excellent” and that fans were “going to be very happy”. Jordan Farley, managing editor of GamesRadar, praised the craft but said he still had “a creeping sense it’s a redundant endeavor”. J.K. Rowling’s seven books have been translated into more than 80 languages and became eight films between 2001 and 2011, which together took more than US$7.7 billion at the box office. Here are 20 things to know about the new version before the Hogwarts Express leaves again. In January 2021, reports said HBO Max was developing a Harry Potter series and had started looking for writers. HBO Max and Warner Bros denied it straight away, saying no such project existed at the studio or on the streamer. A year later, David Zaslav, chief executive of Warner Bros Discovery, was reported to have met Rowling to talk about new work set in the wizarding world. In April 2023, Zaslav confirmed the series himself on stage at the launch of the Max platform. The plan was a 10-year run with one book per season, staying faithful to the novels. That gives each book far more room than the films had. The first film told the whole of the first book in a single film, while the series gives the same book eight episodes. In June 2024, the project moved from Max to HBO itself, as the company put its most expensive productions under the HBO name. JB Perrette, who runs the company’s streaming business, said it was the biggest production in HBO’s history. Whether all seven seasons arrive inside 10 years is still open. Casey Bloys, HBO’s chairman and chief executive, said in a recent interview that it depends on what the produ"
+    }
+   ],
+   "embeds": [],
+   "updated": "2026-12-22T23:57+00:00",
+   "same_as": "בכורה בלונדון: שבחים ראשונים לסדרה, והתשואות הגדולות לסנייפ",
+   "note": "אותה ידיעה כבר באתר מ-17.12"
+  },
+  {
    "cluster": "season1_expansions",
    "found": "2026-12-22T04:09+00:00",
    "status": "new",
@@ -4873,70 +4987,6 @@
    "updated": "2026-12-22T19:36+00:00"
   },
   {
-   "cluster": "creators-interview",
-   "found": "2026-12-19T17:52+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "ראיון עומק מרתק עם צוות ההפקה על האתגרים בעבודה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "creators-interview",
-    "title": "כוכבי הסדרה של HBO מדברים: הצצה בלעדית מאחורי הקלעים בליבסדן",
-    "sum": "כוכבי סדרת הארי פוטר החדשה של HBO שיתפו בראיון ל-The Independent על החוויות מצילומי הפרויקט באולפני ליבסדן סמוך ללונדון. השחקנים פאפה אסיידו וניק פרוסט התייחסו לתהליך החיפוש המורכב אחר הליהוק של הארי, וכן לתחושות לקראת החזרה למסך לאחר 15 שנה. בנוסף, עלו בראיונות התייחסויות לסערה הציבורית סביב עמדותיה של ג'יי קיי רולינג.",
-    "ticker": "כוכבי סדרת הארי פוטר של HBO מתראיינים לראשונה מאתר הצילומים בליבסדן",
-    "primary": "https://www.independent.co.uk/arts-entertainment/tv/features/harry-potter-interview-paapa-essiedu-nick-frost-hbo-b3103987.html",
-    "check": "לוודא את מועד העלייה המדויק המוזכר בכתבה והקשר הציטוטים של פאפה אסיידו וניק פרוסט"
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/arts-entertainment/tv/features/harry-potter-interview-paapa-essiedu-nick-frost-hbo-b3103987.html",
-     "title": "Inside HBO’s epic Harry Potter series: ‘I knew this project would swallow me whole’",
-     "published": "2026-12-19T06:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "א"
-    },
-    {
-     "name": "@harrypotter (אינסטגרם)",
-     "url": "https://www.instagram.com/p/DhO7kKkht5l/",
-     "title": "Attention, class. Meet the Professors of Hogwarts in behind-the-scenes interviews with the ensemble bringing them to life. #HarryPotterHBO",
-     "published": "2026-12-22T02:00+00:00",
-     "via": "אינסטגרם",
-     "primary": true,
-     "stats": {
-      "likes": 94986,
-      "comments": 421,
-      "views": null
-     },
-     "tier": "א",
-     "excerpt": ""
-    },
-    {
-     "name": "HBO (יוטיוב)",
-     "url": "https://www.youtube.com/watch?v=F04TNn7_T7U",
-     "title": "Paapa Essiedu & Luke Thallon Get To Know | Harry Potter and the Philosopher's Stone | HBO Max",
-     "published": "2026-12-22T21:03+00:00",
-     "via": "יוטיוב",
-     "primary": true,
-     "stats": null,
-     "tier": "א",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [],
-   "updated": "2026-12-22T23:57+00:00",
-   "note": "נקרא העתק מ-8.12 של ריאיון פאפא ופרוסט: אין בו עובדה חדשה מאז; הכתבה המקורית ב-Independent לא נפתחה",
-   "opened": "https://www.gdnonline.com/Details/1415209"
-  },
-  {
    "cluster": "adult-cast-interviews",
    "found": "2026-12-19T17:52+00:00",
    "status": "new",
@@ -5172,41 +5222,6 @@
    "note": "נבדק 23.12 בבוקר; הכתבה נחסמה לקריאה ולא נקראה, לטיפול בריצה הבאה"
   },
   {
-   "cluster": "times_trio_interview",
-   "found": "2026-12-20T04:26+00:00",
-   "status": "new",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "ראיון מקיף ב'טיימס' עם שלושת השחקנים הראשיים על העבודה על הסט.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "times_trio_interview",
-    "title": "השלישייה החדשה מדברת: הארי, הרמיוני ורון בראיון ראשון",
-    "sum": "השחקנים הצעירים שמגלמים את הארי, הרמיוני ורון בסדרת הטלוויזיה של HBO התראיינו ודיברו בקולם על הפרויקט, לפי דיווח בעיתון הטיימס. הריאיון מציב לראשונה את שלושת הכוכבים המובילים בחזית ומעניק הצצה לחוויותיהם בכניסה לנעלי הדמויות האהובות. מדובר ברגע מרגש עבור קהילת המעריצים שעוקבת בדריכות אחר הליהוקים החדשים.",
-    "ticker": "שחקני השלישייה המובילה של סדרת הארי פוטר מתראיינים לראשונה לטיימס",
-    "primary": "https://www.thetimes.com/culture/tv-radio/article/the-new-harry-hermione-and-ron-in-their-own-words-p2v9kr7sm",
-    "check": "לוודא את שמותיהם המלאים של שלושת השחקנים הצעירים מתוך גוף הכתבה של הטיימס."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Times",
-     "url": "https://www.thetimes.com/culture/tv-radio/article/the-new-harry-hermione-and-ron-in-their-own-words-p2v9kr7sm",
-     "title": "The new Harry, Hermione and Ron — in their own words",
-     "published": "2026-12-19T22:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "א"
-    }
-   ],
-   "embeds": []
-  },
-  {
    "cluster": "rowling_backlash",
    "found": "2026-12-20T04:26+00:00",
    "status": "new",
@@ -5291,41 +5306,6 @@
     }
    ],
    "updated": "2026-12-22T23:57+00:00"
-  },
-  {
-   "cluster": "book-details",
-   "found": "2026-12-20T05:36+00:00",
-   "status": "new",
-   "level": "ידיעה",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "התייחסות למשפט של דולורס אמברידג' מהספרים שלא הופיע בסרטים (רלוונטי לקראת הסדרה הנאמנה למקור).",
-   "spoiler": false,
-   "draft": {
-    "cluster": "book-details",
-    "title": "אימלדה סטונטון חוזרת לגלם את אמברידג' עבור מתקן חדש באורלנדו",
-    "sum": "השחקנית אימלדה סטונטון הצטלמה לסצנות חדשות עבור האטרקציה של יוניברסל באורלנדו, שבהן היא מגלמת מחדש את דולורס אמברידג' במהלך משפטה במשרד הקסמים, כך דווח באתר Sortir à Paris לפי AlloCiné. הסצנה מציגה אירוע שלא הופיע בסרטי הקולנוע, שבו אמברידג' עומדת לדין לאחר נפילת וולדמורט ונידונה למאסר עולם באזקבאן ללא סוהרסנים. המבקרים במתקן לוקחים חלק פעיל בהליך המשפטי ונדרשים למנוע ממנה להימלט.",
-    "ticker": "אימלדה סטונטון שבה לגלם את אמברידג' בסצנות משפט עבור מתקן יוניברסל באורלנדו",
-    "primary": "",
-    "check": "לאמת את תאריך פתיחת המתקן ביוניברסל אורלנדו והודעה רשמית מטעם פארק השעשועים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Sortir à Paris",
-     "url": "https://www.sortiraparis.com/he/tachbivim/sedrat-colnoa-festival/articles/361911-h-ry-pwtr-mh-lh-bgwrlh-sl-dwlwrs-mbrydg-hry-hsrtym",
-     "title": "הארי פוטר: המשפט של דולורס אמברידג' שהסרטים לא מציגים",
-     "published": "2026-12-18T23:23+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג"
-    }
-   ],
-   "embeds": []
   },
   {
    "cluster": "golden-trio-buzzfeed",
@@ -6746,44 +6726,6 @@
    "updated": "2026-12-22T23:57+00:00"
   },
   {
-   "cluster": "laila-barwick-pansy",
-   "found": "2026-12-22T19:36+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "חשיפת רקע מעניינת על הליהוק של לילה בארוויק כפנסי פרקינסון וזהותה התאילנדית-בריטית.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "laila-barwick-pansy",
-    "title": "ליילה בארוויק לוהקה לתפקיד פנסי פרקינסון בסדרת הארי פוטר",
-    "sum": "השחקנית הבריטית-תאילנדית ליילה בארוויק תגלם את פנסי פרקינסון מבית סלית'רין בסדרת הארי פוטר של HBO, לפי דיווח באתר Thaiger. בארוויק כתבה ביום ההכרזה כי היא מרגישה \"בת מזל להפליא\" ונרגשת להצטרף לבית סלית'רין. לפי הדיווח, היא השחקנית היחידה מבין שמונת התלמידים שלוהקו לסלית'רין שלא שובצה לנבחרת הקווידיץ' של הבית.",
-    "ticker": "ליילה בארוויק תגלם את פנסי פרקינסון מסלית'רין בסדרת הארי פוטר של HBO",
-    "primary": "",
-    "check": "לאמת את פרסום הליהוק המקורי באתר HarryPotter.com ואת הציטוט בחשבונה של בארוויק."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Thaiger",
-     "url": "https://thethaiger.com/thai-life/entertainment/laila-barwick-pansy-parkinson-hbo-harry-potter",
-     "title": "Laila Barwick brings Thai heritage to HBO’s Harry Potter as Pansy Parkinson",
-     "published": "2026-12-22T13:24+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Thai viewers will have one of their own to look for when HBO’s Harry Potter series opens on Friday, 25 December. Laila Barwick, a Thai-British actor, plays Pansy Parkinson, the sharp-tongued Slytherin who follows Draco Malfoy through all seven books. The first two episodes of Harry Potter and the Philosopher’s Stone go out at 3pm Thailand time on HBO and HBO Max. The other six follow every Monday at 8am from 4 January to 8 February 2027. Barwick was named on 5 March 2026, when HarryPotter.com announced the students joining each Hogwarts house. Eight new Slytherins were listed, and she was the only one not cast in the house Quidditch team. Her agency profile, The Nation reported, lists her ethnicity as British and Thai and her base as Greater London. She shows both the Thai and British flags in her Instagram bio, and on the day of the casting she wrote that she felt “incredibly lucky” and was excited to join Slytherin. The news travelled fast at home, where Thai outlets were running her photos within days. Koktail magazine told Thai fans they finally had a Slytherin to root for, however mean the character. Pansy is by far her biggest part, and her IMDb page lists only two small film roles before it. She played a daughter in a farmhouse scene in The Pope’s Exorcist (2023), the Russell Crowe horror film. In Young Woman and the Sea (2024), Disney’s film about Channel swimmer Gertrude Ederle, she was a young girl in a butcher’s shop. She also played Arabella in the 2024 short film Travelling Past and has a small part in Extra Geography (2026). Before the screen work came the stage. BroadwayWorld listed her among the stage performers in the new student cast, with a credit in the musical Once. Pansy is a pure-blood Slytherin in Harry’s year and one of Draco’s closest friends. She makes her first appearance at the flying lesson in the first book, mocking Parvati Patil for sticking up for Neville Longbottom just before Draco snatches Neville’s Remembrall. She gets nastier as"
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "הליהוק הוכרז כבר ב-5.3.2026 לפי הקטע; לא חדש"
-  },
-  {
    "cluster": "columbus-gardiner-debate",
    "found": "2026-12-22T19:36+00:00",
    "status": "new",
@@ -6922,56 +6864,6 @@
    "updated": "2026-12-22T23:57+00:00"
   },
   {
-   "cluster": "early-reviews-praise",
-   "found": "2026-12-22T19:36+00:00",
-   "status": "dup",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "שבחים ראשונים של מבקרים שטוענים שהסדרה עולה על הסרטים.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "early-reviews-praise",
-    "title": "הסדרה החדשה גורפת שבחים ראשונים לאחר הקרנת הבכורה בלונדון",
-    "sum": "הסדרה החדשה של HBO זכתה לתגובות חיוביות מצד מבקרים ומעריצים שצפו בשני הפרקים הראשונים, לפי דיווח ב-NewsBreak המצטט את The Mirror. הבכורה העולמית נערכה ביום רביעי, 16 בדצמבר, בלונדון, לקראת עליית שני הפרקים הראשונים לשידור ביום חג המולד. העונה הראשונה תתמקד בעלילת הספר 'הארי פוטר ואבן החכמים', כחלק מתוכנית לעבד ספר שלם בכל עונה.",
-    "ticker": "תגובות ראשונות משבחות את שני פרקי הפתיחה של סדרת הארי פוטר מבית HBO",
-    "primary": "",
-    "check": "לאמת את התאריך המדויק של אירוע הבכורה בלונדון ואת תוכן הביקורות הראשונות"
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "NewsBreak: Local News & Alerts",
-     "url": "https://www.newsbreak.com/the-mirror-us-1900780/5085359286231-divisive-harry-potter-hbo-series-surpasses-films-as-critics-share-early-reactions",
-     "title": "Divisive Harry Potter HBO series 'surpasses films' as critics share early reactions",
-     "published": "2026-12-22T15:57+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "סינדיקציה",
-     "excerpt": "The Mirror is one of the oldest and most trusted news brands in the UK and we have now launched in the USA. Since 1903 we have brought words and pictures from the most important world events to millions of readers - and we continue in our commitment to doing that. We will bring you the very best in news, entertainment and sport worldwide to bring our award-winning journalism and distinct perspective to the USA. We proudly champion issues that matter to individuals. Whether it be giving a voice to those who can’t speak for themselves or holding those in power to account, our first thought is always you - the reader. The new Harry Potter series on HBO has been met with positive reviews from critics and fans who have seen the first two episodes. The Harry Potter TV reboot is premiering on Christmas Day with two episodes. Set to stream on HBO , the hotly anticipated show is based on the controversial J.K. Rowling's book series of the boy wizard. This time around, the series will adapt a book each season, and the first season is based on the 1997 book Harry Potter And The Philosopher's Stone. The world premiere of the Harry Potter TV series took place on Wednesday, December 16, at London's Leicester Square. At the premiere, the first two episodes were shown and people have shared their reactions of said episodes. So far, the response those has been positive. • Daniel Radcliffe rules out Harry Potter return as he has 'no desire' to reprise role • Protests erupt outside London premiere of Harry Potter series after JK Rowling's anti-trans comments Collider editor-in-chief Steven Weintraub wrote on X (formerly Twitter), \"I've seen the first two episodes and they're excellent.\" He also added that Harry Potter fans are going to be \"very happy.\" Brazilian digital creator Thiego Novais, who makes Harry Potter content also posted on X, \"They did it. The first two episodes of the 'Harry Potter' series have come to life off the pages of the books.\" He went on to praise cast specifi"
-    },
-    {
-     "name": "Thaiger",
-     "url": "https://thethaiger.com/thai-life/entertainment/hbo-harry-potter-series-behind-the-scenes-facts",
-     "title": "20 behind-the-scenes facts about HBO’s Harry Potter before it premieres",
-     "published": "2026-12-22T23:29+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "HBO’s Harry Potter series opens on Friday, 25 December, when the first two episodes of Harry Potter and the Philosopher’s Stone go out at 3pm Thailand time on HBO and HBO Max. The first season runs to eight episodes. The first audience saw them at the world premiere at the Odeon Luxe in London’s Leicester Square on 16 December. Steven Weintraub of Collider wrote that the two episodes were “excellent” and that fans were “going to be very happy”. Jordan Farley, managing editor of GamesRadar, praised the craft but said he still had “a creeping sense it’s a redundant endeavor”. J.K. Rowling’s seven books have been translated into more than 80 languages and became eight films between 2001 and 2011, which together took more than US$7.7 billion at the box office. Here are 20 things to know about the new version before the Hogwarts Express leaves again. In January 2021, reports said HBO Max was developing a Harry Potter series and had started looking for writers. HBO Max and Warner Bros denied it straight away, saying no such project existed at the studio or on the streamer. A year later, David Zaslav, chief executive of Warner Bros Discovery, was reported to have met Rowling to talk about new work set in the wizarding world. In April 2023, Zaslav confirmed the series himself on stage at the launch of the Max platform. The plan was a 10-year run with one book per season, staying faithful to the novels. That gives each book far more room than the films had. The first film told the whole of the first book in a single film, while the series gives the same book eight episodes. In June 2024, the project moved from Max to HBO itself, as the company put its most expensive productions under the HBO name. JB Perrette, who runs the company’s streaming business, said it was the biggest production in HBO’s history. Whether all seven seasons arrive inside 10 years is still open. Casey Bloys, HBO’s chairman and chief executive, said in a recent interview that it depends on what the produ"
-    }
-   ],
-   "embeds": [],
-   "updated": "2026-12-22T23:57+00:00",
-   "same_as": "בכורה בלונדון: שבחים ראשונים לסדרה, והתשואות הגדולות לסנייפ",
-   "note": "אותה ידיעה כבר באתר מ-17.12"
-  },
-  {
    "cluster": "quirrell-reveal",
    "found": "2026-12-22T19:36+00:00",
    "status": "new",
@@ -7060,114 +6952,136 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "alittlemagicbeforechristmashearsomereactionsfromourlosangelesscreening",
+   "found": "2026-12-23T06:30+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "סרטון תגובות קצר מקרנת הבכורה בלוס אנג'לס לקראת העלייה למסך.",
+   "spoiler": false,
+   "draft": {},
+   "_material": {
+    "cluster": "alittlemagicbeforechristmashearsomereactionsfromourlosangelesscreening",
+    "level": "דואר",
+    "sources": [
+     {
+      "source": "@harrypotter (אינסטגרם)",
+      "link": "https://www.instagram.com/p/DhR5lKBEXwl/",
+      "title": "A little magic before Christmas. ✨ Hear some reactions from our Los Angeles screening!",
+      "text": "A little magic before Christmas. ✨ Hear some reactions from our Los Angeles screening!\n\nThe HBO Original Series Harry Potter and the Philosopher’s Stone premieres Christmas morning on HBO Max. #HarryPotterHBO #HPCountdown",
+      "embeds": []
+     }
+    ]
+   },
+   "sources": [
+    {
+     "name": "@harrypotter (אינסטגרם)",
+     "url": "https://www.instagram.com/p/DhR5lKBEXwl/",
+     "title": "A little magic before Christmas. ✨ Hear some reactions from our Los Angeles screening!",
+     "published": "2026-12-23T05:40+00:00",
+     "via": "אינסטגרם",
+     "primary": true,
+     "stats": {
+      "likes": 5827,
+      "comments": 35,
+      "views": null
+     },
+     "tier": "א",
+     "excerpt": ""
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "harrypotterreturnsintheageofreelsandaiwillgenzandgenalphalovehogwartslikewemille",
+   "found": "2026-12-23T06:30+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ניתוח מעניין על האופן שבו דור ה-Z יקבל את סדרת הפנטזיה החדשה בעידן הרשתות.",
+   "spoiler": false,
+   "draft": {},
+   "_material": {
+    "cluster": "harrypotterreturnsintheageofreelsandaiwillgenzandgenalphalovehogwartslikewemille",
+    "level": "ידיעה",
+    "sources": [
+     {
+      "source": "The Statesman",
+      "link": "https://www.thestatesman.com/entertainment/harry-potter-returns-in-the-age-of-reels-and-ai-will-gen-z-and-gen-alpha-love-hogwarts-like-we-millennials-did-1503677611.html",
+      "title": "Harry Potter returns in the age of reels and AI: Will Gen Z and Gen Alpha love Hogwarts like we millennials did?",
+      "text": "The release of the Harry Potter series is just a few days away, and Millennials seem to be the most excited. However, other generations might feel somewhat disconnected from the concepts of flying keys, broomsticks, a villain without a nose, and the story of “the boy who lived”. When Harry Potter first introduced readers to Hogwarts, magic seemed to exist in a world that children could only imagine. The books became a phenomenon, followed by films that turned the fictional wizarding world into a visual experience for millions. For an entire generation growing up in the late 1990s and early 2000s, Harry Potter was more than a successful fantasy franchise. It became part of childhood. But as HBO prepares to bring the wizarding world back with a new television adaptation, there is a question that deserves attention: Will children growing up in the age of Instagram Reels, YouTube Shorts, artificial intelligence and endless streaming content connect with Harry Potter in the same way their parents did? The challenge facing the makers is not simply finding actors who can play Harry, Ron and Hermione. It is introducing a familiar magical world to an audience whose relationship with enterta",
+      "embeds": []
+     }
+    ]
+   },
+   "sources": [
+    {
+     "name": "The Statesman",
+     "url": "https://www.thestatesman.com/entertainment/harry-potter-returns-in-the-age-of-reels-and-ai-will-gen-z-and-gen-alpha-love-hogwarts-like-we-millennials-did-1503677611.html",
+     "title": "Harry Potter returns in the age of reels and AI: Will Gen Z and Gen Alpha love Hogwarts like we millennials did?",
+     "published": "2026-12-23T03:07+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "The release of the Harry Potter series is just a few days away, and Millennials seem to be the most excited. However, other generations might feel somewhat disconnected from the concepts of flying keys, broomsticks, a villain without a nose, and the story of “the boy who lived”. When Harry Potter first introduced readers to Hogwarts, magic seemed to exist in a world that children could only imagine. The books became a phenomenon, followed by films that turned the fictional wizarding world into a visual experience for millions. For an entire generation growing up in the late 1990s and early 2000s, Harry Potter was more than a successful fantasy franchise. It became part of childhood. But as HBO prepares to bring the wizarding world back with a new television adaptation, there is a question that deserves attention: Will children growing up in the age of Instagram Reels, YouTube Shorts, artificial intelligence and endless streaming content connect with Harry Potter in the same way their parents did? The challenge facing the makers is not simply finding actors who can play Harry, Ron and Hermione. It is introducing a familiar magical world to an audience whose relationship with entertainment has changed considerably. The popularity of Harry Potter in the 2000s was closely connected to the experience of discovering the story. Readers followed Harry’s journey through the books, imagined Hogwarts in their own minds and waited eagerly for the next instalment. The films subsequently gave a visual identity to a world that millions had already developed an emotional connection with. There was also something different about entertainment consumption at the time. Social media had not become the constant presence it is today, streaming platforms were not competing for every available hour and children had fewer digital distractions. Reading a Harry Potter book could mean spending hours inside an unfamiliar world. The excitement came partly from not knowing what awaited on the nex"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "harrypotterinspiredbreaksintheukfromcharmingriversidetownstocoastalvillages",
+   "found": "2026-12-23T06:30+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "כתבת תיירות ולוקיישנים בריטיים לרגל עליית הסדרה בחג המולד.",
+   "spoiler": false,
+   "draft": {},
+   "_material": {
+    "cluster": "harrypotterinspiredbreaksintheukfromcharmingriversidetownstocoastalvillages",
+    "level": "ידיעה",
+    "sources": [
+     {
+      "source": "Daily Express",
+      "link": "https://www.express.co.uk/travel/uk/2276274/harry-potter-inspired-UK-breaks",
+      "title": "Harry Potter-inspired breaks in the UK - from charming riverside towns to coastal villages",
+      "text": "It's been more than 20 years since the first Harry Potter film was released, and each year the franchise remains a Christmas staple across UK households, thanks to snowy Hogwarts scenes. Yet it's poised for further popularity during the festive period, as the new, highly anticipated HBO series will premiere on Christmas Day this year. With millions of Brits expected to sit down on December 25 to watch the magic unfold in the eagerly awaited Harry Potter series, adapted from J.K. Rowling's beloved books, it's sure to prompt thoughts of visiting some of the show's filming locations. Even more so when a vast number of scenes from the original movies and the new series have been filmed right here in the UK, and they make for a charming weekend escape or midweek break. From settlements found in Yorkshire, Cornwall and Wiltshire, these UK destinations are truly whimsical, and it's easy to see why they served as major backdrops for the wizarding world. Potterheads can wander the frozen-in-time streets lined by medieval buildings and cosy pubs, explore enchanting woodland with winding rivers, or spend time along the stretches of coastline beside picturesque harbours, while stepping into th",
+      "embeds": []
+     }
+    ]
+   },
+   "sources": [
+    {
+     "name": "Daily Express",
+     "url": "https://www.express.co.uk/travel/uk/2276274/harry-potter-inspired-UK-breaks",
+     "title": "Harry Potter-inspired breaks in the UK - from charming riverside towns to coastal villages",
+     "published": "2026-12-23T06:10+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "It's been more than 20 years since the first Harry Potter film was released, and each year the franchise remains a Christmas staple across UK households, thanks to snowy Hogwarts scenes. Yet it's poised for further popularity during the festive period, as the new, highly anticipated HBO series will premiere on Christmas Day this year. With millions of Brits expected to sit down on December 25 to watch the magic unfold in the eagerly awaited Harry Potter series, adapted from J.K. Rowling's beloved books, it's sure to prompt thoughts of visiting some of the show's filming locations. Even more so when a vast number of scenes from the original movies and the new series have been filmed right here in the UK, and they make for a charming weekend escape or midweek break. From settlements found in Yorkshire, Cornwall and Wiltshire, these UK destinations are truly whimsical, and it's easy to see why they served as major backdrops for the wizarding world. Potterheads can wander the frozen-in-time streets lined by medieval buildings and cosy pubs, explore enchanting woodland with winding rivers, or spend time along the stretches of coastline beside picturesque harbours, while stepping into the real-life scenes of Potter. Towards the end of last year, Harry Potter film crews were seen in the charming market town of Skipton, North Yorkshire, as an actor cast a spell with his wand atop a rooftop along a row of terraced houses. Skipton has a pretty cobblestoned high street, brimming with cosy pubs and independent shops, that climbs towards the 900-year-old medieval castle, alongside an award-winning market, thought to be one of the oldest in the nation. It's frequently dubbed the 'Gateway to the Dales', owing to its position on the southern gateway to the Yorkshire Dales National Park, with its verdant valleys and heather-clad moorlands spanning over 2,100 square kilometres, making it an ideal filming location for Harry Potter. The small fishing village of Cadgwith Cove in Cornwal"
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "HBO's Harry Potter Series Officially Gives Dolly Parton, Prince and David Bowie a Place in Hogwarts",
-   "source": "IMDb",
-   "why": "הידיעה על הופעת הדיוקנאות של בואי, פרטון ופרינס כבר פורסמה באתר."
-  },
-  {
-   "title": "Harry Potter Is Taking Over Your Roku TV & Roku Play Ahead of New HBO Max Series",
-   "source": "| Cord Cutters News",
-   "why": "קידום שיווקי של ממשק משתמש בסטרימר רוקו ללא ערך חדשותי."
-  },
-  {
-   "title": "Daniel Radcliffe Reveals If He Will Play Harry Potter Again",
-   "source": "Yahoo",
-   "why": "עוסק בשאלת חזרתו של דניאל רדקליף לתפקיד ולא בסדרת הטלוויזיה."
-  },
-  {
-   "title": "'Harry Potter' watch party ideas, Butterbeer recipes and decorations",
-   "source": "USA Today",
-   "why": "מתכונים ורעיונות למסיבות צפייה ללא תוכן חדשותי."
-  },
-  {
-   "title": "9 Movie-to-TV Adaptations HBO's Harry Potter Could Learn From",
-   "source": "JustWatch",
-   "why": "רשימת עיבודים והשוואות שאינה כוללת מידע חדשותי על הסדרה."
-  },
-  {
-   "title": "Daniel Radcliffe Rejects Harry Potter Return in Cursed Child",
-   "source": "Demokratis.co.id",
-   "why": "סיפור ישן וממוחזר שחוזר לסבב."
-  },
-  {
-   "title": "The Gilded Age Season 5: Cast Returns and Possible Exits",
-   "source": "Pakistan Connect",
-   "why": "לא קשור להארי פוטר (סדרה אחרת של HBO)."
-  },
-  {
-   "title": "Oscars 2027: Date, Host, Nominations Date and How to Watch on ABC",
-   "source": "Readers Fusion",
-   "why": "לא קשור לעולם הארי פוטר."
-  },
-  {
-   "title": "Indian Idol Double Elimination Today (8 Jan 2023): Vineet and Kavya Eliminated from Season 13 – Meet ...",
-   "source": "ReadersFusion",
-   "why": "לא קשור לנושא האתר."
-  },
-  {
-   "title": "האגריד הבלוקי, גבעול השעועית והקסם Flipאנדו. כך נראה משחק הארי פוטר הראשון",
-   "source": "Letem světem Applem",
-   "why": "משחקי מחשב ישנים שלא קשורים לסדרת HBO או לחדשות מעודכנות."
-  },
-  {
-   "title": "כבר לא צר מאוד: הגשר שבין נמל תל אביב למתחם רידינג יבנה מחדש",
-   "source": "טיים אאוט",
-   "why": "חדשות מקומיות מתל אביב שאינן קשורות כלל להארי פוטר."
-  },
-  {
-   "title": "Here's when the 'Harry Potter' series releases on HBO",
-   "source": "KHOU",
-   "why": "נושא אי-חזרתו של רדקליף כבר דווח ומוצה מספר פעמים."
-  },
-  {
-   "title": "HBO's Harry Potter Stars Weigh In on J.K. Rowling’s Views",
-   "source": "Newsweek",
-   "why": "נושא עמדות השחקנים כלפי רולינג כבר דווח ונדון בהרחבה באתר."
-  },
-  {
-   "title": "Hasbro Unveils ‘Harry Potter’ Action Figures Inspired by New HBO Trio, Arriving in 2027",
-   "source": "Inside the Magic",
-   "why": "ליין בובות של האסברו כבר הוצג ודווח בדסק."
-  },
-  {
-   "title": "Harry Potter HBO Max series: December 25 premiere and doubts",
-   "source": "Around Prague",
-   "why": "חזרה על תאריך הבכורה ב-25 בדצמבר שכבר ידוע ופורסם."
-  },
-  {
-   "title": "‘Harry Potter and the Philosopher’s Stone’ release schedule: When do new episodes air?",
-   "source": "Lifestyle Asia Hong Kong",
-   "why": "לוח שידורים שכבר פורסם וטופל."
-  },
-  {
-   "title": "Why Daniel Radcliffe Won't Portray Harry Potter Again",
-   "source": "Tempo.co English",
-   "why": ""
-  },
-  {
-   "title": "Will Daniel Radcliffe Be Back As Harry Potter Again?",
-   "source": "Esquire India",
-   "why": "כתבה נוספת על אותה השמועה שנדחתה."
-  },
-  {
-   "title": "I dont want to be Harry again, says Harry Potter fame Daniel Radcliffe",
-   "source": "The Tribune",
-   "why": "ציטוט נוסף של רדקליף שכבר דווח."
-  },
-  {
-   "title": "Malfoy and Ron Return to the 'Harry Potter' Stage, but Daniel Radcliffe Says, \"I Don't Want to Be Harry Again\"",
-   "source": "씨네플레이",
-   "why": "דיווח מקוריאן טיימס על דבריו של רדקליף שכבר כוסו."
-  },
-  {
-   "title": "John Lithgow Calls Dumbledore One of the Best Roles of His Career",
-   "source": "AOL.com",
-   "why": "הצהרה של ג'ון לית'גו על תפקידו שכבר פורסמה."
-  },
   {
    "title": "A show about the show: HBO will detail the making of the new “Harry Potter”",
    "source": "iXBT.games",
@@ -7362,8 +7276,113 @@
    "title": "PS5 Makes Back Then Free as Forza Horizon 6 Tops Preorders",
    "source": "bsinews.id",
    "why": "ידיעת גיימינג שאינה קשורה להארי פוטר."
+  },
+  {
+   "title": "Daniel Radcliffe Shuts Down ‘Harry Potter’ Return In ‘Cursed Child’: “I Just Don’t Have The Desire”",
+   "source": "Deadline",
+   "why": "מופיע כבר באתר ומדובר בסיפור ממוחזר על דניאל רדקליף שלא רוצה לחזור לשחק את הארי פוטר."
+  },
+  {
+   "title": "All great wizards start somewhere.",
+   "source": "@harrypotter (אינסטגרם)",
+   "why": "פרסום שגרה של HBO ברשתות החברתיות ללא מידע חדש."
+  },
+  {
+   "title": "What to know before Harry Potter reboot drops",
+   "source": "The Courier Mail",
+   "why": "מדריך כללי ללא תוכן או טיזר משמעותי."
+  },
+  {
+   "title": "HBO Max reveals Making Magic Harry Potter documentary",
+   "source": "KarloBag.eu",
+   "why": "כבר נמצא באתר תחת הסדרה התיעודית של HBO."
+  },
+  {
+   "title": "They loved Harry Potter as kids. Today, the magic is more complicated",
+   "source": "SMH.com.au",
+   "why": "כתבת אווירה ונוסטלגיה ישנה על מעריצים שגדלו על הספרים."
+  },
+  {
+   "title": "Harry Potter TV series: UAE release date, when to watch and what to know",
+   "source": "The National",
+   "why": "מועדים ופרטי צפייה שכבר דווחו ומופיעים באתר."
+  },
+  {
+   "title": "HBO’s ‘Harry Potter’ series promises deeper take on first book: Here’s what to expect",
+   "source": "Malay Mail",
+   "why": "פרטים על העומק וההרחבה של העונה הראשונה שכבר פורסמו באתר."
+  },
+  {
+   "title": "HBO’s ‘Harry Potter’ Star Pushes Back on Reports He Considered Quitting",
+   "source": "Collider",
+   "why": "ג'ון לית'גו מגיב על השמועות; הידיעה עצמה כבר קיימת באתר."
+  },
+  {
+   "title": "Harry Potter Season 2 & 3 Already Have Great Release Date News",
+   "source": "AOL.com",
+   "why": "עיסוק בהכנות לעונות 2 ו-3 והטורניר המשולש שכבר דווח עליהם."
+  },
+  {
+   "title": "Now TV brings together world-class TV series",
+   "source": "The Malaysian Reserve",
+   "why": "פרסומת שגרתית לשירות סטרימינג כללי ללא קשר ישיר לחדשות הסדרה."
+  },
+  {
+   "title": "HBO Harry Potter Director Reveals Season 1 Snape Details",
+   "source": "The Hype Magazine",
+   "why": "פרטים על עיצוב דמותו של סנייפ בידי הבמאי שכבר סוקרו בהרחבה."
+  },
+  {
+   "title": "Douglas Murray: Who’s Afraid of J.K. Rowling?",
+   "source": "The Free Press",
+   "why": "מאמר דעה כללי שלא מספק חדשות על הסדרה."
+  },
+  {
+   "title": "How will the new Harry Potter navigate its knotty politics?",
+   "source": "Thred Website",
+   "why": "נתוני צפייה ופוליטיקה סביב הטיזר שכבר פורסמו בדסק."
+  },
+  {
+   "title": "“Harry Potter”’s Paapa Essiedu Says He’s Drawing from Books More Than Movies for His Portrayal of Snape (Exclusive)",
+   "source": "AOL.com",
+   "why": "פאפה אסיידו מדבר על ההשראה מספרי המקור; עובדה שכבר דווחה."
+  },
+  {
+   "title": "Daniel Radcliffe Proud of His 5 Feet 5 Inches Height",
+   "source": "조선일보",
+   "why": "ידיעה צהובה ישנה על גובהו של דניאל רדקליף שאינה קשורה לסדרה."
+  },
+  {
+   "title": "Radcliffe embraces his height and backs new Harry Potter cast",
+   "source": "Chosunbiz",
+   "why": "התייחסות של רדקליף לקאסט החדש שכבר כוסתה באתר."
+  },
+  {
+   "title": "HBO’s Harry Potter series promises deeper take on first book: Here’s what to expect, Entertainment News",
+   "source": "AsiaOne.com",
+   "why": "כפילות ישירה לידיעות קודמות על ההבטחות לעונה הראשונה."
+  },
+  {
+   "title": "HBO Max Harry Potter Reboot Faces Split Fandom Ahead of Dec. 25 Debut",
+   "source": "Dosya Haber",
+   "why": "דיווח כללי על מעריצים חלוקים לקראת הבכורה שכבר דווח."
+  },
+  {
+   "title": "הארי פוטר חוזר למסך: כל הפרטים על הסדרה החדשה",
+   "source": "C14",
+   "why": "סיכום כללי בעברית של פרטי הסדרה שכבר פורסמו."
+  },
+  {
+   "title": "הקסם נגמר: כוכב \"הארי פוטר\" יוצא נגד המותג",
+   "source": "היום",
+   "why": "כותרת כללית על שחקן שיוצא נגד המותג מבלי לספק חדשות חדשות."
+  },
+  {
+   "title": "חושך בעיניים: מ\"הארי פוטר\" ועד \"השטן לובשת פראדה\" - לאן נעלם הצבע מהמסך?",
+   "source": "YNET",
+   "why": "כתבת טלוויזיה כללית על העדפת צבעים בהפקות שאינה קשורה לסדרה באופן בלעדי."
   }
  ],
- "updated": "2026-12-22T23:57+00:00",
+ "updated": "2026-12-23T06:30+00:00",
  "raw": []
 }
