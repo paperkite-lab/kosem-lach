@@ -4648,7 +4648,7 @@
   {
    "cluster": "season1_expansions",
    "found": "2026-12-22T04:09+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -4680,13 +4680,15 @@
     }
    ],
    "embeds": [],
-   "note": "נבדק 23.12 בבוקר; הכתבה נחסמה לקריאה ולא נקראה, לטיפול בריצה הבאה",
-   "updated": "2026-12-22T16:03+00:00"
+   "note": "הכתבה (Yahoo, לפי התקציר): העונה מכסה את הספר הראשון ומרחיבה אותו — כבר באתר",
+   "updated": "2026-12-22T16:03+00:00",
+   "same_as": "ארבע סצנות שלא היו בספר ייכנסו לעונה הראשונה של הארי פוטר",
+   "opened": "excerpt"
   },
   {
    "cluster": "mylod-interview",
    "found": "2026-12-17T13:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -4727,8 +4729,9 @@
     }
    ],
    "embeds": [],
-   "note": "נבדק 23.12 בבוקר; הכתבה נחסמה לקריאה ולא נקראה, לטיפול בריצה הבאה",
-   "updated": "2026-12-22T16:03+00:00"
+   "note": "נבדק בחיפוש, אין מקור מספיק; ראיון מיילוד הגדול כבר בכותרת של 23.12",
+   "updated": "2026-12-22T16:03+00:00",
+   "opened": "חיפוש (2 חיפושים, כולל extended)"
   },
   {
    "cluster": "cast-interviews",
@@ -5108,7 +5111,7 @@
   {
    "cluster": "times_set_visit",
    "found": "2026-12-20T04:26+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -5173,7 +5176,8 @@
    ],
    "embeds": [],
    "updated": "2026-12-22T23:57+00:00",
-   "note": "נבדק 23.12 בבוקר; הכתבה נחסמה לקריאה ולא נקראה, לטיפול בריצה הבאה"
+   "note": "אין עובדה חדשה שלא באתר מעבר למה שהוצע בסיפור child-welfare-rules (בית הספר בסט)",
+   "opened": "חיפוש; כתבת הטיימס בחומת תשלום, נקראה כתבת הביקור בסט של The Independent"
   },
   {
    "cluster": "rowling_backlash",
@@ -5689,7 +5693,8 @@
     }
    ],
    "embeds": [],
-   "note": "נבדק 23.12 בבוקר; הכתבה נחסמה לקריאה ולא נקראה, לטיפול בריצה הבאה"
+   "note": "ממתין לאישור (נשלח 23.12, 10:52)",
+   "opened": "https://newswav.com/article/inside-hbo-s-epic-harry-potter-series-i-knew-this-project-would-swallow-me-A2612_F5kt33 (The Independent)"
   },
   {
    "cluster": "hasbro-action-figures",
