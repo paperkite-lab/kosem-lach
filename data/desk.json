@@ -1,43 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "major-villain-casting",
-   "found": "2026-12-20T23:49+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "דיווח על חזרה של שחקן לתפקיד נבל מרכזי בסדרה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "major-villain-casting",
-    "title": "דיווח: ג'וני פלין לוהק לתפקיד לוציוס מאלפוי בסדרה של HBO",
-    "sum": "לפי דיווח באתר FandomWire, השחקן ג'וני פלין (ששיחק ב-\"MobLand\") מצטרף לעיבוד של HBO ל\"הארי פוטר\" בתור לוציוס מאלפוי. מדובר באחת מדמויות הנבלים הבולטות בעולם הקוסמים, ולכן ליהוקה מושך עניין רב בקרב המעריצים. הפרסום מתאר את הליהוק כסגור, אך טרם נמסרה הודעה רשמית בעניין מצד HBO.",
-    "ticker": "ג'וני פלין מלוהק לתפקיד לוציוס מאלפוי בסדרה של HBO, לפי דיווח ב-FandomWire",
-    "primary": "",
-    "check": "לאמת האם יצא אישור רשמי מ-HBO או מנציגיו של ג'וני פלין בדבר ליהוקו לדמות."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "FandomWire",
-     "url": "https://fandomwire.com/mobland-johnny-flynn-harry-potter-lucius-malfoy/",
-     "title": "MobLand’s Best Villain Officially Returns This Week as Major Harry Potter Villain",
-     "published": "2026-12-20T21:31+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "excerpt": "",
-     "tier": "ג"
-    }
-   ],
-   "embeds": [],
-   "note": "פלין כבר באתר; אין הודעה רשמית חדשה"
-  },
-  {
    "cluster": "trio-auditions",
    "found": "2026-12-18T10:00+00:00",
    "status": "expired",
@@ -7151,34 +7114,49 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "episode-titles-reveal",
+   "found": "2026-12-23T14:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "שמות שני הפרקים הראשונים נחשפים לראשונה רשמית.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "episode-titles-reveal",
+    "title": "חמש סרטים? חשפו את שמות פרקי הפתיחה של הארי פוטר ב-HBO",
+    "sum": "חשבון האינסטגרם הרשמי של @harrypotter חשף את שמותיהם של שני הפרקים הראשונים בסדרת הפנטזיה החדשה של HBO. הפרק הראשון ייקרא 'הילד שנשאר בחיים' והשני 'מצנפת המיון'. הפרקים הללו צפויים לשדר את אירוע הבכורה הכפול של הסדרה לקראת חג המולד הקרוב בשירות הסטרימינג HBO Max. עבור המעריצים, מדובר בהצצה ראשונה וממזרית לדרך שבה תעובד העונה הראשונה המבוססת על 'הארי פוטר ואבן החכמים'.",
+    "ticker": "חשבון האינסטגרם הרשמי חשף את שמות שני הפרקים הראשונים של הסדרה לקראת חג המולד.",
+    "primary": "https://www.instagram.com/p/DhSyuF4Etc0/",
+    "check": "לאמת ששמות הפרקים אכן תואמים את התרגום המקובל בספריה של גילי בר-הלל ולוודא את מועד השידור המדויק."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "@harrypotter (אינסטגרם)",
+     "url": "https://www.instagram.com/p/DhSyuF4Etc0/",
+     "title": "Look what just dropped onto your plate. Behind door twenty-three, we reveal the first two episode titles: ‘The Boy Who Lived’ and ‘The Sorting Hat’.",
+     "published": "2026-12-23T14:00+00:00",
+     "via": "אינסטגרם",
+     "primary": true,
+     "stats": {
+      "likes": 15726,
+      "comments": 180,
+      "views": null
+     },
+     "tier": "א",
+     "excerpt": ""
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "Harry Potter: the HBO series premieres at Christmas on HBO Max",
-   "source": "KotaWorld",
-   "why": "פרטי לוח שידורים שכבר פורסמו באתר."
-  },
-  {
-   "title": "Daniel Radcliffe Says He Is Done Playing Harry Potter: Here's Why",
-   "source": "American Top 40",
-   "why": "ידיעה ממוחזרת לחלוטין על דניאל רדקליף."
-  },
-  {
-   "title": "‘Harry Potter’ Meets ‘The Fugitive’ in the Fantasy Classic Officially Dominating Streaming",
-   "source": "IMDb",
-   "why": "תוכן כללי ולא רלוונטי."
-  },
-  {
-   "title": "What was Paapa Essiedu's source of inspiration for his Harry Potter performance?",
-   "source": "Female First",
-   "why": "מידע שכבר דווח על מקורות ההשראה של פאפא אסיידו."
-  },
-  {
-   "title": "The Original Harry Potter Cast Is Brutally Honest About The New HBO Remake... Petersburg",
-   "source": "Fathom Journal",
-   "why": "כתבת קישור חיצונית ללא תוכן חדש."
-  },
   {
    "title": "Important information for South Africans who want to watch the new Harry Potter series",
    "source": "MyBroadband",
@@ -7453,8 +7431,33 @@
    "title": "J.K. Rowling continues to loom over Harry Potter’s next chapter",
    "source": "CTV News",
    "why": "אזכור שגרתי של נושא רולינג לקראת הבכורה."
+  },
+  {
+   "title": "The morning mail has brought a special surprise.",
+   "source": "@hbomax (אינסטגרם)",
+   "why": "פרסום שגרה של HBO לקראת הבכורה ללא מידע חדש."
+  },
+  {
+   "title": "When Does HBO's Harry Potter Series Come Out? Release Times, Schedule, and Cast",
+   "source": "Techloy",
+   "why": "סיכום זמני שידור שכבר דווחו ומופיעים באתר."
+  },
+  {
+   "title": "Variety: Al Pacino dials it down while ‘Killing Castro’ turns up the suspense",
+   "source": "Digg",
+   "why": "כתבה על סרט של אל פאצ'ינו שאינו קשור להארי פוטר."
+  },
+  {
+   "title": "Why Is the Genre Press Overlooking Younger-Skewing Sci-Fi and Fantasy Shows?",
+   "source": "SciFiPulse.Net",
+   "why": "מאמר דעה כללי על ז'אנר המדע הבדיוני שאינו עוסק בסדרה."
+  },
+  {
+   "title": "הקסם נגמר: כוכב \"הארי פוטר\" יוצא נגד המותג | היום",
+   "source": "היום",
+   "why": "כותרת קליקבייט כללית ללא תוכן או מקורות ברורים."
   }
  ],
- "updated": "2026-12-23T14:17+00:00",
+ "updated": "2026-12-23T14:41+00:00",
  "raw": []
 }
