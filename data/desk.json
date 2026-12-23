@@ -1,52 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "dumbledore-backlash",
-   "found": "2026-12-20T16:18+00:00",
-   "status": "used",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "התייחסות של ג'ון ליתגואו לביקורת הציבורית על תפקידו.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "dumbledore-backlash",
-    "title": "ג'ון לית'גו הגיב לביקורת על ג'יי קיי רולינג ודחה את פרישתו מדמבלדור",
-    "sum": "השחקן ג'ון לית'גו אמר בדצמבר 2026 כי מעולם לא שקל לפרוש מתפקידו כמנהל הוגוורטס בסדרת הטלוויזיה החדשה של HBO. הוא הסביר כי היו לו סיבות משכנעות להסכים להשתתף בפרויקט, והצהיר כי בכוונתו לחיות עד גיל 90 כדי לגלם את הדמות לאורך כל עונות הסדרה. אמירות אלו הגיעו בעקבות ביקורת ציבורית סביב יוצרת הסדרה.",
-    "ticker": "ג'ון לית'גו מבהיר שיישאר בתפקיד דמבלדור בסדרה החדשה של HBO",
-    "primary": "https://www.thepinknews.com/2026/12/20/john-lithgow-rowling-backlash/",
-    "check": "לוודא את גילו של השחקן ואת המדד המדויק של דבריו כפי שפורסמו ב-The Sunday Times."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "PinkNews",
-     "url": "https://www.thepinknews.com/2026/12/20/john-lithgow-rowling-backlash/",
-     "title": "John Lithgow Stands Firm on Dumbledore Role Amid Backlash",
-     "published": "2026-12-20T14:58+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב"
-    },
-    {
-     "name": "LADbible",
-     "url": "https://www.ladbible.com/entertainment/celebrity/john-lithgow-harry-potter-dumbledore-jk-rowling-609075-20261220",
-     "title": "John Lithgow issues response to JK Rowling backlash and says he never considered quitting Harry Potter role",
-     "published": "2026-12-20T14:05+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב"
-    }
-   ],
-   "embeds": [],
-   "note": "אותו סיפור כמו לית'גו"
-  },
-  {
    "cluster": "malfoy-advice",
    "found": "2026-12-20T16:18+00:00",
    "status": "dup",
@@ -7079,49 +7033,51 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "radcliffe-height-anecdote",
+   "found": "2026-12-23T08:40+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 1,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "אנקדוטה קלילה של דניאל רדקליף שלא קשורה ישירות לסדרה החדשה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "radcliffe-height-anecdote",
+    "title": "דניאל רדקליף תפס אישה מחפשת את גובהו בתור לבית מרקחת",
+    "sum": "כוכב סדרת סרטי הארי פוטר, דניאל רדקליף, סיפר בראיון לאחרונה על תקרית משעשעת שבה הבחין באישה שעמדה מאחוריו בתור לבית מרקחת ומחפשת בגוגל את נתוני הגובה שלו. לדבריו, הוא זיהה את עצמו כשהזכיר את שמו בפני הרוקח ושם לב שהיא צופה בטבלת הגובה במסך הנייד שלה. השחקן הבהיר למצלמה כי הוא גאה בגובהו, העומד על חמישה רגל וחמישה אינץ', ואף ציין בבדיחות הדעת שהיא הייתה יכולה לשאול אותו ישירות מכיוון שעמד ממש בסמוך אליה.",
+    "ticker": "דניאל רדקליף חושף כיצד תפס אישה בודקת את גובהו באינטרנט בזמן שעמדו יחד בתור.",
+    "primary": "https://www.newsbreak.com/comingsoon-1584027/5085977442750-daniel-radcliffe-has-a-cheeky-message-for-women-googling-his-height",
+    "check": "לוודא את הנתונים המדויקים מתוך הראיון המלא של דניאל רדקליף ביוטיוב."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://www.newsbreak.com/comingsoon-1584027/5085977442750-daniel-radcliffe-has-a-cheeky-message-for-women-googling-his-height",
+     "title": "Daniel Radcliffe Has a Cheeky Message for Women Googling His Height",
+     "published": "2026-12-22T22:22+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null,
+     "tier": "סינדיקציה",
+     "excerpt": "New Movies, Movie Trailers, TV, Digital, Blu-ray & Video Game News! Daniel Radcliffe recently shared a hilarious story about catching a woman Googling his height. In a recent interview, the Harry Potter star gave a cheeky response to the unknown woman, who did not realize he was watching the whole time. At the end of his Wired Autocomplete Interview, Radcliffe called out the producers for leaving out the most common query about him, which is his height. He then went on to share an amusing real-life encounter. The Harry Potter actor revealed, “I know because I was in the queue for the pharmacy the other day, and I said my name. I said, ‘Radcliffe.’ The woman behind me—then I went back in the queue, so then I was behind her.” Looking directly into the camera, Radcliffe continued, “Just so you know, lady, I saw you Google me and my height, and I saw the little height chart. You could have asked me. I’m right behind you.” Immediately after playfully calling out the unknown lady at the pharmacy during the interview, Radcliffe confirmed his height. “I’m 5-foot-5 for anyone that cares,” he shared, “and I would say that proudly to anyone.” This moment ended the interview in which Radcliffe answered some of the internet’s most common questions about his life and career. The 37-year-old actor’s career began with early roles in David Copperfield and The Tailor of Panama, before starring as the titular character in the Harry Potter film series. Alongside filming for the fantasy franchise, Radcliffe also starred in December Boys and My Boy Jack. His acting credits include Swiss Army Man, Kill Your Darlings, Merrily We Roll Along, Weird: The Al Yankovic Story, Now You See Me 2, The Woman in Black, and more. Radcliffe currently stars as Arthur Tobin in NBC’s The Fall and Rise of Reggie Dinkins , whose Season 2 will return from its winter break on January 4, 2027. Christie D'Silva is an Entertainment and Gaming Writer at Evolve Media, where she merges her passion for writing with h"
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "יוטיוב",
+     "url": "https://www.youtube.com/embed/0ZWCjoyKdEo",
+     "text": ""
+    }
+   ]
   }
  ],
  "dropped": [
-  {
-   "title": "A show about the show: HBO will detail the making of the new “Harry Potter”",
-   "source": "iXBT.games",
-   "why": "הסדרה התיעודית על מאחורי הקלעים כבר דווחה בהרחבה."
-  },
-  {
-   "title": "'The Gilded Age' Season 4 Finale Explained by Cast: What's Next for Marian, Larry & the Russells?",
-   "source": "TV Insider",
-   "why": "עוסק בסדרה אחרת ('The Gilded Age') ואינו קשור להארי פוטר."
-  },
-  {
-   "title": "David Lynch's 18-Episode Thriller Masterpiece Is the Strangest Show on TV",
-   "source": "Collider",
-   "why": "עוסק ביצירה של דייוויד לינץ' ואינו קשור להארי פוטר."
-  },
-  {
-   "title": "New OTT Releases This Week (December 21 to 27, 2026): Adhure Hum Adhure Tum, Pehla Pyaar Doosri Baar, Vrushakarma and More",
-   "source": "Sacnilk",
-   "why": "סקירת שחרורי סטרימינג כלליים שאינם רלוונטיים ספציפיים להארי פוטר."
-  },
-  {
-   "title": "Where to Watch the Harry Potter TV Series in South Africa – Release Date and Episode Schedule",
-   "source": "GLITCHED",
-   "why": "מדריך צפייה לדרום אפריקה שאינו מוסיף מידע חדש."
-  },
-  {
-   "title": "JK Rowling to release 2 new 'Harry Potter' books in 2027: Here's what fans can expect",
-   "source": "Khaleej Times",
-   "why": "הודעת רולינג על ספרים חדשים ב-2027 כבר טופלה בדסק."
-  },
-  {
-   "title": "יחזור לגלם את הארי פוטר? דניאל רדקליף שם סוף לשמועות",
-   "source": "סרוגים",
-   "why": "גרסה עברית לידיעה על רדקליף שכבר דווחה וטופלה."
-  },
-  {
-   "title": "יש תאריך: שני ספרים חדשים בסדרת הארי פוטר בדרך",
-   "source": "כיפה",
-   "why": "דיווח נוסף בעברית על ספריה החדשים של רולינג שכבר פורסמו."
-  },
   {
    "title": "Fans weigh new Harry Potter series against JK Rowling’s politics: ‘I don’t feel guilty’",
    "source": "The Guardian",
@@ -7381,8 +7337,48 @@
    "title": "חושך בעיניים: מ\"הארי פוטר\" ועד \"השטן לובשת פראדה\" - לאן נעלם הצבע מהמסך?",
    "source": "YNET",
    "why": "כתבת טלוויזיה כללית על העדפת צבעים בהפקות שאינה קשורה לסדרה באופן בלעדי."
+  },
+  {
+   "title": "Inside Hogwarts — on the magical set of HBO’s ‘Harry Potter’",
+   "source": "Arab News",
+   "why": "כבר קיים סיקור סט דומה מאוד באתר."
+  },
+  {
+   "title": "TV wizardry behind the new Harry Potter revival",
+   "source": "The Times",
+   "why": "כבר קיים דיווח על הביקור בסט."
+  },
+  {
+   "title": "12 Harry Potter Stars Who Have Spoken Up For Trans People",
+   "source": "PinkNews",
+   "why": "נושא עמדות השחקנים ורולינג כבר דווח בהרחבה באתר."
+  },
+  {
+   "title": "Daniel Radcliffe rules out reprising his Harry Potter role on Broadway, Entertainment News",
+   "source": "AsiaOne.com",
+   "why": "סירוב רדקליף לחזור לתפקיד כבר דווח מספר פעמים."
+  },
+  {
+   "title": "HBO Max's 30-Episode Masterpiece Officially Returns In January & It's One Of Its Best Shows",
+   "source": "ScreenRant",
+   "why": "מועדי השידור כבר פורסמו וטופלו."
+  },
+  {
+   "title": "New on HBO Max January 2027: Full List, Release Dates and The Pitt Season 3",
+   "source": "Readers Fusion",
+   "why": "עוסק בסדרות אחרות של HBO ולא בהארי פוטר."
+  },
+  {
+   "title": "JK Rowling announces 2 new Harry Potter books for Feb. 2027",
+   "source": "Sri Lanka Mirror",
+   "why": "הודעה על ספרים חדשים של רולינג שכבר דווחה בדסק."
+  },
+  {
+   "title": "How Much Is J.K. Rowling Making From HBO’s ‘Harry Potter’ Series? Inside Her Net Worth",
+   "source": "Netflix Junkie",
+   "why": "נושא ההון של רולינג בעקבות הסכם HBO כבר פורסם."
   }
  ],
- "updated": "2026-12-23T06:30+00:00",
+ "updated": "2026-12-23T08:40+00:00",
  "raw": []
 }
