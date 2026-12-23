@@ -4481,7 +4481,7 @@
   {
    "cluster": "director-interview",
    "found": "2026-12-20T16:18+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -4534,13 +4534,14 @@
     }
    ],
    "embeds": [],
-   "note": "לא נפתח: הוחזר בבדק הבית של 22.12, לקרוא את הכתבה ולחפש סצנות חדשות ועובדות שעוד לא באתר",
-   "updated": "2026-12-22T23:57+00:00"
+   "note": "פורסם בהמתנה לאישור 23.12: ריאיון THR (נקרא בהעתק ב-Yahoo): טבעיות יפה, וולדמורט \"לא הולך להגיד\"",
+   "updated": "2026-12-22T23:57+00:00",
+   "opened": "https://uk.news.yahoo.com/harry-potter-director-mark-mylod-200131986.html"
   },
   {
    "cluster": "opening_sequence_secrets",
    "found": "2026-12-22T04:09+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -4572,8 +4573,9 @@
     }
    ],
    "embeds": [],
-   "note": "לא נפתח: הוחזר בבדק הבית של 22.12, לקרוא את הכתבה ולחפש סצנות חדשות ועובדות שעוד לא באתר",
-   "updated": "2026-12-22T16:03+00:00"
+   "note": "מקור דרגה ג בלבד, נבדק בחיפוש ולא נמצא מקור א/ב",
+   "updated": "2026-12-22T16:03+00:00",
+   "opened": "חיפוש: רצף הפתיחה"
   },
   {
    "cluster": "season1_expansions",
@@ -4610,7 +4612,7 @@
     }
    ],
    "embeds": [],
-   "note": "לא נפתח: הוחזר בבדק הבית של 22.12, לקרוא את הכתבה ולחפש סצנות חדשות ועובדות שעוד לא באתר",
+   "note": "נבדק 23.12 בבוקר; הכתבה נחסמה לקריאה ולא נקראה, לטיפול בריצה הבאה",
    "updated": "2026-12-22T16:03+00:00"
   },
   {
@@ -4657,7 +4659,7 @@
     }
    ],
    "embeds": [],
-   "note": "לא נפתח: הוחזר בבדק הבית של 22.12, לקרוא את הכתבה ולחפש סצנות חדשות ועובדות שעוד לא באתר",
+   "note": "נבדק 23.12 בבוקר; הכתבה נחסמה לקריאה ולא נקראה, לטיפול בריצה הבאה",
    "updated": "2026-12-22T16:03+00:00"
   },
   {
@@ -4873,7 +4875,7 @@
   {
    "cluster": "creators-interview",
    "found": "2026-12-19T17:52+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -4931,7 +4933,8 @@
    ],
    "embeds": [],
    "updated": "2026-12-22T23:57+00:00",
-   "note": "לא נפתח: הוחזר בבדק הבית של 22.12, לקרוא את הכתבה ולחפש סצנות חדשות ועובדות שעוד לא באתר"
+   "note": "נקרא העתק מ-8.12 של ריאיון פאפא ופרוסט: אין בו עובדה חדשה מאז; הכתבה המקורית ב-Independent לא נפתחה",
+   "opened": "https://www.gdnonline.com/Details/1415209"
   },
   {
    "cluster": "adult-cast-interviews",
@@ -5166,7 +5169,7 @@
    ],
    "embeds": [],
    "updated": "2026-12-22T23:57+00:00",
-   "note": "לא נפתח: הוחזר בבדק הבית של 22.12, לקרוא את הכתבה ולחפש סצנות חדשות ועובדות שעוד לא באתר"
+   "note": "נבדק 23.12 בבוקר; הכתבה נחסמה לקריאה ולא נקראה, לטיפול בריצה הבאה"
   },
   {
    "cluster": "times_trio_interview",
@@ -5751,7 +5754,8 @@
      "excerpt": "The production has gone to considerable lengths to create a safe environment for its youngest performers HBO's new Harry Potter series has introduced specific rules for crew members working alongside its young cast, with staff instructed to maintain a calm atmosphere and avoid sarcasm on set. The production has made the welfare of its youngest performers a priority as a new generation of actors prepares to take on some of the most recognizable roles in film and television . A notice displayed in the Crooked Broomsticks staff canteen sets out the expectations for employees, telling them to 'keep a calm tone always' and 'avoid sarcasm'. It also states there should be 'no stars, no deference and no special treatment'. The measures come as Dominic McLaughlin, Alastair Stout and Arabella Stanton step into the roles previously made famous by Daniel Radcliffe , Rupert Grint, and Emma Watson . McLaughlin, 14, plays Harry Potter , while Stout, 12, takes on Ron Weasley and Stanton, also 12, portrays Hermione Granger. Nick Frost, who plays Hagrid in the upcoming adaptation, has also spoken about the responsibility of working with children whose lives could be transformed by the experience. Speaking to The Times , he said: \"You've got to look after these children because their lives are going to change for ever.\" He added that his position as a more experienced actor meant he had a responsibility to speak up for the young performers when necessary. \"If I can use my seniority on the set to say to Mark, 'Hey, can we do another take?' then I owe Dom that,\" he explained. Harry Potter 's child welfare measures also extend to education, with director Mark Mylod revealing that the 300 children playing Hogwarts pupils are taught at a school built on the filming site. According to Mylod, the school recently received an 'extraordinarily complimentary' Ofsted report. Arriving nearly 30 years after JK Rowling published the first Harry Potter book, the new television adaptation is set to in"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נבדק 23.12 בבוקר; הכתבה נחסמה לקריאה ולא נקראה, לטיפול בריצה הבאה"
   },
   {
    "cluster": "hasbro-action-figures",
@@ -6744,7 +6748,7 @@
   {
    "cluster": "laila-barwick-pansy",
    "found": "2026-12-22T19:36+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6775,7 +6779,9 @@
      "excerpt": "Thai viewers will have one of their own to look for when HBO’s Harry Potter series opens on Friday, 25 December. Laila Barwick, a Thai-British actor, plays Pansy Parkinson, the sharp-tongued Slytherin who follows Draco Malfoy through all seven books. The first two episodes of Harry Potter and the Philosopher’s Stone go out at 3pm Thailand time on HBO and HBO Max. The other six follow every Monday at 8am from 4 January to 8 February 2027. Barwick was named on 5 March 2026, when HarryPotter.com announced the students joining each Hogwarts house. Eight new Slytherins were listed, and she was the only one not cast in the house Quidditch team. Her agency profile, The Nation reported, lists her ethnicity as British and Thai and her base as Greater London. She shows both the Thai and British flags in her Instagram bio, and on the day of the casting she wrote that she felt “incredibly lucky” and was excited to join Slytherin. The news travelled fast at home, where Thai outlets were running her photos within days. Koktail magazine told Thai fans they finally had a Slytherin to root for, however mean the character. Pansy is by far her biggest part, and her IMDb page lists only two small film roles before it. She played a daughter in a farmhouse scene in The Pope’s Exorcist (2023), the Russell Crowe horror film. In Young Woman and the Sea (2024), Disney’s film about Channel swimmer Gertrude Ederle, she was a young girl in a butcher’s shop. She also played Arabella in the 2024 short film Travelling Past and has a small part in Extra Geography (2026). Before the screen work came the stage. BroadwayWorld listed her among the stage performers in the new student cast, with a credit in the musical Once. Pansy is a pure-blood Slytherin in Harry’s year and one of Draco’s closest friends. She makes her first appearance at the flying lesson in the first book, mocking Parvati Patil for sticking up for Neville Longbottom just before Draco snatches Neville’s Remembrall. She gets nastier as"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "הליהוק הוכרז כבר ב-5.3.2026 לפי הקטע; לא חדש"
   },
   {
    "cluster": "columbus-gardiner-debate",
@@ -6918,7 +6924,7 @@
   {
    "cluster": "early-reviews-praise",
    "found": "2026-12-22T19:36+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6961,7 +6967,9 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-22T23:57+00:00"
+   "updated": "2026-12-22T23:57+00:00",
+   "same_as": "בכורה בלונדון: שבחים ראשונים לסדרה, והתשואות הגדולות לסנייפ",
+   "note": "אותה ידיעה כבר באתר מ-17.12"
   },
   {
    "cluster": "quirrell-reveal",
