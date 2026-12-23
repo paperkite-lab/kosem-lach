@@ -20,15 +20,16 @@ PC={k:pre(rd(f'p_{k}.png')) for k in 'castle owl train cauld broom candle l0 l1 
 TP=[pre(rd(f'tape{k}.png')) for k in range(3)]; SC=[pre(rd(f'sc{k}.png')) for k in(0,1)]; WR={k:pre(rd(f'w_{k}.png')) for k in('yours','follow','check','q')}
 BG=cv2.imread(B+'bg.png')[:,:,:3]; CR=pre(rd('cr.png')); capI=[pre(rd(f'c{i:02d}.png')) for i in range(len(CAP))]
 # ---- קטעי הסדרה: (קובץ, התחלה, משך על הציר, מהירות, היסט אופקי, הבהרה)
-def clip(f,a,dur,sp,off,gam=1.,sat=1.):
-    p=subprocess.run(f'ffmpeg -v error -ss {a} -t {dur*sp+.1} -i {f}.mp4 -vf "fps=30,crop=1457:949:{230+int(off*2096)}:113,scale=1075:700:flags=lanczos,setsar=1" -f rawvideo -pix_fmt bgr24 -',shell=True,capture_output=True).stdout
+MI='fps=24,setpts=PTS*2,minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:vsbmc=1,'
+def clip(f,a,dur,sp,off,gam=1.,sat=1.,mi=0):
+    p=subprocess.run(f'ffmpeg -v error -ss {a} -t {dur*sp+(.1 if not mi else .0)} -i {f}.mp4 -vf "{MI if mi else ""}fps=30,crop=1457:949:{230+int(off*2096)}:113,scale=1075:700:flags=lanczos,setsar=1" -f rawvideo -pix_fmt bgr24 -',shell=True,capture_output=True).stdout
     x=np.frombuffer(p,np.uint8).reshape(-1,700,1075,3); bk=7 if gam>1.3 else 2; L=np.clip(255*(np.clip(np.arange(256)-bk,0,255)/(255-bk))**(1/gam),0,255).astype(np.uint8); o=[]
     for j in range(round(dur*F)):
-        im=cv2.LUT(x[min(int(j*sp),len(x)-1)],L)
+        im=cv2.LUT(x[min(int(j*(1 if mi else sp)),len(x)-1)],L)
         if sat!=1: h=cv2.cvtColor(im,cv2.COLOR_BGR2HSV); h[:,:,1]=cv2.convertScaleAbs(h[:,:,1],alpha=sat); im=cv2.cvtColor(h,cv2.COLOR_HSV2BGR)
         o.append(im)
     return o
-CL={2:clip('r2',94.72,1.2,.62,.12,1.62,1.12)+clip('r2',93.86,.76,1,.11,1.58,1.12)+clip('r2',95.56,1.25,.82,.15,1.5,1.12),
+CL={2:clip('r2',94.72,1.2,.62,.12,1.62,1.12)+clip('r2',93.86,.76,1,.11,1.58,1.12)+clip('r2',95.57,1.25,.5,.15,1.5,1.12,1),
     4:clip('r1',8.80,.5,1,.15,1.1)+clip('r1',10.95,1.3,1,.09,1.18)+clip('r1',14.05,1.5,.86,.02,1.12),
     6:clip('r1',17.57,1.52,1,.06,1.12)+clip('r1',19.17,1.1,1,.08,1.1)+clip('r1',23.27,1.6,1,.10,1.1)}
 LAND={2:5.90,4:10.28,6:14.98,8:20.12}; SNIP={2:4.50,4:4.80,6:5.08,8:5.42}; LAB={2:'l0',4:'l1',6:'l2',8:'l3'}
