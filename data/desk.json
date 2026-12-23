@@ -4672,7 +4672,7 @@
   {
    "cluster": "cast-interviews",
    "found": "2026-12-18T02:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -4778,12 +4778,14 @@
      "name": "Wizarding World Direct"
     }
    ],
-   "updated": "2026-12-22T23:57+00:00"
+   "updated": "2026-12-22T23:57+00:00",
+   "opened": "excerpt",
+   "note": "כתבת People על ציטוטים אהובים; אין מידע חדש על הסדרה"
   },
   {
    "cluster": "bts-featurette",
    "found": "2026-12-19T17:52+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -4888,12 +4890,14 @@
      "text": ""
     }
    ],
-   "updated": "2026-12-23T14:17+00:00"
+   "updated": "2026-12-23T14:17+00:00",
+   "opened": "excerpt",
+   "note": "החיפוש לא אישר את הסרטון; מקורות ג בלבד"
   },
   {
    "cluster": "adult-cast-interviews",
    "found": "2026-12-19T17:52+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -4968,12 +4972,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-22T23:57+00:00"
+   "updated": "2026-12-22T23:57+00:00",
+   "opened": "excerpt",
+   "note": "קטע וידאו ללא מידע חדש"
   },
   {
    "cluster": "harry-character",
    "found": "2026-12-19T17:52+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5053,12 +5059,14 @@
      "text": ""
     }
    ],
-   "updated": "2026-12-22T19:36+00:00"
+   "updated": "2026-12-22T19:36+00:00",
+   "opened": "excerpt",
+   "note": "לא נמצא ריאיון People בחיפוש; מקור א לא אותר"
   },
   {
    "cluster": "rowling_backlash",
    "found": "2026-12-20T04:26+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -5139,12 +5147,14 @@
      "text": ""
     }
    ],
-   "updated": "2026-12-22T23:57+00:00"
+   "updated": "2026-12-22T23:57+00:00",
+   "same_as": "איגוד הקוואדבול באוסטרליה קורא לחבריו לא לצפות בסדרה בגלל רולינג",
+   "note": "הידיעה כבר באתר"
   },
   {
    "cluster": "golden-trio-buzzfeed",
    "found": "2026-12-21T23:14+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5190,12 +5200,14 @@
      "tier": "ב"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "חיפוש 23.12",
+   "note": "ריאיון שאלות ותשובות קליל, בלי מידע חדש"
   },
   {
    "cluster": "flynn-lucius-backlash",
    "found": "2026-12-21T23:14+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5249,12 +5261,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-22T23:57+00:00"
+   "updated": "2026-12-22T23:57+00:00",
+   "same_as": "הצצה ראשונה: ג'וני פלין כלוציוס מאלפוי בטיזר החדש של HBO",
+   "note": "הידיעה כבר באתר"
   },
   {
    "cluster": "costumes_90s",
    "found": "2026-12-22T04:09+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5285,12 +5299,14 @@
      "tier": "ג"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "חדר מורים בהוגוורטס: ההפקה בנתה חלל שלא נראה בסרטים",
+   "note": "הידיעה כבר באתר"
   },
   {
    "cluster": "parton_backlash",
    "found": "2026-12-22T04:09+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -5392,12 +5408,14 @@
      "account": "@jk_rowling",
      "name": "J.K. Rowling"
     }
-   ]
+   ],
+   "opened": "excerpt",
+   "note": "מקור ג בלבד (Whiskey Riff); ידיעת בואי/פרטון כבר באתר כדיווח"
   },
   {
    "cluster": "universal-hbo-problem",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5440,12 +5458,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-22T11:40+00:00"
+   "updated": "2026-12-22T11:40+00:00",
+   "opened": "excerpt",
+   "note": "מאמר דעה על יוניברסל, לא על הסדרה"
   },
   {
    "cluster": "season-1-predictions",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5527,12 +5547,14 @@
      "text": ""
     }
    ],
-   "updated": "2026-12-23T14:17+00:00"
+   "updated": "2026-12-23T14:17+00:00",
+   "opened": "excerpt",
+   "note": "פודקאסט דעה, לא חדשות"
   },
   {
    "cluster": "hasbro-action-figures",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -5594,12 +5616,14 @@
      "name": "Hasbro Pulse"
     }
    ],
-   "updated": "2026-12-22T23:57+00:00"
+   "updated": "2026-12-22T23:57+00:00",
+   "opened": "excerpt",
+   "note": "סחורה, לא חדשות על הסדרה"
   },
   {
    "cluster": "trading-cards-drop",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -5630,12 +5654,14 @@
      "excerpt": "With the upcoming release of the new Harry Potter HBO show, there's been a rise in discussions and merchandise trying to take full advantage of the series' revived popularity once again. Even though it's unlikely that we'll get a collaboration with a franchise like Magic: The Gathering for a sponsored card drop, there are still plenty of official Harry Potter trading card games to go around, with a brand-new one on the way to celebrate the 25th anniversary of the first movie in the franchise. Being produced by Upper Deck, the Harry Potter and the Sorcerer's Stone 25th Anniversary trading card collection acts as a celebration of the original movie that started it all as a 100-card set with plenty of variants for superfans of the series to hunt for. While normally known for their sports and entertainment cards, the anniversary set is the first time Upper Deck is dipping its toes into the world of Harry Potter, while carrying over several of the card manufacturer's staples like Dazzlers and other retro card variants for iconic characters and moments across the series, with some examples being the following: Several of the chase card variants will also be serialized with limited printing, which will likely wind up being far more sought after than their standard counterparts, especially when it comes to the one-of-ones like Outburst Gold Parallel character cards. Although the cards aren't available for purchase just yet, the sets will be available as a Hobby Box or Retail Box, with prices seeming to be about $25 for the Blaster Box and $130 for the Hobby Box, according to pre-orders from Steel City Collectibles , with the increased price offering you the ability to pull serialized Upper Deck variants, HoloGrFx, extra Dazzlers, or Fluorescence cards that won't be available in the standard retail box."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "סחורה, לא חדשות על הסדרה"
   },
   {
    "cluster": "hasbro-wands",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -5666,12 +5692,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "חיפוש 23.12",
+   "note": "סחורה, לא חדשות על הסדרה"
   },
   {
    "cluster": "india-ott-release",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5742,12 +5770,14 @@
      "text": ""
     }
    ],
-   "updated": "2026-12-23T14:17+00:00"
+   "updated": "2026-12-23T14:17+00:00",
+   "same_as": "כמה זמן לפנות ביום שישי? שני הפרקים הראשונים: שעתיים ושמונה דקות",
+   "note": "הידיעה כבר באתר"
   },
   {
    "cluster": "why-watch-reboot",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5819,12 +5849,14 @@
      "account": "@larevuedeshotels"
     }
    ],
-   "updated": "2026-12-23T14:17+00:00"
+   "updated": "2026-12-23T14:17+00:00",
+   "same_as": "הטריילר האחרון: פיבס, פלאפי והצצה לוולדמורט",
+   "note": "הידיעה כבר באתר"
   },
   {
    "cluster": "season-1-structure",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5867,12 +5899,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-22T11:40+00:00"
+   "updated": "2026-12-22T11:40+00:00",
+   "same_as": "כמה זמן לפנות ביום שישי? שני הפרקים הראשונים: שעתיים ושמונה דקות",
+   "note": "הידיעה כבר באתר"
   },
   {
    "cluster": "ott-releases-week",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5948,12 +5982,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-23T14:17+00:00"
+   "updated": "2026-12-23T14:17+00:00",
+   "same_as": "כמה זמן לפנות ביום שישי? שני הפרקים הראשונים: שעתיים ושמונה דקות",
+   "note": "הידיעה כבר באתר"
   },
   {
    "cluster": "rowling-net-worth",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5984,12 +6020,14 @@
      "excerpt": "The upcoming HBO series is just one part of her enormous Harry Potter empire JK Rowling's net worth has reportedly increased by $300 million since last year, following the announcement of HBO's new Harry Potter series, according to a new report by Forbes. The author, 61, is now estimated to be worth more than $1.5 billion, with the finance outlet reporting that she has earned more than $250 million over the past two years alone. Rowling's fortune has been built through the continued success of the Wizarding World franchise, spanning book sales, film adaptations, merchandise, video games and theme park attractions. However, the upcoming HBO TV adaptation is expected to provide another significant boost to her wealth . According to Forbes, Rowling - who serves as an executive producer - is set to receive at least $100 million from future seasons of the television series, with Hollywood insiders estimating her deal could be worth between $20 million and $50 million per season. The new adaptation, which will revisit all seven books in the original series, is already proving to be a huge financial undertaking, with the first episode due to land on screens on Christmas Day. Forbes estimates that more than $300 million has been invested into the production so far, while individual episodes are believed to have budgets exceeding $30 million. Production is taking place at Warner Bros. Studios Leavesden in the UK , with plans to follow the young cast as they progress through the story over multiple seasons. The series is also expected to create fresh opportunities for the wider Harry Potter brand, with the studio hoping to introduce the franchise to another generation of viewers. But the television project is just one part of Rowling's enormous business empire. Forbes estimates that she has generated approximately $2.7 billion from royalties and profit-sharing connected to the Wizarding World since the first Harry Potter book was published in 1997. Meanwhile, food and merchan"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "מקור ג; הון אישי, לא על הסדרה"
   },
   {
    "cluster": "lithgow-dumbledore",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -6048,12 +6086,14 @@
      "text": ""
     }
    ],
-   "updated": "2026-12-23T14:17+00:00"
+   "updated": "2026-12-23T14:17+00:00",
+   "same_as": "לית'גו, דמבלדור של הסדרה: מעולם לא שקלתי לפרוש בגלל המחלוקת על רולינג",
+   "note": "הידיעה כבר באתר"
   },
   {
    "cluster": "rowling-china-backlash",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -6084,12 +6124,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "חיפוש 23.12",
+   "note": "מקור ג בלבד, נבדק בחיפוש ולא נמצא במקור א/ב"
   },
   {
    "cluster": "rowling-new-guides",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -6143,12 +6185,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-22T23:57+00:00"
+   "updated": "2026-12-22T23:57+00:00",
+   "opened": "excerpt",
+   "note": "מקור ג בלבד, נבדק בחיפוש ולא נמצא במקור א/ב"
   },
   {
    "cluster": "israel-media-calcalist",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -6179,12 +6223,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "חיפוש 23.12",
+   "note": "ניתוח דעה; חיפוש בעברית לא העלה עובדה חדשה"
   },
   {
    "cluster": "israel-media-timeout",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -6215,12 +6261,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "חיפוש 23.12",
+   "note": "מאמר דעה; חיפוש בעברית לא העלה עובדה חדשה"
   },
   {
    "cluster": "israel-media-haaretz",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -6251,12 +6299,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "חיפוש 23.12",
+   "note": "מאמר דעה; חיפוש בעברית לא העלה עובדה חדשה"
   },
   {
    "cluster": "korean-fans-praise",
    "found": "2026-12-22T04:32+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -6287,12 +6337,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "חיפוש 23.12",
+   "note": "מקור ג, בלי עובדה חדשה"
   },
   {
    "cluster": "snpe-lags-understanding",
    "found": "2026-12-22T11:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6366,12 +6418,14 @@
      "name": "Sara Asayegh"
     }
    ],
-   "updated": "2026-12-23T14:17+00:00"
+   "updated": "2026-12-23T14:17+00:00",
+   "same_as": "סנייפ מגלה: עונה 2 כבר באמצע הצילומים",
+   "note": "הידיעה כבר באתר"
   },
   {
    "cluster": "lg-hbo-campaign",
    "found": "2026-12-22T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6484,12 +6538,14 @@
      "name": "The Hollywood Reporter"
     }
    ],
-   "updated": "2026-12-23T14:17+00:00"
+   "updated": "2026-12-23T14:17+00:00",
+   "opened": "excerpt",
+   "note": "קמפיין פרסום, לא חדשות על הסדרה"
   },
   {
    "cluster": "minalima-original-ip",
    "found": "2026-12-22T19:36+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6520,12 +6576,14 @@
      "excerpt": "Miraphora Mina and Eduardo Lima, who make up the MinaLima graphic design duo behind iconic props in the Harry Potter films franchise, are venturing into their first original story, titled “An Owl Called Maxwell: Being the Story of a Knight, a Lost Voice, and the Biggest Tree in New York.” In 2020, they read a small news item about an owl that was recovering at a wildlife refuge in New York state after it was discovered clinging to the Rockefeller Center Christmas tree, they told Variety. Related Stories YouTube to Demonetize AI-Generated Music Across Platform, Introduce Tool to Detect Vocal Deepfakes Instagram, YouTube, TikTok and More to Be Banned for U.K. Teens Under 16 Starting in May “The owl had traveled all the way from upstate New York, where the tree had been taken from,” said Miraphora Mina. “This prompted this idea of: what happens if you seemingly find yourself in the wrong place, but actually it ends up perhaps being the right place? And the journey you might go through, with its relationships, to end up understanding what home is,” she added. Transposed to New York City in December of 1966, “An Owl Called Maxwell” is the tale “of a small owl who falls out of a Christmas tree and into the life of ten-year-old Wilfred Knight, just when he needs a friend most,” according to the official synopsis. “Wilfred hasn’t said a word since September, when his father died, and now he’s moving into a dusty old Manhattan apartment along with an aunt he’s never met,” it continues. When the titular owl arrives, “it’s the start of an extraordinary adventure that might just have the power to bring back Wilfred’s voice, and a few other lost ones along the way.” Creatively, MinaLima’s story will bring together strong visuals, which are the duo’s signature, and also music, since “one of the characters is a song, really,” Mina revealed. “We are thinking very broadly in terms of character, story, place, and building a nostalgia for something that you might not actually have liv"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "פרויקט עצמאי של מעצבי הסרטים, לא קשור לסדרה"
   },
   {
    "cluster": "cast-christmas-picks",
    "found": "2026-12-22T19:36+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6556,12 +6614,14 @@
      "excerpt": "The cast of HBO's big Christmas release reveal what they'll be watching this festive season This page contains Radio Times content provided by Google reCAPTCHA. We ask for your permission before anything is loaded, as Google reCAPTCHA may use cookies and other technologies. To view this content, choose 'Accept and continue' to allow Google reCAPTCHA and its required purposes. Let Radio Times magazine and app help, with expert picks across TV, streaming and film. Only £1 per week. CLooking for a charming seaside break? Daish’s Holidays, the UK based family-owned coach holiday specialist, is giving three lucky readers the chance to win a £500 voucher to spend on a UK getaway at one of its 11 hotels. Pense - Radio Times pension service. We work with all lifetime annuity providers to secure the best deal, so much so that we offer a £200 price-beat guarantee."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "המלצות צפייה של השחקנים, לא מידע על הסדרה"
   },
   {
    "cluster": "app-takeover-release",
    "found": "2026-12-22T19:36+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6612,12 +6672,14 @@
      "name": "Wizarding World Direct"
     }
    ],
-   "updated": "2026-12-22T23:57+00:00"
+   "updated": "2026-12-22T23:57+00:00",
+   "opened": "excerpt",
+   "note": "המלצות צפייה של השחקנים, לא מידע על הסדרה"
   },
   {
    "cluster": "columbus-gardiner-debate",
    "found": "2026-12-22T19:36+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -6654,12 +6716,14 @@
      "url": "https://www.youtube-nocookie.com/embed/eJwbyHAHJjk",
      "text": ""
     }
-   ]
+   ],
+   "same_as": "קולומבוס, גרדינר והוויכוח שלא נגמר",
+   "note": "הידיעה כבר באתר"
   },
   {
    "cluster": "hershey-marketing",
    "found": "2026-12-22T19:36+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6702,12 +6766,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-22T23:57+00:00"
+   "updated": "2026-12-22T23:57+00:00",
+   "opened": "excerpt",
+   "note": "שיווק ומוצרים, לא חדשות על הסדרה"
   },
   {
    "cluster": "smoky-mountains-adventure",
    "found": "2026-12-22T19:36+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6750,12 +6816,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-22T23:57+00:00"
+   "updated": "2026-12-22T23:57+00:00",
+   "same_as": "כמה זמן לפנות ביום שישי? שני הפרקים הראשונים: שעתיים ושמונה דקות",
+   "note": "הידיעה כבר באתר"
   },
   {
    "cluster": "quirrell-reveal",
    "found": "2026-12-22T19:36+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6815,12 +6883,14 @@
      "text": "View this post on Instagram"
     }
    ],
-   "updated": "2026-12-23T14:17+00:00"
+   "updated": "2026-12-23T14:17+00:00",
+   "same_as": "חדר מורים בהוגוורטס: ההפקה בנתה חלל שלא נראה בסרטים",
+   "note": "הידיעה כבר באתר"
   },
   {
    "cluster": "trailer-launch",
    "found": "2026-12-22T19:36+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -6851,12 +6921,14 @@
      "excerpt": "HBO's Harry Potter series premieres on December 25."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "הטריילר האחרון: פיבס, פלאפי והצצה לוולדמורט",
+   "note": "הידיעה כבר באתר"
   },
   {
    "cluster": "alittlemagicbeforechristmashearsomereactionsfromourlosangelesscreening",
    "found": "2026-12-23T06:30+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6891,12 +6963,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "חיפוש 23.12",
+   "note": "סרטון קידום שגרתי של תגובות מהקרנה, בלי מידע חדש"
   },
   {
    "cluster": "harrypotterreturnsintheageofreelsandaiwillgenzandgenalphalovehogwartslikewemille",
    "found": "2026-12-23T06:30+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6927,12 +7001,14 @@
      "excerpt": "The release of the Harry Potter series is just a few days away, and Millennials seem to be the most excited. However, other generations might feel somewhat disconnected from the concepts of flying keys, broomsticks, a villain without a nose, and the story of “the boy who lived”. When Harry Potter first introduced readers to Hogwarts, magic seemed to exist in a world that children could only imagine. The books became a phenomenon, followed by films that turned the fictional wizarding world into a visual experience for millions. For an entire generation growing up in the late 1990s and early 2000s, Harry Potter was more than a successful fantasy franchise. It became part of childhood. But as HBO prepares to bring the wizarding world back with a new television adaptation, there is a question that deserves attention: Will children growing up in the age of Instagram Reels, YouTube Shorts, artificial intelligence and endless streaming content connect with Harry Potter in the same way their parents did? The challenge facing the makers is not simply finding actors who can play Harry, Ron and Hermione. It is introducing a familiar magical world to an audience whose relationship with entertainment has changed considerably. The popularity of Harry Potter in the 2000s was closely connected to the experience of discovering the story. Readers followed Harry’s journey through the books, imagined Hogwarts in their own minds and waited eagerly for the next instalment. The films subsequently gave a visual identity to a world that millions had already developed an emotional connection with. There was also something different about entertainment consumption at the time. Social media had not become the constant presence it is today, streaming platforms were not competing for every available hour and children had fewer digital distractions. Reading a Harry Potter book could mean spending hours inside an unfamiliar world. The excitement came partly from not knowing what awaited on the nex"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "מאמר דעה על דור ה-Z, בלי עובדה חדשה"
   },
   {
    "cluster": "harrypotterinspiredbreaksintheukfromcharmingriversidetownstocoastalvillages",
    "found": "2026-12-23T06:30+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6963,12 +7039,14 @@
      "excerpt": "It's been more than 20 years since the first Harry Potter film was released, and each year the franchise remains a Christmas staple across UK households, thanks to snowy Hogwarts scenes. Yet it's poised for further popularity during the festive period, as the new, highly anticipated HBO series will premiere on Christmas Day this year. With millions of Brits expected to sit down on December 25 to watch the magic unfold in the eagerly awaited Harry Potter series, adapted from J.K. Rowling's beloved books, it's sure to prompt thoughts of visiting some of the show's filming locations. Even more so when a vast number of scenes from the original movies and the new series have been filmed right here in the UK, and they make for a charming weekend escape or midweek break. From settlements found in Yorkshire, Cornwall and Wiltshire, these UK destinations are truly whimsical, and it's easy to see why they served as major backdrops for the wizarding world. Potterheads can wander the frozen-in-time streets lined by medieval buildings and cosy pubs, explore enchanting woodland with winding rivers, or spend time along the stretches of coastline beside picturesque harbours, while stepping into the real-life scenes of Potter. Towards the end of last year, Harry Potter film crews were seen in the charming market town of Skipton, North Yorkshire, as an actor cast a spell with his wand atop a rooftop along a row of terraced houses. Skipton has a pretty cobblestoned high street, brimming with cosy pubs and independent shops, that climbs towards the 900-year-old medieval castle, alongside an award-winning market, thought to be one of the oldest in the nation. It's frequently dubbed the 'Gateway to the Dales', owing to its position on the southern gateway to the Yorkshire Dales National Park, with its verdant valleys and heather-clad moorlands spanning over 2,100 square kilometres, making it an ideal filming location for Harry Potter. The small fishing village of Cadgwith Cove in Cornwal"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "תיירות, לא חדשות על הסדרה"
   },
   {
    "cluster": "radcliffe-height-anecdote",
    "found": "2026-12-23T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -7005,12 +7083,14 @@
      "url": "https://www.youtube.com/embed/0ZWCjoyKdEo",
      "text": ""
     }
-   ]
+   ],
+   "opened": "excerpt",
+   "note": "אנקדוטה שלא קשורה לסדרה"
   },
   {
    "cluster": "la-times-hbo-business",
    "found": "2026-12-23T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7041,12 +7121,14 @@
      "excerpt": "This is read by an automated voice. Please report any issues or inconsistencies here . See more from the L.A. Times in Google Search. Set us as preferred HBO is looking to Harry Potter to once again cast a magical spell. On Christmas Day, HBO will release the first two episodes of its highly anticipated series, “Harry Potter and the Philosopher’s Stone.” The made-for-TV event — which cost at least $200 million for the inaugural eight-episode season — aims to delight fans who devoured author J.K. Rowling’s books, inspire a new generation of viewers and show Wall Street that tech scion David Ellison, who spent $111 billion this fall to acquire HBO parent Warner Bros. Discovery, now has a winning hand. But the path to the small screen has been bumpy. HBO executives, who have worked four years on the series, have encountered an alley of doubt once unimaginable for such a beloved franchise. Detractors, including some who are troubled by Rowling’s public stance on transgender identities, have asked: Why bother? After all, Warner Bros. nailed its original Harry Potter series. Trekking to theaters to see the movies, released from 2001 through 2011, became a rite of passage for the millennial cohort. The eight films racked up nearly $8 billion in global ticket sales, according to box office tracker Rentrak, making it one of the most successful franchises of all time. Universal Studios clambered aboard, licensing the works to create an intricate Wizarding World of Harry Potter, which draws millions of guests to Universal theme parks each year. “I don’t see why they need to make another one. I thought it was perfectly good as it was,” actress Miriam Margolyes, who played Professor Pomona Sprout in the Potter movies, said during a British radio interview last year. “But I suppose it’s the endless search for money.” The series is part of a corporate strategy to mine the studio’s biggest properties, including DC Comics, to propel the HBO Max streaming service. Long viewed as key "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "הנתון של כ-200 מיליון דולר פורסם ב-TheWrap ב-23.10.2026 (חישוב מדוחות Plum Jam, HBO סירבה להגיב); לא חדש"
   },
   {
    "cluster": "tv-revs-up-2027",
    "found": "2026-12-23T14:17+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "דואר",
    "scores": {
     "new": 0,
@@ -7077,12 +7159,14 @@
      "excerpt": "Looking back at 2026, TV lacked the influx of big budget, IP-based tentpole series that often bring fans together and fuel juggernaut ratings, aside from the voracious fandoms of existing hits like “The Pitt” and “Love Island USA” and notable YA breakout “Off Campus.” But TV is revving up for a jam-packed 2027, with tentpole series from “Bridgerton” and “The White Lotus” returning to air while franchise expansions like “The Boys” spinoff “Vought Rising,” “Scooby-Doo: Origins” and “Assassin’s Creed” make their debut, with “Harry Potter” leading the charge with its Christmas Day debut. What’s all the more impressive is the return of some of streaming’s biggest shows that debuted from this year, with “Off Campus” Season 2 slated to debut less than a year after its May premiere and “Heated Rivalry” having just a slightly longer gap, following in the steps of “The Pitt,” which will launch its third season in early January as it has for the third straight year. The increase in momentum and viewership “The Pitt” enjoyed in its second season this year has made a strong case for the annual release after managing to sidestep the sophomore slump — essentially returning to the traditional broadcast model — and other studios are catching on. Hollywood could certainly use some hits as contraction and other turmoil face the industry: Netflix needs to regain its mojo after woes of engagement and retention issues plagued the streamer enough to rehaul its senior leadership and lay off roughly 1,000 employees. Skydance is aiming for an eye-catching success following its $110 billion merger with Warner Bros. Discovery, and NBCUniversal could use some hits to create a solid foundation ahead of its planned spinoff from Comcast. By leaning into what works — tying up with a big IP and shorter gaps between seasons — the studios and streamers are hoping to recapture magic like the hits of old — think “Game of Thrones” or “Stranger Things.” “Big shows — when they work — can bring together aud"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "כמה זמן לפנות ביום שישי? שני הפרקים הראשונים: שעתיים ושמונה דקות",
+   "note": "הידיעה כבר באתר"
   },
   {
    "cluster": "ollivander-casting",
    "found": "2026-12-23T14:17+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7113,12 +7197,14 @@
      "excerpt": "Harry Potter is back in the small screen reimagining of J. K. Rowling's hugely popular books. Dominic McLaughlin is playing the boy who lived in the HBO \"Harry Potter\" series, and he leads an expansive supporting cast. HBO has brought in a host of new faces to play the various Potter-verse characters , one of whom is \"Game of Thrones\" actor Anton Lesser. The man behind Qyburn is playing wandmaker and owner of Diagon Alley mainstay Ollivaners, Garrick Ollivander. The character was previously played in three of the original movies by the late John Hurt , who passed away in 2017 at the age of 77. Now, Lesser is putting his spin on the wandmaker. The veteran British actor didn't set out to become a performer. As he told The Stage in 2019, \"Growing up I had no interest in acting at all, but I was in Nigeria doing voluntary service overseas between my terms at university when I happened to see a British Council film about the Royal Shakespeare Company.\" Lesser then applied and was accepted to the Royal Academy of Dramatic Art and began his stage career with the Royal Shakespeare Company, appearing in his first professional theater job in a 1977 production of the \"Henry VI\" trilogy. The actor appeared in numerous RSC productions in the late 70s and 80s, while also beginning his TV career in 1979 with a role in the BBC miniseries \"The Mill on the Floss.\" He continued to appear on the BBC with roles in several of the channel's Shakespeare productions, but it would be a while before he landed his most high-profile TV parts. Throughout the 1980s, 90s, and 2000s, Anton Lesser has appeared in numerous films and TV series. On the big screen he played Lord John Carteret in 2011's \"Pirates of the Caribbean: On Stranger Tides\" and Emmanuel Lombard in Robert Zemeckis' 2016 romantic drama \"Allied.\" But he remains best known for his TV roles. In 2013, he joined the third season of HBO's \"Game of Thrones,\" playing Cersei Lannister's (Lena Headey) mad scientist Qyburn (seen above). As th"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "הליהוק של אנטון לסר כאוליבנדר פורסם כבר ב-2025 (harrypotter.com); לא חדש"
   },
   {
    "cluster": "episode-titles-reveal",
    "found": "2026-12-23T14:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7153,7 +7239,9 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "HBO חשפה את שמות שני הפרקים הראשונים: \"הילד שנשאר בחיים\" ו\"מצנפת המיון\"",
+   "note": "הידיעה כבר באתר"
   }
  ],
  "dropped": [
