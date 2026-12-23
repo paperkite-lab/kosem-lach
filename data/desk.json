@@ -1,167 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "malfoy-advice",
-   "found": "2026-12-20T16:18+00:00",
-   "status": "dup",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "שחקן דראקו מטה עצה שקיבל מטום פלטון המקורי.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "malfoy-advice",
-    "title": "לוק פראט קיבל טיפים מדראקו המקורי לקראת סדרת הריאליטי של HBO",
-    "sum": "השחקן בן ה-15 לוק פראט, המגלם את דראקו מאלפוי בסדרת הטלוויזיה החדשה של HBO המתוכננת לעלות ביום חג המולד 2026, סיפר בראיון ל-Deadline על שיחה קצרה שקיים עם טום פלטון שגילם את הדמות בסרטים המקוריים. לדבריו, פלטון נמנע מלהשפיע על הפרשנות שלו לדמות והעניק לו מרחב לעצב את התפקיד בעצמו לצד עצות על שמירת זיכרונות מהצילומים. עוד ציין פראט כי גם כוכבים נוספים מהסרטים המקוריים הקפידו לא לייצר ציפיות מוגזמות.",
-    "ticker": "לוק פראט מספר על השיחה עם טום פלטון לקראת כניסתו לתפקיד דראקו מאלפוי ב-HBO",
-    "primary": "https://cwibc.co.id/en/lox-pratt-tom-felton-advice",
-    "check": "לוודא את תוכן הראיון המלא ב-Deadline ואת מועד עליית הסדרה המדויק."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "cwibc.co.id",
-     "url": "https://cwibc.co.id/en/lox-pratt-tom-felton-advice",
-     "title": "Lox Pratt Reveals Tom Felton's Advice for Harry Potter Role",
-     "published": "2026-12-19T03:27+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג"
-    },
-    {
-     "name": "Demokratis.co.id",
-     "url": "https://demokratis.co.id/en/lox-pratt-tom-felton-draco-advice",
-     "title": "Lox Pratt Reveals Tom Felton's Advice for Playing Draco Malfoy",
-     "published": "2026-12-19T03:25+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג"
-    }
-   ],
-   "embeds": [],
-   "note": "כפילות/כבר באתר או ידיעה משנית"
-  },
-  {
-   "cluster": "john-lithgow-rowling",
-   "found": "2026-12-20T17:29+00:00",
-   "status": "used",
-   "level": "ידיעה",
-   "scores": {
-    "new": 2,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "התייחסות ישירה של שחקן בסדרה לביקורת סביב רולינג.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "john-lithgow-rowling",
-    "title": "ג'ון לית'גו מבהיר: לא שקלתי לוותר על גילום דמבלדור",
-    "sum": "השחקן ג'ון לית'גו סיפר בריאיון לעיתון \"סאנדיי טיימס\", שצוטט באתר LADbible, כי מעולם לא שקל לפרוש מסדרת הטלוויזיה של \"הארי פוטר\" בעקבות הביקורת כלפי ג'יי. קיי. רולינג. לית'גו בן ה-81, שלוהק לתפקיד מנהל הוגוורטס אלבוס דמבלדור בעיבוד של HBO, ציין כי היו לו סיבות משכנעות בהרבה להסכים להצעה. הוא הדגיש את מחויבותו המלאה לפרויקט והוסיף כי בכוונתו לחיות לפחות עד גיל 90 כדי להמשיך ולגלם את הדמות לאורך כל עונות הסדרה.",
-    "ticker": "ג'ון לית'גו: לא שקלתי לוותר על תפקיד דמבלדור בסדרה בעקבות הביקורת על רולינג.",
-    "primary": "",
-    "check": "לאמת את הציטוטים המקוריים של ג'ון לית'גו מתוך הריאיון המלא בעיתון 'סאנדיי טיימס'."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "LADbible",
-     "url": "https://www.ladbible.com/entertainment/celebrity/john-lithgow-harry-potter-dumbledore-jk-rowling-609075-20261220",
-     "title": "John Lithgow said he never considered quitting Harry Potter show over JK Rowling backlash",
-     "published": "2026-12-20T14:05+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "excerpt": "ladbible homepage Home News UK US World Ireland Australia Science Crime Weather Entertainment Celebrity TV Film Music Gaming Netflix Disney Sport Technology Travel Lifestyle Money Originals FFS PRODUCTIONS Say Maaate to a Mate Daily Ladness UOKM8? FreeToBe Citizen Reef Videos Categories Home > Entertainment > Celebrity Published 14:05 20 Dec 2026 GMT John Lithgow said he never considered quitting Harry Potter show over JK Rowling backlash He said he had 'far more compelling' reasons to say yes to the TV show John Lithgow has said he plans to live until 90 so he can play Dumbledore all the way through the run for the new Harry Potter TV show. The 81-year-old actor has been cast as the Hogwarts headmaster in HBO's TV version of the stories about a boy who learns he's a wizard and goes to school. Speaking to The Sunday Times , he said he'd 'decided' he was going to live until he was at least 90 so he could play Dumbledore for the whole thing, and insisted that he is 'committed to it'. The show has come in for criticism over creator JK Rowling, with director of the first two Harry Potter movies Chris Columbus previously saying that he finds their legacy is now 'slightly tainted' . Lithgow said he saw reasons to turn down Harry Potter but decided to stay, explaining: \"Once I committed to it I committed to it. I simply felt there are reasons to say no to this, but the reasons to say yes were far, far more compelling.\" He said that he'd never met Rowling, who is an executive producer on the series, but would be 'interested' in doing so and said that 'genius is genius'. Lithgow has previously spoken on the backlash to taking the role of Dumbledore, telling The Sunday Times last year that 'no one complained' when he'd played Roald Dahl in Giant , since the author had been antisemitic, and he hadn't expected such criticism for appearing in Harry Potter . He'd shared that among those who'd been in touch with him over his casting was 'a very good friend' with a transgender daug",
-     "tier": "ב"
-    }
-   ],
-   "embeds": [],
-   "note": "אותו סיפור כמו לית'גו"
-  },
-  {
-   "cluster": "john-lithgow-backlash",
-   "found": "2026-12-20T20:16+00:00",
-   "status": "used",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "ג'ון לית'גו מגיב לראשונה ובאופן רשמי לביקורת הציבורית ולסערת רולינג סביב ליהוקו לדמבלדור.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "john-lithgow-backlash",
-    "title": "ג'ון לית'גו מצהיר שלא שקל לפרוש מהסדרה של HBO",
-    "sum": "השחקן ג'ון לית'גו, המגלם את פרופסור אלבוס דמבלדור בסדרת הטלוויזיה החדשה של HBO המבוססת על ספריה של ג'.ק. רולינג, הבהיר כי מעולם לא שקל לעזוב את הפרויקט עקב ביקורת. לדבריו, מרגע שהתחייב לתפקיד, הוא נשאר מחויב אליו לחלוטין. יוצרת הסדרה פרנצ'סקה גרדינר והשחקנים הנוספים, הכוללים את דומיניק מקלאפלין בתפקיד הארי פוטר, ערבלה סטנטון כהרמיוני גריינג'ר ואלייסטר סטאוט כרון וויזלי, נחשפו יחד עם הצצה מאחורי הקלעים לעונה הראשונה הנקראת הארי פוטר ואבן החכמים. הסדרה תעבד כל אחד משבעת הספרים לעונה נפרדת.",
-    "ticker": "ג'ון לית'גו מבהיר: לא שקלתי לעזוב את תפקיד דמבלדור בסדרת הארי פוטר של HBO",
-    "primary": "https://parade.com/news/john-lithgow-insists-never-considered-quitting-hbo-harry-potter-backlash-committed",
-    "check": "לוודא את גילו של השחקן ואת שמות יתר שחקני הליהוק הראשיים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Parade Magazine",
-     "url": "https://parade.com/news/john-lithgow-insists-never-considered-quitting-hbo-harry-potter-backlash-committed",
-     "title": "John Lithgow Insists He Never Considered Quitting HBO’s ‘Harry Potter’ Over Backlash: ‘Once I Committed to It, I Committed to It’",
-     "published": "2026-12-20T17:58+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "excerpt": "",
-     "tier": "ב"
-    },
-    {
-     "name": "Cinema Express",
-     "url": "https://www.cinemaexpress.com/english/news/2026/Dec/20/john-lithgow-on-hbos-harry-potter-there-was-this-brand-new-thread-of-harry-potter-that-had-never-been-dramatized",
-     "title": "John Lithgow on HBO's Harry Potter: 'There was this brand new thread of Harry Potter that had never been dramatized'",
-     "published": "2026-12-20T16:58+00:00",
-     "via": "גוגל חדשות",
-     "primary": true,
-     "stats": null,
-     "excerpt": "Copied The makers of HBO's Harry Potter have unveiled a behind-the-scenes look at the first season of the upcoming series, titled Harry Potter and the Philosopher’s Stone , based on the UK name of the eponymous novel. \"Being brought into this fabulous project took my breath away. Everybody was thrilled. There was this brand new thread of Harry Potter that had never been dramatized,\" said John Lithgow, who stars as Hogwarts' headmaster Professor Albus Dumbledore. Meanwhile, creator Francesca Gardiner, said, \"With a story that is so beloved, the stakes are pretty high, aren’t they? At every stage of my life, I have read and reread these books. So I’m a proper Potter nerd.\" She added, \"We get the opportunity to be inside the girls’ dormitories, be inside the staff room, peer around the corner a little bit at other characters that populate this world. It means that we can pull out little moments, little Easter eggs for the fans. I think I will look back and just be astonished. I was lucky enough to be a part of it.\" The cast of the series includes Dominic McLaughlin as Harry Potter, Arabella Stanton as Hermione Granger, Alastair Stout as Ron Weasley, Janet McTeer as Minerva McGonagall, Paapa Essiedu as Severus Snape, Nick Frost as Rubeus Hagrid, Rory Wilmot as Neville Longbottom, and Lox Pratt as Draco Malfoy. The upcoming series is set to premiere on JioHotstar on Christmas Day. View this post on Instagram A post shared by Harry Potter (@harrypotter)",
-     "tier": "ג"
-    },
-    {
-     "name": "Female First",
-     "url": "https://www.femalefirst.co.uk/celebrity/john-lithgow-confident-can-play-dumbledore-almost-90-1455482.html",
-     "title": "John Lithgow confident he can play Dumbledore until he's almost 90",
-     "published": "2026-12-20T20:01+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "excerpt": "John Lithgow is determined to \"make it\" to the end of the Harry Potter TV series. John Lithgow will be almmost 90 when Harry Potter finishes filming The veteran actor plays Hogwarts headmaster Albus Dumbledore in the new HBO adaptation of JK Rowling's beloved books, but at 81, he is considerably older than Richard Harris, who was 70 when he first appeared in the role in Harry Potter and the Philosopher's Stone, and Michael Gambon, who was 63 when he made his debut in the part after Harris passed away. However, neither John nor the producers have any doubts about his ability to pull off the demanding role in the series, which will feature one of the seven books per season. He told The Sunday Times' Culture magazine: \"Oh my God, I didn’t even know that. \"You pass 80 and you don’t get a lot of job offers. This takes me almost to the age of 90. I didn’t think, ‘I’ll never make it to that old.’ They had faith that I still had plenty of pep and all the skills I needed to learn all my lines and not bump into the furniture. \"Acting is plenty of exercise, and I swim and I walk. I just did four months on Broadway in the most taxing role of my career [playing Roald Dahl in Giant]. I lost 15lb — I was in amazing shape by the end of that. So I’m going to make it, I’ve just decided.\" Lead director Mark Mylod insisted: \"John Lithgow is going to outlive all of us.\" Showrunner Francesca Gardiner added: \"He’s so sprightly! \"I don’t know if you can see my boots. These are the same boots that Dumbledore wears. So he’s not only doing everything with complete gusto, he’s also doing it in slim high heels.\" In preparing for his performance, John has \"paid no attention\" to the versions of Dumbledore played by Harris and Gambon. He said: \"I saw the first half of the first film — that’s all I wanted to see. I didn’t want to be informed by them — Gambon is an idol of mine. We have the same birthday [19 October]. When I discovered that, I thought, ‘Whoa, there’s something here.’\" For the movies",
-     "tier": "ב"
-    },
-    {
-     "name": "AOL.com",
-     "url": "https://www.aol.com/articles/john-lithgow-stands-firm-commitment-175854000.html",
-     "title": "John Lithgow Stands Firm on Commitment to HBO’s ‘Harry Potter’ Series Amid Backlash",
-     "published": "2026-12-20T17:58+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "excerpt": "Home San Anto..., TX San Antonio, TX Local News Subscriptions Animals Entertainment Finance Food Games Health Home & Garden News Shopping Style Travel True Crime Back Finance Finance Banking Business News Estate & Retirement Planning Loans & Mortgages Back News News Business Lighter Side Politics Science & Tech Sports Weather Menu 24/7 Help For premium support please call: Sign in Mail 24/7 Help For premium support please call: Mail Sign in Home San Anto..., TX San Antonio, TX Local News Subscriptions Animals Entertainment Finance Food Games Health Home & Garden News Shopping Style Travel True Crime Back Finance Finance Banking Business News Estate & Retirement Planning Loans & Mortgages Back News News Business Lighter Side Politics Science & Tech Sports Weather Sign in Home San Anto..., TX San Antonio, TX Local News Subscriptions Animals Entertainment Finance Food Games Health Home & Garden News Shopping Style Travel True Crime Back Finance Finance Banking Business News Estate & Retirement Planning Loans & Mortgages Back News News Business Lighter Side Politics Science & Tech Sports Weather John Lithgow Stands Firm on Commitment to HBO’s ‘Harry Potter’ Series Amid Backlash 2 Share Gladys Altamarino Sun, December 20, 2026 at 5:58 PM UTC (Getty Images) John Lithgow has firmly dismissed reports that he considered leaving HBO’s forthcoming Harry Potter series. The 81-year-old actor, who stars as Albus Dumbledore in the series, addressed the speculation in an interview with The Sunday Times Culture , where he explained his reasons for joining the adaptation despite the controversy surrounding the franchise and author J.K. Rowling . “No. Once I committed to it, I committed to it,” Lithgow said when asked whether he had considered withdrawing. “I simply felt there are reasons to say no to this, but the reasons to say yes were far, far more compelling.” The actor also joked about his plans for the show’s lengthy production schedule. With the adaptation expected to span all",
-     "tier": "סינדיקציה"
-    }
-   ],
-   "embeds": [
-    {
-     "platform": "אינסטגרם",
-     "url": "https://www.instagram.com/reel/DhGR3dLRwc3",
-     "text": "View this post on Instagram A post shared by Harry Potter (@harrypotter)",
-     "account": "@harrypotter"
-    }
-   ],
-   "updated": "2026-12-20T23:49+00:00",
-   "note": "לית'גו – ממתין לאישור (21.12)"
-  },
-  {
    "cluster": "johnny-flynn-lucius",
    "found": "2026-12-20T20:16+00:00",
    "status": "skipped",
@@ -4734,6 +4573,137 @@
    "opened": "חיפוש (2 חיפושים, כולל extended)"
   },
   {
+   "cluster": "times_set_visit",
+   "found": "2026-12-20T04:26+00:00",
+   "status": "skipped",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "כתבת שטח מקיפה ומאחורי הקלעים של 'הטיימס' מסט הצילומים של הסדרה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "times_set_visit",
+    "title": "הצצה מאחורי הקלעים: כתב הטיימס ביקר בסט סדרת הארי פוטר",
+    "sum": "כתב עיתון הטיימס ביקר מאחורי הקלעים של צילומי סדרת הארי פוטר של HBO ונפגש עם כוכבי ההפקה, כך לפי דיווח שפורסם בעיתון. הדיווח מזכיר בין היתר את השחקן ג'ון לית'גו בהקשר לעבודה על הפרויקט הטלוויזיוני. הביקור מעניק מבט ראשון ומסקרן אל תוך תהליך ההפקה המתמשך של העיבוד המחודש.",
+    "ticker": "ביקור ראשון מאחורי הקלעים: כתב עיתון הטיימס סייר על סט סדרת הארי פוטר",
+    "primary": "https://www.thetimes.com/culture/tv-radio/article/hbo-harry-potter-john-lithgow-5bb232rjc",
+    "check": "לבדוק איזה תפקיד מיוחס לג'ון לית'גו ואילו שחקנים נוספים התראיינו בכתבה המלאה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Times",
+     "url": "https://www.thetimes.com/culture/tv-radio/article/hbo-harry-potter-john-lithgow-5bb232rjc",
+     "title": "I went behind the scenes with the stars of the Harry Potter TV series",
+     "published": "2026-12-19T22:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א"
+    },
+    {
+     "name": "The Leaky Cauldron",
+     "url": "https://www.the-leaky-cauldron.org/2026/12/22/come-onto-platform-9-%c2%be-with-us-and-get-sorted-in-the-great-hall/",
+     "title": "HBO Max invited Leaky to set of new Harry Potter series. Come onto Platform 9 ¾ with us and get sorted in The Great Hall!",
+     "published": "2026-12-22T17:18+00:00",
+     "via": "הזנת האתר",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "I have been so eager to show you more of Harry’s magical and Muggle worlds as envisioned for the HBO Original Series. I had a sneak preview when HBO Max invited me to visit the set at Warner Bros. Studios Leavesden to see producers, designers, costumers, and prop makers at work, and to watch a scene being filmed (more about that soon). I tried to capture details from that amazing day in photos and videos so I can take you behind the scenes with me for an exclusive sneak peek before the series debuts on HBO Max on Christmas Day . Recall from my previous post about my set visit that I was honoured and thrilled that HBO was giving Leaky this opportunity, but I was also sceptical that the series could re-create the magical world for television. I went in with the cynical attitude that it would take a lot to convince me and left at the end of the day blibbering more than a humdinger. I cried as I rode the Hogwarts Express and nearly dissolved into hysterics as I stepped through the brick wall behind The Leaky Cauldron and saw Diagon Alley for the first time. I’ve been on movie sets; this felt like being in the magical world. It’s a convincing enough Magical Potemkin Village to fool Catherine the Great! Platform 9 ¾ could have been one of the easier sets to envision because, except for the unusual way you get onto it, it’s a bog standard train platform. Except the HBO version takes it to another level with its attention to detail. Every sign, tile, and trolley provides an opportunity to represent the quirkiness of the magical world, and its connection to nature and place. I hope, as the platform scenes unfold in the series, that the camera captures these details. But there are so many delightful and satisfying touches that I want to show some of them to you now . Look at the trolleys! I walked the entire platform and perused the contents of each trolley because the period details in the luggage were charming. The shoes, clothes, books, shopping bags from stores both Muggl"
+    },
+    {
+     "name": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/article/harry-potter-set-secrets-how-hbo-spent-millions-to-make-hogwarts-diagon-alley-and-even-hedwig-the-owl-feel-more-real-than-ever-183306189.html",
+     "title": "'Harry Potter' set secrets: How HBO spent millions to make Hogwarts, Diagon Alley and even Hedwig the owl feel more 'real' than ever",
+     "published": "2026-12-22T18:33+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "סינדיקציה",
+     "excerpt": "We still don't know if HBO's new Harry Potter series, which debuts on Christmas Day, will be a hit or a dud. But we do know this: the show's version of Hogwarts, and Diagon Alley, and Gringotts — and even Harry's pet owl Hedwig — are going to look very, very expensive. Fans have been questioning the existence of HBO's reboot ever since it was first announced. The last Harry Potter movie was released in 2011, and all eight installments starring Daniel Radcliffe, Emma Watson and Rupert Grint are still popular and beloved today. Why bother with a TV remake? (Other than to make more money, of course.) The show's creators have floated various justifications. With full seasons devoted to each of J.K. Rowling's books, the HBO series will be more comprehensive than its cinematic counterpart. Nineties nostalgia — a Nirvana tour poster \" plastered on a pillar outside the Leaky Cauldron ,\" for instance — will make Harry's story \"feel just like it did when I read it when I was thirteen,\" as showrunner Francesca Gardiner recently put it. Viewers will even get a glimpse of Professor Minerva McGonagall's private life. \"There's lots of scenes that aren't in the books,\" Janet McTeer, the actor who plays the head of Gryffindor House, told Radio Times . \"Because otherwise why would you do it again?\" Mark Mylod, the lead director and an executive producer on Harry Potter and the Philosopher's Stone . But perhaps the most compelling reason to remake — and ultimately, rewatch — Harry Potter is that this time, HBO has gone to previously unthinkable lengths to ensure that everything we see onscreen looks like it actually exists. While CGI (computer-generated imagery) is still part of the equation , as it was in the original movies, the new series leans more on makeup, animatronics, in-camera practical effects and maniacally detailed sets in an effort to minimize the amount of AI magic involved — and to make Harry's magic feel more real as a result. You like world-building? HBO has literall"
+    },
+    {
+     "name": "The-Leaky-Cauldron.org",
+     "url": "http://www.the-leaky-cauldron.org/2026/12/22/come-onto-platform-9-%C2%BE-with-us-and-get-sorted-in-the-great-hall/",
+     "title": "Come onto Platform 9 ¾ with us and get sorted in The Great Hall!",
+     "published": "2026-12-22T17:21+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "I have been so eager to show you more of Harry’s magical and Muggle worlds as envisioned for the HBO Original Series. I had a sneak preview when HBO Max invited me to visit the set at Warner Bros. Studios Leavesden to see producers, designers, costumers, and prop makers at work, and to watch a scene being filmed (more about that soon). I tried to capture details from that amazing day in photos and videos so I can take you behind the scenes with me for an exclusive sneak peek before the series debuts on HBO Max on Christmas Day . Recall from my previous post about my set visit that I was honoured and thrilled that HBO was giving Leaky this opportunity, but I was also sceptical that the series could re-create the magical world for television. I went in with the cynical attitude that it would take a lot to convince me and left at the end of the day blibbering more than a humdinger. I cried as I rode the Hogwarts Express and nearly dissolved into hysterics as I stepped through the brick wall behind The Leaky Cauldron and saw Diagon Alley for the first time. I’ve been on movie sets; this felt like being in the magical world. It’s a convincing enough Magical Potemkin Village to fool Catherine the Great! Platform 9 ¾ could have been one of the easier sets to envision because, except for the unusual way you get onto it, it’s a bog standard train platform. Except the HBO version takes it to another level with its attention to detail. Every sign, tile, and trolley provides an opportunity to represent the quirkiness of the magical world, and its connection to nature and place. I hope, as the platform scenes unfold in the series, that the camera captures these details. But there are so many delightful and satisfying touches that I want to show some of them to you now . Look at the trolleys! I walked the entire platform and perused the contents of each trolley because the period details in the luggage were charming. The shoes, clothes, books, shopping bags from stores both Muggl"
+    }
+   ],
+   "embeds": [],
+   "updated": "2026-12-22T23:57+00:00",
+   "note": "אין עובדה חדשה שלא באתר מעבר למה שהוצע בסיפור child-welfare-rules (בית הספר בסט)",
+   "opened": "חיפוש; כתבת הטיימס בחומת תשלום, נקראה כתבת הביקור בסט של The Independent"
+  },
+  {
+   "cluster": "child-welfare-rules",
+   "found": "2026-12-22T04:32+00:00",
+   "status": "used",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "פרטים חדשים ומעניינים על תנאי ההעסקה ובית הספר לילדים על הסט.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "child-welfare-rules",
+    "title": "הגנה על הילדים: חוקי העבודה המחמירים בצילומי הארי פוטר",
+    "sum": "הפקת סדרת הטלוויזיה של HBO קבעה נהלים מחמירים להגנה על השחקנים הצעירים, ובהם דרישה מאנשי הצוות לשמור על טון רגוע ולהימנע מציניות. שלט שהוצב בחדר האוכל של אנשי הצוות מבהיר כי אין לתת יחס מועדף לאף שחקן וכי אין לנהוג בגינוני כוכבות על הסט. ההפקה, המנוהלת בידי פרנצ'סקה גרדינר ומארק מיילוד, נערכת להתחייבות ארוכת טווח של עשור ומקימה גם בית ספר ייעודי באתר הצילומים כדי לשמור על שגרת חייהם של דומיניק מקלפלין (הארי פוטר), אלסטייר סטאוט (רון וויזלי) ואראבלה סטנטון (הרמיוני גריינג'ר). גם השחקן ניק פרוסט, המגלם את רובאוס האגריד, ציין את גודל האחריות בעבודה מול ילדים שחייהם עומדים להשתנות בעקבות ההשתתפות בסדרה.",
+    "ticker": "חוקים נוקשים על סט הארי פוטר של HBO: הצוות הונחה לשמור על רוגע ולהימנע מסרקזם",
+    "primary": "",
+    "check": "לוודא את מקור השלט בחדר האוכל ואת הדיווח על הקמת בית הספר על הסט בטרם פרסום"
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "KarloBag.eu",
+     "url": "https://karlobag.eu/en/entertainment/new-harry-potter-tv-series-introduces-strict-child-welfare-rules-and-an-on-set-s-pz66i/",
+     "title": "New Harry Potter TV Series Introduces Strict Child Welfare Rules and an On-Set School for Young Actors",
+     "published": "2026-12-21T21:29+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": ""
+    },
+    {
+     "name": "Netflix Junkie",
+     "url": "https://www.netflixjunkie.com/hollywood-news-hbos-harry-potter-series-enforces-strict-child-welfare-rules-to-protect-its-young-cast/",
+     "title": "HBO’s ‘Harry Potter’ Series Enforces Strict Child Welfare Rules to Protect Its Young Cast",
+     "published": "2026-12-21T18:18+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Caption: Finding Harry: The Craft Behind the Magic Credits: HBO There is a particular kind of magic in watching a child discover Hogwarts for the first time. Making that experience, however, is considerably less whimsical when the same child is expected to spend years growing up on a television set. HBO's new Harry Potter adaptation has a young cast at the centre of an unusually long production commitment, and the people behind it know that building a wizarding world comes with responsibilities beyond getting the spells right, but childhood, after all, cannot be put on hold for the sake of it. With a decade-long commitment looming, HBO is making the wellbeing of its youngest performers part of the production's blueprint. The new Harry Potter series arrives under HBO's leadership, with Casey Bloys overseeing the network's ambitious commitment and Francesca Gardiner and Mark Mylod steering the creative operation. J.K. Rowling remains an executive producer, has advised on the scripts and approved the showrunners, although Mylod says she has largely left the team to its work. Meanwhile, it has come to everyone's attention that the production has put child welfare firmly on the agenda, creating an environment where the young actors are not simply treated as another department on the call sheet. Caption: Harry Potter Credits: Lara Cornell/HBO Around 300 children playing Hogwarts pupils are educated at a purpose-built school on the Leavesden lot, while the crew has been instructed to maintain a calm, respectful atmosphere around them. Notices such as one on a wall of the Crooked Broomsticks staff canteen remind them to avoid sarcasm and special treatment ( via Daily Mail ). The safeguards are practical with a larger importance at work: to let these children be children despite the global franchise they have set out to revive. 3 Reasons HBO’s ‘Harry Potter’ Is Worth Another Trip to Hogwarts The real challenge is keeping Hogwarts running without asking its young residents to"
+    },
+    {
+     "name": "UNILAD",
+     "url": "https://www.unilad.com/film-and-tv/news/harry-potter-child-stars-set-rules-353668-20261221",
+     "title": "HBO's Harry Potter reboot enforced strict rules to protect child stars as crew told to 'avoid sarcasm' on set",
+     "published": "2026-12-21T20:50+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "The production has gone to considerable lengths to create a safe environment for its youngest performers HBO's new Harry Potter series has introduced specific rules for crew members working alongside its young cast, with staff instructed to maintain a calm atmosphere and avoid sarcasm on set. The production has made the welfare of its youngest performers a priority as a new generation of actors prepares to take on some of the most recognizable roles in film and television . A notice displayed in the Crooked Broomsticks staff canteen sets out the expectations for employees, telling them to 'keep a calm tone always' and 'avoid sarcasm'. It also states there should be 'no stars, no deference and no special treatment'. The measures come as Dominic McLaughlin, Alastair Stout and Arabella Stanton step into the roles previously made famous by Daniel Radcliffe , Rupert Grint, and Emma Watson . McLaughlin, 14, plays Harry Potter , while Stout, 12, takes on Ron Weasley and Stanton, also 12, portrays Hermione Granger. Nick Frost, who plays Hagrid in the upcoming adaptation, has also spoken about the responsibility of working with children whose lives could be transformed by the experience. Speaking to The Times , he said: \"You've got to look after these children because their lives are going to change for ever.\" He added that his position as a more experienced actor meant he had a responsibility to speak up for the young performers when necessary. \"If I can use my seniority on the set to say to Mark, 'Hey, can we do another take?' then I owe Dom that,\" he explained. Harry Potter 's child welfare measures also extend to education, with director Mark Mylod revealing that the 300 children playing Hogwarts pupils are taught at a school built on the filming site. According to Mylod, the school recently received an 'extraordinarily complimentary' Ofsted report. Arriving nearly 30 years after JK Rowling published the first Harry Potter book, the new television adaptation is set to in"
+    }
+   ],
+   "embeds": [],
+   "note": "אושר ופורסם 23.12, 11:27",
+   "opened": "https://newswav.com/article/inside-hbo-s-epic-harry-potter-series-i-knew-this-project-would-swallow-me-A2612_F5kt33 (The Independent)"
+  },
+  {
    "cluster": "cast-interviews",
    "found": "2026-12-18T02:41+00:00",
    "status": "new",
@@ -5107,77 +5077,6 @@
     }
    ],
    "updated": "2026-12-22T19:36+00:00"
-  },
-  {
-   "cluster": "times_set_visit",
-   "found": "2026-12-20T04:26+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "כתבת שטח מקיפה ומאחורי הקלעים של 'הטיימס' מסט הצילומים של הסדרה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "times_set_visit",
-    "title": "הצצה מאחורי הקלעים: כתב הטיימס ביקר בסט סדרת הארי פוטר",
-    "sum": "כתב עיתון הטיימס ביקר מאחורי הקלעים של צילומי סדרת הארי פוטר של HBO ונפגש עם כוכבי ההפקה, כך לפי דיווח שפורסם בעיתון. הדיווח מזכיר בין היתר את השחקן ג'ון לית'גו בהקשר לעבודה על הפרויקט הטלוויזיוני. הביקור מעניק מבט ראשון ומסקרן אל תוך תהליך ההפקה המתמשך של העיבוד המחודש.",
-    "ticker": "ביקור ראשון מאחורי הקלעים: כתב עיתון הטיימס סייר על סט סדרת הארי פוטר",
-    "primary": "https://www.thetimes.com/culture/tv-radio/article/hbo-harry-potter-john-lithgow-5bb232rjc",
-    "check": "לבדוק איזה תפקיד מיוחס לג'ון לית'גו ואילו שחקנים נוספים התראיינו בכתבה המלאה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Times",
-     "url": "https://www.thetimes.com/culture/tv-radio/article/hbo-harry-potter-john-lithgow-5bb232rjc",
-     "title": "I went behind the scenes with the stars of the Harry Potter TV series",
-     "published": "2026-12-19T22:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "א"
-    },
-    {
-     "name": "The Leaky Cauldron",
-     "url": "https://www.the-leaky-cauldron.org/2026/12/22/come-onto-platform-9-%c2%be-with-us-and-get-sorted-in-the-great-hall/",
-     "title": "HBO Max invited Leaky to set of new Harry Potter series. Come onto Platform 9 ¾ with us and get sorted in The Great Hall!",
-     "published": "2026-12-22T17:18+00:00",
-     "via": "הזנת האתר",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "I have been so eager to show you more of Harry’s magical and Muggle worlds as envisioned for the HBO Original Series. I had a sneak preview when HBO Max invited me to visit the set at Warner Bros. Studios Leavesden to see producers, designers, costumers, and prop makers at work, and to watch a scene being filmed (more about that soon). I tried to capture details from that amazing day in photos and videos so I can take you behind the scenes with me for an exclusive sneak peek before the series debuts on HBO Max on Christmas Day . Recall from my previous post about my set visit that I was honoured and thrilled that HBO was giving Leaky this opportunity, but I was also sceptical that the series could re-create the magical world for television. I went in with the cynical attitude that it would take a lot to convince me and left at the end of the day blibbering more than a humdinger. I cried as I rode the Hogwarts Express and nearly dissolved into hysterics as I stepped through the brick wall behind The Leaky Cauldron and saw Diagon Alley for the first time. I’ve been on movie sets; this felt like being in the magical world. It’s a convincing enough Magical Potemkin Village to fool Catherine the Great! Platform 9 ¾ could have been one of the easier sets to envision because, except for the unusual way you get onto it, it’s a bog standard train platform. Except the HBO version takes it to another level with its attention to detail. Every sign, tile, and trolley provides an opportunity to represent the quirkiness of the magical world, and its connection to nature and place. I hope, as the platform scenes unfold in the series, that the camera captures these details. But there are so many delightful and satisfying touches that I want to show some of them to you now . Look at the trolleys! I walked the entire platform and perused the contents of each trolley because the period details in the luggage were charming. The shoes, clothes, books, shopping bags from stores both Muggl"
-    },
-    {
-     "name": "Yahoo",
-     "url": "https://www.yahoo.com/entertainment/tv/article/harry-potter-set-secrets-how-hbo-spent-millions-to-make-hogwarts-diagon-alley-and-even-hedwig-the-owl-feel-more-real-than-ever-183306189.html",
-     "title": "'Harry Potter' set secrets: How HBO spent millions to make Hogwarts, Diagon Alley and even Hedwig the owl feel more 'real' than ever",
-     "published": "2026-12-22T18:33+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "סינדיקציה",
-     "excerpt": "We still don't know if HBO's new Harry Potter series, which debuts on Christmas Day, will be a hit or a dud. But we do know this: the show's version of Hogwarts, and Diagon Alley, and Gringotts — and even Harry's pet owl Hedwig — are going to look very, very expensive. Fans have been questioning the existence of HBO's reboot ever since it was first announced. The last Harry Potter movie was released in 2011, and all eight installments starring Daniel Radcliffe, Emma Watson and Rupert Grint are still popular and beloved today. Why bother with a TV remake? (Other than to make more money, of course.) The show's creators have floated various justifications. With full seasons devoted to each of J.K. Rowling's books, the HBO series will be more comprehensive than its cinematic counterpart. Nineties nostalgia — a Nirvana tour poster \" plastered on a pillar outside the Leaky Cauldron ,\" for instance — will make Harry's story \"feel just like it did when I read it when I was thirteen,\" as showrunner Francesca Gardiner recently put it. Viewers will even get a glimpse of Professor Minerva McGonagall's private life. \"There's lots of scenes that aren't in the books,\" Janet McTeer, the actor who plays the head of Gryffindor House, told Radio Times . \"Because otherwise why would you do it again?\" Mark Mylod, the lead director and an executive producer on Harry Potter and the Philosopher's Stone . But perhaps the most compelling reason to remake — and ultimately, rewatch — Harry Potter is that this time, HBO has gone to previously unthinkable lengths to ensure that everything we see onscreen looks like it actually exists. While CGI (computer-generated imagery) is still part of the equation , as it was in the original movies, the new series leans more on makeup, animatronics, in-camera practical effects and maniacally detailed sets in an effort to minimize the amount of AI magic involved — and to make Harry's magic feel more real as a result. You like world-building? HBO has literall"
-    },
-    {
-     "name": "The-Leaky-Cauldron.org",
-     "url": "http://www.the-leaky-cauldron.org/2026/12/22/come-onto-platform-9-%C2%BE-with-us-and-get-sorted-in-the-great-hall/",
-     "title": "Come onto Platform 9 ¾ with us and get sorted in The Great Hall!",
-     "published": "2026-12-22T17:21+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "I have been so eager to show you more of Harry’s magical and Muggle worlds as envisioned for the HBO Original Series. I had a sneak preview when HBO Max invited me to visit the set at Warner Bros. Studios Leavesden to see producers, designers, costumers, and prop makers at work, and to watch a scene being filmed (more about that soon). I tried to capture details from that amazing day in photos and videos so I can take you behind the scenes with me for an exclusive sneak peek before the series debuts on HBO Max on Christmas Day . Recall from my previous post about my set visit that I was honoured and thrilled that HBO was giving Leaky this opportunity, but I was also sceptical that the series could re-create the magical world for television. I went in with the cynical attitude that it would take a lot to convince me and left at the end of the day blibbering more than a humdinger. I cried as I rode the Hogwarts Express and nearly dissolved into hysterics as I stepped through the brick wall behind The Leaky Cauldron and saw Diagon Alley for the first time. I’ve been on movie sets; this felt like being in the magical world. It’s a convincing enough Magical Potemkin Village to fool Catherine the Great! Platform 9 ¾ could have been one of the easier sets to envision because, except for the unusual way you get onto it, it’s a bog standard train platform. Except the HBO version takes it to another level with its attention to detail. Every sign, tile, and trolley provides an opportunity to represent the quirkiness of the magical world, and its connection to nature and place. I hope, as the platform scenes unfold in the series, that the camera captures these details. But there are so many delightful and satisfying touches that I want to show some of them to you now . Look at the trolleys! I walked the entire platform and perused the contents of each trolley because the period details in the luggage were charming. The shoes, clothes, books, shopping bags from stores both Muggl"
-    }
-   ],
-   "embeds": [],
-   "updated": "2026-12-22T23:57+00:00",
-   "note": "אין עובדה חדשה שלא באתר מעבר למה שהוצע בסיפור child-welfare-rules (בית הספר בסט)",
-   "opened": "חיפוש; כתבת הטיימס בחומת תשלום, נקראה כתבת הביקור בסט של The Independent"
   },
   {
    "cluster": "rowling_backlash",
@@ -5635,66 +5534,6 @@
    ],
    "embeds": [],
    "updated": "2026-12-22T23:57+00:00"
-  },
-  {
-   "cluster": "child-welfare-rules",
-   "found": "2026-12-22T04:32+00:00",
-   "status": "used",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "פרטים חדשים ומעניינים על תנאי ההעסקה ובית הספר לילדים על הסט.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "child-welfare-rules",
-    "title": "הגנה על הילדים: חוקי העבודה המחמירים בצילומי הארי פוטר",
-    "sum": "הפקת סדרת הטלוויזיה של HBO קבעה נהלים מחמירים להגנה על השחקנים הצעירים, ובהם דרישה מאנשי הצוות לשמור על טון רגוע ולהימנע מציניות. שלט שהוצב בחדר האוכל של אנשי הצוות מבהיר כי אין לתת יחס מועדף לאף שחקן וכי אין לנהוג בגינוני כוכבות על הסט. ההפקה, המנוהלת בידי פרנצ'סקה גרדינר ומארק מיילוד, נערכת להתחייבות ארוכת טווח של עשור ומקימה גם בית ספר ייעודי באתר הצילומים כדי לשמור על שגרת חייהם של דומיניק מקלפלין (הארי פוטר), אלסטייר סטאוט (רון וויזלי) ואראבלה סטנטון (הרמיוני גריינג'ר). גם השחקן ניק פרוסט, המגלם את רובאוס האגריד, ציין את גודל האחריות בעבודה מול ילדים שחייהם עומדים להשתנות בעקבות ההשתתפות בסדרה.",
-    "ticker": "חוקים נוקשים על סט הארי פוטר של HBO: הצוות הונחה לשמור על רוגע ולהימנע מסרקזם",
-    "primary": "",
-    "check": "לוודא את מקור השלט בחדר האוכל ואת הדיווח על הקמת בית הספר על הסט בטרם פרסום"
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "KarloBag.eu",
-     "url": "https://karlobag.eu/en/entertainment/new-harry-potter-tv-series-introduces-strict-child-welfare-rules-and-an-on-set-s-pz66i/",
-     "title": "New Harry Potter TV Series Introduces Strict Child Welfare Rules and an On-Set School for Young Actors",
-     "published": "2026-12-21T21:29+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    },
-    {
-     "name": "Netflix Junkie",
-     "url": "https://www.netflixjunkie.com/hollywood-news-hbos-harry-potter-series-enforces-strict-child-welfare-rules-to-protect-its-young-cast/",
-     "title": "HBO’s ‘Harry Potter’ Series Enforces Strict Child Welfare Rules to Protect Its Young Cast",
-     "published": "2026-12-21T18:18+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Caption: Finding Harry: The Craft Behind the Magic Credits: HBO There is a particular kind of magic in watching a child discover Hogwarts for the first time. Making that experience, however, is considerably less whimsical when the same child is expected to spend years growing up on a television set. HBO's new Harry Potter adaptation has a young cast at the centre of an unusually long production commitment, and the people behind it know that building a wizarding world comes with responsibilities beyond getting the spells right, but childhood, after all, cannot be put on hold for the sake of it. With a decade-long commitment looming, HBO is making the wellbeing of its youngest performers part of the production's blueprint. The new Harry Potter series arrives under HBO's leadership, with Casey Bloys overseeing the network's ambitious commitment and Francesca Gardiner and Mark Mylod steering the creative operation. J.K. Rowling remains an executive producer, has advised on the scripts and approved the showrunners, although Mylod says she has largely left the team to its work. Meanwhile, it has come to everyone's attention that the production has put child welfare firmly on the agenda, creating an environment where the young actors are not simply treated as another department on the call sheet. Caption: Harry Potter Credits: Lara Cornell/HBO Around 300 children playing Hogwarts pupils are educated at a purpose-built school on the Leavesden lot, while the crew has been instructed to maintain a calm, respectful atmosphere around them. Notices such as one on a wall of the Crooked Broomsticks staff canteen remind them to avoid sarcasm and special treatment ( via Daily Mail ). The safeguards are practical with a larger importance at work: to let these children be children despite the global franchise they have set out to revive. 3 Reasons HBO’s ‘Harry Potter’ Is Worth Another Trip to Hogwarts The real challenge is keeping Hogwarts running without asking its young residents to"
-    },
-    {
-     "name": "UNILAD",
-     "url": "https://www.unilad.com/film-and-tv/news/harry-potter-child-stars-set-rules-353668-20261221",
-     "title": "HBO's Harry Potter reboot enforced strict rules to protect child stars as crew told to 'avoid sarcasm' on set",
-     "published": "2026-12-21T20:50+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "The production has gone to considerable lengths to create a safe environment for its youngest performers HBO's new Harry Potter series has introduced specific rules for crew members working alongside its young cast, with staff instructed to maintain a calm atmosphere and avoid sarcasm on set. The production has made the welfare of its youngest performers a priority as a new generation of actors prepares to take on some of the most recognizable roles in film and television . A notice displayed in the Crooked Broomsticks staff canteen sets out the expectations for employees, telling them to 'keep a calm tone always' and 'avoid sarcasm'. It also states there should be 'no stars, no deference and no special treatment'. The measures come as Dominic McLaughlin, Alastair Stout and Arabella Stanton step into the roles previously made famous by Daniel Radcliffe , Rupert Grint, and Emma Watson . McLaughlin, 14, plays Harry Potter , while Stout, 12, takes on Ron Weasley and Stanton, also 12, portrays Hermione Granger. Nick Frost, who plays Hagrid in the upcoming adaptation, has also spoken about the responsibility of working with children whose lives could be transformed by the experience. Speaking to The Times , he said: \"You've got to look after these children because their lives are going to change for ever.\" He added that his position as a more experienced actor meant he had a responsibility to speak up for the young performers when necessary. \"If I can use my seniority on the set to say to Mark, 'Hey, can we do another take?' then I owe Dom that,\" he explained. Harry Potter 's child welfare measures also extend to education, with director Mark Mylod revealing that the 300 children playing Hogwarts pupils are taught at a school built on the filming site. According to Mylod, the school recently received an 'extraordinarily complimentary' Ofsted report. Arriving nearly 30 years after JK Rowling published the first Harry Potter book, the new television adaptation is set to in"
-    }
-   ],
-   "embeds": [],
-   "note": "אושר ופורסם 23.12, 11:27",
-   "opened": "https://newswav.com/article/inside-hbo-s-epic-harry-potter-series-i-knew-this-project-would-swallow-me-A2612_F5kt33 (The Independent)"
   },
   {
    "cluster": "hasbro-action-figures",
@@ -6924,20 +6763,15 @@
    },
    "why": "סרטון תגובות קצר מקרנת הבכורה בלוס אנג'לס לקראת העלייה למסך.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "alittlemagicbeforechristmashearsomereactionsfromourlosangelesscreening",
-    "level": "דואר",
-    "sources": [
-     {
-      "source": "@harrypotter (אינסטגרם)",
-      "link": "https://www.instagram.com/p/DhR5lKBEXwl/",
-      "title": "A little magic before Christmas. ✨ Hear some reactions from our Los Angeles screening!",
-      "text": "A little magic before Christmas. ✨ Hear some reactions from our Los Angeles screening!\n\nThe HBO Original Series Harry Potter and the Philosopher’s Stone premieres Christmas morning on HBO Max. #HarryPotterHBO #HPCountdown",
-      "embeds": []
-     }
-    ]
+    "title": "עמוד האינסטגרם הרשמי משתף תגובות מהקרנת הבכורה בלוס אנג'לס",
+    "sum": "חשבון האינסטגרם הרשמי של הארי פוטר (@harrypotter) פרסם סרטון המציג תגובות של צופים מתוך הקרנה מוקדמת שנערכה בלוס אנג'לס. המעריצים מקבלים הצצה ראשונה לרשמים מהעיבוד הטלוויזיוני של HBO עוד לפני עלייתו הרשמית למסכים. על פי הפוסט, הסדרה \"הארי פוטר ואבן החכמים\" תעלה לשידור בשירות HBO Max בבוקר חג המולד.",
+    "ticker": "עמוד האינסטגרם הרשמי הציג תגובות צופים מהקרנת הבכורה בלוס אנג'לס",
+    "primary": "https://www.instagram.com/p/DhR5lKBEXwl/",
+    "check": "לוודא את מועד ושעת העלייה של הסדרה לצפייה בישראל במקביל לשידור ב-HBO Max."
    },
+   "_material": null,
    "sources": [
     {
      "name": "@harrypotter (אינסטגרם)",
@@ -6969,20 +6803,15 @@
    },
    "why": "ניתוח מעניין על האופן שבו דור ה-Z יקבל את סדרת הפנטזיה החדשה בעידן הרשתות.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "harrypotterreturnsintheageofreelsandaiwillgenzandgenalphalovehogwartslikewemille",
-    "level": "ידיעה",
-    "sources": [
-     {
-      "source": "The Statesman",
-      "link": "https://www.thestatesman.com/entertainment/harry-potter-returns-in-the-age-of-reels-and-ai-will-gen-z-and-gen-alpha-love-hogwarts-like-we-millennials-did-1503677611.html",
-      "title": "Harry Potter returns in the age of reels and AI: Will Gen Z and Gen Alpha love Hogwarts like we millennials did?",
-      "text": "The release of the Harry Potter series is just a few days away, and Millennials seem to be the most excited. However, other generations might feel somewhat disconnected from the concepts of flying keys, broomsticks, a villain without a nose, and the story of “the boy who lived”. When Harry Potter first introduced readers to Hogwarts, magic seemed to exist in a world that children could only imagine. The books became a phenomenon, followed by films that turned the fictional wizarding world into a visual experience for millions. For an entire generation growing up in the late 1990s and early 2000s, Harry Potter was more than a successful fantasy franchise. It became part of childhood. But as HBO prepares to bring the wizarding world back with a new television adaptation, there is a question that deserves attention: Will children growing up in the age of Instagram Reels, YouTube Shorts, artificial intelligence and endless streaming content connect with Harry Potter in the same way their parents did? The challenge facing the makers is not simply finding actors who can play Harry, Ron and Hermione. It is introducing a familiar magical world to an audience whose relationship with enterta",
-      "embeds": []
-     }
-    ]
+    "title": "ב-The Statesman בוחנים אם הדור הצעיר יתחבר לסדרה של HBO",
+    "sum": "לפי דיווח ב-The Statesman, ימים ספורים לפני עליית הסדרה של HBO עולה השאלה האם צופי דור ה-Z ודור האלפא יתחברו לעולם הקוסמים כפי שעשו בני דור המילניום. עבור קהילת המעריצים מדובר במבחן משמעותי, שכן בניגוד לספרים ולסרטים שעיצבו את שנות ה-90 והאלפיים, הסדרה נכנסת לעידן של סרטוני רשת קצרים, בינה מלאכותית ושירותי סטרימינג רבים. בדיווח מציינים כי האתגר המרכזי אינו רק ליהוק השחקנים להארי, רון והרמיוני, אלא הנגשת עולם הקסמים לקהל צעיר שהרגלי הצפייה שלו שונים לחלוטין.",
+    "ticker": "לפי דיווח ב-The Statesman: האם הדור הצעיר יתחבר לסדרת הארי פוטר החדשה?",
+    "primary": "",
+    "check": "לוודא אם HBO פרסמה התייחסות רשמית לאסטרטגיית הפנייה לקהל צעיר או לדור האלפא."
    },
+   "_material": null,
    "sources": [
     {
      "name": "The Statesman",
@@ -7010,20 +6839,15 @@
    },
    "why": "כתבת תיירות ולוקיישנים בריטיים לרגל עליית הסדרה בחג המולד.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "harrypotterinspiredbreaksintheukfromcharmingriversidetownstocoastalvillages",
-    "level": "ידיעה",
-    "sources": [
-     {
-      "source": "Daily Express",
-      "link": "https://www.express.co.uk/travel/uk/2276274/harry-potter-inspired-UK-breaks",
-      "title": "Harry Potter-inspired breaks in the UK - from charming riverside towns to coastal villages",
-      "text": "It's been more than 20 years since the first Harry Potter film was released, and each year the franchise remains a Christmas staple across UK households, thanks to snowy Hogwarts scenes. Yet it's poised for further popularity during the festive period, as the new, highly anticipated HBO series will premiere on Christmas Day this year. With millions of Brits expected to sit down on December 25 to watch the magic unfold in the eagerly awaited Harry Potter series, adapted from J.K. Rowling's beloved books, it's sure to prompt thoughts of visiting some of the show's filming locations. Even more so when a vast number of scenes from the original movies and the new series have been filmed right here in the UK, and they make for a charming weekend escape or midweek break. From settlements found in Yorkshire, Cornwall and Wiltshire, these UK destinations are truly whimsical, and it's easy to see why they served as major backdrops for the wizarding world. Potterheads can wander the frozen-in-time streets lined by medieval buildings and cosy pubs, explore enchanting woodland with winding rivers, or spend time along the stretches of coastline beside picturesque harbours, while stepping into th",
-      "embeds": []
-     }
-    ]
+    "title": "דיווח ב-Daily Express: אתרי הצילום בבריטניה מושכים מטיילים",
+    "sum": "לפי דיווח ב-Daily Express, לקראת עליית סדרת הטלוויזיה של HBO בחג המולד, אתרי הצילומים בבריטניה צפויים לזכות לגל מבקרים שיבקשו לטייל במוקדי ההתרחשות. עבור מעריצים המעוניינים לחוות את עולם הקוסמים במציאות, הדיווח מציין כי סצנות רבות מהסרטים המקוריים ומהסדרה החדשה צולמו במחוזות כמו יורקשייר, קורנוול ווילטשייר. המקומות כוללים רחובות היסטוריים עם מבנים מימי הביניים ופאבים, לצד יערות, נהרות ורצועות חוף ששימשו רקע לעולם שיצרה ג'יי קיי רולינג.",
+    "ticker": "לפי דיווח ב-Daily Express: אתרי הצילום של הסדרה בבריטניה מושכים קהל מטיילים",
+    "primary": "",
+    "check": "לאמת אילו מאתרי הצילום המוזכרים בבריטניה שימשו בפועל את הפקת הסדרה החדשה של HBO."
    },
+   "_material": null,
    "sources": [
     {
      "name": "Daily Express",
@@ -7080,79 +6904,117 @@
      "text": ""
     }
    ]
+  },
+  {
+   "cluster": "added-scenes",
+   "found": "2026-12-23T11:40+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 0,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "רשת ביטחון: תוספת או שינוי לעומת הספר. הסיפור על ארבע הסצנות החדשות שנוספו לעונה כבר מופיע באתר.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "added-scenes",
+    "title": "סדרת HBO מוסיפה סצנות מקוריות שלא נראו בספרים או בסרטים",
+    "sum": "לפי דיווח באתר Startefacts, סדרת הטלוויזיה של HBO כוללת ארבע סצנות חדשות שלא הופיעו מעולם בשבעת הספרים או בשמונת הסרטים. בפרק הראשון נראה הארי פוטר כשהוא אוסף עודף ומגניב שיחות מטלפון ציבורי לכל משפחת פוטר בספר הטלפונים כדי לברר על הוריו. שלוש מהסצנות מתמקדות בילדים טרם הגעתם להוגוורטס, בעוד שהרביעית תציג את דראקו מאלפוי בחופשת החגים באחוזת מאלפוי.",
+    "ticker": "דיווח: HBO תוסיף סצנות חדשות לחלוטין לחייו של הארי לפני הוגוורטס ולחופשת מאלפוי",
+    "primary": "",
+    "check": "לוודא האם הפרטים על הסצנות אומתו מול HBO או מול תסריט רשמי של הפרק הראשון"
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Startefacts",
+     "url": "https://startefacts.com/news/4-scenes-hbo-added-to-harry-potter-from-secret-phone-calls-to-christmas-at-malfoy-manor",
+     "title": "4 scenes HBO added to Harry Potter, from secret phone calls to Christmas at Malfoy Manor",
+     "published": "2026-12-21T14:13+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "I expected HBO to use some of its extra time on Peeves. I was thoroughly unprepared for what the writers of Harry Potter could do to me with a handful of loose change. In the first episode of HBO's Harry Potter and the Philosopher's Stone , Harry scrounges up coins and sneaks out at night to use a payphone. He calls every Potter he can find in the phone book to ask if they knew his parents, Lily and James. It's one of four scenes you can go through all seven novels and eight films without finding. Three give us a look at the kids before they get to Hogwarts. For the fourth, we have to wait until Draco Malfoy goes home for the holidays. In chapter two of the book, we learn that Harry used to daydream about an unknown relative turning up to take him away. By the time he's nearly 11, he's given up on that idea. HBO catches him while he still thinks there's something he can do about it. It's a rotten business knowing more about Harry's family than he does. Take his dad's parents, for instance. In her history of the Potter family , J.K. Rowling filled in the gap between two generations of Potters. \"Fleamont and Euphemia lived long enough to see James marry a Muggle-born girl called Lily Evans, but not to meet their grandson, Harry.\" Both died of dragon pox. Harry has no idea how short the list of people who could take him in really is. And now, when that first Hogwarts envelope arrives, there's a lovely little reversal waiting for him. Harry's been going through a whole phone book trying to find somebody who knows his name. Somebody out there knows which cupboard he sleeps in. The first two episodes arrive on HBO Max on December 25. They also give us a look at how the very same school goes about finding a child whose parents are perfectly happy to answer the door. Hermione's parents are dentists. Imagine the questions two people with science degrees might have for the stranger on their doorstep proposing to take over their daughter's education for the next seven years. H"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "la-times-hbo-business",
+   "found": "2026-12-23T11:40+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "פרופיל עסקי של הלוס אנג'לס טיימס על ההימור הכלכלי של HBO (תקציב 200 מיליון דולר לעונה 1) וסקיידאנס.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "la-times-hbo-business",
+    "title": "עונת הבכורה של הארי פוטר ב-HBO עלתה לפחות 200 מיליון דולר",
+    "sum": "לפי דיווח בלוס אנג'לס טיימס, HBO תשחרר את שני הפרקים הראשונים של הסדרה ביום חג המולד. העונה הראשונה תכלול שמונה פרקים והפקתה עלתה לפחות 200 מיליון דולר, כחלק ממהלך עסקי רחב תחת דייוויד אליסון שרכש את וורנר ברדרס דיסקברי. מנהלי הרשת עבדו על הפרויקט במשך ארבע שנים, ברקע ספקות וביקורת ציבורית סביב עמדותיה של ג'יי קיי רולינג.",
+    "ticker": "לפי הלוס אנג'לס טיימס: העונה הראשונה תעלה בחג המולד בהשקעה של לפחות 200 מיליון דולר",
+    "primary": "",
+    "check": "לאמת את תאריך היציאה המדויק ואת תקציב ההפקה מול הצהרות רשמיות של רשת HBO"
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Los Angeles Times",
+     "url": "https://www.latimes.com/entertainment-arts/business/story/2026-12-23/with-harry-potter-tv-series-hbo-seeks-to-cast-streaming-spell",
+     "title": "With ‘Harry Potter’ TV series, HBO seeks to cast a streaming spell",
+     "published": "2026-12-23T11:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": "This is read by an automated voice. Please report any issues or inconsistencies here . See more from the L.A. Times in Google Search. Set us as preferred HBO is looking to Harry Potter to once again cast a magical spell. On Christmas Day, HBO will release the first two episodes of its highly anticipated series, “Harry Potter and the Philosopher’s Stone.” The made-for-TV event — which cost at least $200 million for the inaugural eight-episode season — aims to delight fans who devoured author J.K. Rowling’s books, inspire a new generation of viewers and show Wall Street that tech scion David Ellison, who spent $111 billion this fall to acquire HBO parent Warner Bros. Discovery, now has a winning hand. But the path to the small screen has been bumpy. HBO executives, who have worked four years on the series, have encountered an alley of doubt once unimaginable for such a beloved franchise. Detractors, including some who are troubled by Rowling’s public stance on transgender identities, have asked: Why bother? After all, Warner Bros. nailed its original Harry Potter series. Trekking to theaters to see the movies, released from 2001 through 2011, became a rite of passage for the millennial cohort. The eight films racked up nearly $8 billion in global ticket sales, according to box office tracker Rentrak, making it one of the most successful franchises of all time. Universal Studios clambered aboard, licensing the works to create an intricate Wizarding World of Harry Potter, which draws millions of guests to Universal theme parks each year. “I don’t see why they need to make another one. I thought it was perfectly good as it was,” actress Miriam Margolyes, who played Professor Pomona Sprout in the Potter movies, said during a British radio interview last year. “But I suppose it’s the endless search for money.” The series is part of a corporate strategy to mine the studio’s biggest properties, including DC Comics, to propel the HBO Max streaming service. Long viewed as key "
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "rowling-set-visit-forbes",
+   "found": "2026-12-23T11:40+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "ציטוטים בלעדיים ראשונים של רולינג מביקורה הסודי על הסט בליבסדן ופגישתה עם הילדים, בזווית עסקית של פורבס ישראל.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "rowling-set-visit-forbes",
+    "title": "ג'יי קיי רולינג ביקרה על סט הסדרה: \"נדהמתי לחלוטין\"",
+    "sum": "ג'יי קיי רולינג ביקרה באולפני האחים וורנר בליבסדן ונפגשה עם השחקנים הצעירים שמגלמים את הדמויות הראשיות בסדרה החדשה. בחומרי הפקה שהועברו לפורבס סיפרה רולינג כי \"נדהמתי לחלוטין ממה ש-HBO יצרה\", והוסיפה כי חלק מהתפאורות אף קרובות יותר לחזונה המקורי מאשר אלו של הסרטים. הביקור התקיים בנובמבר אשתקד בצל מעורבותה המצומצמת יחסית בהפקת העונה עד לאותה עת.",
+    "ticker": "רולינג ביקרה בסט בליבסדן ושיבחה את התפאורות של HBO מול חזונה המקורי",
+    "primary": "https://forbes.co.il/hundreds-of-millions-of-reasons-why-billionaire-jk-rowling-is-uncancellable/",
+    "check": "לוודא את מקור הציטוט המדויק של רולינג שהועבר מחומרי ההפקה הרשמיים"
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "פורבס ישראל",
+     "url": "https://forbes.co.il/hundreds-of-millions-of-reasons-why-billionaire-jk-rowling-is-uncancellable/",
+     "title": "אימפריה של קסם: שום דבר לא עוצר את מכונת הכסף של ג׳יי קיי רולינג",
+     "published": "2026-12-23T10:16+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "בנובמבר אשתקד, כאשר הגיעה ג׳יי קיי רולינג לביקור ראשון על סט הצילומים של סדרת הארי פוטר החדשה של HBO באולפני האחים וורנר בליבסדן, מצפון ללונדון, עצרו אנשי ההפקה את נשימתם. את פניה קיבלו בכירי ההפקה, שליוו אותה בסיור בין התפאורות רחבות ההיקף, במעמד שאחד הנוכחים השווה לביקור ממלכתי של אישיות רמת דרג. בהמשך נפגשה רולינג עם השחקנים הצעירים, שטרם הגיעו לגיל העשרה ועתידים לגלם את הדמויות המזוהות ביותר עם יצירתה בעשור הקרוב. אף שעד אותו שלב שמרה רולינג על מעורבות מצומצמת יחסית בהפקת העונה הראשונה, היה ברור שלדעתה יש משקל מכריע. לשמחתם של אנשי ההפקה, היא הביעה התלהבות מהתוצאה. ״נדהמתי לחלוטין ממה ש-HBO יצרה״, אמרה רולינג בחומרי הפקה שהועברו לפורבס. ״חלק מהתפאורות קרובות יותר לחזון המקורי שלי מאלו שנוצרו עבור הסרטים״. בשלושת העשורים האחרונים הפכה רולינג, כיום בת 61, מאם חד-הורית שהתקיימה מקצבאות רווחה למיליארדרית שבנתה את הונה בכוחות עצמה, ולאחת הדמויות המשפיעות בתעשיית הבידור העולמית. את הצלחתה חייבת רולינג לביקוש הבלתי פוסק לתכנים ולמוצרים המבוססים על עולם הקוסמים שיצרה. במשך שנים הקפידה רולינג לשמור על שליטה הדוקה בכל הרחבה מסחרית של המותג. ואולם, בעשור האחרון נרשמה התרחבות משמעותית של הפעילות סביבו, הכוללת כיום מתקנים בפארקי שעשועים, הצגות תיאטרון, משחקי וידאו ומגוון עצום של מוצרים ממותגים. כל אלה ממשיכים להעשיר את רולינג, גם כשמעמדה הציבורי נפגע בקהלים מסוימים, בעקבות התבטאויותיה התכופות ברשתות החברתיות נגד הפגיעה לשיטתה בנשים בשל סוגיית הטרנסג׳נדרים. על פי הערכות פורבס, בשנתיים האחרונות לבדן הרוויחה רולינג יותר מרבע מיליארד דולר, והונה מוערך כיום בכ-1.5 מיליארד דולר. השגת תמיכתה של רולינג בעיבוד הטלוויזיוני החדש של הארי פוטר היתה תהליך ממושך ויקר עבור האחים וורנר. ההסכם ארוך השנים בין הסופרת לאולפנים תוקן ונפתח למשא ומתן פעמים רבות מאז רכשה החברה את זכויות העיבוד הקולנועי ב-1997, עוד לפני פרסום הספר הראשון. לאורך השנים נוספו לו הסדרים להשתתפות ברווחים, הסכמי רישוי וזכויות אישור חוזיות בנוגע ליצירות המשך שלא נכתבו על ידה. מבחינה חוזית, האולפנים כלל לא נדרשו לקבל את אישורה של רולינג כדי לעבד מחדש את שבעת הספרים המקוריים לסדרת טלוויזיה. למרות זאת, מנכ״ל האחים וורנר לשעבר,"
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "Fans weigh new Harry Potter series against JK Rowling’s politics: ‘I don’t feel guilty’",
-   "source": "The Guardian",
-   "why": "סיפור ישן על הדילמה המוסרית של המעריצים מול דעותיה של רולינג שכבר דווח וטופל בהרחבה."
-  },
-  {
-   "title": "Daniel Radcliffe won’t return as Harry Potter in ‘Cursed Child’ on Broadway",
-   "source": "1430wcmy.com",
-   "why": "דיווח ממוחזר על כך שדניאל רדקליף לא חוזר לגלם את הארי פוטר, שכבר פורסם ונדון רבות."
-  },
-  {
-   "title": "Harry Potter cast gather for premiere as transgender rights activists protest | The Straits Times - newspaper",
-   "source": "Magzter",
-   "why": "סיפור שכבר טופל בדסק על מחאות פעילים מחוץ לבכורת הסדרה."
-  },
-  {
-   "title": "Harry Potter And The Philosopher's Stone: Who Is Playing Whom In New Fantasy Television Series?",
-   "source": "The Daily Jagran",
-   "why": "כתבת סיכום שגרתית על מי משחק את מי בסדרה החדשה בלי להוסיף מידע חדש."
-  },
-  {
-   "title": "Who Is Dominic McLaughlin? Age, Background and Harry Potter Role",
-   "source": "poptvculture.com",
-   "why": "פרופיל ביוגרפי ממוחזר על דומיניק מקלאפלין שאינו מחדש דבר."
-  },
-  {
-   "title": "Is Daniel Radcliffe in the New Harry Potter Series?",
-   "source": "poptvculture.com",
-   "why": "כתבת שאלות-תשובות ישנה שחוזרת על השאלה האם רדקליף משתתף בסדרה החדשה."
-  },
-  {
-   "title": "חדר קבורה ופריטים השייכים לאחד מבניו של רעמסס השני נחשפו במצרים",
-   "source": "הארץ",
-   "why": "ידיעה ארכיאולוגית ממצרים שאינה קשורה לסדרת הטלוויזיה או לעולם הארי פוטר."
-  },
-  {
-   "title": "Christmas is nearly here. #HarryPotterHBO",
-   "source": "@harrypotter (אינסטגרם)",
-   "why": "פרסום שגרה של HBO בלי מידע חדש."
-  },
-  {
-   "title": "Daniel Radcliffe Won’t Join Felton and Grint in Cursed Child: ‘I Don’t Want to Be Harry Again’",
-   "source": "Cosmic Book News",
-   "why": "דניאל רדקליף מבהיר שלא יחזור למחזה — כבר דווח בהרחבה."
-  },
-  {
-   "title": "Paapa Essiedu as Snape in HBO's Harry Potter series",
-   "source": "KarloBag.eu",
-   "why": "אייטם ריק ללא טקסט או תוכן חדש."
-  },
-  {
-   "title": "Harry Potter: Johnny Flynn revealed as Lucius Malfoy in HBO series as new photo shows a different look",
-   "source": "KarloBag.eu",
-   "why": "תמונה של ג'וני פלין כלוציוס מאלפוי שכבר פורסמה ונדונה באתר."
-  },
-  {
-   "title": "The Gilded Age Finale’s Post-Credits Scene Sets Up Massive Season 5, Here’s How",
-   "source": "NewsBreak: Local News & Alerts",
-   "why": "לא קשור להארי פוטר (סדרה אחרת של HBO)."
-  },
-  {
-   "title": "Lord of the Rings vs Star Wars: Which Franchise Actually Owns Christmas?",
-   "source": "ComicBook.com",
-   "why": "כתבת השוואה כללית שאינה קשורה להארי פוטר."
-  },
-  {
-   "title": "All 8 Episodes of 'The Gilded Age' Season 4, Ranked",
-   "source": "Collider",
-   "why": "לא קשור להארי פוטר."
-  },
   {
    "title": "Daniel Radcliffe has no wish to return as Harry Potter",
    "source": "KarloBag.eu",
@@ -7382,8 +7244,78 @@
    "title": "How Much Is J.K. Rowling Making From HBO’s ‘Harry Potter’ Series? Inside Her Net Worth",
    "source": "Netflix Junkie",
    "why": "נושא ההון של רולינג בעקבות הסכם HBO כבר פורסם."
+  },
+  {
+   "title": "Everything you need to know before watching HBO’s new \"Harry Potter\" series",
+   "source": "Hashtag Legend",
+   "why": "מדריך צפייה שגרתי ללא תוכן או מידע חדש."
+  },
+  {
+   "title": "35 Romantic Movies Like 'Pride & Prejudice' To Watch Next",
+   "source": "Collider",
+   "why": "לא קשור להארי פוטר או לסדרה של HBO."
+  },
+  {
+   "title": "You can visit the studio where the new Harry Potter series is filmed and it's cheaper than you'd think",
+   "source": "LADbible",
+   "why": "כתבת קידום תיירותי לסיור באולפני ליבסדן ללא חדשות על הסדרה עצמה."
+  },
+  {
+   "title": "Psychiatrist shares why feeling lonely at Christmas is more common than you think",
+   "source": "LADbible",
+   "why": "כתבה כללית בנושא בדידות בחג המולד, ללא קשר להארי פוטר."
+  },
+  {
+   "title": "Harry Potter HBO Series: India Release Date, Cast and Episodes",
+   "source": "HOLR Magazine",
+   "why": "פרטי השידור בהודו כבר סוקרו ואין בטיזר מידע חדש."
+  },
+  {
+   "title": "‘Harry Potter’ and the Curse of the Former Fan",
+   "source": "The New York Times",
+   "why": "מאמר דעה ללא תוכן חדשותי או מידע מההפקה."
+  },
+  {
+   "title": "At 81, John Lithgow Reveals Why HBO’s ‘Harry Potter’ Was Worth the Risk",
+   "source": "Collider",
+   "why": "התקציר מכיל ביוגרפיה של העיתונאית בלבד, והנושא של לית'גו כבר כוסה בהרחבה באתר."
+  },
+  {
+   "title": "As HBO’s ‘Harry Potter’ arrives, J.K. Rowling’s anti-trans views fester",
+   "source": "Los Angeles Times",
+   "why": "טור על תגובות קהילת המעריצים לסערות רולינג, ללא התפתחות חדשותית סביב הסדרה."
+  },
+  {
+   "title": "Six surprising truths that tell the real story behind the philosopher's stone in Harry Potter",
+   "source": "BBC",
+   "why": "כתבת טריוויה היסטורית על אבן החכמים במציאות, ללא מידע חדשותי על הסדרה."
+  },
+  {
+   "title": "Who’s Afraid of J.K. Rowling? Plus. . .",
+   "source": "The Free Press",
+   "why": "מאמר דעה וסיכום פודקאסט ישן על מחלוקות רולינג ללא מידע חדש."
+  },
+  {
+   "title": "The magical world of Harry Potter is preparing for another major retur",
+   "source": "News of Bahrain",
+   "why": "כותרת כללית ללא טיזר או מידע ממשי."
+  },
+  {
+   "title": "Where to Watch All Eight ‘Harry Potter’ Films in the UK This Christmas",
+   "source": "Popped News",
+   "why": "מדריך שירותי סטרימינג בבריטניה לצפייה בסרטים הישנים."
+  },
+  {
+   "title": "When Is ‘Your Friendly Neighborhood Spider-Man’ Season 2 Streaming on Disney+?",
+   "source": "Popped News",
+   "why": "עוסק בסדרת האנימציה של ספיידרמן, לא קשור להארי פוטר."
+  },
+  {
+   "title": "הנבל במסיכה: כל מה שרציתם לדעת על אם אף דום ולא יכלתם לשאול",
+   "source": "טיים אאוט",
+   "why": "כתבה על הראפר MF DOOM, אינה קשורה להארי פוטר."
   }
  ],
- "updated": "2026-12-23T08:40+00:00",
+ "updated": "2026-12-23T11:40+00:00",
  "raw": []
 }
