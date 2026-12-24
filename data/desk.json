@@ -1,205 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "hbo-adaptation-details",
-   "found": "2026-12-20T23:49+00:00",
-   "status": "dup",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "כתבה על סצנות חדשות שהסדרה תחקור, מבוסס על מידע שכבר דווח חלקית.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "hbo-adaptation-details",
-    "title": "סדרת הארי פוטר של HBO תכלול סצנות שנחתכו מהסרטים",
-    "sum": "לפי דיווח באתר Collider, העיבוד הטלוויזיוני החדש של HBO ל\"הארי פוטר\" יציג סצנות מתוך הספרים שהושמטו מסדרת הסרטים המקורית. בדיווח מוזכרים גם השחקנים בל פאולי ודניאל ריגבי בהקשר לפרויקט. השבתם של קטעים וסצנות מהספרים היא אחד הנושאים המצופים ביותר בקרב קוראי הסדרה לקראת הריבוט.",
-    "ticker": "סדרת הארי פוטר של HBO תחקור סצנות שנחתכו מהסרטים, לפי דיווח ב-Collider",
-    "primary": "",
-    "check": "לאמת אילו סצנות מתוכננות להיכלל ומהו מעמדם הרשמי של בל פאולי ודניאל ריגבי בהפקה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Collider",
-     "url": "https://collider.com/harry-potter-series-new-scenes-bel-powley-daniel-rigby/",
-     "title": "HBO’s ‘Harry Potter’ Reboot Will Explore Scenes the Original Films Left Behind",
-     "published": "2026-12-20T21:45+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "excerpt": "Add on Google Sign in Sign in now Close Movies Submenu Movie News Movie Features TV Submenu TV News TV Features Music Gaming Screenings Collider Signature Streaming Guides Submenu Netflix Amazon Disney+ Max Hulu Apple TV+ Lists Reality TV Reviews Interviews FYC Trailers Videos Got A Pitch? Sign in Newsletter Add on Google Array Copyright © 2026 collider.com --> Menu Like Follow Followed Listen Thread More Action 2026 Screen Awards Videos Collider Signature Screenings 2027 Movie Releases What to Watch Reviews FYC Quizzes Got A Pitch? Add on Google Sign in Sign in now 2026 Screen Awards Videos Collider Signature Screenings 2027 Movie Releases What to Watch Reviews FYC Quizzes Got A Pitch? Close HBO’s ‘Harry Potter’ Reboot Will Explore Scenes the Original Films Left Behind Images from Harry Potter Season 1 on HBO HBO By Jake Hodges Published Dec 20, 2026, 4:45 PM EST Senior Collider author Jake Hodges has spent his life obsessing over the film and TV industry. By earning a first-class degree in screen studies and a Master's degree in scriptwriting from Bath Spa University, he has certificates to prove it. A part-time screenwriter and director of award-winning shorts and a full-time journalist with more than 4,000 articles in his back pocket, covering everything from British television to major Hollywood releases, Jake fine-tunes his love for everything film and television daily. Sign in to your Collider account Like Like follow Follow followed Followed Listen Thread Here is a fact-based summary of the story contents: Try something different: Show me the facts Explain it like I’m 5 Give me a lighthearted recap 25 years after Daniel Radcliffe , Emma Watson , and Rupert Grint were first sorted into Gryffindor, it's nearly time for Dominic McLaughlin , Alastair Stout , and Arabella Stanton to take over as the Golden Trio ( Harry, Ron, and Hermione ) in HBO's new Harry Potter adaptation . On December 25, in the first two episodes of the upcoming series, the doors to Hogwart",
-     "tier": "ב"
-    }
-   ],
-   "embeds": [],
-   "note": "אותה עובדה כבר באתר: ארבע הסצנות",
-   "updated": "2026-12-22T16:03+00:00",
-   "opened": "excerpt",
-   "same_as": "ארבע סצנות שלא היו בספר ייכנסו לעונה הראשונה של הארי פוטר"
-  },
-  {
-   "cluster": "rowan-williams-rowling",
-   "found": "2026-12-20T23:49+00:00",
-   "status": "skipped",
-   "level": "דואר",
-   "scores": {
-    "new": 2,
-    "important": 0,
-    "interesting": 1
-   },
-   "why": "ביקורת חיצונית על ג'יי קיי רולינג שאינה קשורה ישירות להפקת הסדרה עצמה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "rowan-williams-rowling",
-    "title": "רואן ויליאמס מבקר את ג'יי. קיי. רולינג ומעורר דיון סביב סדרת HBO",
-    "sum": "לפי דיווח באתר cwibc.co.id, הארכיבישוף מקנטרברי לשעבר, רואן ויליאמס, מתח ביקורת על עמדותיה של ג'יי. קיי. רולינג במאמר שפורסם במגזין \"ניו סטייטסמן\". ויליאמס טען כי גישתה של הסופרת העמיקה את השסע בנושא זכויות טרנסג'נדרים והגנה על נשים, ותהה מדוע אנשים שחווים סטיגמה מודרים מהכנסת האורחים החמה והליברלית של הוגוורטס. דבריו עוררו התנגדות בקרב תיאולוגים והפנו שוב את תשומת הלב למחלוקת הציבורית שמלווה את הסופרת. הוויכוח המחודש מתעורר ברקע העבודה על העיבוד הטלוויזיוני של \"הארי פוטר\" מבית HBO וקבלת הפנים לקראת עלייתו למסך.",
-    "ticker": "לפי דיווח ב-cwibc.co.id, רואן ויליאמס ביקר את רולינג על רקע הפקת סדרת HBO",
-    "primary": "",
-    "check": "לוודא את פרסום המאמר המקורי של רואן ויליאמס במגזין The New Statesman ואת מועד פרסומו המדויק."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "cwibc.co.id",
-     "url": "https://cwibc.co.id/en/williams-rowling-harry-potter-debate",
-     "title": "Rowan Williams Criticizes Rowling as Harry Potter Debate Deepens",
-     "published": "2026-12-20T22:11+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "excerpt": "U.S. News World News Politics Business Finance Technology Entertainment Sports Health Science Lifestyle Education Home World News Rowan Williams Criticizes Rowling as Harry Potter Debate Deepens Rowan Williams Criticizes Rowling as Harry Potter Debate Deepens Neng Ajeng Published Dec 21, 2026 - 05:11 31 Reads Last Update Dec 21, 2026 - 05:11 Share WhatsApp Rowan Williams questioned why stigmatized people should suddenly be excluded from Hogwarts' warm, liberal hospitality. Getty Images Europe/David Levenson. Smallest Font Largest Font A dispute over transgender rights and women's protections has intensified around the Harry Potter franchise after former Archbishop of Canterbury Rowan Williams criticized JK Rowling's position, drawing objections from theologians and renewed attention to the cultural controversy surrounding the author's views. In an article published by The New Statesman, Williams argued that Rowling's approach had widened divisions between supporters of transgender rights and those concerned about women's welfare. His remarks appeared amid continuing disagreements over the author's public campaigning and the reception of the upcoming HBO television adaptation. Williams questioned why people facing discrimination should lose their connection to the inclusive values associated with the fictional Hogwarts community. He also suggested that the controversy had alienated readers who previously identified with the moral themes of Rowling's books. Williams wrote: \"Rowling's own absolutism on the issue has greatly reinforced the idea that most of the advocacy for trans rights is innately incompatible with a serious commitment to the welfare of vulnerable women. And this absolutist binary opposition has deeply alienated just those whose moral instincts owe so much to the world of her novels – and who cannot see why one particular category of disadvantaged or stigmatised people should suddenly be excluded from the warm liberal hospitality of Hogwarts at its bes",
-     "tier": "ג"
-    }
-   ],
-   "embeds": [],
-   "note": "דרגה ג; ויכוח על רולינג, לא על הסדרה"
-  },
-  {
-   "cluster": "mcteer-trans-support",
-   "found": "2026-12-21T06:14+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "ג'נט מק'תיר (מקגונגל) מתייחסת לנושא הרגיש לקראת הבכורה, זווית חדשה ומשמעותית.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "mcteer-trans-support",
-    "title": "ג'נט מקמティア הביעה תמיכה בקהילה הגאה לקראת עליית הסדרה של HBO",
-    "sum": "ג'נט מקמティア, המגלמת את פרופסור מינוורה מקגונגל בסדרת \"הארי פוטר\" של HBO, התייחס לתמיכתה בקהילה הטרנסג'נדרית בראיון ל-The Guardian לקראת פרסום הסדרה. אמירה זו מגיעה על רקע עמדותיה המוכרות של מחברת הספרים המקורית, ג'יי. קיי. רולינג, בנושא זה. השחקנית ציינה כי מדובר בסוגיה רגשית מאוד וכי תמיכתה בקהילה ניכרה בעבודתה ובחייה.",
-    "ticker": "ג'נט מקמティア מדברת על תמיכתה בקהילה הטרנסג'נדרית לקראת סדרת הארי פוטר של HBO",
-    "primary": "https://variety.com/2026/tv/news/harry-potter-janet-mcteer-trans-community-support-1236980873/",
-    "check": "לוודא את הציטוט המדויק מתוך הראיון המקורי ב-The Guardian."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Variety",
-     "url": "https://variety.com/2026/tv/news/harry-potter-janet-mcteer-trans-community-support-1236980873/",
-     "title": "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional Issue’",
-     "published": "2026-12-21T01:18+00:00",
-     "via": "הזנת האתר",
-     "primary": false,
-     "stats": null,
-     "excerpt": "Variety Plus Icon Click to expand the Mega Menu Plus Icon Click to Expand Search Input Variety Plus Icon Read Next: Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’ Home TV News Dec 20, 2026 5:18pm PT ‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional Issue’ Janet McTeer , who plays Professor Minerva McGonagall in HBO’s forthcoming “ Harry Potter ” series, is speaking about her “support” for the transgender community ahead of the show’s premiere. J.K. Rowling, author of the original book series, has long been outspoken about her controversial views on the community, biological sex and gender identity , prompting several of the show’s new cast to share their own opinions. In a new interview with The Guardian , the actress was asked whether she’d considered how her involvement with the series may lead to questions about her beliefs on the matter. “It’s a very emotional issue,” she responded. “My support for the trans community, I think, has been pretty obvious both in my life, even though I’m a very private person, and in the work that I’ve done. I’ve been pretty clear about what my views are in that sense, and that I’m deeply supportive.” Related Stories Imax Promotes China CEO Daniel Manwaring to Managing Director, Asia-Pacific (EXCLUSIVE) She continued: “I just kept coming back to the books and how wonderful they are, and how much they mean to the children who read them, and to the children that I know and who have grown up and remained these massive fans. And so it was the stories and the characters , and the people who wanted to make this series. That was what made me want to do it.” Previously, Paapa Essiedu , who took over the role of Professor Severus Snape, spoke about the topic with Vanity Fair, though when it was first brought up by the profile’s author, he responded: “I don’t want to talk about Jo at all.” ",
-     "tier": "א"
-    },
-    {
-     "name": "Just Jared",
-     "url": "https://www.justjared.com/2026/12/20/janet-mcteer-shares-support-for-trans-community-ahead-of-harry-potter-tv-series-debut/",
-     "title": "Janet McTeer Shares Support for Trans Community Ahead of ‘Harry Potter’ TV Series Debut",
-     "published": "2026-12-21T03:09+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "excerpt": "');}.sharing.social-icon-svg .twitter-icon:before{background-image: url('data:image/svg+xml, Twitter ');}header .search-icon.social-icon-svg:after{background-image: url('data:image/svg+xml, ');}header .search-icon.social-icon-svg:hover:after{background-image: url('data:image/svg+xml, ');}.social-links.social-icon-svg .facebook-icon:after {background-image: url('data:image/svg+xml, Facebook ');}.social-links.social-icon-svg > li:hover .facebook-icon:after {background-image: url('data:image/svg+xml, Facebook ');}.social-links.social-icon-svg .twitter-icon:after {background-image: url('data:image/svg+xml, Twitter ');}.social-links.social-icon-svg > li:hover .twitter-icon:after {background-image: url('data:image/svg+xml, Twitter ');}.social-links.social-icon-svg .instagram-icon:after {background-image: url('data:image/svg+xml, Instagram ');}.social-links.social-icon-svg > li:hover .instagram-icon:after {background-image: url('data:image/svg+xml, Instagram ');}header ul.social-links.social-icon-svg,header .search-icon.social-icon-svg{height:100%}footer .footer-template-1 .social.social-icon-svg{display:flex;column-gap:13px}@media screen and ( max-width:768px ){footer .footer-template-1 .social.social-icon-svg{justify-content:center}}header .search-icon.social-icon-svg:after,header ul.social-links.social-icon-svg li a:after{content:'';width:18px;height:18px;background-size:contain;background-repeat:no-repeat;background-position:center}.social-share-dropdown .social-share-icon{width:15px;height:15px}footer div.social.social-icon-svg a:after,footer ul.social.social-icon-svg li a:after,ul.sharing.social-icon-svg li a:before,.social-share-dropdown .social-share-icon:after{content:'';width:15px;height:15px;background-size:contain;background-repeat:no-repeat;background-position:center}footer div.social.social-icon-svg a:after,footer ul.social.social-icon-svg li a:after{display:block;margin:7.5px}header .search-icon.social-icon-svg:after,.social-share-dropdown .social-share-icon",
-     "tier": "ב"
-    }
-   ],
-   "embeds": [],
-   "note": "לא אושר (22.12)"
-  },
-  {
-   "cluster": "statesman-comparison",
-   "found": "2026-12-21T06:14+00:00",
-   "status": "skipped",
-   "level": "דואר",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "כתבת רקע והשוואה כללית לקראת הצפייה.",
-   "spoiler": true,
-   "draft": {
-    "cluster": "statesman-comparison",
-    "title": "סדרת הארי פוטר של HBO מבטיחה לחקור פרטים שנשמטו מהסרטים",
-    "sum": "רשת HBO נערכת להחזרת עולם הקוסמים אל המסך בעיבוד טלוויזיוני חדש, שלפי דיווח ב-The Statesman מבטיח לחקור דמויות מוכרות, עלילות ופרטים שנשכחו ולא נכללו בסרטי הקולנוע המקוריים. המהלך מעורר שאלות על האופן שבו תתקבל הסדרה אצל מעריצים שגדלו על שבעת הספרים ושמונת הסרטים, שהחלו בשנת 2001 בכיכובם של דניאל רדקליף, אמה ווטסון ורופרט גרינט. העיבוד צפוי להציג מחדש מראות מוכרים כמו רכבת ההוגוורטס אקספרס, סמטת דיאגון, האולם הגדול והמדרגות הנעות בטירה.",
-    "ticker": "לפי The Statesman, סדרת HBO תחקור פרטים ודמויות שלא הופיעו בסרטי הארי פוטר המקוריים",
-    "primary": "",
-    "check": "לוודא האם ההבטחה לחקור פרטים שנשמטו מבוססת על הצהרה רשמית של יוצרי הסדרה ב-HBO או על ניתוח עיתונאי."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Statesman",
-     "url": "https://www.thestatesman.com/entertainment/harry-potter-hbo-series-will-watching-hogwarts-again-feel-different-after-the-books-and-films-1503676819.html",
-     "title": "Harry Potter HBO series: Will watching Hogwarts again feel different after the books and films?",
-     "published": "2026-12-21T03:58+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "excerpt": "For fans who grew up dreaming of Hogwarts, revisiting the wizarding world could be an emotional experience. The new adaptation promises to explore familiar characters, forgotten details and stories that the original films could not fully capture. Mitali Gautam | New Delhi | December 21, 2026 9:28 am The Hogwarts Express, the Great Hall, Diagon Alley and the moving staircases are more than fictional settings for millions of fans, Harry Potter is not just a book series or a collection of films,they are memories associated with a generation that waited for its Hogwarts letter, secretly hoping that one day an owl might arrive at their doorstep. But now, as HBO prepares to bring the wizarding world back to television with a new adaptation, an interesting question emerges: will watching Harry Potter again feel the same after reading all seven books and watching the eight original films? When the first Harry Potter film, Harry Potter and the Philosopher’s Stone, arrived in 2001, it gave audiences their first opportunity to see the magical world they had imagined while reading J.K. Rowling’s books. Daniel Radcliffe, Emma Watson and Rupert Grint became the faces of Harry, Hermione and Ron, while actors such as Alan Rickman and Richard Harris helped establish the identities of some of the most memorable characters in the franchise. For readers, the films were an opportunity to revisit a familiar story through a visual medium. However, adapting seven detailed books into eight feature films inevitably meant leaving out several characters, conversations and subplots. The television series has the advantage of time. With individual seasons expected to explore the seven books, the makers have an opportunity to develop storylines that the films could not accommodate. This could mean a more detailed exploration of the wizarding world, including Hogwarts traditions, the Marauders’ history, the Dursleys’ treatment of Harry and the complicated relationships between several characters. ",
-     "tier": "ג"
-    }
-   ],
-   "embeds": [],
-   "note": "כתבת דעה"
-  },
-  {
-   "cluster": "premiere-gathering",
-   "found": "2026-12-21T06:14+00:00",
-   "status": "dup",
-   "level": "ידיעה",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "דיווח כללי על התקבצות השחקנים בבכורה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "premiere-gathering",
-    "title": "שחקני סדרת הארי פוטר מתאספים לבכורה הרשמית בלונדון",
-    "sum": "כוכבי סדרת הארי פוטר החדשה של HBO התכנסו ביום רביעי לפרמיירה חגיגית של הסדרה בבריטניה. במקביל לאירוע, קיימה קבוצת פעילים מחאה נגד הסופרת ג'יי קיי רולינג בעקבות עמדותיה. רולינג לא נכחה באירוע בשל התחייבויות משפחתיות, אך מסרה כי היא מרוצה מהסדרה. השחקנים ווריק דייוויס וג'אנט מקמפיר התייחסו בראיונות לחשיבות הסיפורים של רולינג.",
-    "ticker": "שחקני סדרת HBO מתאספים לבכורה לצד מחאה מחוץ לאירוע והיעדרות של ג'יי קיי רולינג",
-    "primary": "https://www.fbcnews.com.fj/entertainment/harry-potter-stars-gather-for-premiere/",
-    "check": "לוודא את מלוא הציטוטים של השחקנים באירוע הפרמיירה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "FBC News",
-     "url": "https://www.fbcnews.com.fj/entertainment/harry-potter-stars-gather-for-premiere/",
-     "title": "‘Harry Potter’ stars gather for premiere",
-     "published": "2026-12-21T05:16+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "excerpt": "Cast members of HBO’s new “Harry Potter” series gathered for ​the show’s premiere on Wednesday, as a small group of transgender activists held a protest against author J.K. Rowling. Rowling’s views on women, ‌their rights and transgender issues in recent years have drawn criticism from transgender rights activists and support from some women’s rights campaigners. The author, who has said her views are not “transphobic”, is an executive producer on the new series, which is based on her best-selling fantasy novels. She did not attend the premiere, saying in a post on X that ​she had “family stuff on,” but was “delighted with the series”. Asked about the controversy surrounding the production, Warwick Davis, who reprises his role as Professor ​Filius Flitwick from the original films, told Reuters: “We’re telling a story based on J.K. Rowling’s wonderful novels, which are ⁠universally loved. “We’re focused on … telling those stories in the best way that we can. And everyone’s entitled to their opinions.” Janet McTeer, who plays Professor McGonagall ​in the new series, echoed Davis’s enthusiasm for the books. “She (Rowling) wrote these unbelievably joyous books and inclusive books and books about all kinds of big issues,” ​McTeer told Reuters. “So to be a part of those books is just a blessing.” Showrunner Francesca Gardiner also emphasised the inclusive spirit of the stories, saying that, while she was “completely aware of all the sensitivities” surrounding the series, working on the production had reinforced her belief that Hogwarts was “a place for everybody.” Outside the premiere, a group of up to ​10 protesters waved transgender flags and held banners as guests arrived, expressing their concern about the books’ continued popularity. One protester, Jes, criticised “Harry Potter” fans for “putting ​their own nostalgia over the well-being of this other group of people.” Another, West, said the group was “peacefully protesting.” Director Mike Mylod described Rowling’s i",
-     "tier": "ג"
-    }
-   ],
-   "embeds": [],
-   "note": "כבר באתר או כפילות"
-  },
-  {
    "cluster": "faz-german-review",
    "found": "2026-12-21T06:14+00:00",
    "status": "skipped",
@@ -6447,78 +6248,6 @@
    "opened": "excerpt"
   },
   {
-   "cluster": "characters-depth-analysis",
-   "found": "2026-12-24T07:50+00:00",
-   "status": "new",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "ניתוח דמויות עמוק לקראת הסדרה, מוסיף עניין לקראת הבכורה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "characters-depth-analysis",
-    "title": "סדרת הטלוויזיה של HBO תעניק עומק חדש לדמויות ולנבלים המוכרים",
-    "sum": "אף על פי שהארי, הרמיוני ורון נשארים במרכז העלילה, הסדרה החדשה של HBO תאפשר לבחון לעומק את המכשפות, הקוסמים והנבלים שמסביבם. הספרים מכילים פרטים רבים יותר על יכולות, היסטוריות ומוטיבציות של הדמויות בהשוואה לסרטים. בין היתר, הפורמט הטלוויזיוני הארוך מספק הזדמנות לחקור צדדים מורכבים יותר בדמותו של אלבוס דמבלדור. היוצרים יוכלו להתעמק בידע העצום שלו, ביכולות הקסם שלו ובעברו המורכב.",
-    "ticker": "הפורמט הארוך של HBO יאפשר לחקור את ההיסטוריה והיכולות של דמויות המפתח",
-    "primary": "https://www.thestatesman.com/entertainment/harry-potter-hbo-series-from-dumbledore-to-voldemort-powerful-wizards-and-dangerous-villains-who-could-steal-the-show-1503678031.html",
-    "check": "לוודא שלא נעשה שימוש בפרטים מעבר לספר הראשון לגבי דמותו של דמבלדור."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Statesman",
-     "url": "https://www.thestatesman.com/entertainment/harry-potter-hbo-series-from-dumbledore-to-voldemort-powerful-wizards-and-dangerous-villains-who-could-steal-the-show-1503678031.html",
-     "title": "Harry Potter HBO series: From Dumbledore to Voldemort, powerful wizards and dangerous villains who could steal the show",
-     "published": "2026-12-24T02:23+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "As HBO prepares to reintroduce the world of Harry Potter through its upcoming television adaptation, there is an opportunity to revisit the characters who made the franchise so compelling. While Harry, Hermione and Ron remain at the heart of the story, the witches, wizards and villains surrounding them could give the new series much of its depth and personality. The original films introduced audiences to several memorable characters, but the books contain considerably more detail about their abilities, histories and motivations. With a longer television format, the makers have an opportunity to explore these characters beyond their most famous scenes. Few characters command as much respect in the wizarding world as Albus Dumbledore. His extraordinary knowledge, magical abilities and ability to understand people make him much more than the headmaster of Hogwarts. His legendary duel with Gellert Grindelwald in 1945 established his position among the greatest wizards in history. Even Voldemort, who considered himself superior to almost everyone, recognised Dumbledore as a serious threat. The HBO series could explore a side of Dumbledore that deserves more attention: his complicated past, his relationship with Grindelwald, his mistakes and the burden of knowing that protecting Harry would eventually mean preparing him for a dangerous battle. Tom Riddle’s transformation into Lord Voldemort is one of the most disturbing journeys in the series. An intelligent and talented student gradually becomes obsessed with power, blood purity and defeating death. His creation of Horcruxes, mastery of Dark Arts and ability to manipulate followers make him an extraordinary threat. But his greatest weakness is also what makes his character interesting: his inability to understand love, sacrifice and the emotional connections between people. The television adaptation could give viewers a more detailed look at his childhood, his years at Hogwarts and the gradual development of his obsessio"
-    }
-   ],
-   "embeds": []
-  },
-  {
-   "cluster": "christmas-watch-dilemma",
-   "found": "2026-12-24T07:50+00:00",
-   "status": "new",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "כתבת השוואה לקראת חג המולד בין הסרטים המקוריים לסדרה החדשה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "christmas-watch-dilemma",
-    "title": "העונה הראשונה של סדרת HBO תציע אלטרנטיבה מרתקת למרתן הסרטים המסורתי",
-    "sum": "חג המולד 2026 מציב דילמה עבור המעריצים שרגילים לצפות בסרטים מדי שנה בחגים. סדרת הטלוויזיה החדשה מבית HBO תושק ב-25 בדצמבר עם שני פרקים ראשונים ותעניק תחרות לזיכיון הקולנועי הוותיק. המעריצים יוכלו לבחור האם לחזור לסרטים המוכרים או לעלות על רכבת ההוגוורטס אקספרס המחודשת. חג המולד הראשון של הארי בהוגוורטס נותר מיוחד במיוחד לאחר שנים של ניסיונות גידול כושלים מצד הדארסלים.",
-    "ticker": "השקת הסדרה ביום חג המולד תיתן פייט למרתן הסרטים הוותיק של דניאל רדקליף",
-    "primary": "https://www.netflixjunkie.com/hollywood-news-3-reasons-you-should-watch-harry-potter-movies-this-christmas-vs-3-reasons-you-should-watch-the-new-hbo-series/",
-    "check": "לוודא את האיות הנכון של השמות דארסלים והוגוורטס אקספרס לפי ספרי גילי בר-הלל."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Netflix Junkie",
-     "url": "https://www.netflixjunkie.com/hollywood-news-3-reasons-you-should-watch-harry-potter-movies-this-christmas-vs-3-reasons-you-should-watch-the-new-hbo-series/",
-     "title": "3 Reasons You Should Watch 'Harry Potter' Movies This Christmas vs. 3 Reasons You Should Watch The New HBO Series",
-     "published": "2026-12-24T05:40+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Caption: Dominic McLaughlin as Harry Potter. Christmas has traditionally presented Potterheads with some extraordinarily difficult decisions. Should the annual Harry Potter marathon begin on Christmas Eve? Does Prisoner of Azkaban deserve a second viewing? And should someone finally explain how the Dursleys managed to afford that enormous collection of Christmas presents for Dudley on a drill salesman's salary? Christmas 2026, however, has introduced a particularly formidable dilemma. HBO's Harry Potter and the Philosopher's Stone arrives on December 25 with a two-episode premiere, officially giving Daniel Radcliffe's beloved franchise some competition for the holiday watchlist. But before boarding the newly refurbished Hogwarts Express, perhaps a little trip down memory lane is in order. Somewhere between Hagrid dragging an enormous Christmas tree across the snow and John Williams working his orchestral sorcery, Chris Columbus accidentally created the ultimate Christmas movie disguised as a fantasy adventure. Harry's first Christmas at Hogwarts remains particularly special. Having spent years enduring the Dursleys' spectacularly unsuccessful attempts at parenting, the young wizard wakes up to discover presents waiting for him. Credits: Harry Potter / FallingPenguin / YouTube Among them sits a hand-knitted Weasley sweater, courtesy of Molly Weasley. The subsequent films continue the festivities with snow-covered Hogsmeade, Christmas celebrations at Grimmauld Place and the spectacular Yule Ball in Goblet of Fire, where Ron Weasley's dress robes commit crimes against several centuries of fashion. ‘Harry Potter’ Release Schedule: Date, Time, and Where to Watch the New Adaptation Of course, much of that Christmas warmth comes from three familiar faces who practically grew up alongside an entire generation. Watching Daniel Radcliffe, Emma Watson and Rupert Grint encounter one another aboard the Hogwarts Express feels remarkably similar to opening an exceptionally expensi"
-    }
-   ],
-   "embeds": []
-  },
-  {
    "cluster": "release-schedule-time",
    "found": "2026-12-24T07:50+00:00",
    "status": "dup",
@@ -6647,6 +6376,225 @@
    "opened": "excerpt"
   },
   {
+   "cluster": "first-reviews-and-reactions",
+   "found": "2026-12-24T07:50+00:00",
+   "status": "dup",
+   "level": "קריטי",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "התרשמויות ראשונות מהבכורה בלונדון ומדיניות שחרור הביקורות של HBO.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "first-reviews-and-reactions",
+    "title": "הביקורות לסדרת הארי פוטר של HBO ייחשפו ביום חג המולד",
+    "sum": "רשת HBO בחרה שלא לספק עותקים מוקדמים של סדרת הארי פוטר למבקרים בשל חשש מפני דליפות. לכן, הביקורות המלאות יתפרסמו ביום שישי, 25 בדצמבר, במקביל לעליית שני הפרקים הראשונים בשעה 3 לפנות בוקר שעון החוף המזרחי. קייסי בלויז, ראש HBO, הסביר למרחקים כי הצופים והמבקרים יצטרכו לצפות ביצירה יחד באותו בוקר. בינתיים, בפרמיירה שהתקיימה בכיכר לסטר בלונדון ב-16 בדצמבר, הוקרנו שני הפרקים הראשונים והניבו תגובות ראשונות חמות ברובן.",
+    "ticker": "הביקורות על סדרת הארי פוטר של HBO יתפרסמו ביום חג המולד עם עליית הפרקים",
+    "primary": "https://adigitalboom.com/culture/harry-potter-series-reviews/",
+    "check": "לוודא את שעות השידור המדויקות בישראל ואת רשימת המבקרים המלאה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Digital Boom",
+     "url": "https://adigitalboom.com/culture/harry-potter-series-reviews/",
+     "title": "Harry Potter Series Reviews: No Score Yet, First Reactions",
+     "published": "2026-12-24T02:39+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "HBO’s Harry Potter series has no review score yet: Rotten Tomatoes listed zero reviews on the night of December 23, 2026. What exists so far is a handful of first reactions from the London premiere, and most are warm. Full reviews should start on Friday, December 25, when the first two episodes arrive at 3 a.m. ET. HBO kept them back on purpose, so critics and viewers will be watching on the same morning. The first two episodes were shown in London’s Leicester Square on December 16. These people posted afterward, as ComicBookMovie and The Cinema Group reported: McLaughlin gets the most praise. Our guide to who plays who has the rest of the new faces. Farley’s doubt is the one to keep in mind. He said he would hold his full judgment until he had seen more, and two episodes are only a quarter of the season. A premiere is also a friendly room, as The Cinema Group points out. Christmas Day. HBO boss Casey Bloys told The Hollywood Reporter that critics would not get early copies, because the network feared leaks. If you want to cover the show, he said, “you’re going to have to watch it on Christmas Day,” as ComicBookMovie quotes him . Some journalists in London, New York and Los Angeles have seen the first four episodes, but only to prepare for interviews. They can’t review them yet. Bloys says their response was very positive, and he is the person selling the show. We found no official hour for the first reviews. Our own advice for the morning: check how many reviews a score rests on before you trust it. There isn’t one. The season 1 page and Metacritic’s page were both empty when we checked at about 9 p.m. ET on December 23. For comparison, this is how the 2001 film of the same book scored: Look for the series under its full title, Harry Potter and the Philosopher’s Stone. The film is filed as Harry Potter and the Sorcerer’s Stone , so the two are easy to mix up. Watch one episode, then decide. Mark Mylod told TVLine in an interview published December 23 that he loves "
+    }
+   ],
+   "embeds": [],
+   "same_as": "ראש HBO אחרי שראה את כל הפרקים: \"אני שלם מאוד עם ההימור שלנו\"",
+   "note": "קריטי לא מאומת כחדש: אין ציונים. שהמבקרים לא קיבלו פרקים כבר באתר (7.12, בלויס), ורשמי הבכורה בלונדון כבר באתר (16.12). מקור דרגה ג.",
+   "opened": "excerpt"
+  },
+  {
+   "cluster": "india-streaming-guide",
+   "found": "2026-12-24T07:50+00:00",
+   "status": "skipped",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "רשת ביטחון: תוספת או שינוי לעומת הספר. פירוט שעות צפייה ושפות דיבוב עבור השוק בהודו.",
+   "spoiler": false,
+   "draft": {},
+   "_material": {
+    "cluster": "india-streaming-guide",
+    "level": "כותרת",
+    "sources": [
+     {
+      "source": "Herzindagi",
+      "link": "https://www.herzindagi.com/tv-ott/harry-potter-tv-series-release-date-and-time-in-india-ott-platform-complete-cast-plot-and-more-article-1074362",
+      "title": "Harry Potter TV Series: Release Date And Time In India, OTT Platform, Complete Cast, Plot And More",
+      "text": "Harry Potter TV Series Release In India (Image Credits: @harrypotter/Instagram) Harry Potter is one of the most famous book series and film franchises of all time, returning with a TV series. The show has generated mixed response before its release, but nonetheless die-hard fans will stay tuned to it. With the show releasing on OTT in just a day, here’s all you need to know about its cast, plot, episodes, complete release schedule in India, and much more. The first two episodes of the Harry Potter TV Series will release on JioHotstar on December 25, 2026, at 1:30 PM IST. Not only in English, all the episodes will be available to watch in the dubbed versions of Hindi, Tamil, Telugu, Kannada, and Malayalam. ALSO READ- Harry Potter TV Series: 5 Hidden Details You Need To Know, Why It Stands Out From The Movies And Books Meet the entire cast of Harry Potter Season 1: The first season will focus on Harry's discovery of his magical heritage, his first year at Hogwarts, and the mystery of the Philosopher's Stone. While speaking to The Hollywood Reporter, director Mark Mylod talked about the challenge of adapting the Harry Potter books into a series and his connection to the books. “We wer",
+      "embeds": [
+       {
+        "platform": "אינסטגרם",
+        "url": "https://www.instagram.com/reel/DgsYgBwRY1m",
+        "text": "View this post on Instagram A post shared by HBO Max (@hbomax)",
+        "account": "@hbomax"
+       },
+       {
+        "platform": "אינסטגרם",
+        "url": "https://www.instagram.com/p/DgaycSQnz5T",
+        "text": "View this post on Instagram A post shared by HBO Max (@hbomax)",
+        "account": "@hbomax"
+       }
+      ]
+     }
+    ]
+   },
+   "sources": [
+    {
+     "name": "Herzindagi",
+     "url": "https://www.herzindagi.com/tv-ott/harry-potter-tv-series-release-date-and-time-in-india-ott-platform-complete-cast-plot-and-more-article-1074362",
+     "title": "Harry Potter TV Series: Release Date And Time In India, OTT Platform, Complete Cast, Plot And More",
+     "published": "2026-12-24T06:02+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Harry Potter TV Series Release In India (Image Credits: @harrypotter/Instagram) Harry Potter is one of the most famous book series and film franchises of all time, returning with a TV series. The show has generated mixed response before its release, but nonetheless die-hard fans will stay tuned to it. With the show releasing on OTT in just a day, here’s all you need to know about its cast, plot, episodes, complete release schedule in India, and much more. The first two episodes of the Harry Potter TV Series will release on JioHotstar on December 25, 2026, at 1:30 PM IST. Not only in English, all the episodes will be available to watch in the dubbed versions of Hindi, Tamil, Telugu, Kannada, and Malayalam. ALSO READ- Harry Potter TV Series: 5 Hidden Details You Need To Know, Why It Stands Out From The Movies And Books Meet the entire cast of Harry Potter Season 1: The first season will focus on Harry's discovery of his magical heritage, his first year at Hogwarts, and the mystery of the Philosopher's Stone. While speaking to The Hollywood Reporter, director Mark Mylod talked about the challenge of adapting the Harry Potter books into a series and his connection to the books. “We were about halfway through The Order of the Phoenix, the fifth book, and my oldest very politely told me that all the other kids at school were reading the books themselves. With my younger kids, I think we got to The Prisoner of Azkaban before I was fired,” he said. ALSO READ- Harry Potter TV Series First Look Out: Dominic McLaughlin's Harry Gets My Thumbs-Up; Here's Why Sharing the vision behind the adaptation of the characters, he added, \"Along with that came the emotion of stepping out of Harry’s point of view sometimes. The books and the films, 95 percent of them are Harry’s point of view. We step out of that. We were able to develop those adult relationships but still remain within canon. It’s a dance we do. We call it “books plus.” That is how we manifest the magic. And for me, that al"
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "אינסטגרם",
+     "url": "https://www.instagram.com/reel/DgsYgBwRY1m",
+     "text": "View this post on Instagram A post shared by HBO Max (@hbomax)",
+     "account": "@hbomax"
+    },
+    {
+     "platform": "אינסטגרם",
+     "url": "https://www.instagram.com/p/DgaycSQnz5T",
+     "text": "View this post on Instagram A post shared by HBO Max (@hbomax)",
+     "account": "@hbomax"
+    }
+   ],
+   "opened": "excerpt",
+   "note": "מדריך צפייה להודו (JioHotstar, דיבובים להודו) – לא רלוונטי לקוראים בישראל, אין שינוי מהספר."
+  },
+  {
+   "cluster": "israel-mako-launch-guide",
+   "found": "2026-12-24T07:50+00:00",
+   "status": "dup",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "סיכום מקיף בעברית (mako) לקראת עליית הסדרה הכולל ליהוקים, יוצרים וזווית ישראלית.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "israel-mako-launch-guide",
+    "title": "עונת הבכורה של הארי פוטר ב-HBO יוצאת לדרך ב-25 בדצמבר",
+    "sum": "שני הפרקים הראשונים של סדרת הפנטזיה החדשה \"הארי פוטר ואבן החכמים\" יעלו בשירות הסטרימינג HBO מקס ביום שישי, 25 בדצמבר 2026. על הפרויקט מנצחים התסריפאית פרנצ'סקה גרדינר והבמאי מארק מיילוד, לצד צוות המלחינים בראשות האנס זימר שייצור פסקול חדש לעולם הקסמים. העונה הראשונה תכלול שמונה פרקים שיתמקדו בשנה הראשונה של הארי בהוגוורטס, כאשר העבודה על העונה השנייה כבר החלה.",
+    "ticker": "שני הפרקים הראשונים של סדרת הארי פוטר יעלו ב-HBO מקס ב-25 בדצמבר 2026",
+    "primary": "https://www.mako.co.il/news-entertainment/2026_q4/Article-995f1a7a2ad92a1034.htm",
+    "check": "לוודא את שמות היוצרים המעורבים ואת תאריך העלייה המדויק לשידור."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "mako",
+     "url": "https://www.mako.co.il/news-entertainment/2026_q4/Article-995f1a7a2ad92a1034.htm",
+     "title": "הארי פוטר חוזר: כל מה שצריך לדעת על הסדרה החדשה של HBO",
+     "published": "2026-12-24T04:30+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": "קאסט חדש, פסקול חדש ותקציב עתק: 25 שנה אחרי שיצא הסרט הראשון, \"הארי פוטר\" חוזר למסך בגרסת הטלוויזיה של HBO • לצד ההתרגשות משובו של עולם הקוסמים, הביקורת על הליהוקים, הקריאות לחרם בעקבות התבטאויותיה של ג'יי. קיי. רולינג והנוסטלגיה שמסרבת לשחרר מלווים את העלייה לשידור • מי השחקנים החדשים, במה תהיה הסדרה שונה מהסרטים ואיפה אפשר לצפות? N12 עושים סדר ביום שישי, 25 בדצמבר, יעלו בשירות הסטרימינג HBO מקס שני הפרקים הראשונים של \"הארי פוטר ואבן החכמים\", העונה הראשונה בסדרה החדשה של HBO - עיבוד מחודש לחלוטין לספרים האהובים של ג'יי. קיי. רולינג שכבשו את העולם. על הסדרה מנצחים התסריטאית פרנצ'סקה גרדינר והבמאי והמפיק בפועל מארק מיילוד, שעבדו יחד על הסדרה זוכת האמי \"יורשים\" (Succession). לצידם, המלחין זוכה האוסקר האנס זימר וצוות המלחינים של Bleeding Fingers יעניקו פסקול חדש לעולם הקסמים, שנקשר במשך שנים במוזיקה האיקונית שהלחין ג'ון ויליאמס לסרטים הראשונים. לפי התכנון המקורי, הסדרה תכלול עונה לכל אחד משבעת הספרים ותימשך כעשור, אם כי ב-HBO לא שוללים את האפשרות לפצל את הספרים המאוחרים והארוכים יותר לכמה עונות. העונה הראשונה תכלול שמונה פרקים, והעבודה על העונה השנייה, שתתבסס על הספר \"הארי פוטר וחדר הסודות\", כבר החלה. בכירי HBO הדגישו כי מדובר בעיבוד נאמן לספרים של רולינג, כזה שייצמד לעלילה המקורית אף יותר מסדרת הסרטים, ובו בזמן יעשיר את עולמו של הארי פוטר בקווי עלילה חדשים. הפורמט הטלוויזיוני יאפשר ליוצרים להקדיש זמן רב יותר לדמויות משניות, למערכות היחסים ביניהן ולפרטים שנאלצו יוצרי הסרטים להשאיר מחוץ למסך. כך, למשל, נזכה לראות את פרופסור מקגונגל מגיעה לבית משפחת גריינג'ר כדי להזמין את הרמיוני ללמוד בהוגוורטס, ונקבל הצצה לחייו של דראקו מאלפוי מחוץ לכותלי בית הספר ולמערכת היחסים שלו עם אביו. גם פיבס, הרוח השובבה שמטילה אימה על תלמידי הוגוורטס ונעדרה מכל שמונת הסרטים, תופיע לראשונה על המסך בגילומו של פיטר סרפינוביץ'. הבדל נוסף נוגע לתקופה שבה מתרחשת העלילה. יוצרי הסדרה ביקשו להדגיש את האווירה של בריטניה בשנות ה-90, בהתאם לתקופה שבה מתרחשים הספרים. בין היתר, שולבו בסטים פריטים ואזכורים תרבותיים מהעשור ההוא, בהם קלטות וידאו וכרזות של להקת נירוונה. בניגוד ליוצרי הסרטים הראשונים, שנאלצו לעב"
+    }
+   ],
+   "embeds": [],
+   "same_as": "ארבע סצנות שלא היו בספר ייכנסו לעונה הראשונה של הארי פוטר",
+   "note": "מדריך כללי של mako: יוצרים, צימר, עונה 2, סצנת מקגונגל אצל הגריינג'רים ופיבס – הכול כבר באתר. פרט הסטים מניינטיז (נירוונה) קטן מדי.",
+   "opened": "excerpt"
+  },
+  {
+   "cluster": "characters-depth-analysis",
+   "found": "2026-12-24T07:50+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ניתוח דמויות עמוק לקראת הסדרה, מוסיף עניין לקראת הבכורה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "characters-depth-analysis",
+    "title": "סדרת הטלוויזיה של HBO תעניק עומק חדש לדמויות ולנבלים המוכרים",
+    "sum": "אף על פי שהארי, הרמיוני ורון נשארים במרכז העלילה, הסדרה החדשה של HBO תאפשר לבחון לעומק את המכשפות, הקוסמים והנבלים שמסביבם. הספרים מכילים פרטים רבים יותר על יכולות, היסטוריות ומוטיבציות של הדמויות בהשוואה לסרטים. בין היתר, הפורמט הטלוויזיוני הארוך מספק הזדמנות לחקור צדדים מורכבים יותר בדמותו של אלבוס דמבלדור. היוצרים יוכלו להתעמק בידע העצום שלו, ביכולות הקסם שלו ובעברו המורכב.",
+    "ticker": "הפורמט הארוך של HBO יאפשר לחקור את ההיסטוריה והיכולות של דמויות המפתח",
+    "primary": "https://www.thestatesman.com/entertainment/harry-potter-hbo-series-from-dumbledore-to-voldemort-powerful-wizards-and-dangerous-villains-who-could-steal-the-show-1503678031.html",
+    "check": "לוודא שלא נעשה שימוש בפרטים מעבר לספר הראשון לגבי דמותו של דמבלדור."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Statesman",
+     "url": "https://www.thestatesman.com/entertainment/harry-potter-hbo-series-from-dumbledore-to-voldemort-powerful-wizards-and-dangerous-villains-who-could-steal-the-show-1503678031.html",
+     "title": "Harry Potter HBO series: From Dumbledore to Voldemort, powerful wizards and dangerous villains who could steal the show",
+     "published": "2026-12-24T02:23+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "As HBO prepares to reintroduce the world of Harry Potter through its upcoming television adaptation, there is an opportunity to revisit the characters who made the franchise so compelling. While Harry, Hermione and Ron remain at the heart of the story, the witches, wizards and villains surrounding them could give the new series much of its depth and personality. The original films introduced audiences to several memorable characters, but the books contain considerably more detail about their abilities, histories and motivations. With a longer television format, the makers have an opportunity to explore these characters beyond their most famous scenes. Few characters command as much respect in the wizarding world as Albus Dumbledore. His extraordinary knowledge, magical abilities and ability to understand people make him much more than the headmaster of Hogwarts. His legendary duel with Gellert Grindelwald in 1945 established his position among the greatest wizards in history. Even Voldemort, who considered himself superior to almost everyone, recognised Dumbledore as a serious threat. The HBO series could explore a side of Dumbledore that deserves more attention: his complicated past, his relationship with Grindelwald, his mistakes and the burden of knowing that protecting Harry would eventually mean preparing him for a dangerous battle. Tom Riddle’s transformation into Lord Voldemort is one of the most disturbing journeys in the series. An intelligent and talented student gradually becomes obsessed with power, blood purity and defeating death. His creation of Horcruxes, mastery of Dark Arts and ability to manipulate followers make him an extraordinary threat. But his greatest weakness is also what makes his character interesting: his inability to understand love, sacrifice and the emotional connections between people. The television adaptation could give viewers a more detailed look at his childhood, his years at Hogwarts and the gradual development of his obsessio"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "christmas-watch-dilemma",
+   "found": "2026-12-24T07:50+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "כתבת השוואה לקראת חג המולד בין הסרטים המקוריים לסדרה החדשה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "christmas-watch-dilemma",
+    "title": "העונה הראשונה של סדרת HBO תציע אלטרנטיבה מרתקת למרתן הסרטים המסורתי",
+    "sum": "חג המולד 2026 מציב דילמה עבור המעריצים שרגילים לצפות בסרטים מדי שנה בחגים. סדרת הטלוויזיה החדשה מבית HBO תושק ב-25 בדצמבר עם שני פרקים ראשונים ותעניק תחרות לזיכיון הקולנועי הוותיק. המעריצים יוכלו לבחור האם לחזור לסרטים המוכרים או לעלות על רכבת ההוגוורטס אקספרס המחודשת. חג המולד הראשון של הארי בהוגוורטס נותר מיוחד במיוחד לאחר שנים של ניסיונות גידול כושלים מצד הדארסלים.",
+    "ticker": "השקת הסדרה ביום חג המולד תיתן פייט למרתן הסרטים הוותיק של דניאל רדקליף",
+    "primary": "https://www.netflixjunkie.com/hollywood-news-3-reasons-you-should-watch-harry-potter-movies-this-christmas-vs-3-reasons-you-should-watch-the-new-hbo-series/",
+    "check": "לוודא את האיות הנכון של השמות דארסלים והוגוורטס אקספרס לפי ספרי גילי בר-הלל."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Netflix Junkie",
+     "url": "https://www.netflixjunkie.com/hollywood-news-3-reasons-you-should-watch-harry-potter-movies-this-christmas-vs-3-reasons-you-should-watch-the-new-hbo-series/",
+     "title": "3 Reasons You Should Watch 'Harry Potter' Movies This Christmas vs. 3 Reasons You Should Watch The New HBO Series",
+     "published": "2026-12-24T05:40+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Caption: Dominic McLaughlin as Harry Potter. Christmas has traditionally presented Potterheads with some extraordinarily difficult decisions. Should the annual Harry Potter marathon begin on Christmas Eve? Does Prisoner of Azkaban deserve a second viewing? And should someone finally explain how the Dursleys managed to afford that enormous collection of Christmas presents for Dudley on a drill salesman's salary? Christmas 2026, however, has introduced a particularly formidable dilemma. HBO's Harry Potter and the Philosopher's Stone arrives on December 25 with a two-episode premiere, officially giving Daniel Radcliffe's beloved franchise some competition for the holiday watchlist. But before boarding the newly refurbished Hogwarts Express, perhaps a little trip down memory lane is in order. Somewhere between Hagrid dragging an enormous Christmas tree across the snow and John Williams working his orchestral sorcery, Chris Columbus accidentally created the ultimate Christmas movie disguised as a fantasy adventure. Harry's first Christmas at Hogwarts remains particularly special. Having spent years enduring the Dursleys' spectacularly unsuccessful attempts at parenting, the young wizard wakes up to discover presents waiting for him. Credits: Harry Potter / FallingPenguin / YouTube Among them sits a hand-knitted Weasley sweater, courtesy of Molly Weasley. The subsequent films continue the festivities with snow-covered Hogsmeade, Christmas celebrations at Grimmauld Place and the spectacular Yule Ball in Goblet of Fire, where Ron Weasley's dress robes commit crimes against several centuries of fashion. ‘Harry Potter’ Release Schedule: Date, Time, and Where to Watch the New Adaptation Of course, much of that Christmas warmth comes from three familiar faces who practically grew up alongside an entire generation. Watching Daniel Radcliffe, Emma Watson and Rupert Grint encounter one another aboard the Hogwarts Express feels remarkably similar to opening an exceptionally expensi"
+    }
+   ],
+   "embeds": []
+  },
+  {
    "cluster": "cultural-relevance-analysis",
    "found": "2026-12-24T07:50+00:00",
    "status": "new",
@@ -6753,45 +6701,6 @@
     }
    ],
    "embeds": []
-  },
-  {
-   "cluster": "first-reviews-and-reactions",
-   "found": "2026-12-24T07:50+00:00",
-   "status": "dup",
-   "level": "קריטי",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "התרשמויות ראשונות מהבכורה בלונדון ומדיניות שחרור הביקורות של HBO.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "first-reviews-and-reactions",
-    "title": "הביקורות לסדרת הארי פוטר של HBO ייחשפו ביום חג המולד",
-    "sum": "רשת HBO בחרה שלא לספק עותקים מוקדמים של סדרת הארי פוטר למבקרים בשל חשש מפני דליפות. לכן, הביקורות המלאות יתפרסמו ביום שישי, 25 בדצמבר, במקביל לעליית שני הפרקים הראשונים בשעה 3 לפנות בוקר שעון החוף המזרחי. קייסי בלויז, ראש HBO, הסביר למרחקים כי הצופים והמבקרים יצטרכו לצפות ביצירה יחד באותו בוקר. בינתיים, בפרמיירה שהתקיימה בכיכר לסטר בלונדון ב-16 בדצמבר, הוקרנו שני הפרקים הראשונים והניבו תגובות ראשונות חמות ברובן.",
-    "ticker": "הביקורות על סדרת הארי פוטר של HBO יתפרסמו ביום חג המולד עם עליית הפרקים",
-    "primary": "https://adigitalboom.com/culture/harry-potter-series-reviews/",
-    "check": "לוודא את שעות השידור המדויקות בישראל ואת רשימת המבקרים המלאה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Digital Boom",
-     "url": "https://adigitalboom.com/culture/harry-potter-series-reviews/",
-     "title": "Harry Potter Series Reviews: No Score Yet, First Reactions",
-     "published": "2026-12-24T02:39+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "HBO’s Harry Potter series has no review score yet: Rotten Tomatoes listed zero reviews on the night of December 23, 2026. What exists so far is a handful of first reactions from the London premiere, and most are warm. Full reviews should start on Friday, December 25, when the first two episodes arrive at 3 a.m. ET. HBO kept them back on purpose, so critics and viewers will be watching on the same morning. The first two episodes were shown in London’s Leicester Square on December 16. These people posted afterward, as ComicBookMovie and The Cinema Group reported: McLaughlin gets the most praise. Our guide to who plays who has the rest of the new faces. Farley’s doubt is the one to keep in mind. He said he would hold his full judgment until he had seen more, and two episodes are only a quarter of the season. A premiere is also a friendly room, as The Cinema Group points out. Christmas Day. HBO boss Casey Bloys told The Hollywood Reporter that critics would not get early copies, because the network feared leaks. If you want to cover the show, he said, “you’re going to have to watch it on Christmas Day,” as ComicBookMovie quotes him . Some journalists in London, New York and Los Angeles have seen the first four episodes, but only to prepare for interviews. They can’t review them yet. Bloys says their response was very positive, and he is the person selling the show. We found no official hour for the first reviews. Our own advice for the morning: check how many reviews a score rests on before you trust it. There isn’t one. The season 1 page and Metacritic’s page were both empty when we checked at about 9 p.m. ET on December 23. For comparison, this is how the 2001 film of the same book scored: Look for the series under its full title, Harry Potter and the Philosopher’s Stone. The film is filed as Harry Potter and the Sorcerer’s Stone , so the two are easy to mix up. Watch one episode, then decide. Mark Mylod told TVLine in an interview published December 23 that he loves "
-    }
-   ],
-   "embeds": [],
-   "same_as": "ראש HBO אחרי שראה את כל הפרקים: \"אני שלם מאוד עם ההימור שלנו\"",
-   "note": "קריטי לא מאומת כחדש: אין ציונים. שהמבקרים לא קיבלו פרקים כבר באתר (7.12, בלויס), ורשמי הבכורה בלונדון כבר באתר (16.12). מקור דרגה ג.",
-   "opened": "excerpt"
   },
   {
    "cluster": "fans-generational-connection",
@@ -6982,33 +6891,15 @@
    },
    "why": "חידון טריוויה קצר למעריצים לקראת הבכורה.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "trivia-quiz",
-    "level": "דואר",
-    "sources": [
-     {
-      "source": "HamHigh",
-      "link": "https://www.hamhigh.co.uk/news/national/uk-today/26819816.harry-potter-quiz-questions-test-knowledge/",
-      "title": "Test your Harry Potter knowledge with our magical quiz",
-      "text": "Think you know Harry Potter? Put your knowledge to the test with our magical quiz. Since readers young and old were first introduced to the 'boy who lived' – under the stairs at 4 Privet Drive – fans have been obsessed with the magical world of Harry Potter with seven books and eight films. It is now one of the world's most-loved fictional worlds with grown adults still awaiting their letter from Hogwarts. In the coming days, HBO Max is set to release its new Harry Potter TV series with a whole new cast. View this post on Instagram A post shared by HBO Max (@hbomax) Many of us are familiar with Harry, Ron and Hermione and were glued to the books and eagerly awaited the cinema releases. Even now, younger generations are just discovering the magical world beyond Platform 9 3/4. Harry Potter fans have just moments to wait for the new TV series which will be released on December 25. While you wait for the release, test your knowledge of the wizarding world with our quiz and find out if you’re really a Harry Potter expert. The quiz is available to take part in whether you’re a humble Hufflepuff or cunning Slytherin. From spells and Quidditch to Hogwarts houses and magical creatures, the",
-      "embeds": [
-       {
-        "platform": "אינסטגרם",
-        "url": "https://www.instagram.com/reel/DgsYgBwRY1m",
-        "text": "View this post on Instagram A post shared by HBO Max (@hbomax)",
-        "account": "@hbomax"
-       },
-       {
-        "platform": "אינסטגרם",
-        "url": "https://www.instagram.com/p/Dgask3su75P",
-        "text": "View this post on Instagram A post shared by Harry Potter (@harrypotter)",
-        "account": "@harrypotter"
-       }
-      ]
-     }
-    ]
+    "title": "סדרת הארי פוטר של HBO תגיע למסכים ב-25 בדצמבר",
+    "sum": "חברת HBO תשיק את סדרת הטלוויזיה החדשה המבוססת על עולם הארי פוטר ב-25 בדצמבר, עם צוות שחקנים חדש לגמרי. לקראת העלייה למסך, חשפו חשבונות האינסטגרם הרשמיים של HBO Max ושל הארי פוטר תכנים שונים הקשורים לעולם הקסום. המעריצים יוכלו לצפות בהרפתקאות החדשות המבוססות על שבעה ספרים ושמונה סרטים אהובים. ההפקה החדשה צפויה להביא את עולם הקסמים לדורות חדשים של צופים.",
+    "ticker": "סדרת הארי פוטר החדשה של HBO תעלה לאוויר ב-25 בדצמבר עם צוות שחקנים חדש",
+    "primary": "https://www.hamhigh.co.uk/news/national/uk-today/26819816.harry-potter-quiz-questions-test-knowledge/",
+    "check": "לאמת את התאריך המדויק של עליית הסדרה ואת רשימת השחקנים בצוות החדש."
    },
+   "_material": null,
    "sources": [
     {
      "name": "HamHigh",
@@ -7079,75 +6970,6 @@
    "embeds": []
   },
   {
-   "cluster": "india-streaming-guide",
-   "found": "2026-12-24T07:50+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "רשת ביטחון: תוספת או שינוי לעומת הספר. פירוט שעות צפייה ושפות דיבוב עבור השוק בהודו.",
-   "spoiler": false,
-   "draft": {},
-   "_material": {
-    "cluster": "india-streaming-guide",
-    "level": "כותרת",
-    "sources": [
-     {
-      "source": "Herzindagi",
-      "link": "https://www.herzindagi.com/tv-ott/harry-potter-tv-series-release-date-and-time-in-india-ott-platform-complete-cast-plot-and-more-article-1074362",
-      "title": "Harry Potter TV Series: Release Date And Time In India, OTT Platform, Complete Cast, Plot And More",
-      "text": "Harry Potter TV Series Release In India (Image Credits: @harrypotter/Instagram) Harry Potter is one of the most famous book series and film franchises of all time, returning with a TV series. The show has generated mixed response before its release, but nonetheless die-hard fans will stay tuned to it. With the show releasing on OTT in just a day, here’s all you need to know about its cast, plot, episodes, complete release schedule in India, and much more. The first two episodes of the Harry Potter TV Series will release on JioHotstar on December 25, 2026, at 1:30 PM IST. Not only in English, all the episodes will be available to watch in the dubbed versions of Hindi, Tamil, Telugu, Kannada, and Malayalam. ALSO READ- Harry Potter TV Series: 5 Hidden Details You Need To Know, Why It Stands Out From The Movies And Books Meet the entire cast of Harry Potter Season 1: The first season will focus on Harry's discovery of his magical heritage, his first year at Hogwarts, and the mystery of the Philosopher's Stone. While speaking to The Hollywood Reporter, director Mark Mylod talked about the challenge of adapting the Harry Potter books into a series and his connection to the books. “We wer",
-      "embeds": [
-       {
-        "platform": "אינסטגרם",
-        "url": "https://www.instagram.com/reel/DgsYgBwRY1m",
-        "text": "View this post on Instagram A post shared by HBO Max (@hbomax)",
-        "account": "@hbomax"
-       },
-       {
-        "platform": "אינסטגרם",
-        "url": "https://www.instagram.com/p/DgaycSQnz5T",
-        "text": "View this post on Instagram A post shared by HBO Max (@hbomax)",
-        "account": "@hbomax"
-       }
-      ]
-     }
-    ]
-   },
-   "sources": [
-    {
-     "name": "Herzindagi",
-     "url": "https://www.herzindagi.com/tv-ott/harry-potter-tv-series-release-date-and-time-in-india-ott-platform-complete-cast-plot-and-more-article-1074362",
-     "title": "Harry Potter TV Series: Release Date And Time In India, OTT Platform, Complete Cast, Plot And More",
-     "published": "2026-12-24T06:02+00:00",
-     "via": "גוגל חדשות",
-     "primary": true,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Harry Potter TV Series Release In India (Image Credits: @harrypotter/Instagram) Harry Potter is one of the most famous book series and film franchises of all time, returning with a TV series. The show has generated mixed response before its release, but nonetheless die-hard fans will stay tuned to it. With the show releasing on OTT in just a day, here’s all you need to know about its cast, plot, episodes, complete release schedule in India, and much more. The first two episodes of the Harry Potter TV Series will release on JioHotstar on December 25, 2026, at 1:30 PM IST. Not only in English, all the episodes will be available to watch in the dubbed versions of Hindi, Tamil, Telugu, Kannada, and Malayalam. ALSO READ- Harry Potter TV Series: 5 Hidden Details You Need To Know, Why It Stands Out From The Movies And Books Meet the entire cast of Harry Potter Season 1: The first season will focus on Harry's discovery of his magical heritage, his first year at Hogwarts, and the mystery of the Philosopher's Stone. While speaking to The Hollywood Reporter, director Mark Mylod talked about the challenge of adapting the Harry Potter books into a series and his connection to the books. “We were about halfway through The Order of the Phoenix, the fifth book, and my oldest very politely told me that all the other kids at school were reading the books themselves. With my younger kids, I think we got to The Prisoner of Azkaban before I was fired,” he said. ALSO READ- Harry Potter TV Series First Look Out: Dominic McLaughlin's Harry Gets My Thumbs-Up; Here's Why Sharing the vision behind the adaptation of the characters, he added, \"Along with that came the emotion of stepping out of Harry’s point of view sometimes. The books and the films, 95 percent of them are Harry’s point of view. We step out of that. We were able to develop those adult relationships but still remain within canon. It’s a dance we do. We call it “books plus.” That is how we manifest the magic. And for me, that al"
-    }
-   ],
-   "embeds": [
-    {
-     "platform": "אינסטגרם",
-     "url": "https://www.instagram.com/reel/DgsYgBwRY1m",
-     "text": "View this post on Instagram A post shared by HBO Max (@hbomax)",
-     "account": "@hbomax"
-    },
-    {
-     "platform": "אינסטגרם",
-     "url": "https://www.instagram.com/p/DgaycSQnz5T",
-     "text": "View this post on Instagram A post shared by HBO Max (@hbomax)",
-     "account": "@hbomax"
-    }
-   ],
-   "opened": "excerpt",
-   "note": "מדריך צפייה להודו (JioHotstar, דיבובים להודו) – לא רלוונטי לקוראים בישראל, אין שינוי מהספר."
-  },
-  {
    "cluster": "hbo-max-schedule",
    "found": "2026-12-24T07:50+00:00",
    "status": "new",
@@ -7159,20 +6981,15 @@
    },
    "why": "אזכור שיווקי של לוח השידורים של HBO Max סביב תאריך הבכורה.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "hbo-max-schedule",
-    "level": "דואר",
-    "sources": [
-     {
-      "source": "ScreenRant",
-      "link": "https://screenrant.com/the-pitt-hbo-max-season-3-january-return/",
-      "title": "HBO Max's Best Drama Is Returning Just 2 Weeks After Harry Potter",
-      "text": "HBO Max 's masterpiece drama is coming back next month, and this returning show is easily one of the best that the streaming service has to offer. HBO Max's slate of projects is packed with HBO shows and streaming exclusives, creating a wide range of content that should keep subscribers happy throughout the year. December 2026's HBO Max arrivals also include a massive release. While other streaming services have had hits like I Will Find You on Netflix, Reacher season 4 on Prime Video, and more in 2026, HBO Max will soon see the debut of Harry Potter and the Philosopher’s Stone . That is the first season of the new Harry Potter reboot series, which debuts with a two-episode premiere on HBO and HBO Max on December 25. That said, while all eyes are on Harry Potter season 1, HBO Max has many exciting new and returning TV shows set to arrive just a week after it, starting on January 1. That list of releases includes projects like The Palladino Files with Ronan Farrow , Common Side Effects season 2, and more. One of HBO Max's best TV shows is also set to return. That would be The Pitt , the medical drama that stars ER alum Noah Wyle. The Pitt has aired 30 episodes on HBO Max across two ",
-      "embeds": []
-     }
-    ]
+    "title": "עונת הבכורה של הארי פוטר תפתח בשני פרקים ב-25 בדצמבר",
+    "sum": "העונה הראשונה של סדרת האתחול ל'הארי פוטר' תעלה בבכורה הכוללת שני פרקים ב-HBO וב-HBO Max ב-25 בדצמבר. העונה החדשה, שנקראת על שם הספר הראשון, מגיעה למסך של שירות הסטרימינג חודש לפני שחרורן של הפקות נוספות. שירות הסטרימינג ממשיך לשלב פרויקטים נוספים ודרמות מובילות בלוח השידורים שלו מיד לאחר השקת סדרת הפנטזיה.",
+    "ticker": "העונה הראשונה של הארי פוטר תושק עם שני פרקים ב-25 בדצמבר ב-HBO Max",
+    "primary": "https://screenrant.com/the-pitt-hbo-max-season-3-january-return/",
+    "check": "לאמת את מבנה הפרקים ביום השידור הראשון ואת שמות שאר הסדרות שעולות בסמוך לכך."
    },
+   "_material": null,
    "sources": [
     {
      "name": "ScreenRant",
@@ -7200,20 +7017,15 @@
    },
    "why": "טור דעה בניו יורק פוסט על עמדת השחקנים והמבקרים כלפי רולינג.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "rowling-controversy",
-    "level": "ידיעה",
-    "sources": [
-     {
-      "source": "New York Post",
-      "link": "https://nypost.com/2026/12/23/opinion/jk-rowlings-bravery-amid-transphobe-row-should-be-as-celebrated-as-new-harry-potter/",
-      "title": "JK Rowling’s bravery during ‘transphobe’ backlash should be as celebrated as her new ‘Harry Potter’ show",
-      "text": "Another Harry Potter adaptation is upon us. On Christmas Day, fanatics of the wizard world will find the series “Harry Potter and the Philosopher’s Stone” on HBO. And given Potter’s creator J.K. Rowling’s unwavering advocacy for biological truth in a world gone mad, it’s also brought a fresh round of performative pile-ons. “Harry Potter” is one of the few works in which participating actors are asked to affirm they’re good people — by denouncing Rowling. Or they’ve used the promotional spotlight to declare their support for trans people, as Janet McTeer, who plays Professor Minerva McGonagall or the newest Snape, Paapa Essiedu have done. It’s also uniquely one that a TV critic is flat-out refusing to watch. In a meandering essay , USA Today’s Kelly Lawler called Rowling an “anti-trans crusader” and wrote that watching the show would “support Rowling ideologically and financially.” Lawler, who loved Potter as a child, called her hateful and cited the GLAAD organization that “identified her as one of the most anti-trans voices in entertainment” because she was financially involved in the UK Supreme Court case “that removed trans women from the legal definition of ‘women’.” To Lawler ",
-      "embeds": []
-     }
-    ]
+    "title": "ג'נט מקפיר ופאפא אסידו תמכו בטרנסג'נדרים לקראת עליית הסדרה",
+    "sum": "לקראת עליית סדרת הטלוויזיה החדשה של הארי פוטר ב-HBO ביום חג המולד, השחקנים ג'נט מקפיר, המגלמת את פרופסור מינרווה מקגונגל, ופאפא אסידו, המגלם את סנייפ החדש, ניצלו את אור הזרקורים לקראת ההשקה כדי להביע תמיכה באנשים טרנסג'נדרים. הסדרה החדשה מגיעה על רקע דיונים ציבוריים סביב עמדותיה של סופרת הסדרה, ג'יי קיי רולינג. ביקורת שפורסמה בארצות הברית ציינה גם את עמדותיה של המחברת ושל ארגונים שונים כלפיה.",
+    "ticker": "שחקני הארי פוטר ג'נט מקפיר ופאפא אסידו הביעו תמיכה בטרנסג'נדרים במסגרת הקידום",
+    "primary": "https://nypost.com/2026/12/23/opinion/jk-rowlings-bravery-amid-transphobe-row-should-be-as-celebrated-as-new-harry-potter/",
+    "check": "לאמת את ציטוטי השחקנים ואת פרטי הביקורת שפורסמו בתקשורת האמריקאית."
    },
+   "_material": null,
    "sources": [
     {
      "name": "New York Post",
@@ -7230,45 +7042,6 @@
    "embeds": []
   },
   {
-   "cluster": "israel-mako-launch-guide",
-   "found": "2026-12-24T07:50+00:00",
-   "status": "dup",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "סיכום מקיף בעברית (mako) לקראת עליית הסדרה הכולל ליהוקים, יוצרים וזווית ישראלית.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "israel-mako-launch-guide",
-    "title": "עונת הבכורה של הארי פוטר ב-HBO יוצאת לדרך ב-25 בדצמבר",
-    "sum": "שני הפרקים הראשונים של סדרת הפנטזיה החדשה \"הארי פוטר ואבן החכמים\" יעלו בשירות הסטרימינג HBO מקס ביום שישי, 25 בדצמבר 2026. על הפרויקט מנצחים התסריפאית פרנצ'סקה גרדינר והבמאי מארק מיילוד, לצד צוות המלחינים בראשות האנס זימר שייצור פסקול חדש לעולם הקסמים. העונה הראשונה תכלול שמונה פרקים שיתמקדו בשנה הראשונה של הארי בהוגוורטס, כאשר העבודה על העונה השנייה כבר החלה.",
-    "ticker": "שני הפרקים הראשונים של סדרת הארי פוטר יעלו ב-HBO מקס ב-25 בדצמבר 2026",
-    "primary": "https://www.mako.co.il/news-entertainment/2026_q4/Article-995f1a7a2ad92a1034.htm",
-    "check": "לוודא את שמות היוצרים המעורבים ואת תאריך העלייה המדויק לשידור."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "mako",
-     "url": "https://www.mako.co.il/news-entertainment/2026_q4/Article-995f1a7a2ad92a1034.htm",
-     "title": "הארי פוטר חוזר: כל מה שצריך לדעת על הסדרה החדשה של HBO",
-     "published": "2026-12-24T04:30+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "א",
-     "excerpt": "קאסט חדש, פסקול חדש ותקציב עתק: 25 שנה אחרי שיצא הסרט הראשון, \"הארי פוטר\" חוזר למסך בגרסת הטלוויזיה של HBO • לצד ההתרגשות משובו של עולם הקוסמים, הביקורת על הליהוקים, הקריאות לחרם בעקבות התבטאויותיה של ג'יי. קיי. רולינג והנוסטלגיה שמסרבת לשחרר מלווים את העלייה לשידור • מי השחקנים החדשים, במה תהיה הסדרה שונה מהסרטים ואיפה אפשר לצפות? N12 עושים סדר ביום שישי, 25 בדצמבר, יעלו בשירות הסטרימינג HBO מקס שני הפרקים הראשונים של \"הארי פוטר ואבן החכמים\", העונה הראשונה בסדרה החדשה של HBO - עיבוד מחודש לחלוטין לספרים האהובים של ג'יי. קיי. רולינג שכבשו את העולם. על הסדרה מנצחים התסריטאית פרנצ'סקה גרדינר והבמאי והמפיק בפועל מארק מיילוד, שעבדו יחד על הסדרה זוכת האמי \"יורשים\" (Succession). לצידם, המלחין זוכה האוסקר האנס זימר וצוות המלחינים של Bleeding Fingers יעניקו פסקול חדש לעולם הקסמים, שנקשר במשך שנים במוזיקה האיקונית שהלחין ג'ון ויליאמס לסרטים הראשונים. לפי התכנון המקורי, הסדרה תכלול עונה לכל אחד משבעת הספרים ותימשך כעשור, אם כי ב-HBO לא שוללים את האפשרות לפצל את הספרים המאוחרים והארוכים יותר לכמה עונות. העונה הראשונה תכלול שמונה פרקים, והעבודה על העונה השנייה, שתתבסס על הספר \"הארי פוטר וחדר הסודות\", כבר החלה. בכירי HBO הדגישו כי מדובר בעיבוד נאמן לספרים של רולינג, כזה שייצמד לעלילה המקורית אף יותר מסדרת הסרטים, ובו בזמן יעשיר את עולמו של הארי פוטר בקווי עלילה חדשים. הפורמט הטלוויזיוני יאפשר ליוצרים להקדיש זמן רב יותר לדמויות משניות, למערכות היחסים ביניהן ולפרטים שנאלצו יוצרי הסרטים להשאיר מחוץ למסך. כך, למשל, נזכה לראות את פרופסור מקגונגל מגיעה לבית משפחת גריינג'ר כדי להזמין את הרמיוני ללמוד בהוגוורטס, ונקבל הצצה לחייו של דראקו מאלפוי מחוץ לכותלי בית הספר ולמערכת היחסים שלו עם אביו. גם פיבס, הרוח השובבה שמטילה אימה על תלמידי הוגוורטס ונעדרה מכל שמונת הסרטים, תופיע לראשונה על המסך בגילומו של פיטר סרפינוביץ'. הבדל נוסף נוגע לתקופה שבה מתרחשת העלילה. יוצרי הסדרה ביקשו להדגיש את האווירה של בריטניה בשנות ה-90, בהתאם לתקופה שבה מתרחשים הספרים. בין היתר, שולבו בסטים פריטים ואזכורים תרבותיים מהעשור ההוא, בהם קלטות וידאו וכרזות של להקת נירוונה. בניגוד ליוצרי הסרטים הראשונים, שנאלצו לעב"
-    }
-   ],
-   "embeds": [],
-   "same_as": "ארבע סצנות שלא היו בספר ייכנסו לעונה הראשונה של הארי פוטר",
-   "note": "מדריך כללי של mako: יוצרים, צימר, עונה 2, סצנת מקגונגל אצל הגריינג'רים ופיבס – הכול כבר באתר. פרט הסטים מניינטיז (נירוונה) קטן מדי.",
-   "opened": "excerpt"
-  },
-  {
    "cluster": "israel-tv-guide",
    "found": "2026-12-24T07:50+00:00",
    "status": "new",
@@ -7280,27 +7053,15 @@
    },
    "why": "המלצת צפייה ישראלית הכוללת את עליית סדרת הארי פוטר ב-HBO.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "israel-tv-guide",
-    "level": "ידיעה",
-    "sources": [
-     {
-      "source": "Girafa",
-      "link": "https://g-rafa.co.il/tv251226/",
-      "title": "\"הארי פוטר\" ו\"סוכן בית 2\" | חדש בטלוויזיה 25.12.26",
-      "text": "ביום שישי, 25 בדצמבר, עולים סדרת הפנטזיה \"הארי פוטר\" ב-HBO, סרט הפעולה הדרום קוריאני \"סוכן בית 2\" בנטפליקס, שני משחקי ה-NFL של חג המולד בשידור חי בנטפליקס והספיישל המונפש \"המופלאה הרפתקאות ליידי באג: ספיישל טוקיו\" בדיסני+ ישראל. סרט פעולה. משימה סודית נוחתת על סוכן מיוחד לשעבר שהפך לעקר בית ועל אשתו, בלשית במשטרה, בדיוק כשחייהם חוזרים לשגרה: להשיב אוצר מלכותי אבוד שהיה שייך לשושלת ג'וסון. עם: האנג ג'ונג-מין , יום ג'ונג-אה , ג'ונג מן-סיק . בימוי: לי מיונג-הון . 113 דקות, דרום קוריאה, 2026. משחק בשידור חי. הפאקרס והברס פותחים את החגיגות, והבילס והברונקוס מביאים אקשן חגיגי במפגש בין שתיים מהקבוצות המצטיינות של ה-AFC. משחק בשידור חי. הפאקרס מגיעים למגרש הביתי של הברס למשחק שפותח את חגיגות חג המולד, ומשם נעבור לדנוור, למפגש בין הבילס לברונקוס. עונה שלישית לסדרה הקומית (ללא תרגום לעברית). סדרת פנטזיה. כשהארי פוטר מגלה עולם שמלא בקסם, בחברויות ובהרפתקאות, הוא חייב להוכיח את עצמו כנגד הקוסם האפל ביותר מכול. ספיישל מונפש. קגאמי לוקחת את מרינט לטוקיו כדי לעזור לכוח הכוכבים להביס נבל-על חדש, אבל עד מהרה מרינט מבינה שלחברתה יש סיבה סודית נוספת לביקור ביפן. רוצים להגיב? התגובות לכתבה הזאת נמצאות בפייסבוק. לחצו על הכפתור, קראו מה אחרים כתבו והוסיפו את דעתכם.",
-      "embeds": []
-     },
-     {
-      "source": "Girafa",
-      "link": "https://g-rafa.co.il/what-to-watch-this-week-191226/",
-      "title": "מה רואים השבוע: 12 הכי שווים, 19.12 עד 25.12",
-      "text": "מה רואים השבוע בטלוויזיה: מכל מה שעלה בנטפליקס, HOT, yes, פרטנר TV, HBO Max וסלקום TV, בחרנו את 12 הכותרים שהכי מדברים עליהם עכשיו בישראל. \"הארי פוטר\", \"המשך מעלליו של קליף בות'\" ו\"קרב רודף קרב\" בראש הרשימה, ולצידם הכותרים הישראליים של השבוע. רוצים להגיב? התגובות לכתבה הזאת נמצאות בפייסבוק. לחצו על הכפתור, קראו מה אחרים כתבו והוסיפו את דעתכם. האתר ג׳ירפה הוקם בשנת 2016 כדי לתת מענה לכל הקשור בחדשנות טכנולוגית, ומיועד לכל חובבי הטכנולוגיה – החל מקוראים המחפשים תוכן מקצועי ומפורט, ועד \"טכנופובים\" שמעוניינים בתוכן בעל שפה קלילה וקליטה. אצלנו תמצאו חדשות טכנולוגיה מהעולם ומישראל, השקות סמארטפונים עם מחירים וזמינות בישראל, סקירות מוצרים שנכתבו אחרי שימוש אמיתי, רכב חשמלי , דילים מומלצים ברשת ותוכן פנאי : טלוויזיה, קולנוע ואוכל. את האתר הקים ועורך רון פיירמן, ולצידו צוות כותבים. תוכן ממומן מסומן תמיד ככזה ( גילוי נאות ). אחרי ההתקנה פותחים את ג׳ירפה מהמסך, ושם בוחרים על מה לקבל התראות.",
-      "embeds": []
-     }
-    ]
+    "title": "סדרת הפנטזיה הארי פוטר עולה ב-HBO ב-25 בדצמבר",
+    "sum": "סדרת הפנטזיה המצופה הארי פוטר תעלה לשידור ב-HBO ביום שישי, 25 בדצמבר. העלילה עוקבת אחר הארי פוטר המגלה עולם מלא בקסם, בחברויות ובהרפתקאות, ונדרש להוכיח את עצמו מול הקוסם האפל ביותר מכול. במקביל לעליית הסדרה, יעלו פרויקטים נוספים בשירותי סטרימינג שונים וביניהם סרטים ומשחקי ספורט.",
+    "ticker": "סדרת הפנטזיה הארי פוטר תעלה לשידור ב-HBO ב-25 בדצמבר",
+    "primary": "https://g-rafa.co.il/tv251226/",
+    "check": "לאמת את זמינות הסדרה לצפייה בישראל ואת שעות השידור המדויקות."
    },
+   "_material": null,
    "sources": [
     {
      "name": "Girafa",
@@ -7362,69 +7123,194 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "karlobag-series-overview",
+   "found": "2026-12-24T09:47+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "סקירה כללית חדשה על הסדרה והליהוק של הארי",
+   "spoiler": false,
+   "draft": {
+    "cluster": "karlobag-series-overview",
+    "title": "גישה חדשה לדמות: סדרת הארי פוטר של HBO מחזירה את הספרים",
+    "sum": "אתר Karlobag.eu דיווח על סדרת הארי פוטר החדשה של HBO. העיבוד הטלוויזיה מתמקד בצד השובב יותר של דמות הספר. המידע פורסם במסגרת סקירה על הפרויקט המתוכנן.",
+    "ticker": "סדרת הארי פוטר של HBO תציג צד שובב יותר של הגיבור",
+    "primary": "https://karlobag.eu/en/entertainment/hbo-s-harry-potter-series-brings-back-the-book-character-s-cheekier-side-with-do-zzoin/",
+    "check": "לאשר את הפרטים הטכניים על עיבוד הדמות מול הודעות רשמיות של HBO."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "KarloBag.eu",
+     "url": "https://karlobag.eu/en/entertainment/hbo-s-harry-potter-series-brings-back-the-book-character-s-cheekier-side-with-do-zzoin/",
+     "title": "Harry Potter on HBO: a new series and a different Harry",
+     "published": "2026-12-24T09:23+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": ""
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "rowling-nhs-trans-controversy",
+   "found": "2026-12-24T09:47+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "דיווח חדש על מעורבותה הנוכחית של רולינג בפעילות ציבורית בנושא טרנס",
+   "spoiler": false,
+   "draft": {},
+   "_material": {
+    "cluster": "rowling-nhs-trans-controversy",
+    "level": "ידיעה",
+    "sources": [
+     {
+      "source": "Polygon.com",
+      "link": "https://www.polygon.com/harry-potter-tv-show-boycotts/",
+      "title": "HBO's Harry Potter Series Quietly Faces a New Kind of Pushback",
+      "text": "The furious response to the 2023 video game Hogwarts Legacy was swift, organized, and almost impossible to ignore. When plans for a blockbuster game set in the \"Wizarding World\" were revealed in 2020, the trans community and its allies quickly called out what they saw as franchise creator J.K. Rowling's anti-trans rhetoric and demanded a boycott. In response, the game's developer, Avalanche Software, pointed out that Rowling played no part in the development. Critics countered that the game, like any spinoff of the Potter franchise, would still put money in her pocket — money she had increasingly spent supporting groups like the gender-critical organization For Women Scotland . The feedback has not curtailed Rowling's interests in the gender space; according to The Pink News, the author's latest fight is against trans-inclusive practices within the National Health Service (NHS) in the UK. But despite the best efforts of content creators , a topic ban on forums like ResetEra , and an intentional boycott by media publications like The Gamer , Hogwarts Legacy was an earth-shattering success. It broke Call of Duty’s streak as the bestselling game in the United States , sold over 40 mil",
+      "embeds": []
+     }
+    ]
+   },
+   "sources": [
+    {
+     "name": "Polygon.com",
+     "url": "https://www.polygon.com/harry-potter-tv-show-boycotts/",
+     "title": "HBO's Harry Potter Series Quietly Faces a New Kind of Pushback",
+     "published": "2026-12-24T09:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "The furious response to the 2023 video game Hogwarts Legacy was swift, organized, and almost impossible to ignore. When plans for a blockbuster game set in the \"Wizarding World\" were revealed in 2020, the trans community and its allies quickly called out what they saw as franchise creator J.K. Rowling's anti-trans rhetoric and demanded a boycott. In response, the game's developer, Avalanche Software, pointed out that Rowling played no part in the development. Critics countered that the game, like any spinoff of the Potter franchise, would still put money in her pocket — money she had increasingly spent supporting groups like the gender-critical organization For Women Scotland . The feedback has not curtailed Rowling's interests in the gender space; according to The Pink News, the author's latest fight is against trans-inclusive practices within the National Health Service (NHS) in the UK. But despite the best efforts of content creators , a topic ban on forums like ResetEra , and an intentional boycott by media publications like The Gamer , Hogwarts Legacy was an earth-shattering success. It broke Call of Duty’s streak as the bestselling game in the United States , sold over 40 million units , and reportedly raked in over $2 billion in revenue . While noble, the boycott of Hogwarts Legacy on moral and ethical grounds failed to make the kind of economic dent that might discourage rights holders like Warner Bros. from doing future business with Rowling. Six years later, those standing up for the trans community now face a tougher challenge with HBO's upcoming Harry Potter series, which will adapt the entire franchise over seven planned seasons. Unlike the Hogwarts Legacy boycott, which grew so large that it attracted attention from the BBC , boycott calls for the new show have been surprisingly muted, even as controversy persists. Why? After surveying online sources and taking the pulse of former Potter fans, the short answer is tough to swallow. Many now worry that p"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "esquire-reboot-analysis",
+   "found": "2026-12-24T09:47+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ניתוח מעמיק חדש של מגזין אסקווייר על נחיצות הרימייק",
+   "spoiler": false,
+   "draft": {
+    "cluster": "esquire-reboot-analysis",
+    "title": "רימאוט ללא הקסם? השאלות סביב סדרת הארי פוטר של HBO",
+    "sum": "מגזין Esquire פרסם ניתוח לקראת עליית סדרת הארי פוטר החדשה של HBO בחג המולד. הפרויקט צפוי להימשך על פני לפחות שבע עונות בעשור הקרוב ולהציע כ-50 שעות צפייה המבוססות על העלילה המוכרת. מעריצים ומבקרי טלוויזיה תוהים האם גרסה חדשה עם שחקנים חדשים תוכל לשחזר את הקסם של הסרטים המקוריים.",
+    "ticker": "מגזין Esquire מנתח את נחיצותה של סדרת הארי פוטר החדשה",
+    "primary": "https://www.esquire.com/uk/culture/tv/a74769892/harry-potter-hbo/",
+    "check": "לוודא שנתוני שעות הצפייה והעונות תואמים את התוכניות של HBO."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Esquire",
+     "url": "https://www.esquire.com/uk/culture/tv/a74769892/harry-potter-hbo/",
+     "title": "You Can Reboot Harry Potter. You Can’t Reboot the Magic",
+     "published": "2026-12-24T09:06+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": "So, guys, did you hear the news? There’s a new Harry Potter series, and it’s coming to a TV, laptop, or smartphone near you this Christmas. I’m using the word “new” elastically, of course. Plotwise, it’s the exact same story as the eight movies that already exist. There’s just more of it: about 30 Hogwarting hours more of it. HBO is planning at least seven seasons over the next ten years, which (child labour laws permitting) equates to roughly 50 hours in total. This all might have you asking: if HBO’s Harry Potter is essentially a like-for-like reboot – with familiar costuming and sets, albeit with more story threads plucked from the books – what can it actually grow to be? More importantly, who is it for, why was it made, and do we really need it? To Potter purists, remaking the series with a new cast risks diluting one of the most important cultural moments in living memory. “I was a massive Harry Potter fan as a kid, but this feels a bit like if Netflix remade Friends with Robert Pattinson and Margot Robbie as Ross and Rachel,” an old friend and self-confessed Potterholic told me last week. “It might be fun for a bit, but it can’t possibly have the same magic.” She was a child when the books first came out, and she still remembers queueing all night outside Waterstones with her dad for Goblet of Fire in 2000. “It was so fucking exciting,” she recalled. “Those books made reading feel like a massive, shared event. And for kids, the idea that ordinary children had real agency in a complicated world was thrilling. As more came out, Harry, Ron, and Hermione grew up with us – shifting from cosy boarding-school mysteries into much heavier stories about grief, mortality, and political corruption. Plus, it got a generation of kids off screens and reading again just as screen fears were beginning.” Then came the films, doing the exact same thing for younger millennials and turning cinema lobbies into overnight campouts. Words like “quidditch” and “muggle” jumped off the p"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "india-streaming-guide",
+   "found": "2026-12-24T09:47+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 0
+   },
+   "why": "מדריך צפייה ופרטים על השקת הסדרה בהודו",
+   "spoiler": false,
+   "draft": {
+    "cluster": "india-streaming-guide",
+    "title": "יוצאים לדרך: סדרת הארי פוטר תעלה ב-JioHotstar בהודו",
+    "sum": "שירות Vi פרסם מדריך צפייה לקראת עליית סדרת הארי פוטר בהודו. הסדרה תעלה בבכורה בחג המולד 2026 בשירות JioHotstar ותציע עיבוד מפורט לספריה של ג'יי קיי רולינג. הפרויקט נוצר עבור HBO על ידי פרנצ'סקה גארדינר ובבימויו של מארק מיילוד כפרויקט טלוויזיוני רב-שנתי.",
+    "ticker": "סדרת הארי פוטר תגיע ל-JioHotstar בהודו בחג המולד 2026",
+    "primary": "https://www.myvi.in/blog/harry-potter-tv-series",
+    "check": "לאמת את שמות היוצרים ופלטפורמות השידור הבינלאומיות."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Vi",
+     "url": "https://www.myvi.in/blog/harry-potter-tv-series",
+     "title": "Harry Potter TV Series: India Release Date, New Cast and Story",
+     "published": "2026-12-23T18:30+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "The new Harry Potter series brings the wizarding world back to screens with a fresh cast, a detailed adaptation of the original novels, and an exciting Christmas 2026 premiere on JioHotstar in India. The Hogwarts Express is getting ready to leave Platform 9¾ once again! More than a decade after the original film franchise concluded, Harry Potter is returning to screens in an entirely new format. From familiar magical locations to a fresh generation of actors, the upcoming television adaptation promises to reignite the excitement surrounding the wizarding world. Whether you grew up reading the novels, spent your weekends watching the films, or are discovering the magical universe for the first time, the new Harry Potter series offers plenty to look forward to. At Vi, we bring you everything you need to know about its release date, cast, storyline, and streaming availability in India. Developed by Francesca Gardiner for HBO, the upcoming fantasy television show is based on the bestselling novels by J. K. Rowling. Unlike the original films, this adaptation is envisioned as a decade-long television project, allowing the creators to explore the books in greater detail. Mark Mylod serves as a director and executive producer, while principal photography began in July 2025 at Leavesden Studios in Hertfordshire, England. The production brings together HBO Entertainment, Brontë Film & TV, Heyday Television and Warner Bros. Television. The first season will adapt the first novel, Harry Potter and the Philosopher's Stone, across eight episodes. The upcoming adaptation marks a fresh beginning for the wizarding franchise. Its extended television format offers greater scope for character development, detailed storytelling and the exploration of magical adventures that readers may remember from the original novels. The first season is scheduled to premiere internationally on 25 December 2026, making it an exciting Christmas treat for fantasy enthusiasts. The show will premiere on H"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "israel-watch-guide-kipa",
+   "found": "2026-12-24T09:47+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 1
+   },
+   "why": "מדריך צפייה ישראלי רשמי הכולל שעות מדויקות להשקת פרקי הבכורה בישראל",
+   "spoiler": false,
+   "draft": {
+    "cluster": "israel-watch-guide-kipa",
+    "title": "הקסם חוזר: שני הפרקים הראשונים של הארי פוטר ישודרו ב-HBO Max",
+    "sum": "אתר כיפה דיווח כי שני הפרקים הראשונים של סדרת הארי פוטר החדשה יעלו בבכורה בשירות HBO Max. העונה הראשונה מבוססת על הספר \"הארי פוטר ואבן החכמים\" ותכלול שמונה פרקים. בישראל הסדרה זמינה דרך שירות הסטרימינג בלבד בהרשמה עצמאית או דרך חברות הטלוויזיה כמו yes.",
+    "ticker": "הארי פוטר חוזרת: כך תצפו בסדרה החדשה בישראל",
+    "primary": "https://www.kipa.co.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/1239645-0/",
+    "check": "לוודא את מועדי שידור הפרקים והפלטפורמות הזמינות בישראל."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "כיפה",
+     "url": "https://www.kipa.co.il/%D7%AA%D7%A8%D7%91%D7%95%D7%AA/%D7%98%D7%9C%D7%95%D7%95%D7%99%D7%96%D7%99%D7%94/1239645-0/",
+     "title": "מחר זה קורה: כך תצפו בסדרת \"הארי פוטר\" החדשה",
+     "published": "2026-12-24T09:28+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "אהבתם? עוד תכנים בלעדיים באפליקציה של כיפה. הורידו עכשיו הקסם חוזר: מחר (ו') בשעה 10:00 בבוקר יעלו יחד שני הפרקים הראשונים של סדרת \" הארי פוטר \" החדשה בבכורה בשירות הסטרימינג HBO Max. העונה הראשונה מבוססת על הספר הראשון בסדרה של רולינג \"הארי פוטר ואבן החכמים\", ותכלול שמונה פרקים בסך הכל. בישראל הסדרה לא משודרת בערוץ טלוויזיה רגיל, אלא זמינה אך ורק דרך שירות הסטרימינג HBO Max. קיימות שתי דרכים להתחבר לשירות: דרך חברות הטלוויזיה : מנויי yes יכולים לבדוק באזור הלקוחות או בממיר אם HBO Max כבר כלול בחבילה שלהם ורק דורש הפעלה, או להוסיף אותו בתשלום חודשי נוסף דרך החשבונית. הרשמה ישירה: אפשר להוריד את אפליקציית HBO Max לטלוויזיה החכמה, לטלפון או לטאבלט (או להיכנס לאתר מהמחשב), לפתוח חשבון ולעשות מנוי עצמאי ישירות מול השירות. בשביל לראות את הפרקים הבאים בהקרנת בכורה, תצטרכו לקום באמצע הלילה: לאחר הבכורה הכפולה ששת הפרקים הנותרים יעלו מדי שבוע בימי שני ב-3:00 לפנות בוקר שעון ישראל, החל מ-4 בינואר ועד 8 בפברואר 2027. הסדרה החדשה מעוררת עניין מיוחד משום שמדובר באחת הסדרות הפופולריות ביותר בהיסטוריה, כאשר הספרים מכרו יותר מ-600 מיליון עותקים ברחבי העולם, והסרטים הכניסו כ-7.7 מיליארד דולר. העונה מופקת על ידי אולפני וורנר ו-HBO, ותקציב העונה הראשונה מוערך בכ-200 מיליון דולר. הצילומים החלו ביולי 2025, והעלילה בעונה הראשונה תעקוב אחר הארי שמגלה שהוא קוסם, מקבל הזמנה להוגוורטס ומתחיל את שנתו הראשונה שם. ג'יי קיי רולינג משמשת כאחת המפיקות בפועל של הסדרה, אולם היא לא הגיעה לפרמיירה שהתקיימה בשבוע שעבר בלונדון, בנימוק של \"עניינים משפחתיים\". לגבי תוכניות עתידיות, העונה השנייה, \"הארי פוטר וחדר הסודות\" כבר בהפקה, וסך הכל מתוכננות שבע עונות, עונה לכל ספר, שישודרו במשך כעשור עם אפשרות לפצל ספרים מאוחרים יותר. הפורמט הטלוויזיוני מאפשר עומק וזמן מסך לדמויות ולסצנות שנשארו מחוץ לסרטים, וישלב אלמנטים של שנות ה-90 אז מתרחשת העלילה. אחד החידושים שממנו ודאי ישמחו חובבי הסדרה היא הרוח השובבה פיבס שלא הופיעה בסרטים, וכן תופיע בסדרה."
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "As HBO’s ‘Harry Potter’ arrives, J.K. Rowling’s anti-trans views fester",
-   "source": "Los Angeles Times",
-   "why": "טור על תגובות קהילת המעריצים לסערות רולינג, ללא התפתחות חדשותית סביב הסדרה."
-  },
-  {
-   "title": "Six surprising truths that tell the real story behind the philosopher's stone in Harry Potter",
-   "source": "BBC",
-   "why": "כתבת טריוויה היסטורית על אבן החכמים במציאות, ללא מידע חדשותי על הסדרה."
-  },
-  {
-   "title": "Who’s Afraid of J.K. Rowling? Plus. . .",
-   "source": "The Free Press",
-   "why": "מאמר דעה וסיכום פודקאסט ישן על מחלוקות רולינג ללא מידע חדש."
-  },
-  {
-   "title": "The magical world of Harry Potter is preparing for another major retur",
-   "source": "News of Bahrain",
-   "why": "כותרת כללית ללא טיזר או מידע ממשי."
-  },
-  {
-   "title": "Where to Watch All Eight ‘Harry Potter’ Films in the UK This Christmas",
-   "source": "Popped News",
-   "why": "מדריך שירותי סטרימינג בבריטניה לצפייה בסרטים הישנים."
-  },
-  {
-   "title": "When Is ‘Your Friendly Neighborhood Spider-Man’ Season 2 Streaming on Disney+?",
-   "source": "Popped News",
-   "why": "עוסק בסדרת האנימציה של ספיידרמן, לא קשור להארי פוטר."
-  },
-  {
-   "title": "הנבל במסיכה: כל מה שרציתם לדעת על אם אף דום ולא יכלתם לשאול",
-   "source": "טיים אאוט",
-   "why": "כתבה על הראפר MF DOOM, אינה קשורה להארי פוטר."
-  },
-  {
-   "title": "As HBO’s ‘Harry Potter’ Arrives on Christmas, J.K. Rowling Looms Over It",
-   "source": "The Eastern Herald",
-   "why": "נושא רולינג והביקורת כבר טופל בהרחבה ואין כאן עובדה חדשה."
-  },
-  {
-   "title": "I'm a TV critic who watches nearly every show. But I refuse to watch HBO's 'Harry Potter'",
-   "source": "USA Today",
-   "why": "מאמר דעה של מבקר טלוויזיה שמסרב לצפות, ללא מידע חדש."
-  },
-  {
-   "title": "The Harry Potter franchise goes streaming in a big bet for HBO (SKYD)",
-   "source": "Seeking Alpha",
-   "why": "כתבה פיננסית עסקית ללא מידע חדש על עלילת הסדרה או צוות השחקנים."
-  },
-  {
-   "title": "SKYD: HBO's Harry Potter Series Premieres on Christmas Day",
-   "source": "GuruFocus",
-   "why": "ידיעה פיננסית שגרתית על מניית סקיידאנס."
-  },
-  {
-   "title": "How to Watch ‘Harry Potter and the Philosopher’s Stone’ — Everything You Need to Know to Watch New Episodes Live and On-Demand",
-   "source": "Parade Magazine",
-   "why": "מדריך צפייה כללי שכבר דווח במלואו."
-  },
   {
    "title": "Top tricks to stream favourite TV this Christmas... and watch for free",
    "source": "This is Money",
@@ -7664,8 +7550,68 @@
    "title": "HBO Reveals Harry Potter Episode Titles and Director's Vision",
    "source": "www.suaralandak.co.id",
    "why": "חשיפת שמות הפרקים וחזון הבמאי כבר סוקרו ומופיעים באתר."
+  },
+  {
+   "title": "Street Fighter | Audience Reviews",
+   "source": "Rotten Tomatoes",
+   "why": "לא קשור לסדרה של הארי פוטר"
+  },
+  {
+   "title": "Dune: Part Three | Audience Reviews",
+   "source": "Rotten Tomatoes",
+   "why": "לא קשור לסדרה של הארי פוטר"
+  },
+  {
+   "title": "Furiosa: A Mad Max Saga | Audience Reviews",
+   "source": "Rotten Tomatoes",
+   "why": "לא קשור לסדרה של הארי פוטר"
+  },
+  {
+   "title": "Paper Tiger Reviews",
+   "source": "Rotten Tomatoes",
+   "why": "לא קשור לסדרה של הארי פוטר"
+  },
+  {
+   "title": "Where Was The New HBO Harry Potter Series Filmed?",
+   "source": "Country and Town House",
+   "why": "העובדה שכל התפאורות נבנו מחדש כבר פורסמה באתר"
+  },
+  {
+   "title": "Harry Potter's new McGonagall Janet McTeer on following Maggie Smith's legacy",
+   "source": "India Today",
+   "why": "ג'נט מק'טיר בתור מקגונגל כבר דווח בהרחבה באתר"
+  },
+  {
+   "title": "Harry Potter and the Philosopher's Stone - Trailers & Videos",
+   "source": "Rotten Tomatoes",
+   "why": null
+  },
+  {
+   "title": "Robert Eggers Movies Ranked by Tomatometer",
+   "source": "Rotten Tomatoes",
+   "why": "לא קשור לסדרה"
+  },
+  {
+   "title": "The 54 Best Movies to Stream Right Now (December 2026)",
+   "source": "Silver Screen Riot",
+   "why": "לא קשור לסדרה"
+  },
+  {
+   "title": "The Russo Brothers on Starting From Scratch With Avengers: Doomsday",
+   "source": "Rotten Tomatoes",
+   "why": "לא קשור לסדרה"
+  },
+  {
+   "title": "סדרה של עציצים עם חרציות קמלו והצהיבו לכבוד טט (ראש השנה הירחי הווייטנאמי), והותירו את החקלאים חסרי אונים בעודם צפו בפרחיהם גוועים יום אחר יום.",
+   "source": "Vietnam.vn",
+   "why": "כתבת חקלאות فوוייטנאם שאינה קשורה להארי פוטר"
+  },
+  {
+   "title": "\"הכייס האחרון בניו יורק\": ג'ון טורטורו מספק הופעה סוחפת בסרט צנוע על עולם הולך ונעלם",
+   "source": "הארץ",
+   "why": "ביקורת סרט שאינה קשורה לסדרה"
   }
  ],
- "updated": "2026-12-24T08:41+00:00",
+ "updated": "2026-12-24T09:47+00:00",
  "raw": []
 }
