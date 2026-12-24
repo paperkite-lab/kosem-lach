@@ -5778,7 +5778,7 @@
   {
    "cluster": "essiedu-mcteer-interviews",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5809,12 +5809,14 @@
      "excerpt": "It might be a new era for Harry Potter , but show stars Janet McTeer and Paapa Essiedu are hyper-aware of the shoulders they stand on. The Hollywood Reporter had mere minutes with the British actors at an expansive set visit in mid-October, where a dreary Warner Bros. lot at Leavesden was brightened by fires illuminating Hogwarts’ grand Great Hall. The vivid flags of the school’s iconic houses — Gryffindor red, Hufflepuff yellow, Slytherin green and Ravenclaw blue — are draped over the faux stone behind, and a symmetrical double staircase winds up and above our heads. Related Stories Beyond the Book Saying Goodbye to 'Maxton Hall': Harriet Herbig-Matten, Damian Hardung and the Creative Team on the Love Story That Broke the Language Barrier TV Spain Joins Ireland, Netherlands in Eurovision Boycott Nearly the entire castle has been rebuilt for HBO ‘s high-budget, hotly anticipated TV adaptation of J.K. Rowling ‘s books, the first two episodes of which arrive on Christmas Day. THR has already published its conversations with John Lithgow (playing Dumbledore) and Nick Frost (Hagrid), in which the American star defends Rowling’s “genius” amid her controversial stance on transgender rights. You can also read our conversation with showrunner Francesca Gardiner and director Mark Mylod, who talk about the bubble of positivity they’ve built on set and update us on where they’re at with the crucial casting of Voldemort . But with McTeer (transfiguration professor Minerva McGonagall), Essiedu (potions master Severus Snape) and Luke Thallon (in his first TV role as Defense Against the Dark Arts teacher Quirinus Quirrell), we can’t help but reflect on what’s come before this star-studded series. McTeer had reporters hanging onto every word at a press conference earlier in the day, where she revealed that part of Maggie Smith’s McGonagall costume from the films is incorporated into her own in this show. Smith, who died in 2024, was a beloved icon of British stage and screen — and "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ביקור הסט באוקטובר; פרט התחפושת של מגי סמית דווח כבר באוקטובר; נקרא קטע בלבד",
+   "opened": "excerpt"
   },
   {
    "cluster": "rowling-set-visit",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -5845,12 +5847,14 @@
      "excerpt": "The stars of HBO's new Harry Potter series have shared details of their first meeting with J.K. Rowling, including the advice the author gave them about taking on their roles. In an interview with Deadline published in early December, Dominic McLaughlin (Harry Potter), Arabella Stanton (Hermione Granger) and Alastair Stout (Ron Weasley) recalled Rowling visiting them at Warner Bros. Studios Leavesden in England while Season 1 was being filmed. \"She came to the studios, which was… I can't describe it. [It was] just amazing,\" Stanton said. \"We sat down, and she was in front of us. We were sort of sitting there, and [it was] like: The maker of Harry Potter is sitting right in front of us. \"She sort of talked to us about our characters and how we think we're going to portray them in the future. That moment was lovely.\" Asked what advice Rowling had given them, McLaughlin replied, \"She said she didn't really want to take over what we were thinking of trying to do or get across with our characters. But yeah, she just said to enjoy it as much as she enjoyed making it.\" McLaughlin and Stout have also received words of encouragement from Daniel Radcliffe and Rupert Grint, who played Harry and Ron in the original films. Both actors contacted their successors after they were cast. McLaughlin told U.K. magazine that Radio Times that Radcliffe encouraged him to enjoy the experience and treat the crew well, adding, \"I'd love to meet him.\" Meanwhile, Grint told the BBC in November 2025 that he wrote a letter to Stout \"wishing him all the best with it.\" Stanton told People that she has yet to meet Emma Watson, who played Hermione in the movies. \"Emma hasn't reached out to me yet, but I hope I'll meet her in the future and we can have a chat about Hermione and how she's played it and how I've played it,\" she said. The eight-episode first season, which adapts Rowling's 1997 novel Harry Potter and the Philosopher's Stone , premieres Dec. 25 on HBO. The rest of the cast includes John L"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ריאיון Deadline מתחילת דצמבר; עצת רולינג כבר באתר, שאר הפרטים מקובצים וישנים",
+   "opened": "excerpt"
   },
   {
    "cluster": "episode-titles",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -5889,12 +5893,15 @@
      "account": "@WW_Direct",
      "name": "Wizarding World Direct"
     }
-   ]
+   ],
+   "note": "כבר באתר",
+   "opened": "excerpt",
+   "same_as": "HBO חשפה את שמות שני הפרקים הראשונים: \"הילד שנשאר בחיים\" ו\"מצנפת המיון\""
   },
   {
    "cluster": "dumbledore-storyline",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5925,12 +5932,14 @@
      "excerpt": "HBO's Harry Potter and the Philosopher's Stone , premiering Friday, Dec. 25 , on HBO and HBO Max, gives headmaster Albus Dumbledore a detective puzzle and some laboratory-style hardware, and real science says test tubes alone could not prove magic was at work. Proof would need something to compare against , a way to stop the examiner from fooling himself and a claim that could turn out to be wrong. The first two episodes arrive at 3 a.m. ET, which is midnight PT. The remaining six are scheduled for Sundays at 8 p.m. ET from Jan. 3 through Feb. 7, 2027. People who have seen the opening two episodes are reporting enthusiastic first reactions . John Lithgow, who plays Dumbledore, told the BBC that the writers gave his character a storyline in which he has to \"solve an intractable problem,\" and that it takes all eight episodes. Lithgow has also described a scene built around a \" combination of test tubes and magnets ,\" along with bright lights and bubbling, sparkling liquid, which he likened to a 1930s Frankenstein movie. The final trailer separately shows Dumbledore carrying out private magical experiments in his office . Those accounts do not say what the apparatus measures. What follows is an analysis of how a real investigator could approach the job, not a prediction of what happens on screen. Edmond Locard, a forensic science pioneer in Lyon, France, is associated with a principle usually summed up as \"Every contact leaves a trace.\" The idea is that a person brings something to a scene and takes something away, and either can become evidence. Applied to Hogwarts, the working guess would be that a spell is a kind of contact. If it touches a lock, a cup or a wall, it might leave residue, damage or some other change behind. That is an assumption about fiction, and Locard's principle does not guarantee that any trace will be found or understood. A trace also means little on its own. Scientists use controls to set a baseline : a negative control is expected to show no e"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ריאיון BBC עם לית'גו כבר באתר",
+   "opened": "excerpt"
   },
   {
    "cluster": "essiedu-snape",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5981,12 +5990,14 @@
      "url": "https://www.instagram.com/reel/DgsY3wwA0fO",
      "text": "View this post on Instagram"
     }
-   ]
+   ],
+   "note": "חזרה על ויכוח ישן, מקור ג",
+   "opened": "excerpt"
   },
   {
    "cluster": "voldemort-casting",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6017,12 +6028,14 @@
      "excerpt": "HBO’s Harry Potter and the Philosopher’s Stone premieres this Friday, but a major question remains: Who will portray He-Who-Must-Not-Be-Named? The show’s stars have generally remained mum on the subject of Lord Voldemort, but one actor may have offered a clue. Janet McTeer, who plays Professor McGonagall , sparked speculation after she seemed to confirm that Voldemort has, in fact, been cast. In a recent interview , McTeer asked why fans think Voldemort hasn’t been cast before, saying that she knows who will play him. When asked for more details, Luke Thallon, who plays Professor Quirrell in the HBO show, appeared to dodge the question. Quirrell’s character is known for concealing Voldemort’s face on the back of his head. The Voldemort casting rumors have somewhat taken on lives of their own. Actors previously rumored to potentially play the part include Cillian Murphy and Tilda Swinton . In the final trailer for Harry Potter and the Philosopher’s Stone , unveiled on Dec. 8, HBO gave fans a glimpse of Voldemort without disclosing who would play him. Voldemort is seen clutching his wand, though the identity of the actor playing him remains unclear. Murmurs surrounding who will play the bone-chilling villain remain rampant, but Philosopher’s Stone showrunner Francesca Gardiner and director Mark Mylod said they have yet to really approach the task. “Of course we have conversations about it,” Mylod told the Hollywood Reporter in October. “We have conversations [about] the whole seven series because, of course [ … we have] all seven books at our disposal. The whole design of our sets has been with that in mind. Our talks with our actors … we talk through the seven-book arc with them, but in terms of the specifics of approaching [Voldemort] actors, even on a casual, behind-the-scenes chat, we haven’t done that yet.” Casting for Tom Riddle, a young Voldemort, was announced in September , with Bring Her Back actor Billy Barratt being selected for the role. Barratt will debu"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רמז של שחקנית בלי הכרזה, מקור מסונדק; ליהוק הוא מקרה מחמיר",
+   "opened": "excerpt"
   },
   {
    "cluster": "harry-character-mclaughlin",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6059,12 +6072,14 @@
      "url": "https://www.youtube.com/embed/5wUzpKCAD6k",
      "text": ""
     }
-   ]
+   ],
+   "note": "ממתין לאישור (נשלח 24.12, 06:10): מקלוקלין על הארי, SYFY (ציטוט מ-People)",
+   "opened": "excerpt"
   },
   {
    "cluster": "hbo-nostalgia-fatigue",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6107,12 +6122,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-24T00:46+00:00"
+   "updated": "2026-12-24T00:46+00:00",
+   "note": "ניתוח, לא ידיעה",
+   "opened": "excerpt"
   },
   {
    "cluster": "release-schedule",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6143,12 +6160,15 @@
      "excerpt": "HBO has turned the premiere of its Harry Potter TV show into a massive Christmas Day event. This has been a highly anticipated project for several years now, ever since the remake was first announced back in 2023. Finally, HBO has proven that good things come to those who wait. While a 2027 release window was the standard estimate from Warner Bros Discovery for quite some time, they snuck in a little early in 2026. To make the big moment even more special, HBO Max went with a December 25 two-episode premiere. Of course, that Christmas Day debut marks only the start of the adventure. The total runtime for those first two Harry Potter and the Philosopher's Stone episodes will be nearly as long as the 2001 movie, but several more hours of content will release over the first two months of 2027. This is precisely the benefit of turning Harry Potter into a TV show, and it's certainly something to look forward to. To make planning your viewing experience that much easier, HBO has its Harry Potter and the Philosopher's Stone schedule all ready to go. HBO and HBO Max will release the first two episodes of Harry Potter and the Philosopher's Stone simultaneously across the globe on December 25, 2026. This way, everyone, regardless of where they live, can begin watching the magic on HBO at precisely the same time. This will also mark the available time to stream on HBO Max . While episodes 1 and 2 of Harry Potter season 1 arrive in Eastern Time (ET) at 3:00 AM, this will translate to 12:00 AM in Pacific Time (PT) and 8:00 AM in Greenwich Mean Time (GMT). Find more global premiere times for Harry Potter and the Philosopher's Stone below: The magic continues following Harry Potter and the Philosopher's Stone 's two-episode Christmas Day premiere beginning on January 3rd with season 1, episode 3. From there, new episodes will release weekly on Sundays until the finale on February 7, 2026. On H7O, these episodes will air at 8:00 PM ET/PT. Streaming on HBO Max offers a slightly diff"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "כבר באתר",
+   "opened": "excerpt",
+   "same_as": "כמה זמן לפנות ביום שישי? שני הפרקים הראשונים: שעתיים ושמונה דקות"
   },
   {
    "cluster": "books-sale",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6179,12 +6199,14 @@
      "excerpt": "We may earn commission from links on this page, but we only recommend products we back. Ready your wands: The Harry Potter television series debuts on HBO this Christmas Day, and Potterheads are already counting down the hours to see what Season 1 has in store. Totally separate from the movies, this new seven-season reboot is going to spend the next decade bringing J.K. Rowling’s entire book series to life with a fresh cast—including Dominic McLaughlin, Arabella Stanton, and Alastair Stout stepping into the iconic roles of Harry , Hermione , and Ron . Season 1, Harry Potter and the Philosopher’s Stone, adapts the first book over eight episodes, giving the story plenty of room to explore subplots and details the films didn't have time to include. Plus, HBO has already greenlit and begun filming Season 2 ( Harry Potter and the Chamber of Secrets ). What does that mean for Potter fans? While you wait for the premiere, you can revisit the books that started it all (while sipping on a pint of Butterbeer, of course). Whether you’re brushing up on Easter eggs or introducing a younger reader to Hogwarts for the first time, the novels are a great way to prep for the premiere. Right now, the complete seven-book paperback box set is nearly 50 percent off on Amazon ahead of the holidays. It comes tucked inside a collectible Harry Potter slipcase covered in magical details, creatures from the series, and illustrations of Harry, Hermione, and Ron riding a dragon. Plus, if you order now with Amazon Prime, it’ll arrive before Christmas—making it an easy, last-minute gift for a friend, partner, or fellow Potterhead in your family. If you’re a dedicated fan looking to splurge on hardcovers, this collector’s set is worth adding to your cart. It’s not only marked as Amazon’s Choice, but more than 1,000 customers purchased it in the past month, according to Amazon. The hardcovers come in a trunk-inspired toy chest, which doubles as a keepsake for your bookshelf. The set even comes with "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "movies-streaming",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6215,12 +6237,14 @@
      "excerpt": "Erielle Sudario is a Collider News and Feature Author from Australia and has worked in the journalism industry since 2018. She has a passion for entertainment and pop culture news and has interviewed YouTubers, voice actors, film directors, and musicians throughout her career. When she's not writing, you can see Erielle building keyboards, reading a good book, playing video games, and creating content on social media. Only a few days remain until HBO's Harry Potter series debuts on streaming. The show aims to retell all seven of J.K. Rowling 's novels, dedicating a season to each book. As fans await the new adaptation's Christmas Day premiere, they're revisiting the film that first brought Harry Potter's magical journey to life on the big screen. Harry Potter is a fantasy franchise created by J.K. Rowling that follows a young boy named Harry Potter, who discovers that he's a wizard and is admitted to Hogwarts School of Witchcraft and Wizardry. He's known as \"the Boy Who Lived\" in the wizarding world because he survived Lord Voldemort's Killing Curse as an infant. As Harry navigates his new life in this magical world, making friends and rivals along the way, he learns that Voldemort is trying to regain his power and finish what he started. The first Harry Potter book was published in 1997, but its movie adaptation wasn't released until 2001. Harry Potter and the Philosopher's Stone (or Sorcerer's Stone in the U.S.) is the first book in the Harry Potter franchise, and its movie adaptation has grossed over $1 billion worldwide. Over the weekend, the feature returned to HBO Max's streaming charts, landing at #7 on its worldwide Top 10 movie chart, between Tuner and Practical Magic . Meanwhile, Harry Potter and the Philosopher's Stone continues to rank on Prime Video's Top 10 charts, sitting at #5, between Runner and 57 Seconds . The movie follows Harry's ( Daniel Radcliffe ) first year at Hogwarts, where he befriends Ron Weasley ( Rupert Grint ) and Hermione Granger ( E"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "casetify-merch",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6251,12 +6275,14 @@
      "excerpt": "Posted in: Pop Culture , Technology | Tagged: casetify , harry potter CASETiFY has released a new collection of Harry Potter products for the holidays, tied to the films and the new HBO series. CASETiFY has released a new line of Harry Potter products for those who are still into the franchise, offering a variety of items that show off what it is you support. Working in partnership with Warner Bros and timed to go with the new HBO series, they have added several items that make character references, Hogwarts house designs, and other details from the films and books. These include customizable cases, collectible accessories, and giftable items. We have some of the highlights below as the set is now available online. Enjoyed this? Please share on social media!"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "movie-ranking",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6287,12 +6313,14 @@
      "excerpt": "Barney is a freelance contributor for Collider, specialising in music and television. When he isn’t writing, you’ll usually find him indulging in his other music-related passions. Whether that’s DJing across the UK and Europe, producing his own music or occasionally making appearances on the radio, music is rarely far from the picture. Ranking the Harry Potter movies may just be one of the most divisive tasks any Potterhead can undertake. Everyone has a favorite, whether it’s the first film, Harry Potter and the Sorcerer’s Stone , whose questionable acting choices are easily forgiven thanks to the enormous wave of nostalgia that comes with it. Or perhaps your allegiance lies at the other end of the spectrum, with Harry Potter and the Deathly Hallows – Part 2 , the thrilling conclusion to Harry’s journey, where the pieces of the Horcrux puzzle finally fall into place in one emotionally charged finale. The truth is, no two fans are likely to have the same ranking. That said, we’ve decided to take matters into our own hands. Below, we’ve ranked every single Harry Potter movie from worst to best, considering everything from the performances and screenplays to the plots, their significance within the larger story, how faithfully they adapt J.K. Rowling’s books, and plenty more. And no, we won’t be entertaining any objections. This is the definitive list. The debate is over. You can put your wands down. We’ve spoken, and our ranking is final. Consider the matter settled. Harry Potter and the Half-Blood Prince boasts some of the franchise’s most striking cinematography, earning an Academy Award nomination for its visual work. Its diffused lighting, clever use of shadows, and striking contrasts perfectly capture the beginning of a much darker chapter at Hogwarts . Unfortunately, gorgeous visuals can only do so much, and the sixth instalment stumbles in several other areas, landing it at the bottom of our (remember, definitive) ranking. For starters, its comedic moments ofte"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "cinematography-color",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6323,12 +6351,14 @@
      "excerpt": "This reboot is supposed to have a more ‘grounded’ vibe Pretty much every time HBO drop another clip from the upcoming Harry Potter TV show, viewers will complain about the colour scheme (among many, many other things). A recurring grievance among former Harry Potter fans is that the new show looks so much drearier and less vibrant than the film series did. The director of photography for the new Harry Potter TV show, Adriano Goldman, has outlined his reasoning for the colour scheme. Adriano Goldman addressed the colours on Andrew Pilli’s podcast episode A Masterclass with the Harry Potter Cinematographer Adriano Goldman , as reported by MuggleNet. Apparently, HBO’s Harry Potter TV show is supposed to have a more “grounded” vibe than the film series did. He said: “This would ideally be a more realistic, more grounded Potter, not only from the point of view of the style, [but] the colour palette and the choice of locations, which are also not many.” N.B. I brightened this screenshot to ensure readers could actually see it (Image via HBO) So, the less saturated colours are supposed to feel more true-to-life. He continued: “The whole process was worked out, imagined and thought through so that it would be grounded, more realistic, more tangible.” In the very first episode of the new show (which will drop on Christmas Day), viewers see Harry’s gloomy existence with the Dursley family. The colours in these scenes are supposed to be particularly pale and dreary, so viewers feel how much more vibrant and exciting Harry’s life at Hogwarts is. Adriano Goldman continued: “If everything is pretty, colourful and cheerful, what is the audience supposed to perceive?” Do keep in mind that the footage we saw in teasers and trailers from several months ago may not have the same colour palette as the clips in the final version of the show. Apparently, the powers-that-be decided that the footage of Harry Potter that was used in the first teaser trailer looked too blue-ish and too sad. "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותה עובדה כמו שורת מיילוד (מראה טבעי); מקור ג",
+   "opened": "excerpt"
   },
   {
    "cluster": "financial-experts-rowling",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6359,12 +6389,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "casting-process-feature",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6395,12 +6427,14 @@
      "excerpt": "Few casting directors have been given a challenge like the one Lucy Bevan and Emily Brockmann faced when casting HBO’s Harry Potter and the Philosopher’s Stone . The duo needed to not only find actors who could embody some of the most beloved literary characters of all time, but also follow in the footsteps of the actors who played Harry, Ron and Hermione on the big screen. “Dan, Rupert and Emma are unique and iconic. They are Harry, Ron and Hermione for millions of people,” says David Heyman, who produced all eight of the original films and is executive producer on the series. “We were looking for actors that had many of the same qualities, as they reflected the characters as described by [J.K. Rowling] in the books. But we also wanted young actors who could make the parts very much their own.” Dominic McLaughlin beat out thousands of audition tapes to win the role of Harry Potter . For showrunner and writer Francesca Gardiner, it was important for the series’ version of Harry to have a bit of an edge and sense of spark that he carries in the books. “This poor boy has been so badly treated and yet he never sees himself as a victim,” Gardiner explains. “As we see time and again, Harry’s able to stand up to a bully, and we have to be convinced that he has that grit.” Dominic McLaughlin was selected from thousands of audition tapes to play The Boy Who Lived. In the series premiere, we find Harry miserable at Number 4 Privet Drive, living with his neglectful Aunt Petunia and Uncle Vernon and being bullied by his spoiled cousin Dudley. An orphan following the tragic death of his parents at the hands of Lord Voldemort, McLaughlin’s Harry spends his time calling every “Potter” in the phone book in hopes of finding out more about his family. “It’s that desperation for a sense of identity that Harry is always striving for, to find out who he truly is,” says director and executive producer Mark Mylod. “It just led us into a place where we could take Harry as low as we could "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מקור ג, ריאיון רקע על ליהוק ידוע",
+   "opened": "excerpt"
   },
   {
    "cluster": "lg-hbo-campaign",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6431,12 +6465,14 @@
      "excerpt": "LG Electronics and HBO Max recently announced their new partnership centered around the upcoming Harry Potter and the Philosopher’s Stone series. As part of the campaign, LG and HBO Max will set up an “out-of-home” display in NYC’s Times Square and London’s Piccadilly Circus to further hype up the new HBO Original Series adaptation of the mega-hit Harry Potter series . Of course, this campaign won’t just be for installations, as LG TV owners will also be able to enjoy some new features. For starters, specially curated Harry Potter and the Philosopher’s Stone photography will be available via the LG Gallery + on select LG Smart TVs. With these, Harry Potter fans can display images from the new series as artwork for their homes during the holiday season. Meanwhile, select LG Smart TV users will get the new “Ready for Hogwarts” feature. This will be accessible via LG’s voice interface, and it will offer fans a playful way to discover Harry Potter content on their screen. Finally, the new HBO Original Harry Potter series will be available to stream on HBO Max on LG Smart TVs running webOS 3.5 and above in over 100 countries. The upcoming Harry Potter series’s first two episodes will be released on HBO and HBO Max on December 25, 2026. New episodes will then be released weekly."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "irish-times-feature",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6467,12 +6503,15 @@
      "excerpt": "W hen the first Harry Potter film had its premiere in London in November 2001, the vibes from the Wizarding World could not have been more positive. On the red carpet at the Odeon Leicester Square, Potter author JK Rowling posed with the film’s young cast, led by the baby-faced trio of Daniel Radcliffe, Emma Watson and Rupert Grint. An aura of glitz infused the occasion, which was attended by A-listers such as Cher, Madonna, Cate Blanchett and Elle Macpherson. Just four years after Rowling’s debut novel, Harry Potter and the Philosopher’s Stone, became a publishing sensation, she was the world’s favourite author, Potter the franchise that could do no wrong. Twenty-five years later, Harry Potter returned to London for another premiere this month – yet the circumstances could not have been more different. Rowling – who has long been at odds with Radcliffe and his co-stars because of her gender-critical views – preferred to remain home with her family. There was no public access to the red carpet: Potter-heads were bluntly told to stay away. Rather than fans, the screening drew a group of trans-rights protesters who waved placards and chanted “stop funding the hate” and “JK Rowling has got blood on her hands”. All is not well in the Wizarding World – and this is understandably a cause of concern at US network HBO , which is bringing its $200 million remake of Harry Potter to the small screen on Christmas Day. Is it any good? We cannot tell you because, while critics in other countries have been shown the two episodes, that courtesy has not been extended to journalists in Ireland. What can be said with certainty is that no previous television series will have to withstand the level of scrutiny to which Harry Potter will be subjected when it materialises on December 25th. Harry Potter fandom has always had a cult-like element and a tragic quality particular to millennials – witness all those forty-somethings walking around today with Potter-style lightning bolt tattoos a"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "הבכורה בלונדון והמפגינים כבר באתר",
+   "opened": "excerpt",
+   "same_as": "מפגינים למען זכויות טרנסג'נדרים מחו נגד רולינג מחוץ לבכורה"
   },
   {
    "cluster": "skydance-financials",
    "found": "2026-12-23T20:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6503,12 +6542,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "percy-jackson-alternative",
    "found": "2026-12-24T00:46+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6550,12 +6591,14 @@
      "excerpt": "Home » TV » Forget Harry Potter: Percy Jackson Is the Family Fantasy Franchise to Stream This Holiday Season While Harry Potter has been heavily hyped this holiday season, Percy Jackson is the fantasy series families should be streaming. There are several reasons for this, beyond fueling the boycott of the HBO reboot. Chief among them are the Disney Plus adaptation’s educational content, an award-winning cast, and the show itself earning many accolades. The series began in 2005, when teacher and mystery author Rick Riordan conceived of a story for his son, Haley. An indifferent reader due to his dyslexia and ADHD, Haley requested more stories about Greek Mythology. This led Riordan to imagine a boy like Haley discovering that he was a demigod, like Hercules and Orpheus. That seed accordingly led to the setting of Camp Half-Blood, where the heroes of tomorrow are trained to fight monsters. Like Harry Potter, the Percy Jackson books are critically acclaimed best-sellers. However, despite its television adaptation recently completing its third season, it has not earned as much attention. This is unfortunate, as most of the points used to promote the HBO reboot are equaled or surpassed by the Disney Plus show. Harry Potter author J.K. Rowling was originally reported to be taking a direct interest in the HBO reboot. However, despite holding the position of Executive Producer, Rowling’s actual involvement seems more limited. Reportedly, Rowling only had a hand in hiring the series’ writer and director. Rick Riordan, in contrast, took a direct hand in managing the Percy Jackson television adaptation. Beyond serving as an Executive Producer, Riordan is also a scriptwriter on the series. He co-wrote the series’ pilot, which earned him an Emmy Award for Outstanding Writing for a Young Teen Program. Another point used to hype the Harry Potter reboot has been the inclusion of big name actors in major roles. Chief among these are John Lithgow as Professor Dumbledore and Nick Fro"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "slime-life-potions-kit",
    "found": "2026-12-24T00:46+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6586,12 +6629,14 @@
      "excerpt": "Ever wondered what it actually feels like to step into Snape’s classroom without risking a melted cauldron (or worse)? Well, now you can give potions class a go in the relative safety of your own kitchen. Our friends at Slime Life were kind enough to gift us their officially licensed Harry Potter x Slime Life Potions Class Slime Kit (along with the Polyjuice Potion kit) to test out and review! Designed to feel like unboxing a real potion master kit, these DIY sets let fans mix, layer, stretch, and swirl enchanted slimes complete with vibrant, detailed slimegredients. While the unboxing experience is pure wizarding magic, our hands-on brewing session led us to include below a few helpful tips to know before you clear off the kitchen table. The flagship Potions Class Slime Kit offers double the magic and double the fun, giving you everything needed to craft two iconic concoctions: Draught of the Living Death and Felix Felicis. From the potion-inspired packaging to the ultra-satisfying ASMR-approved textures, every detail is built to feel like assembling a real spellbinding brew. If you want to expand your potion cabinet even further, the full Harry Potter x Slime Life collection also includes individual kits inspired by Polyjuice Potion , Amortentia , Skele Gro , and Mandrake Restorative Draught. We put both the deluxe kit and the Polyjuice Potion kit to the test, and the results were a mix of flawless magic and classic Potions class chaos! Both the Draught of the Living Death and Felix Felicis slimes worked flawlessly right out of the box, delivering awesome textures that are super satisfying to smash, swirl, and stretch. On the other hand, the Polyjuice Potion kit did not quite go as expected. We ran into a few issues getting the mixture to come together properly, and a lot of the ingredients ended up getting stuck inside one of the containers. One major tip for anyone planning a brewing afternoon: set aside plenty of time! You will need a good solid hour and 30 min"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "hbo-instagram-corridors",
    "found": "2026-12-24T00:46+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6626,12 +6671,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "director-mark-mylod-interview",
    "found": "2026-12-24T00:46+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6673,12 +6720,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ממתין לאישור (נשלח 24.12, 06:10): מיילוד TVLine",
+   "opened": "excerpt"
   },
   {
    "cluster": "set-visit-hogwarts-details",
    "found": "2026-12-24T00:46+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6720,12 +6769,14 @@
      "excerpt": "There’s no place a Harry Potter fan wants to go more than Hogwarts School of Witchcraft and Wizardry. And this past October at Warner Bros. Studios Leavesden, TV Insider had the chance to do just that. At just after 10:15 in the morning, the Harry Potter and the Philosopher’s Stone press tour concluded with its Diagon Alley visit . Journalists from all over the world piled onto buses for our next stop: Hogwarts. From the moment the group stepped inside the Entrance Hall, led by art director Tony Britton and art department manager Jemima Cranston-Jones, it was clear this was different from other sets. Look up, and see towering ceilings and a mix of paintings ranging from the 10th to the 19th centuries. Look around, and the HBO team had laid out hero props from throughout the show. To name a few, there were: Harry Potter’s ( Dominic McLaughlin ) Hogwarts acceptance letter (penned in green ink), the sweet trolley loaded with goodies like Bertie Bott’s Every Flavour Beans and Chocolate Frogs, Dumbledore’s ( John Lithgow ) Deluminator, Quidditch equipment, Harry’s ’90s-style green backpack, Ron Weasley’s ( Alastair Stout ) chess set, and so much more. “Yes, every single prop is new,” confirms Britton. “We did explore at the very beginning of production whether we could use anything from the feature films, [but] it was decided right at the beginning that actually it was better not to, for various different reasons.” There were also many, many house crests. Cranston-Jones says that detail is thanks to production designer Mara LePere-Schloop. “You’ll see the history of the school everywhere, and that’s also shown within the heraldry,” she says. “[LePere-Schloop] worked on the basis that you wouldn’t have a school existing for a thousand years and just had one flag and one crest for the entire time, it would be something that moves forward with periods of time.” Adds Britton: “We wanted to make sure this wasn’t established in one period of history, so everything from the gra"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ממתין לאישור (נשלח 24.12, 06:10): אביזרים חדשים, TV Insider",
+   "opened": "excerpt"
   },
   {
    "cluster": "rowling-cancel-culture-nypost",
    "found": "2026-12-24T00:46+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6756,12 +6807,14 @@
      "excerpt": "Extra! Extra! J.K. Rowling stands on the cusp of cancellation! “Harry Potter” legacy in shambles over “anti-trans” views! Angry mobs protest her every move, putting franchise in peril! The media have their hateful narrative ready for the launch of Rowling’s new eight-episode HBO series, “Harry Potter and the Philosopher’s Stone,” which premieres on Christmas Day. But the media narrative doesn’t remotely match reality . The biggest news, opinion and culture shaping California right now. Rowling, a rock-ribbed progressive who once compared President Donald Trump to the evil Voldemort , became the left’s enemy back in 2020. Her sin: She published a complicated essay on gender and the trans community , showing empathy for the latter but drawing a line in the sand in defense of biological women. Trans women, she wrote, “need and deserve protection.” The horror, the horror. She still didn’t want trans women (i.e. biological males) competing against biological women in sports, and she thinks the latter deserve their own spaces. The cancellation commenced. And, six years later, not much has changed. The left still wants her gone. Activists have attempted to erase her name from her own books . She also endures endless death threats for her views. The most galling part? The child actors who became superstars thanks to the “Harry Potter” film series stabbed her in the rhetorical back . A simple “thank you for my multimillion-dollar career” would have sufficed. The part that drives her critics to distraction? She refuses to bend the knee, or to apologize, or to vow to be an ally moving forward. That’s exactly what fellow gazillionaire author Stephen King did when he suggested quality should matter more than identity politics in art. The horror maestro broke a land-speed record backpedaling from that common-sense position. So the media have picked up the left’s attack and amplified it. Journalists press everyone associated with “Harry Potter” to weigh in on her “anti-trans” agen"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "boycott-rowling-grief",
    "found": "2026-12-24T00:46+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6814,12 +6867,14 @@
      "url": "https://www.instagram.com/reel/DgwLC5cxhTy",
      "text": "View this post on Instagram"
     }
-   ]
+   ],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "christmas-ott-showdown",
    "found": "2026-12-24T00:46+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6850,12 +6905,14 @@
      "excerpt": "Will viewers choose Hwang Jung-min and Yum Jung-ah as an action-comedy couple, or Harry Potter returning with a new cast? As Christmas approaches, streaming platforms are competing for viewers at home. There is plenty to watch, from highly anticipated releases and popular series and variety shows to completed shows suited to holiday binges. Netflix and Coupang Play will release highly anticipated titles side by side at 5 p.m. on the 25th. Netflix will release \"Mission: Cross 2,\" starring Hwang Jung-min and Yum Jung-ah, while Coupang Play will offer the HBO original series \"Harry Potter and the Philosopher’s Stone.\" Released in August 2024, \"Mission: Cross\" topped Netflix’s Global Top 10 list of non-English-language films for two consecutive weeks and remained in the Global Top 10 for five consecutive weeks, becoming a hit. Returning after two years, \"Mission: Cross 2\" follows married couple Gangmu (Hwang Jung-min) and Miseon (Yum Jung-ah) as they take on a new mission to recover a national-treasure-grade cultural artifact stolen by an unidentified organization. Hwang Jung-min and Yum Jung-ah reunite after generating delightful chemistry with their unusual setup: a veteran househusband who used to be a special agent and an ace detective wife on a major crimes squad. Jung Man-sik, a key cast member from the first film, returns, joined by distinctive actors including Yoon Kyung-ho, Im Sung-jae, Cha In-pyo and Kim Gook-hee. Director Lee Myung-hoon, who also helmed the first film, has sought to vary the genre by adding adventure elements to the action and comedy. With a larger scale, more mature chemistry between the couple and teamwork with new characters, \"Mission: Cross 2\" is expected to draw attention to whether it can match the success of its predecessor. Coupang Play is countering with the globally popular \"Harry Potter\" intellectual property. The platform will exclusively release in South Korea \"Harry Potter and the Philosopher’s Stone,\" reimagined as a series 25 "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "vox-reboot-analysis",
    "found": "2026-12-24T00:46+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6886,12 +6943,14 @@
      "excerpt": "HBO wants you to have a Harry Potter Christmas. This story appeared in Today, Explained, a daily newsletter that helps you understand the most compelling news and stories of the day. Subscribe here . Hi readers, happy Wednesday! This will be our last newsletter for the week; we’re taking tomorrow and Friday off to spend with family and friends. Caitlin will be back on Monday to guide you through the end of the year. Now, onto some Christmas Day news: Harry Potter is (almost) back. The first two episodes of HBO’s new TV show will premiere on Friday morning at midnight Pacific time, marking the franchise’s return to the screen for the first time since the final movie came out in 2011. The show is a reboot(-ish) of the beloved franchise: It will retell an expanded version of the seven-book (and eight-movie) story with a brand-new cast, while holding onto the movie series’s aesthetics, which now underpin a family of theme parks, a video game, and more. It’s also a very expensive swing by HBO and HBO’s new parent company, Skydance, as they attempt to capture a younger generation of Harry Potter fans. It’s not a totally straightforward project: The original movies are still pretty recent and widely loved, if imperfect, adaptations that aren’t yet showing their age too badly. In fact, Bloomberg reporter Hannah Miller tells Vox’s Today, Explained podcast , the new show leans more heavily into a ’90s vibe than the originals do. In addition to being arguably premature, the reboot also faces other headwinds — namely the books’ author, J.K. Rowling, who had not yet begun her very public embrace of transphobia when the books and the movies were still coming out. She’s an executive producer on the new show, but has largely stayed away from it publicly. Despite all of that and a myriad of other complaints, the show is likely to be a smash hit, and almost certain to be a financial success. (Miller, the Bloomberg reporter, has seen the first half of the eight-episode season and repo"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "filming-locations-overview",
    "found": "2026-12-24T00:46+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6933,12 +6992,14 @@
      "url": "https://www.instagram.com/p/DNinUjWtkFV",
      "text": "View this post on Instagram"
     }
-   ]
+   ],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "draco-malfoy-lox-pratt",
    "found": "2026-12-24T00:46+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6969,12 +7030,14 @@
      "excerpt": "Lord of the Flies star Lox Pratt is taking his talents to Hogwarts, playing the infamous Draco Malfoy. Tom Felton previously portrayed the Slytherin student in the Harry Potter films and later reprised the role in the Broadway production of Harry Potter and the Cursed Child . In a December 2026 interview with Deadline , Pratt admitted that he loved Harry Potter growing up, revealing that he “used to dress up as Draco for Halloween. “A lot of my friends were really into it. My brothers always loved it,” he told the outlet. “My little brother loves all the crazy creatures and things, so it’s always been part of my household. But when I got this, it went through the roof. Now everyone loves it loads.” Pratt added that he never imagined playing Draco: “I thought it was 20 years too late to play Draco, but when I got the part, I was like, ‘This is absolutely amazing.’ I was insanely excited.”"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "og-stars-reprising-roles",
    "found": "2026-12-24T00:46+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7005,12 +7068,14 @@
      "excerpt": "It’s been more than two decades since viewers were introduced to the wizarding world of Harry Potter via the hit franchise’s first film — and fans are eager to see the potential return of their favorite OG stars. The eight films, and seven corresponding books written by J.K. Rowling , follows Harry Potter ( Daniel Radcliffe ) navigating life at the Hogwarts School of Witchcraft and Wizardry — and teaming up with friends, namely Ron Weasley ( Rupert Grint ) and Hermione Granger ( Emma Watson ), to take down Lord Voldemort ( Ralph Fiennes ). The franchise’s cast returned for a retrospective special in 2022 to celebrate the 20th anniversary of Harry Potter and the Sorcerer's Stone . In addition, some cast members have reprised their roles on Broadway for Harry Potter and the Cursed Child. While HBO is slated to release the Harry Potter TV reboot in 2026, the series will feature a new cast of characters — with Rowling serving as an executive producer. Scroll down to see what the OG Harry Potter stars have said about reprising their roles: Radcliffe has ruled out stepping back into his robes for a Broadway stint with Harry Potter and the Cursed Child . In December 2026, Radcliffe told SiriusXM’s Sam Roberts’ Show that he has “no desire” to portray Harry again but is “very, very happy” for Tom Felton and Grint. Felton announced in 2025 that he would be reprising his role as Draco Malfoy on Broadway, marking the first time an OG cast member has joined the production. “It’s very much a pinch me situation. I keep thinking I’m dreaming,” he said on the Today show at the time. “So, I let go of that character 16 years ago, and now getting a chance to step back in his shoes as a father this time, in a new story. I get to meet Draco as an adult, which is very exciting.” “The blonde hair came back on and I immediately started crying for some reason,” he continued of returning to his role. “It’s such a huge part of my childhood. It’s like me going back to high school or whatever. I"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "daniel-radcliffe-early-days",
    "found": "2026-12-24T00:46+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7041,12 +7106,14 @@
      "excerpt": "One trailer for the new Harry Potter series was enough for millennials to cry out: \"Don't mess with our childhood, you'll regret it\" As a child, I loved sleight-of-hand magic. If told how the trick was done, I was even more amazed. The same was true on movie sets, starting at age 9. Sets were magical places for me, despite being in on the filmmaking tricks. Part of a child’s brain is wired to pretend, so acting on movie sets felt like the best possible situation to play make-believe. My family first lived in a semidetached, three-story house in London’s Fulham neighborhood. My father, Alan, was a literary agent, and my mother, Marcia, was a casting agent. Both had professional acting experience. I was 6 when I had my first school stage role—in “Nellie the Elephant.” I played one of 15 monkeys, with stockings on my arms to make me more monkeyish. I didn’t have a solo line, and being a monkey didn’t make me want to become an actor. NEWSLETTER TABLE TALK That came when we went to see a holiday pantomime my mum had cast in Salisbury, England. Watching the production of “Aladdin,” which, like all pantomimes, was quite raucous, I announced I wanted to be an actor. My mum turned and said, “No, you don’t.” That was that. I was always pretty good at memorizing. I recall having to learn a poem’s lines for a school poetry competition. I read it repeatedly and rehearsed with my mum. On stage, I enjoyed the experience and won. Struggling in elementary school, I was diagnosed with dyspraxia at age 8. Dyspraxia affects hand-eye coordination, so I could read very well, but writing and spelling were tough. The diagnosis wouldn’t have been such a downer if I wasn’t made to feel in school that the disability was some sort of barometer of intelligence. A year later, when I was 9, my first film-acting opportunity came up. A friend of my dad’s, Sue Latimer, who became my agent, said director Simon Curtis was holding auditions for the BBC production of “David Copperfield.” I’d been doing "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "wizarding-world-1991",
    "found": "2026-12-24T00:46+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7077,12 +7144,14 @@
      "excerpt": "While Harry Potter technically starts in 1981 on Halloween with the downfall of Lord Voldemort and subsequent wizarding celebrations, the story quickly jumps to Harry's perspective in 1991, the year he began his new life at Hogwarts. While the movies opted for a contemporary 2000s setting, the HBO series will be sticking to the books and transporting us all back to 1991 with authentic fashion and trends. Before jumping into this new adaptation or delving back into the Harry Potter books , it can be a good idea to learn about the state of the Wizarding World in 1991 , while also taking a glance at the Muggle world of 1991. In 1991, the Wizarding World was a decade past Lord Voldemort's first reign of terror , and normality had been restored for the most part. Cornelius Fudge was a year into his tenure as Minister for Magic, having taken over from Millicent Bagnold in 1990. While Barty Crouch Senior had previously been tipped for the top job, the events surrounding his son had halted his ambitions in the Ministry. At Hogwarts, Albus Dumbledore was the headmaster, as he had been for decades. The only known addition to the teaching faculty was Quirinus Quirrell , newly appointed as Defence Against the Dark Arts professor after a year's sabbatical exploring the wider magical world. It's theorized that he may have taught a different subject before his travels, as the staff and older pupils are familiar with him. Meanwhile, Nymphadora Tonks and Charlie Weasley had recently graduated from Hogwarts . In the 1990-1991 Hogwarts Quidditch Cup, Gryffindor had been flattened by Slytherin , with Oliver Wood and the Weasley twins on the team, while Alicia Spinnet had only been a reserve. 1991 is 101 years after the start of Hogwarts Legacy in 1890 . Unlike the movies, HBO's Harry Potter is firmly set in the 1990's, and those who lived through that decade will recognize cars, clothing, and technology from the era . However, aside from the fashion, what was happening in the Muggle wo"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "philosophers-vs-sorcerers-stone",
    "found": "2026-12-24T00:46+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -7113,12 +7182,14 @@
      "excerpt": "Two American editions of the first Harry Potter book have the same publisher, the same illustrator and even the same painting of the Hogwarts Express on the cover. They can't agree on the title. Harry Potter and the Philosopher's Stone became Harry Potter and the Sorcerer's Stone in the U.S. because Scholastic wanted kids to know at a glance that the book was about magic. J.K. Rowling suggested \"Sorcerer's Stone\" herself. Her American editor, Arthur A. Levine, told The Leaky Cauldron in 2007 that people who'd heard the British title and then read the book kept telling him they'd expected something quite different. \"If you think about marketing a book, it is possible that someone hears 'Philosopher's Stone' and thinks it's a book about philosophy.\" A philosopher's stone was already a perfectly good magical object long before Harry got his Hogwarts letter. Alchemists believed it could turn base metals into gold and produce an elixir of life. Rowling gave her stone both jobs. Levine was happy to leave the stone off the cover altogether. He proposed Harry Potter and the School of Magic . Rowling countered with Sorcerer's Stone, and Scholastic published it in September 1998, a year after Bloomsbury published the British original. The closest thing to Levine's first choice turned up in France. The French edition that same year was called Harry Potter à l'école des sorciers , or Harry Potter at the School of Wizards . In a 1999 Barnes & Noble interview, Rowling recalled trying out several titles with Levine. \"He wanted something more suggestive of magic in the title, so we tried a few alternatives and my favorite was 'sorcerer's stone.'\" Two years later, a reader in a BBC Red Nose Day chat asked whether the change bothered her. \"To be honest, I wish I hadn't agreed now, but it was my first book...\" She was so grateful to have a book deal, she explained, that she wanted to keep her publishers happy. The key word in that 1999 answer is alternatives. She'd picked her favorite"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "ynet-magic-remבns",
    "found": "2026-12-24T00:46+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -7149,7 +7220,9 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
   }
  ],
  "dropped": [
