@@ -521,11 +521,13 @@ def desk_and_write(fresh, waiting=(), done=()):
     return out
 
 
-def shabbat():
-    """שבת: מיום שישי 14:30 עד מוצאי שבת 19:00 שעון ישראל, המערכת לא פועלת בכלל."""
+def shabbat(il=None):
+    """שבת (השעות של איתמר, 24.12.2026): משישי 16:00 ועד שהשבת יוצאת, שעון ישראל, המערכת לא פועלת בכלל.
+    מוצאי שבת: 17:30 בדצמבר, 18:10 בינואר ובפברואר (השבת יוצאת מאוחר יותר)."""
     from zoneinfo import ZoneInfo
-    il = datetime.now(ZoneInfo("Asia/Jerusalem"))
-    return (il.weekday() == 4 and (il.hour, il.minute) >= (14, 30)) or (il.weekday() == 5 and il.hour < 19)
+    il = il or datetime.now(ZoneInfo("Asia/Jerusalem"))
+    out = (17, 30) if il.month == 12 else (18, 10)
+    return (il.weekday() == 4 and il.hour >= 16) or (il.weekday() == 5 and (il.hour, il.minute) < out)
 
 
 def main():
