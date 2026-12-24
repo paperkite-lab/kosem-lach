@@ -183,6 +183,8 @@ html[data-theme="dark"] {
   @media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .theme-btn .i-sun { display: inline; } html:not([data-theme="light"]) .theme-btn .i-moon { display: none; } }
   .nav__actions { display: flex; align-items: center; gap: var(--s-3); }
   @media (max-width: 1023px) { html .nav .nav__actions { display: flex !important; margin-inline-start: auto; } html .nav .nav__actions .btn { display: none !important; } html .nav .nav__actions > .theme-btn { display: inline-grid !important; } }
+  /* the section names are long: on medium screens the menu needs the room of the HBO Max button */
+  @media (min-width: 1024px) and (max-width: 1359px) { html .nav .nav__actions .btn { display: none; } html .nav .nav__bar { gap: var(--s-4); } }
   /* site search */
   .find { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; color: var(--ink); overflow: hidden; }
   .find[open] { display: grid; justify-items: center; align-items: start; }
@@ -490,6 +492,7 @@ html[data-theme="dark"] {
       <div class="nav__item"><a class="nav__link" data-v="home" href="#home">ראשי</a></div>
       <div class="nav__item"><a class="nav__link" data-v="start" href="#start">מתחילים כאן</a></div>
       <div class="nav__item"><a class="nav__link" data-v="reviews" href="#reviews">ביקורות</a></div>
+      <div class="nav__item"><a class="nav__link" href="articles/movie-skipped/">מתחת לגלימת ההיעלמות</a></div>
       <div class="nav__item"><a class="nav__link" data-v="cast" href="#cast">ליהוקים</a></div>
       <div class="nav__item"><a class="nav__link" data-v="timeline" href="#timeline">ציר זמן ומקורות</a></div>
       <div class="nav__item ep-link" hidden><a class="nav__link" data-v="episodes" href="#episodes">פרקים</a></div>
@@ -502,7 +505,7 @@ html[data-theme="dark"] {
   </div>
 </header>
 <nav class="tabs-strip" aria-label="עמודים">
-  <a data-v="home" href="#home">ראשי</a><a data-v="start" href="#start">מתחילים כאן</a><a data-v="reviews" href="#reviews">ביקורות</a><a data-v="cast" href="#cast">ליהוקים</a><a data-v="timeline" href="#timeline">ציר זמן ומקורות</a><a class="ep-link" data-v="episodes" href="#episodes" hidden>פרקים</a><a href="https://help.hbomax.com/Answer/Detail/000002823" target="_blank" rel="noopener">HBO Max ↗</a>
+  <a data-v="home" href="#home">ראשי</a><a data-v="start" href="#start">מתחילים כאן</a><a data-v="reviews" href="#reviews">ביקורות</a><a href="articles/movie-skipped/">מתחת לגלימת ההיעלמות</a><a data-v="cast" href="#cast">ליהוקים</a><a data-v="timeline" href="#timeline">ציר זמן ומקורות</a><a class="ep-link" data-v="episodes" href="#episodes" hidden>פרקים</a><a href="https://help.hbomax.com/Answer/Detail/000002823" target="_blank" rel="noopener">HBO Max ↗</a>
 </nav>
 <div class="owl" id="owl" role="region" aria-label="דואר ינשופים: העדכונים האחרונים">
   <span class="owl__tag" aria-hidden="true">דואר ינשופים</span>
@@ -766,7 +769,7 @@ html[data-theme="dark"] {
           <a class="nav__logo brandmark" href="#home" aria-label="קוסם לך? לדף הבית"><span class="bm__t">קוסם לך?</span><svg class="bm__u" viewBox="0 0 120 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" d="M118 2.5C88 10 42 11.5 2 7.5"/></svg><svg class="bm__s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg><svg class="bm__s bm__s--2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg><svg class="bm__s bm__s--3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg><svg class="bm__s bm__s--4" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg></a>
           <p class="footer__lede">אתר מעריצים לא רשמי, שאינו קשור ל-HBO, לוורנר ברדרס או לג'יי קיי רולינג. כל הזכויות על הסדרה שמורות לבעליהן.</p>
         </div>
-        <div class="span-4 footer__col"><h3>עמודים</h3><ul><li><a href="#home">ראשי</a></li><li><a href="#start">מתחילים כאן</a></li><li><a href="#reviews">ביקורות</a></li><li><a href="#cast">ליהוקים</a></li><li><a href="#timeline">ציר זמן ומקורות</a></li></ul></div>
+        <div class="span-4 footer__col"><h3>עמודים</h3><ul><li><a href="#home">ראשי</a></li><li><a href="#start">מתחילים כאן</a></li><li><a href="#reviews">ביקורות</a></li><li><a href="articles/movie-skipped/">מתחת לגלימת ההיעלמות</a></li><li><a href="#cast">ליהוקים</a></li><li><a href="#timeline">ציר זמן ומקורות</a></li></ul></div>
       </div>
       <div class="footer__legal">
         <span>האתר מתעדכן כמה פעמים ביום עד סוף העונה</span>
