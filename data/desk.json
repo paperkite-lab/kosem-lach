@@ -6639,7 +6639,7 @@
   {
    "cluster": "young-cast-profile",
    "found": "2026-12-24T07:50+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6671,7 +6671,7 @@
     }
    ],
    "embeds": [],
-   "note": "ממתין לאישור (נשלח 24.12, 12:51): גרסאות בשפת הסימנים (signing = מסמנת בשפת הסימנים, לא חותמת חוזה)"
+   "note": "פורסם 24.12 באישור איתמר (פריט רגיל, לא כותרת)"
   },
   {
    "cluster": "international-streaming-guide",
