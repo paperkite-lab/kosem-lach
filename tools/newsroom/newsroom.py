@@ -11,7 +11,7 @@
 הפלט: data/desk.json. את הכותרת הראשית ואת הפרסום מחליט העורך (Claude) ובעל האתר.
 הרצה ללא בינה מלאכותית (לבדיקה): python3 tools/newsroom/newsroom.py --no-ai
 """
-import html as H, json, os, re, sys, time, urllib.parse, urllib.request
+import html as H, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
@@ -89,11 +89,19 @@ def key_of(title):
 
 def google_news():
     out = []
-    for q, hl, gl, ceid in SOURCES["google_news"]:
+    for n, (q, hl, gl, ceid) in enumerate(SOURCES["google_news"]):
+        if n:
+            time.sleep(4)  # בלי הפסקה גוגל חוסם חלק מהחיפושים (429)
         url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
             {"q": q + " when:2d", "hl": hl, "gl": gl, "ceid": ceid})
         try:
-            root = ET.fromstring(fetch(url))
+            try:
+                root = ET.fromstring(fetch(url))
+            except urllib.error.HTTPError as e:
+                if e.code != 429:
+                    raise
+                time.sleep(20)  # ניסיון שני אחרי חסימה זמנית
+                root = ET.fromstring(fetch(url))
         except Exception as e:
             log("google news failed:", q, e); continue
         for it in root.iter("item"):
@@ -328,6 +336,9 @@ def read_article(item):
         item["primary"] = True
 
 
+REVIEW = re.compile(r"\breviews?\b|\breviewed\b|rotten tomatoes|metacritic|critics?\b|\brecap\b|ביקורת|ביקורות|מבקרי", re.I)
+
+
 def collect(state):
     raw = feeds() + youtube(state) + instagram(state) + google_news()
     seen_links, seen_keys = set(state.get("seen_links", [])), set(state.get("seen_keys", []))
@@ -342,7 +353,9 @@ def collect(state):
         keys.add(k)
         x["published"] = d.isoformat(timespec="minutes") if d else ""
         fresh.append(x)
-    log(f"collected {len(raw)} raw, {len(fresh)} new")
+    # בימי פרקים מגיעות יותר מ-40 כתבות בבת אחת: ביקורות וציונים נכנסים לדסק ראשונים (הסדר הפנימי נשמר).
+    fresh.sort(key=lambda x: 0 if REVIEW.search(x["title"]) else 1)
+    log(f"collected {len(raw)} raw, {len(fresh)} new, {sum(1 for x in fresh if REVIEW.search(x['title']))} reviews")
     return fresh
 
 
