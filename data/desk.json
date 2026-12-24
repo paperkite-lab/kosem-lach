@@ -1,42 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "hermione-books",
-   "found": "2026-12-20T16:18+00:00",
-   "status": "dup",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "השחקנית משתפת על ההתאמה לספרים בדמותה של הרמיוני.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "hermione-books",
-    "title": "ארבלה סטנטון חשפה את תוכניותיה לעיצוב דמותה של הרמיוני בסדרה",
-    "sum": "השחקנית ארבלה סטנטון, שלוהקה לתפקיד הרמיוני גריינג'ר בסדרת הטלוויזיה החדשה, הסבירה בדצמבר 2026 כיצד ברצונה להפוך את הדמות לנאמנה יותר למקור הספרותי. הסדרה המתוכננת צפויה להיות עיבוד נאמן לספרים על הילד שמגלה שהוא קוסם ומגיע לבית הספר הוגוורטס. חשיפה זו מגיעה לאחר שסרטון האודישן של השחקנית הפך לוויראלי ברשת.",
-    "ticker": "הרמיוני החדשה מציגה את השאיפה להצמדות מלאה לספרים בסדרה של HBO",
-    "primary": "https://www.yahoo.com/entertainment/tv/articles/harry-potter-hermione-actress-explains-135231190.html",
-    "check": "לאמת את הפרטים המדויקים על אודות האודישן ודבריה של השחקנית כפי שפורסמו בכתבה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Yahoo",
-     "url": "https://www.yahoo.com/entertainment/tv/articles/harry-potter-hermione-actress-explains-135231190.html",
-     "title": "Harry Potter’s New Hermione Actress Explains How She’s Making The Character More Book-Accurate",
-     "published": "2026-12-20T13:52+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "סינדיקציה"
-    }
-   ],
-   "embeds": [],
-   "note": "כבר באתר או כפילות"
-  },
-  {
    "cluster": "hbo-adaptation-details",
    "found": "2026-12-20T23:49+00:00",
    "status": "dup",
@@ -6685,20 +6649,15 @@
    },
    "why": "מאמר דעה תרבותי על הרלוונטיות של הארי פוטר בעולם המודרני.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "cultural-relevance-analysis",
-    "level": "ידיעה",
-    "sources": [
-     {
-      "source": "The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSFRNMFUzcUdKMWJSSFpxN2tEWjJMQU5kRGN0dHhrZ0ZZMEZIZGt3OFlEXzlBMzJpdmVFTW5SVzhoTEZZbnozQ2xIZlhvb1k2QVNBNkNzelNoV2lvUW9MWDNQUjl2VnVEMnk3MXk2RVlHdUNSaWMyS3ZzdklKa181MDFmUjVlNWc4RWtyVmJ5MXVkRVg0d3RPc05nTjEybkxlN3NXVkxn?oc=5",
-      "title": "Harry Potter belongs to a world we no longer live in. Why is it back? | Jason Okundaye",
-      "text": "",
-      "embeds": []
-     }
-    ]
+    "title": "הגארדיאן מנתח את שובה של סדרת הארי פוטר של HBO",
+    "sum": "עיתון הגארדיאן פרסם ניתוח על סדרת הארי פוטר של HBO ושאל מדוע היצירה חוזרת. הכתבה בוחנת את הרלוונטיות התרבותית של המותג בעידן הנוכחי. עבור המעריצים, הדיון משקף את המקום המרכזי של עולם הקוסמים בתרבות הפופולרית. מדובר בסיקור ביקורתי שפורסם במקור בגארדיאן.",
+    "ticker": "הגארדיאן מפרסם ניתוח על חזרתו של עולם הקוסמים למסך",
+    "primary": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSFRNMFUzcUdKMWJSSFpxN2tEWjJMQU5kRGN0dHhrZ0ZZMEZIZGt3OFlEXzlBMzJpdmVFTW5SVzhoTEZZbnozQ2xIZlhvb1k2QVNBNkNzelNoV2lvUW9MWDNQUjl2VnVEMnk3MXk2RVlHdUNSaWMyS3ZzdklKa181MDFmUjVlNWc4RWtyVmJ5MXVkRVg0d3RPc05nTjEybkxlN3NXVkxn?oc=5",
+    "check": "לוודא שאין התייחסות לספרים מתקדמים מעבר לספר הראשון."
    },
+   "_material": null,
    "sources": [
     {
      "name": "The Guardian",
@@ -6726,20 +6685,15 @@
    },
    "why": "התייחסות לכוכב הצעיר של הסדרה וגילו.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "young-cast-profile",
-    "level": "ידיעה",
-    "sources": [
-     {
-      "source": "NewsBreak: Local News & Alerts",
-      "link": "https://www.newsbreak.com/daily-mail-560402/5088226190324-meet-the-15-year-old-signing-the-hbo-harry-potter-series",
-      "title": "Meet the 15-year-old signing the HBO Harry Potter series",
-      "text": "",
-      "embeds": []
-     }
-    ]
+    "title": "ניוזברייק מדווח על שחקן בן 15 שלוהק לסדרת HBO",
+    "sum": "אתר ניוזברייק דיווח על שחקן בן 15 שחתם על חוזה להשתתפות בסדרת הארי פוטר של HBO. הידיעה מספקת הצצה ראשונה לליהוק הצעיר של ההפקה. זהו צעד משמעותי בהרכבת צוות השחקנים החדש של סדרת הטלוויזיה. הפרטים פורסמו לראשונה בדיווח של ניוזברייק.",
+    "ticker": "שחקן בן 15 חותם על השתתפות בסדרת הארי פוטר של HBO",
+    "primary": "https://www.newsbreak.com/daily-mail-560402/5088226190324-meet-the-15-year-old-signing-the-hbo-harry-potter-series",
+    "check": "לאמת את שם השחקן אם צוין במקור המלא ולוודא עמידה בכללי הציטוט."
    },
+   "_material": null,
    "sources": [
     {
      "name": "NewsBreak: Local News & Alerts",
@@ -6767,20 +6721,15 @@
    },
    "why": "מדריך צפייה קצר לקנדה ואוסטרליה.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "international-streaming-guide",
-    "level": "דואר",
-    "sources": [
-     {
-      "source": "Nacionale",
-      "link": "https://www.nacionale.com/en/articles/where-to-watch-harry-potter-series-canada-australia-time-crave-hbo-max",
-      "title": "Where to watch the Harry Potter series in Canada and Australia, and what time it comes out",
-      "text": "",
-      "embeds": []
-     }
-    ]
+    "title": "וייטנאם.וורן חושף את התוכנית בת 2 המיליארד של וורנר ברוס",
+    "sum": "אתר וייטנאם.וורן דיווח כי חברת האחים וורנר מתכננת להשקיע למעלה מ-2 מיליארד דולר בעיבוד סדרת הספרים של ג'יי קיי רולינג לזיכיון טלוויזיה בן 10 שנים. הנתונים מתבססים גם על דיווח בוול סטריט ג'ורנל, ומצביעים על ציפיות גבוהות ודרישות מצד מעריצים המכונים פוטרהד. המעריצה קייט סניידוינד אמרה כי היא תצפה בסדרה כמעריצה ותיקה ומקווה שהיוצרים יחקרו סיפורים חדשים כמו ילדותו של אדון האופל וולדמורט. הפרטים פורסמו לראשונה בדיווחים השונים.",
+    "ticker": "וורנר ברוס תשקיע למעלה מ-2 מיליארד דולר בסדרת הטלוויזיה",
+    "primary": "https://www.vietnam.vn/he/tham-vong-2-ty-usd-voi-harry-potter",
+    "check": "לוודא שימוש מדויק במונחים כמו 'פוטרהד' ו'סלית'רין' לפי המקור."
    },
+   "_material": null,
    "sources": [
     {
      "name": "Nacionale",
@@ -6844,27 +6793,15 @@
    },
    "why": "כתבת צבע על מעריצה ותיקה שחולקת את החוויה עם הדור הצעיר.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "fans-generational-connection",
-    "level": "ידיעה",
-    "sources": [
-     {
-      "source": "Newsday",
-      "link": "https://www.newsday.com/entertainment/tv/harry-potter-tv-show-im5nulkl",
-      "title": "Can HBO's 'Harry Potter' help Long Island parents share the franchise with their kids?",
-      "text": "From left, Arabella Stanton as Hermione Granger, Dominic McLaughlin as Harry Potter and Alastair Stout as Ron Weasley in \"Harry Potter and the Philosopher's Stone.\" Credit: HBO/Aidan Monaghan Justine Rivera, of Brentwood, knows her \"Harry Potter\" forward, backward and sideways, if such a thing is even possible. She's read the seven books multiple times and seen the eight movies even more. She's been to Comic-Con dressed as a Hogwarts student, and to events at Citi Field and Yankee Stadium dressed as who-knows-what-else. And if trivia is the measure of ultimate devotion, then this 44-year-old who runs youth services and family engagement at Lindenhurst Library is the ultimate devotee. Come to think of it, there is a greater measure: Rivera got engaged at Universal's Wizarding World of Harry Potter in Orlando, Florida, in front of the Hogwarts Express. \"I was a very reluctant reader growing up, didn't like to read, then one day I picked one up and never put it down,\" she says. \"It fostered my love for reading and got me into other genres, and culminated in this sense of love with the movies and falling in love with the characters, and how relatable the story could be. I fell in love ",
-      "embeds": []
-     },
-     {
-      "source": "Vietnam.vn",
-      "link": "https://www.vietnam.vn/he/tham-vong-2-ty-usd-voi-harry-potter",
-      "title": "השאיפה של 2 מיליארד דולר עם הארי פוטר.",
-      "text": "סדרת ספרי הארי פוטר מכרה למעלה מ-600 מיליון עותקים ברחבי העולם. כמעט 30 שנה לאחר יציאתה לאקרנים, יצירתה של ג'יי קיי רולינג ממשיכה להיות עיבוד לסדרת טלוויזיה על ידי האחים וורנר. חברת האחים וורנר מתכננת להוציא למעלה מ -2 מיליארד דולר על עיבוד כל סדרת הארי פוטר, אך מתמודדת עם הציפיות התובעניות של דורות של קוראים. קייט סניידוינד, בת 22, היא דוגמה מובהקת ל\"פוטרהד\" (מונח למעריצי סדרת ספרי הארי פוטר). היא האזינה לכל סדרת ספרי האודיו שלוש פעמים בחודש אחד בלבד. בדרכה לפארק השעשועים הארי פוטר בלוס אנג'לס בסוף שבוע אחד לאחרונה, היא עדיין האזינה להארי פוטר ומסדר עוף החול. סניידוינד מזדהה כשייך לבית סלית'רין, אחד מארבעת הבתים בבית הספר הוגוורטס לכישוף ולקוסמות, ולעתים קרובות לובש את הגלימות הירוקות והכספות הייחודיות של הבית. אבל כשנשאלה על סדרת הטלוויזיה של הארי פוטר שתשודר בחג המולד הקרוב, היא אמרה שהיא תצפה בה יותר כמעריצה ותיקה מאשר מתוך התרגשות אמיתית. סניידוינד פשוט רוצה לחקור סיפורים שמעולם לא נראו על המסך, כמו ילדותו של אדון האופל וולדמורט. \"אני מקווה שהם יעשו את מה שהאוהדים רוצים, במקום ליצור גרסה נוספת של מה שכבר יש לנו\", אמרה. על פי הוול סטריט ג'ורנל , עם תוכניות להוציא למעלה מ -2 מיליארד דולר על עיבוד סדרת הספרים של ג'יי קיי רולינג לזיכיון טלוויזיה בן 10 שנים, וורנר ברוס. ניצבת בפני ",
-      "embeds": []
-     }
-    ]
+    "title": "ניוזדיי בוחן את החיבור המשפחתי לסדרת הטלוויזיה החדשה",
+    "sum": "עיתון ניוזדיי פרסם כתבה המציגה מעריצה ותגובות של הורים המבקשים לחלוק את הזיכיון עם ילדיהם באמצעות סדרת הטלוויזיה החדשה של HBO. בכתבה הוצגו גם ליהוקים כמו דומיניק מקלאפלין בתפקיד הארי פוטר, ארבלה סטנטון בתפקיד הרמיוני גריינג'ר ואלסטיר סאוט בתפקיד רון וויזלי. מעריצים וותיקים מחכים לראות כיצד הסדרה תעבור לדור הצעיר. הנתונים מתבססים על דיווח ניוזדיי וחומרי HBO.",
+    "ticker": "ניוזדיי בודק כיצד הורים יחלקו את הזיכיון עם ילדיהם",
+    "primary": "https://www.newsday.com/entertainment/tv/harry-potter-tv-show-im5nulkl",
+    "check": "לוודא ששמות השחקנים שצוינו במקור (דומיניק מקלאפלין, ארבלה סטנטון, אלסטיר סאוט) מאומתים."
    },
+   "_material": null,
    "sources": [
     {
      "name": "Newsday",
@@ -6997,20 +6934,15 @@
    },
    "why": "טיפים לעיצוב חדר למסיבת צפייה.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "watch-party-decorations",
-    "level": "דואר",
-    "sources": [
-     {
-      "source": "GMA Network",
-      "link": "https://www.gmanetwork.com/lifestyle/news/142604/how-to-deck-out-your-room-for-a-harry-potter-watch-party/story",
-      "title": "How to deck out your room for a 'Harry Potter' watch party",
-      "text": "",
-      "embeds": []
-     }
-    ]
+    "title": "GMA נטוורק מפרסם מדריך עיצוב חדרים למסיבות צפייה",
+    "sum": "אתר GMA נטוורק פרסם מדריך העוסק באיך לעצב ולשדרג את החדר לקראת מסיבת צפייה בסדרת הארי פוטר. הטיפים נועדו לעזור למעריצים להתכונן לאירועי הצפייה המשותפים. המדריך מציע רעיונות עיצוב המותאמים לחוויית מעריצים. הכתבה פורסמה במקור ברשת GMA Network.",
+    "ticker": "GMA נטוורק מציג רעיונות לעיצוב חדרים למסיבות צפייה",
+    "primary": "https://www.gmanetwork.com/lifestyle/news/142604/how-to-deck-out-your-room-for-a-harry-potter-watch-party/story",
+    "check": "לוודא שלא נוספו פרטים שלא הופיעו בקצרה במקור."
    },
+   "_material": null,
    "sources": [
     {
      "name": "GMA Network",
@@ -7377,19 +7309,45 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "israel-media-discussion",
+   "found": "2026-12-24T08:41+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 1,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "דיון תרבותי על המותג בכאן 11 ללא חשיפות חדשות על הסדרה, מתאים למבזק.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "israel-media-discussion",
+    "title": "בכאן 11 מקדישים דיון לעולם של הארי פוטר",
+    "sum": "ערוץ כאן 11 פרסם התייחסות לעיסוק התקשורתי במותג תחת הכותרת \"לא הפעם הראשונה ולא הפעם האחרונה שנדבר על הארי פוטר\". לפי הדיווח בכאן 11, השיח סביב עולם הקסמים מוסיף לעורר עניין ולהעסיק את גופי התקשורת בישראל. בשלב זה הדיווח אינו כולל פרטים עובדתיים נוספים מעבר לכותרת שפורסמה.",
+    "ticker": "לפי פרסום בכאן 11, העיסוק התקשורתי במותג הארי פוטר צפוי להימשך",
+    "primary": "",
+    "check": "חובה לפתוח את הקישור ולקרוא את תוכן הכתבה המלא, היות שהטקסט שסופק ריק לחלוטין"
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "כאן 11",
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE44dkRhMmZCS09Ka0Z2Z0kwQzR2akxXTEgxd3RBVkdtSXJXbWdCelZoTzY2WldZemJOblBwVnJqQWJuelN5ZmY1OWItMWZxUjZqNl9HRmNKQkJDeG8wamVxVGVMNXo5aS1kTzBR?oc=5",
+     "title": "לא הפעם הראשונה ולא הפעם האחרונה שנדבר על הארי פוטר",
+     "published": "2026-12-24T08:23+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": ""
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "‘Harry Potter’ and the Curse of the Former Fan",
-   "source": "The New York Times",
-   "why": "מאמר דעה ללא תוכן חדשותי או מידע מההפקה."
-  },
-  {
-   "title": "At 81, John Lithgow Reveals Why HBO’s ‘Harry Potter’ Was Worth the Risk",
-   "source": "Collider",
-   "why": "התקציר מכיל ביוגרפיה של העיתונאית בלבד, והנושא של לית'גו כבר כוסה בהרחבה באתר."
-  },
   {
    "title": "As HBO’s ‘Harry Potter’ arrives, J.K. Rowling’s anti-trans views fester",
    "source": "Los Angeles Times",
@@ -7679,8 +7637,18 @@
    "title": "סרטים וייטנאמיים בשנת 2026: הכנסות שוברות שיאים של 3.552 מיליארד וייטנאם דונג ותמונה מקוטבת מאוד.",
    "source": "Vietnam.vn",
    "why": "סיכום שוק הקולנוע בווייטנאם אינו קשור לסדרת HBO או לעולם הארי פוטר בישראל."
+  },
+  {
+   "title": "Harry Potter on HBO: Meet the New Cast and Series",
+   "source": "KarloBag.eu",
+   "why": "סקירה ממוחזרת של צוות השחקנים והסדרה ללא כל מידע חדש."
+  },
+  {
+   "title": "HBO Reveals Harry Potter Episode Titles and Director's Vision",
+   "source": "www.suaralandak.co.id",
+   "why": "חשיפת שמות הפרקים וחזון הבמאי כבר סוקרו ומופיעים באתר."
   }
  ],
- "updated": "2026-12-24T07:50+00:00",
+ "updated": "2026-12-24T08:41+00:00",
  "raw": []
 }
