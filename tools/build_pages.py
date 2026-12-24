@@ -58,7 +58,7 @@ def build():
         out.write_text(doc, encoding="utf-8")
 
     today = datetime.date.today().isoformat()
-    urls = [SITE] + [SITE + v + "/" for v in PAGES] + [SITE + "articles/" + p.parent.name + "/" for p in sorted((ROOT / "articles").glob("*/index.html"))]
+    urls = [SITE] + [SITE + v + "/" for v in PAGES] + [SITE + "articles/"] + [SITE + "articles/" + p.parent.name + "/" for p in sorted((ROOT / "articles").glob("*/index.html"))]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>',
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>" for u in urls]
