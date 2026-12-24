@@ -6974,7 +6974,7 @@
   {
    "cluster": "hbo-release-schedule",
    "found": "2026-12-24T11:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7011,7 +7011,10 @@
      "url": "https://www.youtube.com/embed/5wUzpKCAD6k",
      "text": ""
     }
-   ]
+   ],
+   "same_as": "כמה זמן לפנות ביום שישי? שני הפרקים הראשונים: שעתיים ושמונה דקות",
+   "opened": "excerpt",
+   "note": "מועד ושעת הבכורה, שמונה פרקים ופרק בשבוע מ-3 בינואר עד 7 בפברואר: כבר באתר"
   },
   {
    "cluster": "mclaughlin-reshoot-scene",
@@ -7047,7 +7050,9 @@
      "excerpt": "The much-anticipated (and long-hated) Harry Potter HBO series drops on Christmas Day, and the show has already had to refilm an entire scene thanks to a problem everyone’s been predicting for ages. Ever since the Harry Potter remake was announced, it’s been hugely controversial . People are too fond of the original movies and don’t want a direct remake with a different cast, so people are struggling to get on board. In an interview with Variety earlier this month, HBO boss Casey Bloys revealed they had to reshoot a whole scene with 12-year-old Harry Potter actor Dominic McLaughlin because he looked too old. The Episode 1 scene had already been filmed at London Zoo, and he had to go back to do a few short retakes. But when the crew got there, they realised he was way too tall, so they had to refilm the whole scene instead. All of the children in the cast have been contracted for “multiple years”. However, Bloys said he’s not worried about the kids ageing. “The kids growing and maturing and becoming adults is part of the theme of the books themselves,” he said. “It’s funny when people bring up kids ageing as some sort of problem. I mean, that’s what is supposed to happen!” Obviously there is a bit of pressure to get the seasons out at a good pace before the kids grow up too much, though. HBO has already revealed the show will “not be annual,” but they hope to keep gaps between seasons under two years. It’s a problem you experience with any series that has kids involved, but people have been talking about issues with age ever since it was announced. One person wrote on Twitter: “Zero shade to the kids, but do the Harry Potter showrunners know they have 30 minutes to film this franchise before he becomes a full-grown adult?” Speaking about Hermione actress Arabella Stanton, another added: “Looks like this kid has already shot up like five inches since she was first cast. The kids ageing is going to be a problem if this really isn’t going to be an annual series.” I mean,"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "https://au.variety.com/2026/tv/features/harry-potter-series-hbo-10-year-plan-jk-rowling-controversy-43704/",
+   "note": "ממתין לאישור (נשלח 24.12, 13:52): סצנה שצולמה מחדש. ב-Variety זה מידע שהגיע לכתב, לא דברי בלויס"
   },
   {
    "cluster": "fans-watch-party-controversy",
@@ -7196,7 +7201,7 @@
   {
    "cluster": "israel-premiere-details",
    "found": "2026-12-24T11:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7233,7 +7238,10 @@
      "url": "https://www.youtube.com/embed/RIu4sFKGi6E",
      "text": ""
     }
-   ]
+   ],
+   "same_as": "כמה זמן לפנות ביום שישי? שני הפרקים הראשונים: שעתיים ושמונה דקות",
+   "opened": "excerpt",
+   "note": "מועד ושעת הבכורה, שמונה פרקים ופרק בשבוע מ-3 בינואר עד 7 בפברואר: כבר באתר"
   }
  ],
  "dropped": [
