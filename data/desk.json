@@ -6525,7 +6525,7 @@
   {
    "cluster": "characters-depth-analysis",
    "found": "2026-12-24T07:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6556,12 +6556,14 @@
      "excerpt": "As HBO prepares to reintroduce the world of Harry Potter through its upcoming television adaptation, there is an opportunity to revisit the characters who made the franchise so compelling. While Harry, Hermione and Ron remain at the heart of the story, the witches, wizards and villains surrounding them could give the new series much of its depth and personality. The original films introduced audiences to several memorable characters, but the books contain considerably more detail about their abilities, histories and motivations. With a longer television format, the makers have an opportunity to explore these characters beyond their most famous scenes. Few characters command as much respect in the wizarding world as Albus Dumbledore. His extraordinary knowledge, magical abilities and ability to understand people make him much more than the headmaster of Hogwarts. His legendary duel with Gellert Grindelwald in 1945 established his position among the greatest wizards in history. Even Voldemort, who considered himself superior to almost everyone, recognised Dumbledore as a serious threat. The HBO series could explore a side of Dumbledore that deserves more attention: his complicated past, his relationship with Grindelwald, his mistakes and the burden of knowing that protecting Harry would eventually mean preparing him for a dangerous battle. Tom Riddle’s transformation into Lord Voldemort is one of the most disturbing journeys in the series. An intelligent and talented student gradually becomes obsessed with power, blood purity and defeating death. His creation of Horcruxes, mastery of Dark Arts and ability to manipulate followers make him an extraordinary threat. But his greatest weakness is also what makes his character interesting: his inability to understand love, sacrifice and the emotional connections between people. The television adaptation could give viewers a more detailed look at his childhood, his years at Hogwarts and the gradual development of his obsessio"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "השערות של כותב על דמויות, מקור ג, בלי מידע מההפקה",
+   "opened": "excerpt"
   },
   {
    "cluster": "christmas-watch-dilemma",
    "found": "2026-12-24T07:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6592,12 +6594,14 @@
      "excerpt": "Caption: Dominic McLaughlin as Harry Potter. Christmas has traditionally presented Potterheads with some extraordinarily difficult decisions. Should the annual Harry Potter marathon begin on Christmas Eve? Does Prisoner of Azkaban deserve a second viewing? And should someone finally explain how the Dursleys managed to afford that enormous collection of Christmas presents for Dudley on a drill salesman's salary? Christmas 2026, however, has introduced a particularly formidable dilemma. HBO's Harry Potter and the Philosopher's Stone arrives on December 25 with a two-episode premiere, officially giving Daniel Radcliffe's beloved franchise some competition for the holiday watchlist. But before boarding the newly refurbished Hogwarts Express, perhaps a little trip down memory lane is in order. Somewhere between Hagrid dragging an enormous Christmas tree across the snow and John Williams working his orchestral sorcery, Chris Columbus accidentally created the ultimate Christmas movie disguised as a fantasy adventure. Harry's first Christmas at Hogwarts remains particularly special. Having spent years enduring the Dursleys' spectacularly unsuccessful attempts at parenting, the young wizard wakes up to discover presents waiting for him. Credits: Harry Potter / FallingPenguin / YouTube Among them sits a hand-knitted Weasley sweater, courtesy of Molly Weasley. The subsequent films continue the festivities with snow-covered Hogsmeade, Christmas celebrations at Grimmauld Place and the spectacular Yule Ball in Goblet of Fire, where Ron Weasley's dress robes commit crimes against several centuries of fashion. ‘Harry Potter’ Release Schedule: Date, Time, and Where to Watch the New Adaptation Of course, much of that Christmas warmth comes from three familiar faces who practically grew up alongside an entire generation. Watching Daniel Radcliffe, Emma Watson and Rupert Grint encounter one another aboard the Hogwarts Express feels remarkably similar to opening an exceptionally expensi"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "טור המלצות סרטים מול סדרה, מקור ג, בלי עובדה חדשה",
+   "opened": "excerpt"
   },
   {
    "cluster": "cultural-relevance-analysis",
    "found": "2026-12-24T07:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6628,7 +6632,9 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "טור דעה בגארדיאן. נקרא החלק הפתוח בלבד: אין בו עובדה חדשה (בואי, פרטון ופרינס כבר באתר)",
+   "opened": "https://www.inkl.com/news/harry-potter-belongs-to-a-world-we-no-longer-live-in-why-is-it-back"
   },
   {
    "cluster": "young-cast-profile",
@@ -6664,12 +6670,13 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ממתין לאישור (נשלח 24.12, 12:51): גרסאות בשפת הסימנים (signing = מסמנת בשפת הסימנים, לא חותמת חוזה)"
   },
   {
    "cluster": "international-streaming-guide",
    "found": "2026-12-24T07:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6700,12 +6707,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נבדק בחיפוש, אין מקור מספיק. מדריך צפייה לקנדה ולאוסטרליה, מקור ג",
+   "opened": "חיפוש לפי נושא, 24.12"
   },
   {
    "cluster": "fans-generational-connection",
    "found": "2026-12-24T07:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6747,12 +6756,14 @@
      "excerpt": "סדרת ספרי הארי פוטר מכרה למעלה מ-600 מיליון עותקים ברחבי העולם. כמעט 30 שנה לאחר יציאתה לאקרנים, יצירתה של ג'יי קיי רולינג ממשיכה להיות עיבוד לסדרת טלוויזיה על ידי האחים וורנר. חברת האחים וורנר מתכננת להוציא למעלה מ -2 מיליארד דולר על עיבוד כל סדרת הארי פוטר, אך מתמודדת עם הציפיות התובעניות של דורות של קוראים. קייט סניידוינד, בת 22, היא דוגמה מובהקת ל\"פוטרהד\" (מונח למעריצי סדרת ספרי הארי פוטר). היא האזינה לכל סדרת ספרי האודיו שלוש פעמים בחודש אחד בלבד. בדרכה לפארק השעשועים הארי פוטר בלוס אנג'לס בסוף שבוע אחד לאחרונה, היא עדיין האזינה להארי פוטר ומסדר עוף החול. סניידוינד מזדהה כשייך לבית סלית'רין, אחד מארבעת הבתים בבית הספר הוגוורטס לכישוף ולקוסמות, ולעתים קרובות לובש את הגלימות הירוקות והכספות הייחודיות של הבית. אבל כשנשאלה על סדרת הטלוויזיה של הארי פוטר שתשודר בחג המולד הקרוב, היא אמרה שהיא תצפה בה יותר כמעריצה ותיקה מאשר מתוך התרגשות אמיתית. סניידוינד פשוט רוצה לחקור סיפורים שמעולם לא נראו על המסך, כמו ילדותו של אדון האופל וולדמורט. \"אני מקווה שהם יעשו את מה שהאוהדים רוצים, במקום ליצור גרסה נוספת של מה שכבר יש לנו\", אמרה. על פי הוול סטריט ג'ורנל , עם תוכניות להוציא למעלה מ -2 מיליארד דולר על עיבוד סדרת הספרים של ג'יי קיי רולינג לזיכיון טלוויזיה בן 10 שנים, וורנר ברוס. ניצבת בפני המשימה המרתקת של להחיות את הארי פוטר מבלי להרחיק מעריצים נאמנים. תלמיד קורא ספר הארי פוטר בספריית בית הספר באנגליה. צילום: Q3 Academy Tipton. מאז פרסום הספר הראשון בבריטניה לפני 29 שנים, סדרת ספרי הארי פוטר מכרה למעלה מ-600 מיליון עותקים. עד היום, מיליוני עותקים מודפסים, ספרים אלקטרוניים וספרי שמע עדיין נמכרים מדי שנה. המשיכה של היצירה לא באה לידי ביטוי רק במספר הספרים שנמכרו. במשך למעלה מ-20 שנה, קהילת הקוראים דנה וניתחה באופן רציף את פרטי העלילה בשבעת כרכי הסיפור, בסך הכל 3,407 עמודים. קוראים רבים שגדלו עם הארי פוטר הם כיום בעלי ילדים והם ממשיכים להציג את הסדרה לדור הבא. מתוך הכרה בכך, האחים וורנר השיקו קמפיינים לקידום מכירות הכוללים תמונות של הורים הקוראים את הספרים לילדיהם או משפחות שלמות שצופות יחד בסרטי הארי פוטר. המו\"ל גם מעודד את הקוראים לבחור אחד מארבעת בתי הוגוורטס על סמך אישיות."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "כתבת צבע על מעריצים בלונג איילנד, בלי עובדה חדשה על הסדרה",
+   "opened": "excerpt"
   },
   {
    "cluster": "christmas-premiere-general",
    "found": "2026-12-24T07:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6783,12 +6794,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נבדק בחיפוש, אין מקור מספיק. הכתבה עצמה חסומה לקריאה; מקור ג",
+   "opened": "חיפוש לפי נושא, 24.12"
   },
   {
    "cluster": "watch-guide-and-cast",
    "found": "2026-12-24T07:50+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6841,12 +6854,15 @@
      "excerpt": "Fans of the Wizarding World have cause for festive celebration as the eagerly anticipated Harry Potter television series makes its debut this Christmas. The brand-new adaptation will reimagine J.K. Rowling's first novel across eight episodes in Harry Potter and the Philosopher's Stone on HBO Max. The series will follow The Boy Who Lived throughout his opening year at Hogwarts, with a considerably extended runtime enabling the creators to delve into storylines that were omitted from the 2001 film. The eight-part production will also introduce a fresh crop of young talent stepping into the considerable shoes left by their forerunners, with Dominic McLaughlin, Alastair Stout and Arabella Stanton taking on the roles of Harry, Ron and Hermione respectively, reports the Mirror . The official synopsis reads: \"There is nothing special about Harry Potter – or so his Aunt Petunia tells him. But when a mysterious letter of admission to Hogwarts School of Witchcraft and Wizardry arrives, it opens the door to a hidden world of magic, friendship and adventure. \"Yet behind Hogwarts' enchanted walls lie dark secrets. Harry must find the courage to prove himself against the darkest wizard of all.\" Alongside its three principal cast members, the new Harry Potter HBO series boasts an entirely new ensemble bringing the cherished witches and wizards to life, including big names like John Lithgow as Albus Dumbledore, Janet McTeer as Minerva McGonagall and Nick Frost as Rubeus Hagrid. Here is everything you need to know about the Harry Potter TV series, including precisely when it lands and how to watch it here in the UK. The TV adaptation of Harry Potter and the Philosopher's Stone is streaming exclusively on HBO Max, which is included at no extra cost with Sky's Ultimate TV bundle. The Harry Potter TV series will debut with a two-episode premiere on Friday, December 25. Both episodes will be available to stream from 8am GMT. The Harry Potter TV series will stream exclusively on HBO Max "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מדריכי צפייה בריטיים: תאריך, שעה, שחקנים – כבר באתר",
+   "opened": "excerpt",
+   "same_as": "כמה זמן לפנות ביום שישי? שני הפרקים הראשונים: שעתיים ושמונה דקות"
   },
   {
    "cluster": "watch-party-decorations",
    "found": "2026-12-24T07:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6877,12 +6893,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נבדק בחיפוש, אין מקור מספיק. מדריך קישוט חדר, לא חדשות על הסדרה",
+   "opened": "חיפוש לפי נושא, 24.12"
   },
   {
    "cluster": "trivia-quiz",
    "found": "2026-12-24T07:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6926,12 +6944,14 @@
      "text": "View this post on Instagram A post shared by Harry Potter (@harrypotter)",
      "account": "@harrypotter"
     }
-   ]
+   ],
+   "note": "חידון, בלי חדשות על הסדרה",
+   "opened": "excerpt"
   },
   {
    "cluster": "global-premiere-coverage",
    "found": "2026-12-24T07:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6967,12 +6987,14 @@
      "excerpt": "This article was originally written in Korean and translated by generative AI tools. News1 provides this translation “as is” and does not guarantee its accuracy or reliability. Refer to the original Korean article for accurate information."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נבדק בחיפוש, אין מקור מספיק. בקטע יש רק הערת תרגום; מקור ג",
+   "opened": "excerpt"
   },
   {
    "cluster": "hbo-max-schedule",
    "found": "2026-12-24T07:50+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -7003,12 +7025,15 @@
      "excerpt": "HBO Max 's masterpiece drama is coming back next month, and this returning show is easily one of the best that the streaming service has to offer. HBO Max's slate of projects is packed with HBO shows and streaming exclusives, creating a wide range of content that should keep subscribers happy throughout the year. December 2026's HBO Max arrivals also include a massive release. While other streaming services have had hits like I Will Find You on Netflix, Reacher season 4 on Prime Video, and more in 2026, HBO Max will soon see the debut of Harry Potter and the Philosopher’s Stone . That is the first season of the new Harry Potter reboot series, which debuts with a two-episode premiere on HBO and HBO Max on December 25. That said, while all eyes are on Harry Potter season 1, HBO Max has many exciting new and returning TV shows set to arrive just a week after it, starting on January 1. That list of releases includes projects like The Palladino Files with Ronan Farrow , Common Side Effects season 2, and more. One of HBO Max's best TV shows is also set to return. That would be The Pitt , the medical drama that stars ER alum Noah Wyle. The Pitt has aired 30 episodes on HBO Max across two successful seasons thus far, and The Pitt season 3 is scheduled to debut on the streaming service on January 7, 2027, marking the start of another 15-episode run. There are plenty of reasons why new viewers should give the medical drama a chance. The Pitt is one of the most intense medical dramas to date, coming up with a creative setup for its story that allows the HBO Max show to never let its foot off the throttle. Every season of The Pitt follows a single 15-hour shift, though it explores both the professional and personal lives of every member of the Pittsburgh Trauma Medical Center's ER. With trainee doctors and veterans mixed, and dealing with problems like being both underfunded and overcrowded, the characters are essentially put into a pressure cooker, and that allows for some tru"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "הכתבה על The Pitt; על הארי פוטר רק תאריך הבכורה",
+   "opened": "excerpt",
+   "same_as": "כמה זמן לפנות ביום שישי? שני הפרקים הראשונים: שעתיים ושמונה דקות"
   },
   {
    "cluster": "rowling-controversy",
    "found": "2026-12-24T07:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7039,12 +7064,14 @@
      "excerpt": "Another Harry Potter adaptation is upon us. On Christmas Day, fanatics of the wizard world will find the series “Harry Potter and the Philosopher’s Stone” on HBO. And given Potter’s creator J.K. Rowling’s unwavering advocacy for biological truth in a world gone mad, it’s also brought a fresh round of performative pile-ons. “Harry Potter” is one of the few works in which participating actors are asked to affirm they’re good people — by denouncing Rowling. Or they’ve used the promotional spotlight to declare their support for trans people, as Janet McTeer, who plays Professor Minerva McGonagall or the newest Snape, Paapa Essiedu have done. It’s also uniquely one that a TV critic is flat-out refusing to watch. In a meandering essay , USA Today’s Kelly Lawler called Rowling an “anti-trans crusader” and wrote that watching the show would “support Rowling ideologically and financially.” Lawler, who loved Potter as a child, called her hateful and cited the GLAAD organization that “identified her as one of the most anti-trans voices in entertainment” because she was financially involved in the UK Supreme Court case “that removed trans women from the legal definition of ‘women’.” To Lawler and many like her, it’s hateful to say that men aren’t women. Rowling is even catching strays from a child actor who auditioned for a role in the new series. Instead, Reggie Absolom, 14, landed a part in “Club Kid.” At the movie’s premiere, the kid thespian said , “I think J.K. Rowling is a no anyway.” But he’s a naive actor reciting the lines fed to him by the industry folks surrounding him. It’s the perfect distillation of the discourse surrounding Rowling , since she had the cojones to tweet “sex is real” in 2019. After Rowling posted that truth bomb, crazy activists have been rewriting her remarkable life story that took her from government benefits to billions of dollars. In their nonsensical version, Rowling is a Hitlerian figure, who poses an existential threat to trans folks. There"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "טור דעה, מקור ג. מבקרת USA Today שמסרבת לצפות: נבדק בחיפוש, לא נמצא מקור א/ב",
+   "opened": "excerpt"
   },
   {
    "cluster": "israel-tv-guide",
    "found": "2026-12-24T07:50+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7086,12 +7113,15 @@
      "excerpt": "מה רואים השבוע בטלוויזיה: מכל מה שעלה בנטפליקס, HOT, yes, פרטנר TV, HBO Max וסלקום TV, בחרנו את 12 הכותרים שהכי מדברים עליהם עכשיו בישראל. \"הארי פוטר\", \"המשך מעלליו של קליף בות'\" ו\"קרב רודף קרב\" בראש הרשימה, ולצידם הכותרים הישראליים של השבוע. רוצים להגיב? התגובות לכתבה הזאת נמצאות בפייסבוק. לחצו על הכפתור, קראו מה אחרים כתבו והוסיפו את דעתכם. האתר ג׳ירפה הוקם בשנת 2016 כדי לתת מענה לכל הקשור בחדשנות טכנולוגית, ומיועד לכל חובבי הטכנולוגיה – החל מקוראים המחפשים תוכן מקצועי ומפורט, ועד \"טכנופובים\" שמעוניינים בתוכן בעל שפה קלילה וקליטה. אצלנו תמצאו חדשות טכנולוגיה מהעולם ומישראל, השקות סמארטפונים עם מחירים וזמינות בישראל, סקירות מוצרים שנכתבו אחרי שימוש אמיתי, רכב חשמלי , דילים מומלצים ברשת ותוכן פנאי : טלוויזיה, קולנוע ואוכל. את האתר הקים ועורך רון פיירמן, ולצידו צוות כותבים. תוכן ממומן מסומן תמיד ככזה ( גילוי נאות ). אחרי ההתקנה פותחים את ג׳ירפה מהמסך, ושם בוחרים על מה לקבל התראות."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לוח שידורים: תאריך הבכורה כבר באתר",
+   "opened": "excerpt",
+   "same_as": "כמה זמן לפנות ביום שישי? שני הפרקים הראשונים: שעתיים ושמונה דקות"
   },
   {
    "cluster": "israel-media-discussion",
    "found": "2026-12-24T08:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -7122,12 +7152,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נבדק בחיפוש, אין מקור מספיק: תוכן הכתבה של כאן לא נמצא, רק הכותרת",
+   "opened": "חיפוש לפי נושא, 24.12"
   },
   {
    "cluster": "karlobag-series-overview",
    "found": "2026-12-24T09:47+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7158,12 +7190,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נבדק בחיפוש, אין מקור מספיק. מקור ג",
+   "opened": "חיפוש לפי נושא, 24.12"
   },
   {
    "cluster": "rowling-nhs-trans-controversy",
    "found": "2026-12-24T09:47+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7199,12 +7233,14 @@
      "excerpt": "The furious response to the 2023 video game Hogwarts Legacy was swift, organized, and almost impossible to ignore. When plans for a blockbuster game set in the \"Wizarding World\" were revealed in 2020, the trans community and its allies quickly called out what they saw as franchise creator J.K. Rowling's anti-trans rhetoric and demanded a boycott. In response, the game's developer, Avalanche Software, pointed out that Rowling played no part in the development. Critics countered that the game, like any spinoff of the Potter franchise, would still put money in her pocket — money she had increasingly spent supporting groups like the gender-critical organization For Women Scotland . The feedback has not curtailed Rowling's interests in the gender space; according to The Pink News, the author's latest fight is against trans-inclusive practices within the National Health Service (NHS) in the UK. But despite the best efforts of content creators , a topic ban on forums like ResetEra , and an intentional boycott by media publications like The Gamer , Hogwarts Legacy was an earth-shattering success. It broke Call of Duty’s streak as the bestselling game in the United States , sold over 40 million units , and reportedly raked in over $2 billion in revenue . While noble, the boycott of Hogwarts Legacy on moral and ethical grounds failed to make the kind of economic dent that might discourage rights holders like Warner Bros. from doing future business with Rowling. Six years later, those standing up for the trans community now face a tougher challenge with HBO's upcoming Harry Potter series, which will adapt the entire franchise over seven planned seasons. Unlike the Hogwarts Legacy boycott, which grew so large that it attracted attention from the BBC , boycott calls for the new show have been surprisingly muted, even as controversy persists. Why? After surveying online sources and taking the pulse of former Potter fans, the short answer is tough to swallow. Many now worry that p"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ניתוח של Polygon על קריאות החרם, בלי אירוע חדש; נושא החרם כבר מוסבר באתר",
+   "opened": "excerpt"
   },
   {
    "cluster": "esquire-reboot-analysis",
    "found": "2026-12-24T09:47+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7235,12 +7271,14 @@
      "excerpt": "So, guys, did you hear the news? There’s a new Harry Potter series, and it’s coming to a TV, laptop, or smartphone near you this Christmas. I’m using the word “new” elastically, of course. Plotwise, it’s the exact same story as the eight movies that already exist. There’s just more of it: about 30 Hogwarting hours more of it. HBO is planning at least seven seasons over the next ten years, which (child labour laws permitting) equates to roughly 50 hours in total. This all might have you asking: if HBO’s Harry Potter is essentially a like-for-like reboot – with familiar costuming and sets, albeit with more story threads plucked from the books – what can it actually grow to be? More importantly, who is it for, why was it made, and do we really need it? To Potter purists, remaking the series with a new cast risks diluting one of the most important cultural moments in living memory. “I was a massive Harry Potter fan as a kid, but this feels a bit like if Netflix remade Friends with Robert Pattinson and Margot Robbie as Ross and Rachel,” an old friend and self-confessed Potterholic told me last week. “It might be fun for a bit, but it can’t possibly have the same magic.” She was a child when the books first came out, and she still remembers queueing all night outside Waterstones with her dad for Goblet of Fire in 2000. “It was so fucking exciting,” she recalled. “Those books made reading feel like a massive, shared event. And for kids, the idea that ordinary children had real agency in a complicated world was thrilling. As more came out, Harry, Ron, and Hermione grew up with us – shifting from cosy boarding-school mysteries into much heavier stories about grief, mortality, and political corruption. Plus, it got a generation of kids off screens and reading again just as screen fears were beginning.” Then came the films, doing the exact same thing for younger millennials and turning cinema lobbies into overnight campouts. Words like “quidditch” and “muggle” jumped off the p"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "טור דעה לפני הבכורה, בלי עובדה חדשה על הסדרה",
+   "opened": "excerpt"
   },
   {
    "cluster": "india-streaming-guide",
    "found": "2026-12-24T09:47+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7271,12 +7309,14 @@
      "excerpt": "The new Harry Potter series brings the wizarding world back to screens with a fresh cast, a detailed adaptation of the original novels, and an exciting Christmas 2026 premiere on JioHotstar in India. The Hogwarts Express is getting ready to leave Platform 9¾ once again! More than a decade after the original film franchise concluded, Harry Potter is returning to screens in an entirely new format. From familiar magical locations to a fresh generation of actors, the upcoming television adaptation promises to reignite the excitement surrounding the wizarding world. Whether you grew up reading the novels, spent your weekends watching the films, or are discovering the magical universe for the first time, the new Harry Potter series offers plenty to look forward to. At Vi, we bring you everything you need to know about its release date, cast, storyline, and streaming availability in India. Developed by Francesca Gardiner for HBO, the upcoming fantasy television show is based on the bestselling novels by J. K. Rowling. Unlike the original films, this adaptation is envisioned as a decade-long television project, allowing the creators to explore the books in greater detail. Mark Mylod serves as a director and executive producer, while principal photography began in July 2025 at Leavesden Studios in Hertfordshire, England. The production brings together HBO Entertainment, Brontë Film & TV, Heyday Television and Warner Bros. Television. The first season will adapt the first novel, Harry Potter and the Philosopher's Stone, across eight episodes. The upcoming adaptation marks a fresh beginning for the wizarding franchise. Its extended television format offers greater scope for character development, detailed storytelling and the exploration of magical adventures that readers may remember from the original novels. The first season is scheduled to premiere internationally on 25 December 2026, making it an exciting Christmas treat for fantasy enthusiasts. The show will premiere on H"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מדריך צפייה להודו, לא רלוונטי לקוראים בישראל",
+   "opened": "excerpt"
   },
   {
    "cluster": "israel-watch-guide-kipa",
    "found": "2026-12-24T09:47+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7307,7 +7347,10 @@
      "excerpt": "אהבתם? עוד תכנים בלעדיים באפליקציה של כיפה. הורידו עכשיו הקסם חוזר: מחר (ו') בשעה 10:00 בבוקר יעלו יחד שני הפרקים הראשונים של סדרת \" הארי פוטר \" החדשה בבכורה בשירות הסטרימינג HBO Max. העונה הראשונה מבוססת על הספר הראשון בסדרה של רולינג \"הארי פוטר ואבן החכמים\", ותכלול שמונה פרקים בסך הכל. בישראל הסדרה לא משודרת בערוץ טלוויזיה רגיל, אלא זמינה אך ורק דרך שירות הסטרימינג HBO Max. קיימות שתי דרכים להתחבר לשירות: דרך חברות הטלוויזיה : מנויי yes יכולים לבדוק באזור הלקוחות או בממיר אם HBO Max כבר כלול בחבילה שלהם ורק דורש הפעלה, או להוסיף אותו בתשלום חודשי נוסף דרך החשבונית. הרשמה ישירה: אפשר להוריד את אפליקציית HBO Max לטלוויזיה החכמה, לטלפון או לטאבלט (או להיכנס לאתר מהמחשב), לפתוח חשבון ולעשות מנוי עצמאי ישירות מול השירות. בשביל לראות את הפרקים הבאים בהקרנת בכורה, תצטרכו לקום באמצע הלילה: לאחר הבכורה הכפולה ששת הפרקים הנותרים יעלו מדי שבוע בימי שני ב-3:00 לפנות בוקר שעון ישראל, החל מ-4 בינואר ועד 8 בפברואר 2027. הסדרה החדשה מעוררת עניין מיוחד משום שמדובר באחת הסדרות הפופולריות ביותר בהיסטוריה, כאשר הספרים מכרו יותר מ-600 מיליון עותקים ברחבי העולם, והסרטים הכניסו כ-7.7 מיליארד דולר. העונה מופקת על ידי אולפני וורנר ו-HBO, ותקציב העונה הראשונה מוערך בכ-200 מיליון דולר. הצילומים החלו ביולי 2025, והעלילה בעונה הראשונה תעקוב אחר הארי שמגלה שהוא קוסם, מקבל הזמנה להוגוורטס ומתחיל את שנתו הראשונה שם. ג'יי קיי רולינג משמשת כאחת המפיקות בפועל של הסדרה, אולם היא לא הגיעה לפרמיירה שהתקיימה בשבוע שעבר בלונדון, בנימוק של \"עניינים משפחתיים\". לגבי תוכניות עתידיות, העונה השנייה, \"הארי פוטר וחדר הסודות\" כבר בהפקה, וסך הכל מתוכננות שבע עונות, עונה לכל ספר, שישודרו במשך כעשור עם אפשרות לפצל ספרים מאוחרים יותר. הפורמט הטלוויזיוני מאפשר עומק וזמן מסך לדמויות ולסצנות שנשארו מחוץ לסרטים, וישלב אלמנטים של שנות ה-90 אז מתרחשת העלילה. אחד החידושים שממנו ודאי ישמחו חובבי הסדרה היא הרוח השובבה פיבס שלא הופיעה בסרטים, וכן תופיע בסדרה."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שעת הבכורה, 8 פרקים, שני ב-03:00 ו-HBO Max – כבר באתר, גם ב\"מתחילים כאן\"",
+   "opened": "excerpt",
+   "same_as": "כמה זמן לפנות ביום שישי? שני הפרקים הראשונים: שעתיים ושמונה דקות"
   }
  ],
  "dropped": [
