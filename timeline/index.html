@@ -183,6 +183,34 @@ html[data-theme="dark"] {
   @media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .theme-btn .i-sun { display: inline; } html:not([data-theme="light"]) .theme-btn .i-moon { display: none; } }
   .nav__actions { display: flex; align-items: center; gap: var(--s-3); }
   @media (max-width: 1023px) { html .nav .nav__actions { display: flex !important; margin-inline-start: auto; } html .nav .nav__actions .btn { display: none !important; } html .nav .nav__actions > .theme-btn { display: inline-grid !important; } }
+  /* site search */
+  .find { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; color: var(--ink); overflow: hidden; }
+  .find[open] { display: grid; justify-items: center; align-items: start; }
+  .find::backdrop { background: var(--c-overlay); }
+  .find__box { width: min(720px, calc(100% - 32px)); margin-top: clamp(16px, 9vh, 96px); max-height: calc(100dvh - clamp(32px, 18vh, 192px)); display: flex; flex-direction: column; background: var(--bg); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; }
+  .find__bar { display: flex; align-items: center; gap: var(--s-3); padding: var(--s-3) var(--s-4); border-bottom: 1px solid var(--line); }
+  .find__bar > svg { width: 22px; height: 22px; flex: none; fill: none; stroke: var(--muted); stroke-width: 1.7; stroke-linecap: round; }
+  .find__bar input { flex: 1; min-width: 0; height: 48px; border: 0; outline: 0; background: transparent; color: var(--ink); font: 500 20px var(--font-text); appearance: none; }
+  .find__bar input::placeholder { color: var(--c-ph); opacity: 1; font-weight: 400; }
+  .find__bar input::-webkit-search-cancel-button { display: none; }
+  .find__bar:focus-within { box-shadow: inset 0 -2px 0 var(--accent); }
+  .find__out { overflow-y: auto; overscroll-behavior: contain; padding: var(--s-4) var(--s-4) var(--s-5); }
+  .find__out h3 { display: flex; justify-content: space-between; margin: var(--s-5) 0 var(--s-1); font-size: var(--t-small); font-weight: 500; color: var(--muted); }
+  .find__out h3:first-child { margin-top: 0; }
+  .find__out ul { list-style: none; margin: 0; padding: 0; }
+  .find__out li { border-top: 1px solid var(--line); }
+  .find__hit { display: grid; gap: 2px; width: 100%; padding: var(--s-3) var(--s-2); text-align: right; text-decoration: none; background: transparent; border: 0; border-radius: 6px; color: var(--ink); font: 400 var(--t-body)/1.45 var(--font-text); }
+  a.find__hit:hover { background: var(--surface); }
+  a.find__hit:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+  .find__hit b { font-weight: 500; }
+  .find__hit small { color: var(--muted); font-size: var(--t-small); }
+  .find mark { background: color-mix(in srgb, var(--accent) 30%, transparent); color: var(--ink); border-radius: 3px; }
+  @media (max-width: 1023px) { html .nav:not(.is-open) .nav__actions { margin-left: 0; margin-right: auto; } }
+  .find__chips { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-top: var(--s-3); }
+  .find__more { margin-top: var(--s-2); }
+  .find__out p { margin: 0; color: var(--muted); }
+  .hit-flash { animation: flash 1.8s ease-out 1; border-radius: 6px; }
+  @media (max-width: 640px) { .find__box { width: 100%; height: 100dvh; max-height: none; margin: 0; border: 0; border-radius: 0; padding-top: env(safe-area-inset-top, 0px); } }
   /* reader vote */
   .vote > li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: var(--s-3) var(--s-5); align-items: center; }
   .vote .vt small { display: block; color: var(--muted); font-size: var(--t-small); margin-top: 2px; }
@@ -467,6 +495,7 @@ html[data-theme="dark"] {
       <div class="nav__item ep-link" hidden><a class="nav__link" data-v="episodes" href="#episodes">פרקים</a></div>
     </nav>
     <div class="nav__actions">
+      <button class="theme-btn" id="findBtn" type="button" aria-haspopup="dialog" aria-label="חיפוש באתר"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg></button>
       <button class="theme-btn" type="button" data-theme-toggle aria-label="מעבר למצב כהה"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-moon" d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/><g class="i-sun"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg></button>
       <a class="btn btn--secondary" href="https://help.hbomax.com/Answer/Detail/000002823" target="_blank" rel="noopener">הסדרה ב-HBO Max</a>
     </div>
@@ -748,6 +777,13 @@ html[data-theme="dark"] {
   </div>
 </footer>
 
+<dialog class="find" id="find" aria-label="חיפוש באתר">
+  <div class="find__box">
+    <div class="find__bar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="findQ" type="search" enterkeyhint="search" autocomplete="off" spellcheck="false" aria-label="מה לחפש?" placeholder="שחקן, דמות, נושא או מושג"><button class="x" id="findX" type="button" aria-label="סגירת החיפוש">×</button></div>
+    <p class="sr-only" id="findN" role="status"></p>
+    <div class="find__out" id="findOut"></div>
+  </div>
+</dialog>
 <button class="btn btn--primary fab" id="fab" type="button" aria-haspopup="dialog">שיתוף האתר</button>
 <div class="sheet" id="dlg" role="dialog" aria-modal="true" aria-labelledby="dlgT">
   <div class="sheet__box">
@@ -1601,6 +1637,60 @@ const shareImage=async()=>{const W=1080,H=1350,c=document.createElement("canvas"
  mb.onclick=()=>save(mb,"kosem-lach-update.png",shareImage,t=>{$("copyMsg").textContent=t})})();
 
 show(location.hash.slice(1)||document.documentElement.dataset.view0||"home",false);
+
+/* site search: one box over reviews, cast, newcomers' page, glossary, episodes and timeline. Everything comes from the DATA block, so it needs no upkeep.
+   A review of an episode the reader has not marked as watched never shows here. */
+{const D=$("find"),I=$("findQ"),O=$("findOut");
+ /* same length in and out, so a match position in the clean text fits the original */
+ const nz=t=>String(t||"").toLowerCase().replace(/[׳’‘`]/g,"'").replace(/[״“”]/g,'"').replace(/[־–—-]/g," ");
+ const EN={harry:"הארי",potter:"פוטר",hermione:"הרמיוני",ron:"רון",snape:"סנייפ",dumbledore:"דמבלדור",hagrid:"האגריד",voldemort:"וולדמורט",malfoy:"מאלפוי",draco:"דראקו",rowling:"רולינג",zimmer:"צימר",peeves:"פיבס",hogwarts:"הוגוורטס",quidditch:"קווידיץ'",mcgonagall:"מקגונגל",quirrell:"קווירל",dobby:"דובי"};
+ const KB={},E="ertyuiopasdfghjkl;zxcvbnm,.",H="קראטוןםפשדגכעיחלךףזסבהנמצתץ";[...E].forEach((c,i)=>KB[c]=H[i]);
+ const toks=v=>nz(v).replace(/["?!]/g," ").split(/\s+/).filter(Boolean);
+ const hasAll=(t,T)=>T.every(w=>t.includes(w));
+ const mark=(text,T)=>{text=String(text);const n=nz(text);if(n.length!==text.length)return esc(text);const on=new Array(text.length).fill(0);
+  T.forEach(w=>{for(let i=n.indexOf(w);i>=0;i=n.indexOf(w,i+w.length))for(let j=0;j<w.length;j++)on[i+j]=1});
+  let o="",i=0;while(i<text.length){let j=i;while(j<text.length&&on[j]===on[i])j++;const s=esc(text.slice(i,j));o+=on[i]?`<mark>${s}</mark>`:s;i=j}return o};
+ const snip=(it,T)=>{for(const f of [it.sum,it.pro,it.con]){const n=nz(f),i=Math.min(...T.map(w=>n.indexOf(w)).filter(x=>x>=0));if(i===Infinity)continue;
+   let a=Math.max(0,i-45);if(a)a=f.indexOf(" ",a)+1;let b=Math.min(f.length,a+125);if(b<f.length)b=f.lastIndexOf(" ",b);return (a?"… ":"")+f.slice(a,b)+(b<f.length?" …":"")}return ""};
+ const jump=(v,el)=>{D.close();if((location.hash.slice(1)||document.documentElement.dataset.view0||"home")!==v)location.hash=v;
+  setTimeout(()=>{if(!el)return;const d=el.closest("details");if(d)d.open=true;el.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+   el.classList.remove("hit-flash");void el.offsetWidth;el.classList.add("hit-flash");el.tabIndex=-1;el.focus({preventScroll:true})},90)};
+ const startEls=[...document.querySelectorAll("#start-v .cast > div, #start-v .terms > div, #start-v .faq > div")].map(el=>{const h=el.querySelector(".who, dt, h4").textContent,p=el.querySelector("p, dd").textContent;return {el,h,p}});
+ let acts=[],open={};
+ const find=T=>{const G=[],add=(k,rows)=>{if(rows.length)G.push([k,rows])};
+  const score=(h,T)=>hasAll(nz(h),T)?0:1;
+  add("ידיעות וביקורות",ITEMS.filter(i=>!(i.ep&&i.ep>watched)&&hasAll(nz([i.t,i.sum,i.pro,i.con,i.tp].join(" ")),T)).map((i,n)=>({i,n,s:score(i.t,T)})).sort((a,b)=>a.s-b.s||a.n-b.n).map(({i})=>({h:i.t,p:snip(i,T),m:[i.d,i.tp].filter(Boolean).join(" · "),go:()=>{D.close();openItem(i.t)}})));
+  const C=[...$("cgrid").children];
+  add("ליהוקים",CAST.map((c,n)=>({c,n,s:score(c[0]+" "+c[1],T)})).filter(({c})=>hasAll(nz(c.join(" ")),T)).sort((a,b)=>a.s-b.s||a.n-b.n).map(({c,n})=>({h:c[1]+" בתפקיד "+c[0],p:c[2],go:()=>jump("cast",C[n])})));
+  const st=startEls.map(x=>({...x,s:score(x.h,T)})).filter(x=>hasAll(nz(x.h+" "+x.p),T)).sort((a,b)=>a.s-b.s);
+  add("מתחילים כאן",st.map(x=>({h:x.h,p:x.p,go:()=>jump("start",x.el)})));
+  if(live)add("פרקים",EPISODES.filter(e=>hasAll(nz("פרק "+e.n+" "+e.t),T)).map(e=>({h:"פרק "+e.n+(e.t?": "+e.t:""),p:e.air,go:()=>jump("episodes",$("eps").children[EPISODES.indexOf(e)])})));
+  add("מילון מושגים",Object.keys(GLOSS).filter(k=>hasAll(nz(k),T)&&!st.some(x=>x.h===k)).map(k=>({h:k,p:GLOSS[k]})));
+  const L=[...$("tl").children].reverse();
+  add("ציר הזמן",TIMELINE.map((x,n)=>({x,n})).filter(({x})=>hasAll(nz(x.join(" ")),T)).reverse().map(({x,n})=>({h:x[1],m:x[0],go:()=>jump("timeline",L[n])})));
+  return G};
+ const draw=()=>{const v=I.value.trim();acts=[];
+  if(v.length<2){$("findN").textContent="";O.innerHTML=`<p>אפשר להתחיל מכאן:</p><div class="find__chips">${["סנייפ","פיבס","וולדמורט","הנס צימר","רולינג","שינויים מהספר"].map(t=>`<button class="chip" type="button" data-s="${t}">${t}</button>`).join("")}</div>`;return}
+  let T=toks(v).map(w=>EN[w]||w),G=T.length?find(T):[],note="";
+  /* nothing found: maybe the keyboard was in English, or a one-letter prefix is in the way */
+  if(!G.length&&/[a-z]/i.test(v)){const k=[...v.toLowerCase()].map(c=>KB[c]||c).join(""),T2=toks(k),G2=T2.length?find(T2):[];if(G2.length){T=T2;G=G2;note=k}}
+  if(!G.length){const T2=T.map(w=>w.length>3&&/^[ובהלכמש]/.test(w)?w.slice(1):w);if(T2.join()!==T.join()){const G2=find(T2);if(G2.length){T=T2;G=G2;note=T2.join(" ")}}}
+  const n=G.reduce((m,g)=>m+g[1].length,0);$("findN").textContent=n?(n===1?"תוצאה אחת":n+" תוצאות"):"אין תוצאות";
+  O.innerHTML=!n?`<p>לא נמצא באתר דבר על ״${esc(v)}״. אפשר לנסות מילה אחת, או שם של שחקן או דמות.</p>`:(note?`<p>מוצגות תוצאות עבור ״${esc(note)}״</p>`:"")+G.map(([k,R])=>{const lim=open[k]?R.length:4;
+   return `<h3><span>${k}</span><span>${R.length}</span></h3><ul>${R.slice(0,lim).map(r=>{const inn=`<b>${mark(r.h,T)}</b>${r.p?`<small>${mark(r.p,T)}</small>`:""}${r.m?`<small>${esc(r.m)}</small>`:""}`;
+    return `<li>${r.go?`<a class="find__hit" href="#" data-a="${acts.push(r.go)-1}">${inn}</a>`:`<div class="find__hit">${inn}</div>`}</li>`}).join("")}</ul>${R.length>lim?`<button class="chip find__more" type="button" data-more="${k}">עוד ${R.length-lim}</button>`:""}`}).join("")};
+ const openF=()=>{if(D.open)return;hideTip();open={};draw();D.showModal();document.documentElement.style.overflow="hidden";I.focus();I.select()};
+ $("findBtn").onclick=openF;$("findX").onclick=()=>D.close();
+ D.addEventListener("close",()=>{document.documentElement.style.overflow=""});
+ D.onclick=e=>{if(e.target===D){D.close();return}const s=e.target.closest("[data-s]"),m=e.target.closest("[data-more]"),a=e.target.closest("[data-a]");
+  if(s){I.value=s.dataset.s;open={};draw();O.scrollTop=0;I.focus()}else if(m){open[m.dataset.more]=1;const k=m.dataset.more;draw();const h=[...O.querySelectorAll("h3")].find(x=>x.firstChild.textContent===k);h?.nextElementSibling?.children[4]?.querySelector("a")?.focus()}
+  else if(a){e.preventDefault();acts[+a.dataset.a]()}};
+ I.oninput=()=>{open={};draw();O.scrollTop=0};
+ D.addEventListener("keydown",e=>{if(e.key==="Escape"){e.preventDefault();D.close();return}const L=[...O.querySelectorAll("a[data-a]")];if(!L.length)return;const i=L.indexOf(document.activeElement);
+  if(e.key==="ArrowDown"){e.preventDefault();L[Math.min(i+1,L.length-1)].focus()}
+  else if(e.key==="ArrowUp"&&i>=0){e.preventDefault();i?L[i-1].focus():I.focus()}
+  else if(e.key==="Enter"&&document.activeElement===I&&!e.isComposing){e.preventDefault();L[0].click()}});
+ addEventListener("keydown",e=>{if(e.key==="/"&&!e.ctrlKey&&!e.metaKey&&!/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)){e.preventDefault();openF()}})}
 
 /* light / dark switch: follows the device until the reader picks one */
 const isDark=()=>{const t=document.documentElement.dataset.theme;return t?t==="dark":matchMedia("(prefers-color-scheme: dark)").matches};
