@@ -6642,7 +6642,7 @@
   {
    "cluster": "reviews-roundup",
    "found": "2026-12-25T11:18+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6822,12 +6822,13 @@
      "url": "https://www.youtube.com/embed/5wUzpKCAD6k",
      "text": ""
     }
-   ]
+   ],
+   "note": "מוזג לידיעת הביקורות"
   },
   {
    "cluster": "ep-2-recap",
    "found": "2026-12-25T11:18+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6869,12 +6870,13 @@
      "excerpt": "Episode 2 of Harry Potter starts with us in Diagon Alley, with Hagrid receiving a letter from Dumbledore, giving him an important task to retrieve something from Gringotts Bank. As Hagrid fumbles with a key, he drops it on the ground. Professor Quirrell shows up and picks the key up for him, with this version of Quirrell noticeably not wearing a turban or concealing the back of his head. Hagrid does tell Harry though that Quirrell has never been the same since having a run-in with a hag. Eventually, they show up at Gringotts, where Harry gets his first look at the goblins. Hagrid hands over the note to the cashier and Griphook is brought out to take Harry down to his vault. On the way, they pass through part of the London Underground before Harry sees inside his vault first-hand. After marvelling at all the gold, they continue on, with Harry and Hagrid passing a dragon in the distance. Griphook eventually takes them down to Vault 713, where he explains that they only check whether anyone is trapped inside these vaults every 10 years. Hagrid then retrieves a mysterious little package before they head back to Diagon Alley. Next, Harry gets himself measured up for his robes at Madam Malkin’s, where he meets Draco Malfoy. Whilst getting fitted for robes, Draco badmouths Hagrid, bringing up how he’s always getting drunk and setting fire to his bed. He also sneers at those who aren’t familiar with Hogwarts. It’s here that Hagrid explains the four houses to Harry and how all the wrong’uns seemingly end up in Slytherin. They eventually pick up Hedwig as a birthday present for Harry before it’s onto Ollivanders for Harry to pick up his wand. Hagrid accompanies him inside, and Ollivander brings up the various different wands, including those belonging to Harry’s parents and how Hagrid’s wand was snapped when he was expelled. As for Harry, he tries numerous wands but none of them seem to work. Ollivander eventually opens up a cabinet and brings out a particular wand that produ"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "סיכום פרק 2"
   },
   {
    "cluster": "ep-1-reactions",
    "found": "2026-12-25T11:18+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6987,12 +6989,14 @@
      "account": "@MatteoSenatore2",
      "name": "Matteo Senatore"
     }
-   ]
+   ],
+   "opened": "excerpt",
+   "note": "לקט פוסטים מאתרים בדרגה ג; אין מקור מספיק לתיאור תגובת המעריצים"
   },
   {
    "cluster": "new-scenes-changes",
    "found": "2026-12-25T11:18+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7073,12 +7077,15 @@
      "url": "https://www.youtube.com/embed/5wUzpKCAD6k",
      "text": ""
     }
-   ]
+   ],
+   "same_as": "הסדרה מול הסרט: 48 הבדלים בשני הפרקים הראשונים",
+   "opened": "excerpt",
+   "note": "הסצנות החדשות כבר באתר"
   },
   {
    "cluster": "director-mark-mylod",
    "found": "2026-12-25T11:18+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7120,12 +7127,13 @@
      "excerpt": "Mark Mylod might not be the first person you’d think of to executive produce and direct much of HBO’s Harry Potter series, which debuted on Christmas. One of the creative forces behind Succession , and a director on Shameless , Game of Thrones , and The Last of Us , the Emmy winner is known for work on adult fare. But Mylod loves unwinding the complexities of a family, and what is a magical boarding school if not one big brood? Mylod spoke with TIME about how Phantom Thread helped inspire the visual palette of the series, advantages an episodic approach has over the films, and writer J.K. Rowling’s creative involvement with the show. Obviously the first book has a degree of innocence appropriate for their first year at Hogwarts . Specifically the opening scene [of the show], which is pulled forward from the seventh book, is the inciting incident of the story, the start of Harry’s journey. But it also enabled us to introduce some of that darkness to balance the tone across the first season. It’s a real tightrope tonally, isn’t it? You swing too far, it becomes a depressing story effectively about child abuse. The films made a very conscious and brilliant choice for Fiona [Shaw] and Richard [Griffiths] as the Dursleys to do quite a heightened performance. It works fantastically in the films, and I was absolutely certain it would not work in our television adaptation. It felt like we could balance that with realism. What I loved with Succession was taking these apparently appalling humans and finding their humanity, without necessarily condoning their actions. And going to work with Vernon Dursley and seeing his desperate attempt to to play a big boss and how ludicrous and quite pathetic it is, you can find the humor in that but also compassion without excusing his behavior. Daniel Rigby and Bel Powley as the Dursleys Aidan Monaghan/HBO The evolution of their relationship is a beautiful love story. The films did not focus on that quite so much because they didn’t have "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פורסמו עובדות חדשות מהראיונות; נימוק הפתיחה כבר באתר מפי גרדינר"
   },
   {
    "cluster": "trailers-hbo",
    "found": "2026-12-25T11:18+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7156,12 +7164,13 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "טריילר לפרקים הבאים"
   },
   {
    "cluster": "inside-episodes",
    "found": "2026-12-25T11:18+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -7203,12 +7212,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "trailers-hbo",
+   "note": "אוחד עם הטריילר"
   },
   {
    "cluster": "official-podcast",
    "found": "2026-12-25T11:18+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7239,12 +7250,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "trailers-hbo",
+   "note": "אוחד עם הטריילר"
   },
   {
    "cluster": "season-2-info",
    "found": "2026-12-25T11:18+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7286,12 +7299,13 @@
      "excerpt": "Greer Riddell is a London-based multi-platform entertainment journalist and presenter with nearly 15 years in the media industry. Her work covers comedy, streaming and the evolving media industry in the UK and USA. She works at Collider , covering the latest in film, television and entertainment through interviews, features, reviews and industry coverage. She also freelances for UK outlets including the BBC and hosts and produces Beyond the Screen , a podcast taking an analytical look at what we watch and what it says about us. Available on Apple Podcasts and Spotify, Beyond the Screen has a combined social media following of more than 40K and a monthly social reach of 11M+. New episodes coming soon. In 2026, she has covered titles including Saturday Night Live UK , Rivals , Scrubs , Sweetpea , Stuart Fails to Save the Universe , Ludwig , Only Murders in London , Supergirl and Stranger Things . Greer also reports from arts and culture events and film festivals around the UK, including the Edinburgh Festival Fringe and the Edinburgh TV Festival . Her recent editorial collaborations and brand partnerships include Lionsgate , HBO , Warner Bros ., Sony Pictures , Netflix , Hulu , Sky , Disney+ and TLC . HBO’s Harry Potter and the Philosopher’s Stone is already looking ahead to the next chapter of the wizarding world, with one of Harry Potter and the Chamber of Secrets ’ most important locations taking shape. During an exclusive set visit to Warner Bros. Leavesden , Collider’s Greer Riddell was given a look at Flourish and Blotts, the famous Diagon Alley bookshop that will play a significant role in the story’s second season. Despite the location not becoming central to the story until then, the production has already dressed the shop in extraordinary detail. Constructed from wood, Flourish and Blotts contains 13,000 books, with 536 individually designed covers created by the production's art department. A huge tree grows through the center of the shop, surrounded by boo"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "חנות הספרים של עונה 2"
   },
   {
    "cluster": "schedule-ep3",
    "found": "2026-12-25T11:18+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -7333,7 +7347,10 @@
      "excerpt": "Harry Potter has returned to screens for the first time in over a decade. But this time, he's not showing up in movie theaters; no, he has taken up residence on HBO / HBO Max instead. The beloved wizard is now headlining TV series Harry Potter , which will span seven seasons - each one centred on a specific book. Therefore, the first season is indeed also known as Harry Potter and the Philosopher's Stone , with the planned second taking on the title of the sophomore book and so forth. That first season premiered with a special double-episode arrival on Christmas Day, reintroducing viewers to the magical world of Hogwarts - and showing a whole new generation why the franchise is so enduring in the first place. Unfortunately for those fans, there's going to be a bit of a wait for the next installments. Harry Potter season 1 episode 3 arrives on HBO and HBO Max on Sunday, January 3, ay 9:00 p.m. ET, 6:00 p.m. PT, 7:00 p.m. CT, and 8:00 p.m. MT. It will air on the linear cable channel right at the top of the hour, with the episode also being available to stream right from the beginning too. It will also just be the one episode as the series now reverts to weekly standalone releases from this point onwards. That aside, you'll notice that the release time and date are different from what you might think - especially if you watched the double-premiere on Christmas Day. Although Warner Bros. successfully capitalized on the holiday season with the premiere, the show will now take up residence on Sundays going forward - airing in HBO's iconic Sunday night timeslot, repeating the same format that made the likes of Game of Thrones and The Last of Us a success. That means that, although the show premiered on a Friday with Christmas Day, the third episode won't air next Friday, resulting in an uncharacteristically longer wait of 9 days for the next episode. It's not the first time that HBO has used Friday as a buffer day for special events - as episodes of The Last of Us and IT: "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "הבכורה כאן: שני הפרקים הראשונים של הארי פוטר עלו הבוקר ב-HBO Max",
+   "opened": "excerpt",
+   "note": "מועד פרק 3 כבר באתר"
   }
  ],
  "dropped": [
