@@ -129,3 +129,6 @@ Spend as little as possible while keeping the site accurate and fresh. Episode d
 
 ## דואר ינשופים (TICKER)
 פס העדכונים הרץ מתחת לתפריט. כל פריט: {d:"D.M", t, go}. בכל עדכון עם חדשות משמעותיות, הוסף פריט חדש בראש TICKER לכל ידיעה חדשה, והשאר בפס בין 5 ל-8 פריטים (מחק את הישנים מהסוף). כללי ניסוח ל-t: משפט אחד, עד כ-110 תווים, שעומד בפני עצמו ומדויק – מי אמר או עשה מה, עם תפקיד קצר למי שלא מוכר ("הבמאי מרק מיילוד:", "ראש HBO, קייסי בלויס:"); בלי רמזים מעורפלים ובלי הגזמה; בלי ספוילרים לפרקים; ודא שהפריטים לא סותרים זה את זה ושכל אחד נכון גם כשקוראים אותו לבד. go חייב להיות זהה בדיוק ל-t של שורה קיימת ב-ITEMS שמרחיבה על הידיעה; אם אין שורה כזו, צור אותה קודם. רק ידיעות מאומתות.
+
+## AFTER THE PREMIERE: CLOCK AND READER QUESTIONS (approved by the owner 2026-12-25)
+The hero does all of this by itself from EVENTS; do not edit it by hand: 10:00-11:00 on premiere day the clock stands blinking on zero under "הפרקים החדשים עלו!"; from one hour after each episode the place shows "מה חשבתם על…?" (dialog #tell, three taps, counter keys t{ep}-{read|new}-{love|ok|no} and t{ep}-best-{cast|world|book|music|none}). A link with ?tell opens the questions directly. Never hit the counter in tests; mock it.
