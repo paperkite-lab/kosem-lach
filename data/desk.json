@@ -6422,7 +6422,7 @@
   {
    "cluster": "hbo-max-potter-takeover",
    "found": "2026-12-24T21:28+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -6465,12 +6465,13 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-25T05:18+00:00"
+   "updated": "2026-12-25T05:18+00:00",
+   "note": "פורסם 25.12: מכתבים מהוגוורטס עפים על המסך: אפליקציית HBO Max התלבשה על הארי פוטר"
   },
   {
    "cluster": "new-trio-preparation",
    "found": "2026-12-24T21:28+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6501,12 +6502,13 @@
      "excerpt": "Two years ago, Dominic McLaughlin, Alastair Stout and Arabella Stanton were living (relatively) ordinary lives. The three kids, with only a couple of acting credits between them, had thrown their names in the hat for HBO ‘s big-budget TV series reboot of Harry Potter . One of the world’s most beloved franchises was set to enter a new era, and the search began for a new core trio of Harry, Ron and Hermione who would be able to fill the rather large boots of former child stars Daniel Radcliffe, Rupert Grint and Emma Watson from the original movies. Related Stories TV 'Maxton Hall' Stars Break Down the Finale's Big Takedown and Debate Why Mortimer Hated Ruby TV Paapa Essiedu and Janet McTeer Aren't Emulating 'Harry Potter' Icons Alan Rickman, Maggie Smith -- But They Are Paying Poignant Tributes In December 2026, with the first two episodes of Harry Potter and the Philosopher’s Stone premiering on Christmas Day and likely to capture the cultural zeitgeist once more, McLaughlin, Stout and Stanton are no longer those ordinary kids. They beat more than 40,000 peers to land three of the most iconic roles in the fantasy genre and now have their faces blown up on billboards around the world. Just last week, they ushered in this generation’s Harry Potter at a spellbinding world premiere in central London — fresh-faced and with parents proudly watching on, the image of them smiling for photographers while the Hogwarts gates towered above was uncannily similar to Radcliffe, Grint and Watson on the precipice of global stardom in 2001. Based on the first of J.K. Rowling’s books, Harry Potter and the Philosopher’s Stone boasts a wealth of British and American talent around Scotsman McLaughlin and his English pals Stout and Stanton. Among them are John Lithgow as Dumbledore , Paapa Essiedu as Snape, Nick Frost as Hagrid and Janet McTeer as McGonagall. Showrunner Francesca Gardiner, who has spoken about finding her dream cast in these children, is adapting all of the books over the "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פורסם 25.12: רון של הסרטים כתב לרון של הסדרה: רופרט גרינט שלח מכתב לאליסטר סטאוט"
   },
   {
    "cluster": "release-schedule-details",
    "found": "2026-12-24T21:28+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6591,12 +6593,13 @@
      "url": "https://www.youtube.com/embed/gckZozxZKo8",
      "text": ""
     }
-   ]
+   ],
+   "note": "פורסם 25.12: הבכורה הגיעה: שני הפרקים הראשונים של הארי פוטר עולים ב-25.12 ב-10:00"
   },
   {
    "cluster": "general-premiere-guide",
    "found": "2026-12-24T21:28+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6639,12 +6642,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-25T05:18+00:00"
+   "updated": "2026-12-25T05:18+00:00",
+   "same_as": "הבכורה הגיעה: שני הפרקים הראשונים של הארי פוטר עולים ב-25.12 ב-10:00",
+   "note": "אותה עובדה כבר באתר"
   },
   {
    "cluster": "no-ai-confirmation",
    "found": "2026-12-24T21:28+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6675,12 +6680,14 @@
      "excerpt": "HBO’s long-awaited Harry Potter series debuts with a two-episode premiere tomorrow, Christmas Day, and the team behind it says no AI was used in production. As generative AI creeps into more television series and films, audiences are increasingly wary of how it might reshape the art they care about. Few franchises carry as much emotional weight as Harry Potter , so the stakes are especially high. After viewers dismissed the first full clip from the new series as “AI-generated slop” last month, lead director Mark Mylod pushed back on those fears in an interview with Deadline . Visual effects are still part of the show, as they are for nearly any modern blockbuster. The real question is whether those effects are human-made and anchored by physical sets and craftsmanship. “Hand on heart, not one iota. Not one gigabyte,” Mylod said. “We take huge pride in how tactile and hand-built it is. I think it’s possibly unprecedented in terms of the scale of the build, and you’ll see every brick and mortar on the screen.” “We built a town. We’ve built this incredible creation thanks to our genius production designer Mara [LePere-Schloop] and her team. If you take a look around the Transfiguration Room, you just see this frieze and the details and specificity of every atom that’s on this set. We take huge pride in that being in camera,” Mylod continued. The project is a notable shift for Mylod, a British filmmaker and four-time Primetime Emmy winner best known for HBO’s Succession and Showtime’s Shameless . With past HBO credits including Game of Thrones and The Last of Us , he knows firsthand how massive a network hit can become. Analysts remain divided on how big a phenomenon Harry Potter will be when its eight-episode first season launches on Christmas, though Warner Bros. Discovery has framed it as “the streaming event of the decade.” Reports putting the budget at roughly $25 million per episode suggest the company believes heavily in the show’s prospects. If Season 1 is a bre"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "הבמאי: בלי בינה מלאכותית",
+   "note": "אותה עובדה כבר באתר"
   },
   {
    "cluster": "voldemort-casting-theories",
    "found": "2026-12-24T21:28+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6711,12 +6718,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "וולדמורט הבוגר: עוד לא נבחר שחקן",
+   "note": "אותה עובדה כבר באתר"
   },
   {
    "cluster": "production-sets-france",
    "found": "2026-12-24T21:28+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6747,12 +6756,13 @@
      "excerpt": "Senior news release editor of the website UNIAN The first episodes will premiere on December 25. The creators built 207 sets and, for the first time in the franchise's history, filmed some scenes in France. On December 25, the first two episodes of *Harry Potter and the Sorcerer’s Stone*, a new large-scale adaptation of J.K. Rowling’s first book, will premiere on HBO and HBO Max. For filming, the crew built 207 sets at Warner Bros. Studios in Leavesden, worked on locations throughout England, and—for the first time in the franchise’s history—filmed in France, according to Time Out . The first season consists of eight one-hour episodes. The remaining six will be released every Sunday, starting January 3. Harry is played by Dominic McLaughlin, Ron by Alastair Stout, and Hermione by Arabella Stanton. John Lithgow plays Dumbledore, and Nick Frost plays Hagrid. Filming in Leavesden began on July 10, 2025. The new sets, covering about 15 acres, are located next to the old ones that have been preserved since the days of the films, so visitors on the studio tour had no idea that cameras were rolling just a few meters away from them. A team of 250 people worked on the set design. Executive producer David Heyman, who also produced the original films, emphasizes that the series gave the production team a level of freedom that wasn’t available in the early 2000s. “We took over several soundstages, so now we can move from classroom to classroom through the hallways in a way we could never do in the movies,” says Heyman. Little Winning was filmed in Goddessdon (Hertfordshire), Godric’s Hollow in the village of Lastley in Devon, and the scene with the python was once again filmed at the London Zoo. The Blue Maid pub on Borough High Street served as “The Leaky Cauldron,” and King’s Cross “played” Waterloo Station. Hogsmeade Station was built in Windsor Great Park, where, according to media reports, about half a mile of track was laid for a real steam locomotive. In France, they fil"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פורסם 25.12: 207 תפאורות ומגדלור בצרפת: איפה צולמה סדרת הארי פוטר"
   },
   {
    "cluster": "rowling-cast-meetings",
    "found": "2026-12-24T21:28+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6783,12 +6793,14 @@
      "excerpt": "The actors playing Dumbledore and Hagrid haven’t spoken to her The first two episodes of that new HBO Harry Potter show come out on Christmas Day, so now families across the globe will spend the festive season arguing about JK Rowling. Terrific. We know that JK Rowling is credited as an executive producer (and that she’s making plenty of money out of this thing), but how involved was she day-to-day? Here’s a deep dive into which cast members from the Harry Potter TV show have actually met JK Rowling in-person (hint: not as many as you’d think). While season one of the Harry Potter TV show was being filmed, JK Rowling did show up at Warner Bros. Studios Leavesden. She met with the children cast as Harry Potter, Ron Weasley and Hermione Granger – Dominic McLaughlin, Alastair Stout and Arabella Stanton. Arabella Stanton described to Deadline : “We actually met her. She came to the studios, which was – I can’t describe it – just amazing. We all sat down, and she was in front of us, and the maker of Harry Potter is sitting right there in front of us. And she talked to us about our characters, and how we think we’re going to portray them in the future. The moment was lovely.” Dominic McLaughlin said: “She said she didn’t really want to take over what we were thinking of trying to get across with our characters. But she just said to enjoy it as much as she enjoyed making them.” Snape in the potions classroom (Image via HBO) The actor playing Dumbledore, John Lithgow , hasn’t meet her. In a Sunday Times article from 19th December, he said: “I would be interested to meet her. Genius is genius. If you read the books, you see nothing polemical: it’s about kindness being valued more than cruelty, and tolerance over bigotry.” Deadline asked an assortment of cast members whether any comments from JK Rowling helped them act. Luke Thallon, the actor portraying Professor Quirrell, said “I have not encountered her.” Nick Frost (who plays Hagrid) has also told Deadline : “I’ve never s"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "השלישייה בסבב הראיונות: רולינג ועכברושים אמיתיים",
+   "note": "אותה עובדה כבר באתר"
   },
   {
    "cluster": "fan-debate-adaptation",
    "found": "2026-12-24T21:28+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6819,12 +6831,14 @@
      "excerpt": "Harry Potter heads back to Hogwarts in HBO’s ambitious new series, and the question hanging over the whole project is the one USA Today put to its audience: can it win over fans and live up to the movies? It is a fan debate, not a settled verdict, and the discussion under the clip showed just how split and unruly that debate can be. The USA Today video, from The Excerpt hosted by Dana Taylor, framed the series as a return to a world millions of viewers grew up with. The comments, however, were not a tidy focus group. Many were spam-like or one-word reactions — “Good”, “So rude” and “why is everyone so rude” appeared among them — which itself tells a story about how contested this adaptation is before most viewers have seen a single episode. This article does not invent a specific fan theory that was not in the source; what fans are actually debating, in speculation only, is whether a new Hogwarts can ever replace the one they already know. Verified background helps separate speculation from fact. HBO’s Harry Potter is a brand-new television adaptation of J.K. Rowling’s seven novels, planned as a long-term project spanning roughly a decade, with about one season per book. The first season adapts Harry Potter and the Philosopher’s Stone across eight episodes and premieres on Christmas Day, December 25, 2026, with the first two episodes released together on HBO and HBO Max, followed by weekly episodes into February 2027, according to guides checked in December 2026. The new golden trio was announced in May 2025 after an open casting call that drew more than 30,000 young hopefuls. Dominic McLaughlin plays Harry Potter, Arabella Stanton plays Hermione Granger and Alastair Stout plays Ron Weasley. The adult cast includes John Lithgow as Albus Dumbledore, Janet McTeer as Minerva McGonagall, Paapa Essiedu as Severus Snape and Nick Frost as Rubeus Hagrid. Warwick Davis returns as Charms professor Filius Flitwick, one of the few familiar faces from the films, and Peeves the p"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "תגובות אקראיות לסרטון, בלי מידע על הסדרה"
   },
   {
    "cluster": "director-mylod-response",
    "found": "2026-12-24T21:28+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6873,12 +6887,14 @@
      "text": ""
     }
    ],
-   "updated": "2026-12-25T01:45+00:00"
+   "updated": "2026-12-25T01:45+00:00",
+   "opened": "excerpt",
+   "note": "אמירה כללית של הבמאי (\"צפו בפרק\"), בלי מידע חדש"
   },
   {
    "cluster": "hidden-details-professors",
    "found": "2026-12-24T21:28+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6921,12 +6937,13 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-25T01:45+00:00"
+   "updated": "2026-12-25T01:45+00:00",
+   "note": "פורסם 25.12: אצל פליטוויק עומדים על ספרים: כל כיתה בהוגוורטס מספרת על המורה שלה"
   },
   {
    "cluster": "streaming-options-philo",
    "found": "2026-12-24T21:28+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6957,12 +6974,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "חיפוש בנושא, 25.12",
+   "note": "נבדק בחיפוש, אין מקור מספיק. שירות צפייה אמריקאי, לא רלוונטי לישראל"
   },
   {
    "cluster": "telegraph-rowling-opinion",
    "found": "2026-12-24T21:28+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6993,12 +7012,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "https://uk.news.yahoo.com/jk-rowling-isn-t-why-160000211.html",
+   "note": "טור דעה, בלי עובדה חדשה על הסדרה"
   },
   {
    "cluster": "skydance-wbd-merger-context",
    "found": "2026-12-24T21:28+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7029,12 +7050,14 @@
      "excerpt": "Arabella Stanton, Dominic McLaughlin and Alastair Stout as Hermione, Harry and Ron in first-look shots of the reboot. ( Supplied: HBO ) Welcome to Explain the Internet, where we break down the noise on the World Wide Web with the help of experts. This Christmas, Harry Potter fans will receive a new live-action version of the impossibly popular story of a boy wizard for the first time in 15 years. HBO's television adaptation of the multi-billion-dollar series is one of the highest-profile projects to land on the streamer since it, and historic studio Warner Bros, were combined with Skydance/Paramount in a controversial merger earlier in 2026 . Warner Bros is banking big on the Potter reboot, with plans to adapt all seven books in JK Rowling's series over a decade, with a production price that could reach into billions. The original film adaptations spanned from 2001 to 2011, grossing an estimated $US7.7 billion ($11.8 billion) worldwide and making household names of its young cast. Original trio Emma Watson, Daniel Radcliffe and Rupert Grint with castmates Robbie Coltrane and Jason Isaacs. ( Reuters: Stephen Hird SH/ASA ) While the re-imagining of one of the biggest franchises in modern history should be a slam dunk, and may well be lucrative, the reboot has faced backlash from former and current Harry Potter fans disillusioned with how perceptions of Rowling's public persona have shifted over the past decade. The story of The Boy Who Lived has gone far beyond a book series rejected by multiple publishing houses before Bloomberg picked it up in the late 90s. Written by Rowling while she was a struggling single mother, Harry Potter turned the author into one of the most powerful voices in literature of the 2000s. It also made her one of the wealthiest authors in the world, a generous supporter of charities and a celebrity beloved for introducing a generation of children to reading. JK Rowling with a copy of Harry Potter and the Deathly Hallows in 2007. ( Alessia Pierd"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "כתבת רקע על הדרך לסדרה, בלי עובדה חדשה"
   },
   {
    "cluster": "essiedu-season-2-rumor",
    "found": "2026-12-24T21:28+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7065,12 +7088,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "https://m.dailyhunt.in/news/india/english/indiatimes-epaper-indtimes/is+paapa+essiedu+leaving+hbos+harry+potter+series+after+season+1+viral+post+sparks+confusion+amid+backlash+over+snape+casting-newsid-n737696113",
+   "note": "שמועה שהתחילה בחשבון פרודיה ב-X, בלי אישור"
   },
   {
    "cluster": "rowling-nhs-trans-controversy",
    "found": "2026-12-25T01:45+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7101,12 +7126,13 @@
      "excerpt": "USA Today TV critic Kelly Lawler says her job usually requires her to watch every culturally significant show. She's making an exception for HBO's Harry Potter and the Philosopher's Stone . To illustrate what she'll sit through for work, Lawler linked to her November 7 review of the second season of Kim Kardashian's Hulu drama All's Fair . She'd called the first season \"absolute garbage.\" In her December 23 column , Lawler argued that tuning in on Christmas Day would benefit J.K. Rowling financially and signal support for the author's views on transgender rights. \"I can simply sit this one out,\" she wrote. That night, New York Post columnist Kirsten Fleming challenged Lawler by name. She called Rowling \"as brave as she is clever\" and told readers, \"So go ahead, enjoy the new Harry Potter series.\" Fleming quoted Lawler's description of Rowling as an \"anti-trans crusader.\" She also accused the critic of referring to a 2020 essay by the author \"without citing what Rowling actually wrote.\" The version published December 23 on Yahoo uses that description. Lawler mentions Rowling's public statements and manifestos, then goes straight to criticism from the advocacy group GLAAD . The updated version on AOL includes excerpts from Rowling's essays between those paragraphs and describes her as an author \"who has spread anti-trans views.\" A note at the end says the column was updated to include Rowling's explanation of her views. Fleming praised Rowling for defending women's spaces despite death threats. \"So I want trans women to be safe. At the same time, I do not want to make natal girls and women less safe,\" Rowling wrote in a June 2020 essay addressing access to bathrooms and changing rooms. Lawler used to line up for midnight book releases. She remembered reading the first chapter by flashlight in the back of her parents' minivan and finishing the book before sunrise. She planned to make her own children wait a year between books so they could experience the same anticipat"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פורסם 25.12: מבקרת טלוויזיה אמריקאית לא תצפה בסדרה בגלל רולינג, ובעלת טור ענתה לה: \"תיהנו\""
   },
   {
    "cluster": "india-streaming-guide",
    "found": "2026-12-25T05:18+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7137,12 +7163,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "הבכורה הגיעה: שני הפרקים הראשונים של הארי פוטר עולים ב-25.12 ב-10:00",
+   "note": "אותה עובדה כבר באתר"
   },
   {
    "cluster": "global-premiere-coverage",
    "found": "2026-12-25T05:18+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7173,12 +7201,14 @@
      "excerpt": "The gates of Hogwarts open at midnight in Los Angeles. By the time the sun is up in London, they will have been open for eight hours, and by the time Auckland sits down to Christmas dinner, the first audience in the world will already have had a full day to argue about it. HBO’s Harry Potter series premieres today, Friday, December 25, with the first two episodes of Harry Potter and the Philosopher’s Stone arriving together on HBO in the United States and on HBO Max around the world. Unusually for a global launch of this size, there is no staggered rollout, no early start for a favoured market and no region left waiting until the new year. Every viewer gets the same two episodes at the same instant, which turns the premiere into something closer to a relay than a release: a moment that travels around the planet one time zone at a time. The simplest way to read the schedule is to start with the anchor. HBO has set a single global moment, 8:00 a.m. GMT, and every other time zone is a conversion of it. For most of the United States, that means the small hours of Christmas morning. In Los Angeles, the episodes are available from 12:00 a.m.; in Denver, 1:00 a.m.; in Chicago and Mexico City, 2:00 a.m.; and in New York and Toronto, 3:00 a.m. That is an early start for anyone planning to watch before the presents are opened, and it suggests HBO is counting on a generation of fans who are willing to stay up for it. Further east, the premiere becomes civilised. Fans in São Paulo and Buenos Aires can watch from 5:00 a.m. In London, the episodes land at 8:00 a.m., which Variety described, with some affection, as a Christmas miracle that must have given HBO’s schedulers a headache they could not solve without a Time-Turner. Across much of Western and Central Europe, including Berlin and Paris, the time is 9:00 a.m. For viewers in Africa and the Middle East, the schedule is similarly friendly. Accra shares London’s 8:00 a.m., Lagos is an hour later, Johannesburg and Cairo are at "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "הבכורה הגיעה: שני הפרקים הראשונים של הארי פוטר עולים ב-25.12 ב-10:00",
+   "note": "אותה עובדה כבר באתר"
   },
   {
    "cluster": "fan-reflection-magic",
    "found": "2026-12-25T05:18+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -7209,7 +7239,9 @@
      "excerpt": "My boyfriend’s first gift to me was a replica of Voldemort’s wand. On paper this is an alarming way to begin a relationship: here is the weapon of a man with famously poor interpersonal skills. In practice it said that he had noticed. He understood that this story is one of the places I keep myself, and he chose an object from inside it. That is what merchandise can never put on its own label. A replica wand is mass-made until someone gives it to you. Then it has a provenance. It belongs to the history of two people as much as to the history of a villain. It is a strange wand to be sentimental about. In the first book, Ollivander explains that Voldemort’s wand and Harry’s each contain a feather from the same phoenix. Harry has only just learned that he is a wizard, and he is already being told that he has something in common with the person who killed his parents. It is one of the first signs that this story is going to be more frightening, and more complicated, than a story about going to a school for magic. Mine will never do anything, of course. I like having it anyway. It is something I can pick up that comes from a story I mostly know through pages and a screen, and it was chosen for me by someone who knew what it would mean. I cannot look at it and think only about Voldemort. I think about being given it. I love Harry Potter. I could try to say that in a more measured way, but it would be less true. I loved it as a child and I love it now, with all the years in between counted. It is a huge part of my life, and I know it is a huge part of other people’s. I have been thinking about what that love is made of because HBO is about to start the story again. The first two episodes of its Philosopher’s Stone arrive on 25 December , and the plan is to keep going for roughly a decade. A new boy will find out he is a wizard. I want to be happy for him, and for whoever is meeting him for the first time, and I also feel a little as though someone is about to walk into my "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "טור אישי, בלי מידע על הסדרה"
   }
  ],
  "dropped": [
