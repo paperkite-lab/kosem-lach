@@ -105,6 +105,13 @@ html[data-theme="dark"] {
   .cd b.sec { color: var(--c-sec); }
   .cd-cap { margin: var(--s-6) 0 0; font-size: var(--t-small); color: var(--muted); text-align: right; }
   .cd-cap + .cd { margin-top: var(--s-2); }
+  .cd-cap.up { font-size: clamp(24px, 2.6vw, 32px); line-height: 1.2; font-weight: 600; }
+  .scene .cd-cap.up, .scene .cd.up b { color: #f0b549; }
+  @media (prefers-reduced-motion: no-preference) { .cd.up b { animation: cdUp 2.8s ease-in-out infinite; } }
+  @keyframes cdUp { 50% { text-shadow: 0 0 22px rgba(240, 181, 73, .75); } }
+  .cd-vote { display: inline-grid; gap: 2px; margin-top: var(--s-5); padding: 10px 0; font-size: clamp(20px, 2vw, 26px); font-weight: 600; line-height: 1.3; color: #f8f3e8; text-decoration: none; }
+  .cd-vote span { text-decoration: underline; text-decoration-color: #f0b549; text-decoration-thickness: 2px; text-underline-offset: 8px; }
+  .cd-vote small { font-size: var(--t-small); font-weight: 400; }
   .cd span { font-size: var(--t-small); color: var(--muted); margin-top: var(--s-2); }
 
   .news { background: var(--surface); border-radius: var(--r-lg); padding: clamp(20px, 3vw, 32px); display: grid; gap: var(--s-4); align-content: start; }
@@ -557,6 +564,7 @@ html[data-theme="dark"] {
             <div><b id="cdM">–</b><span>דקות</span></div>
             <div><b id="cdS" class="sec">–</b><span>שניות</span></div>
           </div>
+          <a class="cd-vote" id="cdVote" href="#home" hidden><small>כבר ראיתם?</small><span>קוסם לכם? הצביעו</span></a>
         </div>
         </div>
       </div>
@@ -1345,6 +1353,7 @@ const state=now=>{
   const sd=dayDiff(past.ts,now),nd=next?dayDiff(now,next.ts):99;
   const nextLine=next?" "+next.t+" עולה ביום "+wd(next.ts)+(nd<7?"":", "+dm(next.ts)+",")+" ב-"+hm(next.ts)+".":"";
   if(next&&nd<=1&&hr(next.ts)<6&&hr(now)>=17){h="הלילה ב-"+hm(next.ts)+": "+next.t;p=aired+" מתוך 8 פרקים כבר שודרו. כאן מחכות כל הביקורות על הפרקים הקודמים, והתגובות לפרק החדש יתווספו כבר מחר בבוקר."}
+  else if(past.premiere&&now<past.ts+3600e3){h="זהו, זה התחיל: שני הפרקים הראשונים עלו";p="הם מחכים לכם עכשיו ב-HBO Max. הביקורות והתגובות הראשונות יתווספו כאן במהלך היום."+nextLine}
   else if(past.premiere&&sd<=1){h=(sd===0?"הבכורה עלתה":"הבכורה עלתה אתמול")+": מה אומרים על שני הפרקים הראשונים";p="מבקרים וצופים מגיבים לשני הפרקים הראשונים. כאן מרוכזות הביקורות, ומתעדכנות כמה פעמים ביום."+nextLine}
   else if(past.finale&&sd<=1){h=(sd===0?"פרק הסיום עלה הלילה":"פרק הסיום עלה אתמול")+": התגובות הראשונות";p="העונה הראשונה הגיעה לסופה. כאן מרוכזות הביקורות על פרק הסיום ועל כל שמונת הפרקים."}
   else if(!next){h="העונה הראשונה הסתיימה: כל הביקורות במקום אחד";p="שמונה פרקים, פרק אחרי פרק: מה אהבו המבקרים והצופים, מה פחות, ומה צפוי בהמשך."}
@@ -1374,6 +1383,7 @@ const updLabel=now=>{const m=String(UPDATED||"").match(/^(\d{1,2})\.(\d{1,2})\.(
  const d=+m[1]+"."+ +m[2]+"."+m[3];if(d===ilDate(now))return"מעודכן עד "+m[4];
  if(d===ilDate(now-864e5))return"מעודכן עד אתמול, "+m[4];return"מעודכן עד "+ +m[1]+"."+ +m[2]};
 let cdTarget=null;
+$("cdVote").onclick=e=>{e.preventDefault();$("vote").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})};
 const premAt=now=>{const e=EV.find(e=>e.premiere);return e&&e.ts>now?e:null};
 const render=()=>{const now=Date.now(),s=state(now);
  if($("hero-h").textContent!==s.h)$("hero-h").textContent=s.h;
@@ -1397,7 +1407,11 @@ const render=()=>{const now=Date.now(),s=state(now);
  $("latest").hidden=!(more.length||s.lead);
  /* the countdown runs only to the series premiere; other events appear in "מה הלאה" */
  const prem=premAt(now);cdTarget=prem?prem.ts:null;
- $("cd").hidden=$("cdCap").hidden=!prem;
+ /* first hour after the premiere: the clock stands on zero with "הסדרה עלתה!"; then it goes away, and for a week after each episode the place invites readers to vote */
+ const up1=now>=premiere.ts&&now<premiere.ts+3600e3,lastEp=EV.filter(e=>e.ep&&e.ts<=now).pop();
+ $("cd").hidden=$("cdCap").hidden=!prem&&!up1;$("cd").classList.toggle("up",up1);$("cdCap").classList.toggle("up",up1);
+ if(up1){$("cdCap").textContent="הסדרה עלתה!";$("cd").setAttribute("aria-label","הספירה לאחור הסתיימה");$("cdD").textContent="0";["cdH","cdM","cdS"].forEach(i=>$(i).textContent="00")}
+ $("cdVote").hidden=!(lastEp&&!up1&&now<lastEp.ts+10*864e5);
  if(prem){$("cdCap").textContent="עד הבכורה";$("cd").setAttribute("aria-label","ספירה לאחור עד הבכורה")}
  const up=EV.filter(e=>e.ts>now).slice(0,3).map(e=>[e.t,rel(e.ts,now)]);
  const upEv=EV.filter(e=>e.ts>now).slice(0,3);
