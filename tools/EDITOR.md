@@ -132,3 +132,6 @@ Spend as little as possible while keeping the site accurate and fresh. Episode d
 
 ## AFTER THE PREMIERE: CLOCK AND READER QUESTIONS (approved by the owner 2026-12-25)
 The hero does all of this by itself from EVENTS; do not edit it by hand: 10:00-11:00 on premiere day the clock stands blinking on zero under "הפרקים החדשים עלו!"; from one hour after each episode the place shows "מה חשבתם על…?" (dialog #tell, three taps, counter keys t{ep}-{read|new}-{love|ok|no} and t{ep}-best-{cast|world|book|music|none}). A link with ?tell opens the questions directly. Never hit the counter in tests; mock it.
+
+## EPISODE SUMMARY WITH A SPOILER SWITCH (requested by the owner 2026-12-25)
+An ITEMS row may carry spoil:"...". The row then opens on sum (spoiler-free) with two buttons, "בלי ספוילרים" / "עם ספוילרים"; the second shows spoil. Rules: t and sum never hold plot details, every plot detail goes only in spoil, no ep on such a row, and every line rests on a reliable recap that was read in full (the official harrypotter.com first). Never quote spoil in a message to the owner.
