@@ -1,140 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "creators-interview",
-   "found": "2026-12-19T17:52+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "ראיון עומק מרתק עם צוות ההפקה על האתגרים בעבודה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "creators-interview",
-    "title": "כוכבי הסדרה של HBO מדברים: הצצה בלעדית מאחורי הקלעים בליבסדן",
-    "sum": "כוכבי סדרת הארי פוטר החדשה של HBO שיתפו בראיון ל-The Independent על החוויות מצילומי הפרויקט באולפני ליבסדן סמוך ללונדון. השחקנים פאפה אסיידו וניק פרוסט התייחסו לתהליך החיפוש המורכב אחר הליהוק של הארי, וכן לתחושות לקראת החזרה למסך לאחר 15 שנה. בנוסף, עלו בראיונות התייחסויות לסערה הציבורית סביב עמדותיה של ג'יי קיי רולינג.",
-    "ticker": "כוכבי סדרת הארי פוטר של HBO מתראיינים לראשונה מאתר הצילומים בליבסדן",
-    "primary": "https://www.independent.co.uk/arts-entertainment/tv/features/harry-potter-interview-paapa-essiedu-nick-frost-hbo-b3103987.html",
-    "check": "לוודא את מועד העלייה המדויק המוזכר בכתבה והקשר הציטוטים של פאפה אסיידו וניק פרוסט"
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/arts-entertainment/tv/features/harry-potter-interview-paapa-essiedu-nick-frost-hbo-b3103987.html",
-     "title": "Inside HBO’s epic Harry Potter series: ‘I knew this project would swallow me whole’",
-     "published": "2026-12-19T06:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "א"
-    },
-    {
-     "name": "@harrypotter (אינסטגרם)",
-     "url": "https://www.instagram.com/p/DhO7kKkht5l/",
-     "title": "Attention, class. Meet the Professors of Hogwarts in behind-the-scenes interviews with the ensemble bringing them to life. #HarryPotterHBO",
-     "published": "2026-12-22T02:00+00:00",
-     "via": "אינסטגרם",
-     "primary": true,
-     "stats": {
-      "likes": 94986,
-      "comments": 421,
-      "views": null
-     },
-     "tier": "א",
-     "excerpt": ""
-    },
-    {
-     "name": "HBO (יוטיוב)",
-     "url": "https://www.youtube.com/watch?v=F04TNn7_T7U",
-     "title": "Paapa Essiedu & Luke Thallon Get To Know | Harry Potter and the Philosopher's Stone | HBO Max",
-     "published": "2026-12-22T21:03+00:00",
-     "via": "יוטיוב",
-     "primary": true,
-     "stats": null,
-     "tier": "א",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [],
-   "updated": "2026-12-22T23:57+00:00",
-   "note": "נקרא העתק מ-8.12 של ריאיון פאפא ופרוסט: אין בו עובדה חדשה מאז; הכתבה המקורית ב-Independent לא נפתחה",
-   "opened": "https://www.gdnonline.com/Details/1415209"
-  },
-  {
-   "cluster": "times_trio_interview",
-   "found": "2026-12-20T04:26+00:00",
-   "status": "expired",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "ראיון מקיף ב'טיימס' עם שלושת השחקנים הראשיים על העבודה על הסט.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "times_trio_interview",
-    "title": "השלישייה החדשה מדברת: הארי, הרמיוני ורון בראיון ראשון",
-    "sum": "השחקנים הצעירים שמגלמים את הארי, הרמיוני ורון בסדרת הטלוויזיה של HBO התראיינו ודיברו בקולם על הפרויקט, לפי דיווח בעיתון הטיימס. הריאיון מציב לראשונה את שלושת הכוכבים המובילים בחזית ומעניק הצצה לחוויותיהם בכניסה לנעלי הדמויות האהובות. מדובר ברגע מרגש עבור קהילת המעריצים שעוקבת בדריכות אחר הליהוקים החדשים.",
-    "ticker": "שחקני השלישייה המובילה של סדרת הארי פוטר מתראיינים לראשונה לטיימס",
-    "primary": "https://www.thetimes.com/culture/tv-radio/article/the-new-harry-hermione-and-ron-in-their-own-words-p2v9kr7sm",
-    "check": "לוודא את שמותיהם המלאים של שלושת השחקנים הצעירים מתוך גוף הכתבה של הטיימס."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Times",
-     "url": "https://www.thetimes.com/culture/tv-radio/article/the-new-harry-hermione-and-ron-in-their-own-words-p2v9kr7sm",
-     "title": "The new Harry, Hermione and Ron — in their own words",
-     "published": "2026-12-19T22:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "א"
-    }
-   ],
-   "embeds": []
-  },
-  {
-   "cluster": "book-details",
-   "found": "2026-12-20T05:36+00:00",
-   "status": "expired",
-   "level": "ידיעה",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "התייחסות למשפט של דולורס אמברידג' מהספרים שלא הופיע בסרטים (רלוונטי לקראת הסדרה הנאמנה למקור).",
-   "spoiler": false,
-   "draft": {
-    "cluster": "book-details",
-    "title": "אימלדה סטונטון חוזרת לגלם את אמברידג' עבור מתקן חדש באורלנדו",
-    "sum": "השחקנית אימלדה סטונטון הצטלמה לסצנות חדשות עבור האטרקציה של יוניברסל באורלנדו, שבהן היא מגלמת מחדש את דולורס אמברידג' במהלך משפטה במשרד הקסמים, כך דווח באתר Sortir à Paris לפי AlloCiné. הסצנה מציגה אירוע שלא הופיע בסרטי הקולנוע, שבו אמברידג' עומדת לדין לאחר נפילת וולדמורט ונידונה למאסר עולם באזקבאן ללא סוהרסנים. המבקרים במתקן לוקחים חלק פעיל בהליך המשפטי ונדרשים למנוע ממנה להימלט.",
-    "ticker": "אימלדה סטונטון שבה לגלם את אמברידג' בסצנות משפט עבור מתקן יוניברסל באורלנדו",
-    "primary": "",
-    "check": "לאמת את תאריך פתיחת המתקן ביוניברסל אורלנדו והודעה רשמית מטעם פארק השעשועים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Sortir à Paris",
-     "url": "https://www.sortiraparis.com/he/tachbivim/sedrat-colnoa-festival/articles/361911-h-ry-pwtr-mh-lh-bgwrlh-sl-dwlwrs-mbrydg-hry-hsrtym",
-     "title": "הארי פוטר: המשפט של דולורס אמברידג' שהסרטים לא מציגים",
-     "published": "2026-12-18T23:23+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג"
-    }
-   ],
-   "embeds": []
-  },
-  {
    "cluster": "laila-barwick-pansy",
    "found": "2026-12-22T19:36+00:00",
    "status": "skipped",
@@ -6585,9 +6451,21 @@
      "stats": null,
      "tier": "א",
      "excerpt": "Ahead of the launch of HBO’s $200 million adaptation of “ Harry Potter ,” the marketing team have given its streaming platform, HBO Max, a magical update. The app, which is available in 110 territories worldwide, has transitioned into a “Potter’-themed takeover experience. It includes a themed animation along with audio showing Hogwarts letters flying towards the viewer from the profile. Related Stories 'NAZA' Directors on Backlash, Including Calls to Revoke Their Israeli Citizenship, and Releasing Their Hot-Button Doc for Free Online Robert Pattinson’s James Bond Casting Is a ‘Real Win for the Ladies’ Because ‘He’s the Least Misogynistic Man I Could Imagine,’ Says Christina Ricci Meanwhile, on the profile picker screen audiences can see a motion background depicting Hogwarts’ Great Hall as created for the series, including flickering candles hovering about the tables. There is also a themed player, custom HBO Max logo, homepage background and more. The update is the latest interactive feature on the app following the launch of the “Choose Your House” experience last week, which enables subscribers to choose whether they’re Gryffindor, Hufflepuff, Slytherin or Ravenclaw. Once users are sorted into their house they can unlock their house common room which contains content recommendations and special avatars. Since launching last week, over 2.6 million subscribers have selected their houses on the app, with Gryffindor currently the most popular at 39% followed by Ravenclaw (24%), Slytherin (22%), and Hufflepuff (15%). HBO’s marketing team have been working hard throughout December, rolling out a new surprise for “Harry Potter” fans across the world each day in an advent calendar-style content rollout. The new adaptation of J.K. Rowling’s iconic book series launches simultaneously across the world on Dec. 25 on HBO and HBO Max. It stars Dominic McLaughlin as the boy wizard alongside Arabella Stanton as Hermione and Alastair Stout as Ron. Jon Lithgow plays Professor Dum"
+    },
+    {
+     "name": "ScreenRant",
+     "url": "https://screenrant.com/harry-potter-hbo-max-app-new-features/",
+     "title": "Harry Potter Takes Over HBO Max With A Major App Update",
+     "published": "2026-12-24T23:10+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "Harry Potter is making itself at home on HBO Max. HBO Max subscribers are getting their very own Hogwarts letters ahead of the highly anticipated premiere of Harry Potter and the Philosopher's Stone . With less than 24 hours remaining until the TV adaptation of J.K. Rowling's beloved fantasy series makes its debut, HBO has introduced several new features to its streaming platform inspired by the franchise's beloved Wizarding World. According to Variety , the streaming service has had a Harry Potter-themed makeover, giving subscribers a glimpse of what's to come when the series premieres on Christmas Day. There will be special visual and sound effects that accompany the Hogwarts acceptance letters flying toward viewers as they log on to their accounts. Subscribers will also see iconic locations from the franchise when selecting a profile. The streaming service has incorporated an animated background featuring the TV adaptation's version of Hogwarts' Great Hall . It also includes the famous enchanted candles floating above the dining tables. The transformation goes beyond just the streaming platform's login. The HBO Max logo has been redesigned, and it has a customized video player, as well as a new background for its homepage. The new features come shortly after HBO Max's first interactive in-app experience on December 11, 2026. Titled \" Choose Your House ,\" it allows subscribers to see which house they will be sorted into at Hogwarts. Audiences can choose between Gryffindor, Slytherin, Ravenclaw, and Hufflepuff . The official Harry Potter website offers the official Sorting Hat test. However, HBO Max gives its subscribers complete control over which house they want to be in. However, the one downside is that this interactive experience is only available to adult profiles at the time of this article's publication. It can be accessed through the HBO Max website, its mobile app, and other supported devices. The streaming platform has also teased upcoming competitions b"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "updated": "2026-12-25T05:18+00:00"
   },
   {
    "cluster": "new-trio-preparation",
@@ -6747,9 +6625,21 @@
      "stats": null,
      "tier": "ג",
      "excerpt": "Harry Potter fans are getting a very special Christmas gift this year. The first two episodes of the new HBO original series “Harry Potter and the Philosopher’s Stone” premiere on HBO Max at 3 a.m. ET on Dec. 25. The eight-episode series, which features an all new cast , depicts Harry Potter and pals Hermione Granger and Ron Weasley as young children in their beginning days at Hogwarts School of Witchcraft and Wizardry, HBO has revealed. Together the trio navigate the mysterious, and powerful, worlds of magic and friendship. The series stars newcomers Dominic McLaughlin as Harry Potter, Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley. Earlier this month, the three young actors visited TODAY , where they opened up about how it was a dream come true to play the beloved trio, who were originally portrayed by Daniel Radcliffe, Rupert Grint and Emma Watson in the Harry Potter film franchise. In a move that would make bookish Hermione proud, Stanton revealed she started reading the Harry Potter novels several years ago. She also wore a Hermione Granger costume for a “book day” at her school. “If I told my 6- or 7-year-old self that I’d be playing Hermione a few years, I don’t know what I do,” Stanton said. Stout and McLaughlin said they had dressed up as their characters for Halloween in the past. The adult actors in the series, which is based on J.K. Rowling’s bestselling Harry Potter novels, include Paapa Essiedu as Severus Snape, Nick Frost as Rubeus Hagrid, Janet McTeer as Minerva McGonagall, Luke Thallon as Professor Quirrell. John Lithgow plays Hogwarts headmaster and master wizard Albus Dumbledore. In March, Lithgow told The New York Times that he nearly quit the series after facing a backlash over Rowling’s controversial remarks about the transgender community, which has caused several of the film franchise’s stars to distance themselves from her. Ultimately, Lithgow concluded, the new series is “clearly on the side of the angels, against in"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/",
+     "title": "When and Where to Watch ‘Harry Potter and the Philosopher’s Stone’ TV Reboot",
+     "published": "2026-12-25T02:56+00:00",
+     "via": "הזנת האתר",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": "If you purchase an independently reviewed product or service through a link on our website, The Hollywood Reporter may receive an affiliate commission. It’s time to return to the halls of Hogwarts . The big-budget Harry Potter TV reboot debuts with a two-part premiere on Dec. 25, at 12 a.m. PT/3 a.m. ET, on HBO and HBO Max , with plans starting at $10.99 per month . While the service doesn’t offer a free trial of its own, there is a little-known workaround: HBO Max is included in DirecTV’s Premier package (its top-tier Signature package ), which does offer a five-day free trial period. This means fans can catch the first two episodes at absolutely no cost. Following the (early morning) Christmas Day premiere, season one’s six remaining episodes will air weekly on Sundays starting Jan. 3, at 5 p.m. PT/8 p.m. ET. The eight-episode season is based on J.K. Rowling’s debut novel, Harry Potter and the Philosopher’s Stone . Related Stories TV The New 'Harry Potter' Trio Prepares to Stupefy Us All TV Jake Paul vs. Cédric Doumbé Livestream: Where to Watch the Christmas Eve Boxing Match Online At a Glance: How to Watch Harry Potter and the Philosopher’s Stone 2026 TV Series The first two episodes of the eight-episode Harry Potter and the Philosopher’s Stone TV reboot premiere on Dec. 25, at 12 a.m. PT/3 a.m. ET, on HBO and HBO Max , with packages starting at $10.99 per month. Following the series’ Christmas Day premiere, its six remaining episodes will air weekly on Sundays starting Jan. 3, at 5 p.m. PT/8 p.m. ET. And while HBO Max doesn’t offer a free trial of its own, there is a little-known workaround. HBO Max is included in DirecTV’s top-tier Signature package , the Premier package , and offers a five-day free trial period. This means fans can catch the first two episodes at absolutely no cost. To claim the free trial, select your preferred Signature package . Once it prompts you to choose how many Gemini devices you’d like to connect, you’ll select “0 – Stream without th"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "updated": "2026-12-25T05:18+00:00"
   },
   {
    "cluster": "no-ai-confirmation",
@@ -7212,164 +7102,117 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "india-streaming-guide",
+   "found": "2026-12-25T05:18+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 0
+   },
+   "why": "פרטי לוחות זמנים ושידור ספציפיים לשוק בהודו.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "india-streaming-guide",
+    "title": "לוח השידור והצפייה בסדרה בהודו נחשפו",
+    "sum": "עיתון The Times of India פרסם את זמני ההפצה ולוח הפרקים המלא בן שמונה הפרקים של סדרת הארי פוטר. המדריך מפרט היכן לצפות בסדרה ומהו לוח זמני השידור המדויק עבור הצופים בהודו. מידע זה חשוב למעריצים המבקשים לעקוב אחר העלילה כבר מהפרק הראשון בספר. הדיווח מגיע לקראת עליית הפרויקט המסקרן של HBO.",
+    "ticker": "לוח השידור המלא של שמונת פרקי הסדרה בהודו פורסם",
+    "primary": "https://timesofindia.indiatimes.com/web-series/news/english/harry-potter-release-time-in-india-where-to-watch-and-full-8-episode-schedule/articleshow/137030775.cms",
+    "check": "יש לאמת מול הודעות רשמיות של HBO האם זמני השידור האלו רשמיים גם לפלטפורמות סטרימינג נוספות מחוץ להודו."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Times of India",
+     "url": "https://timesofindia.indiatimes.com/web-series/news/english/harry-potter-release-time-in-india-where-to-watch-and-full-8-episode-schedule/articleshow/137030775.cms",
+     "title": "'Harry Potter' release time in India: Where to watch and full 8-episode schedule",
+     "published": "2026-12-25T01:55+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": ""
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "global-premiere-coverage",
+   "found": "2026-12-25T05:18+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "סקירה גלובלית על אופי ההשקה הבו זמנית בכל אזורי הזמן בעולם.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "global-premiere-coverage",
+    "title": "השקה גלובלית ללא דילוגים: סדרת הארי פוטר משודרת לכל העולם באותו רגע",
+    "sum": "רשת HBO קבעה מועד גלובלי אחיד של השעה 8:00 בבוקר שעון GMT לשידור פרקי הבכורה של סדרת הארי פוטר. המהלך מאפשר לכל הצופים ברחבי העולם לקבל את שני הפרקים הראשונים באותו רגע בדיוק, ללא המתנה או השקה מדורגת לפי אזורים. הפרקים הראשונים מבוססים על הארי פוטר ואבן החכמים וזמינים בארצות הברית ובעולם כולו.",
+    "ticker": "השקה אחידה ללא המתנה: כל העולם צופה בשני הפרקים הראשונים של הארי פוטר יחד.",
+    "primary": "https://t.co/Xf84A1QLwd",
+    "check": "לוודא את השעות המדויקות בכל אזור זמן ביחס לשעה 8:00 GMT."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Howl.link",
+     "url": "https://t.co/Xf84A1QLwd",
+     "title": "Harry Potter on HBO Max: Release Time by Time Zone and Fan Reaction",
+     "published": "2026-12-25T00:40+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "The gates of Hogwarts open at midnight in Los Angeles. By the time the sun is up in London, they will have been open for eight hours, and by the time Auckland sits down to Christmas dinner, the first audience in the world will already have had a full day to argue about it. HBO’s Harry Potter series premieres today, Friday, December 25, with the first two episodes of Harry Potter and the Philosopher’s Stone arriving together on HBO in the United States and on HBO Max around the world. Unusually for a global launch of this size, there is no staggered rollout, no early start for a favoured market and no region left waiting until the new year. Every viewer gets the same two episodes at the same instant, which turns the premiere into something closer to a relay than a release: a moment that travels around the planet one time zone at a time. The simplest way to read the schedule is to start with the anchor. HBO has set a single global moment, 8:00 a.m. GMT, and every other time zone is a conversion of it. For most of the United States, that means the small hours of Christmas morning. In Los Angeles, the episodes are available from 12:00 a.m.; in Denver, 1:00 a.m.; in Chicago and Mexico City, 2:00 a.m.; and in New York and Toronto, 3:00 a.m. That is an early start for anyone planning to watch before the presents are opened, and it suggests HBO is counting on a generation of fans who are willing to stay up for it. Further east, the premiere becomes civilised. Fans in São Paulo and Buenos Aires can watch from 5:00 a.m. In London, the episodes land at 8:00 a.m., which Variety described, with some affection, as a Christmas miracle that must have given HBO’s schedulers a headache they could not solve without a Time-Turner. Across much of Western and Central Europe, including Berlin and Paris, the time is 9:00 a.m. For viewers in Africa and the Middle East, the schedule is similarly friendly. Accra shares London’s 8:00 a.m., Lagos is an hour later, Johannesburg and Cairo are at "
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "fan-reflection-magic",
+   "found": "2026-12-25T05:18+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 1,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "טור אישי ומעניין של מעריצה על משמעות מרצ'נדייז ומערכת היחסים שלה עם העולם של פוטר.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "fan-reflection-magic",
+    "title": "מחשבות של מעריצה על השרביט של וולדמורט",
+    "sum": "מגזין FLAIR פרסם טור אישי שבו מעריצה מספרת על קבלת העתק של השרביט של וולדמורט כמתנה ראשונה ובחירה רגשית זו. הכותבת נזכרת כיצד בספר הראשון אוליבנדר מסביר שהשרביט של הארי ושל וולדמורט חולקים נוצות מאותו עוף חול. רגע זה מסמל עבורה את המורכבות והאפלה בעולם הקסמים מעבר לחוויות בית הספר. הטור מציג את החיבור הרגשי העמוק של קהל הקוראים לעולם שנוצר בספרים.",
+    "ticker": "טור אישי במגזין FLAIR בוחן את המשמעות של שרביט וולדמורט",
+    "primary": "https://flair-magazine.com/2026/12/25/returning-to-hogwarts-harry-potter/",
+    "check": "יש לוודא שהציטוט או ההתייחסות לאוליבנדר תואמים במדויק את המקור מהספר הראשון ללא ספוילרים לספרים הבאים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "FLAIR MAGAZINE",
+     "url": "https://flair-magazine.com/2026/12/25/returning-to-hogwarts-harry-potter/",
+     "title": "Harry Potter Returns: 7 Reasons Hogwarts Will Always Feel Like Home",
+     "published": "2026-12-25T01:41+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "My boyfriend’s first gift to me was a replica of Voldemort’s wand. On paper this is an alarming way to begin a relationship: here is the weapon of a man with famously poor interpersonal skills. In practice it said that he had noticed. He understood that this story is one of the places I keep myself, and he chose an object from inside it. That is what merchandise can never put on its own label. A replica wand is mass-made until someone gives it to you. Then it has a provenance. It belongs to the history of two people as much as to the history of a villain. It is a strange wand to be sentimental about. In the first book, Ollivander explains that Voldemort’s wand and Harry’s each contain a feather from the same phoenix. Harry has only just learned that he is a wizard, and he is already being told that he has something in common with the person who killed his parents. It is one of the first signs that this story is going to be more frightening, and more complicated, than a story about going to a school for magic. Mine will never do anything, of course. I like having it anyway. It is something I can pick up that comes from a story I mostly know through pages and a screen, and it was chosen for me by someone who knew what it would mean. I cannot look at it and think only about Voldemort. I think about being given it. I love Harry Potter. I could try to say that in a more measured way, but it would be less true. I loved it as a child and I love it now, with all the years in between counted. It is a huge part of my life, and I know it is a huge part of other people’s. I have been thinking about what that love is made of because HBO is about to start the story again. The first two episodes of its Philosopher’s Stone arrive on 25 December , and the plan is to keep going for roughly a decade. A new boy will find out he is a wizard. I want to be happy for him, and for whoever is meeting him for the first time, and I also feel a little as though someone is about to walk into my "
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "Jumanji: Open World | Audience Reviews",
-   "source": "Rotten Tomatoes",
-   "why": "לא קשור לסדרת הארי פוטר או לעולם הקסמים."
-  },
-  {
-   "title": "The only holiday card I care about. #HeatedRivalry",
-   "source": "HBO (יוטיוב)",
-   "why": "פרסום שגרה של HBO ללא מידע הקשור להארי פוטר."
-  },
-  {
-   "title": "When does Harry Potter come out on HBO? Release time and episode schedule",
-   "source": "Yahoo News UK",
-   "why": "פרטי לוח שידורים שכבר דווחו ומופיעים באתר."
-  },
-  {
-   "title": "New on Streaming This Christmas Weekend: What to Watch in the UK (December 24–27)",
-   "source": "Popped News",
-   "why": "סקירת סטרימינג כללית לחג המולד הכוללת סדרות אחרות."
-  },
-  {
-   "title": "HBO's Harry Potter Reboot Full Release Schedule: When Each Episode is Coming Out",
-   "source": "GameRant",
-   "why": "לוח השידורים המלא כבר פורסם ומופיע באתר."
-  },
-  {
-   "title": "Nick Frost Takes Hagrid Role in HBO Harry Potter Series",
-   "source": "Demokratis.co.id",
-   "why": "כותרת כפולה ללא תוכן חדש על ניק פרוסט כהאגריד."
-  },
-  {
-   "title": "‘Vicious & Cruel’: Werwulf Reviews Have Critics Divided if New Horror Movie Is Too ‘Repulsive’",
-   "source": "NewsBreak: Local News & Alerts",
-   "why": "סרט אימה שאינו קשור לעולם הארי פוטר."
-  },
-  {
-   "title": "American Psycho | Audience Reviews",
-   "source": "Rotten Tomatoes",
-   "why": "ביקורות קהל לסרט ישן שאינו קשור לסדרה."
-  },
-  {
-   "title": "The Breadwinner | Audience Reviews",
-   "source": "Rotten Tomatoes",
-   "why": "אינו קשור לעולם הארי פוטר."
-  },
-  {
-   "title": "Scream 7 | Audience Reviews",
-   "source": "Rotten Tomatoes",
-   "why": "אינו קשור לסדרת הארי פוטר של HBO."
-  },
-  {
-   "title": "One more sleep. A look back at the 25 Days of Hogwarts celebrations you’ve shared with us around the world.",
-   "source": "@harrypotter (אינסטגרם)",
-   "why": "פרסום שגרתי של ספירה לאחור באינסטגרם הרשמי ללא מידע חדש."
-  },
-  {
-   "title": "Every day has brought us a little closer to Hogwarts. To our Harry Potter community around the world, thank you for counting down with us. Tomorrow, the wait is",
-   "source": "@harrypotter (אינסטגרם)",
-   "why": "פוסט ספירה לאחור שגרתי ברשתות החברתיות."
-  },
-  {
-   "title": "TOMORROW ⚡️",
-   "source": "@harrypotter (אינסטגרם)",
-   "why": "טיזר ספירה לאחור שגרתי לקראת הבכורה."
-  },
-  {
-   "title": "Ashley Wijangco",
-   "source": "TVLine",
-   "why": "עמוד ביוגרפיה אישי של כתבת באתר חיצוני."
-  },
-  {
-   "title": "HBO’s Harry Potter series premieres Christmas Day: Full episode schedule",
-   "source": "Softonic",
-   "why": "כתבה ריקה מתוכן המפנה ללוח השידורים שכבר דווח."
-  },
-  {
-   "title": "See the Original ‘Harry Potter’ Cast Side by Side With the New Actors From the HBO Series",
-   "source": "InStyle",
-   "why": "השוואת תמונות ויזואלית שכבר טופלה ואינה מכילה מידע חדש."
-  },
-  {
-   "title": "'Harry Potter' TV Show Director Responds to Fans Questioning the Need for a New Adaptation",
-   "source": "Just Jared",
-   "why": "דיווח נוסף על אותם דברים של הבמאי שכבר סוקרו."
-  },
-  {
-   "title": "Release schedule for HBO's Harry Potter is a bit confusing, so here's when the episodes drop",
-   "source": "The Tab",
-   "why": "עוד ידיעה ממוחזרת על לוח השידורים ללא פרטים חדשים."
-  },
-  {
-   "title": "What Time Does ‘Harry Potter’ Premiere on HBO on Christmas Day? Full 8-Episode Release Schedule",
-   "source": "IMDb",
-   "why": "עמוד IMDb ריק מתוכן טקסטואלי חדש."
-  },
-  {
-   "title": "HBO’s Harry Potter Premieres Christmas Day Amid Renewed J.K. Rowling Boycott Calls",
-   "source": "Cosmic Book News",
-   "why": "דיווחי שגרה על קריאות לחרם סביב רולינג שכבר דווחו בהרחבה."
-  },
-  {
-   "title": "Full cast for the new Harry Potter series on HBO and how many episodes there are",
-   "source": "The Sun",
-   "why": "רשימת שחקנים שכבר פורסמה ונדונה במלואה."
-  },
-  {
-   "title": "Every Harry Potter Movie, Ranked",
-   "source": "Polygon.com",
-   "why": "דירוג מסורתי של סרטי הקולנוע המקוריים שאינו קשור לסדרת הטלוויזיה של HBO."
-  },
-  {
-   "title": "Harry Potter on HBO Max: new interface and series premiere",
-   "source": "KarloBag.eu",
-   "why": "אזכור קצר וחוזר של עדכון האפליקציה שכבר דווח."
-  },
-  {
-   "title": "HBO Harry Potter Cast Addresses Rowling Controversy Ahead of Premiere",
-   "source": "cwibc.co.id",
-   "why": "כותרת ריקה הממחזרת את סערת רולינג."
-  },
-  {
-   "title": "Paapa Essiedu Responds to Harry Potter Casting Backlash",
-   "source": "Peradaban.id",
-   "why": "דיווח כפול על תגובת פאפא אסיידו שכבר טופל בדסק."
-  },
-  {
-   "title": "HBO’s Harry Potter Series Has Yet to Cast Voldemort as Fan Theories Swirl",
-   "source": "gadget.qoo10.co.id",
-   "why": "אזכור חוזר לכך שזהות שחקן וולדמורט טרם נחשפה."
-  },
-  {
-   "title": "Paapa Essiedu Addresses Snape Casting Backlash Before Harry Potter Premiere",
-   "source": "gadget.qoo10.co.id",
-   "why": "סיפור שכבר טופל בדסק בהרחבה בנוגע לתגובת אסיידו לליהוק."
-  },
-  {
-   "title": "Dune : Did Denis Villeneuve “Kill” the Books?",
-   "source": "Rotten Tomatoes",
-   "why": "דיון על סרטי 'חולית' (Dune) שאינו קשור להארי פוטר."
-  },
-  {
-   "title": "King | Audience Reviews",
-   "source": "Rotten Tomatoes",
-   "why": "עמוד ביקורות קהל ריק מתוכן."
-  },
-  {
-   "title": "Mr. Irrelevant | Audience Reviews",
-   "source": "Rotten Tomatoes",
-   "why": "עמוד ביקורות קהל ריק מתוכן."
-  },
-  {
-   "title": "How to watch Harry Potter and the Philosopher's Stone online for free — stream online from anywhere",
-   "source": "TechRadar",
-   "why": "מדריך צפייה כללי שכבר דווח במגוון גרסאות באתר."
-  },
   {
    "title": "Harry Potter series OTT release in India: What time do the first two episodes drop?",
    "source": "News9live",
@@ -7514,8 +7357,163 @@
    "title": "העיבוד הטלוויזיוני הזה הוא תכסיס הקסמים הקשה ביותר בהוליווד",
    "source": "גלובס",
    "why": "כתבת ניתוח ודיון של גלובס על אתגר הפקת הריבוט."
+  },
+  {
+   "title": "All 34 Hallmark Christmas Movies of 2026, Ranked Worst to Best Based on Fan Reviews",
+   "source": "Just Jared",
+   "why": "לא קשור לסדרת הארי פוטר או לעולם הקסמים."
+  },
+  {
+   "title": "Pressure | Audience Reviews",
+   "source": "Rotten Tomatoes",
+   "why": "לא קשור להארי פוטר."
+  },
+  {
+   "title": "All of a Sudden | Audience Reviews",
+   "source": "Rotten Tomatoes",
+   "why": "לא קשור להארי פוטר."
+  },
+  {
+   "title": "What's worth watching on Christmas Day 2026? 10 best watches for TV today",
+   "source": "Radio Times",
+   "why": "סיכום שגרתי של המלצות צפייה לחג בלי מידע חדש שלא דווח."
+  },
+  {
+   "title": "Meet the cast of the Harry Potter TV series: Full guide to actors and characters",
+   "source": "Radio Times",
+   "why": "מדריך ליהוקים כולל שכבר פורסם ומופיע באתר."
+  },
+  {
+   "title": "How to watch the new ‘Harry Potter’ series premiere for free: Release time, cast",
+   "source": "Page Six",
+   "why": "סקירת לקראת בכורה שחוזרת על פרטים שכבר ידועים ופורסמו."
+  },
+  {
+   "title": "10 Streaming Shows Quietly Canceled Today Across Netflix, Apple TV, Hulu, Prime Video, & Peacock",
+   "source": "Just Jared",
+   "why": "עוסק בסדרות אחרות ולא בהארי פוטר."
+  },
+  {
+   "title": "‘Die Hard’ Streaming: How to Watch Bruce Willis’ Action Movie Online",
+   "source": "Just Jared",
+   "why": "עוסק בסרט 'מת לחיות' ולא בסדרת הארי פוטר."
+  },
+  {
+   "title": "Brooke Shields Posts Christmas Eve Photo Without Husband Chris Henchy After His Arrest in the Hamptons",
+   "source": "Just Jared",
+   "why": "רכילות על סלבס שאינה קשורה להארי פוטר."
+  },
+  {
+   "title": "Lily-Rose Depp Reveals She Wants to Have Children, Opens Up About Motherhood",
+   "source": "Just Jared",
+   "why": "ראיון אישי שאינו קשור לסדרה."
+  },
+  {
+   "title": "Kate Beckinsale Wears Sky-High Boots to the Airport",
+   "source": "Just Jared",
+   "why": "ידיעת רכילות שגרתית שאינה קשורה להארי פוטר."
+  },
+  {
+   "title": "Ryan Reynolds’ ‘Animal Friends’ Movie Pulled from Release Schedule After Multiple Delays",
+   "source": "Just Jared",
+   "why": "עוסק בסרט אחר של וורנר ברוס ('Animal Friends') ולא בהארי פוטר."
+  },
+  {
+   "title": "Meryl Streep Pens Touching Tribute to 'Bridges of Madison County' Director & Co-Star Clint Eastwood After His Death",
+   "source": "Just Jared",
+   "why": "הספד לקלינט איסטווד שאינו קשור להארי פוטר."
+  },
+  {
+   "title": "Lucas Bravo Opens Up About Feeling 'Betrayed' After Breakup Following 2 Celebrity Romances",
+   "source": "Just Jared",
+   "why": "עוסק בשחקן מ'אמילי בפריז' ואינו קשור להארי פוטר."
+  },
+  {
+   "title": "Clint Eastwood’s Cause of Death Confirmed",
+   "source": "Just Jared",
+   "why": "עוסק במותו של קלינט איסטווד."
+  },
+  {
+   "title": "Clint Eastwood's Last Photos: Hollywood Legend Holds Hands with Grandson in Touching Images",
+   "source": "Just Jared",
+   "why": "עוסק במותו של קלינט איסטווד."
+  },
+  {
+   "title": "Harry Potter and the Philosopher's Stone release time in India: Full episode schedule, cast and where to watch",
+   "source": "India TV News",
+   "why": "זהה לחלוטין לידיעות שכבר דווחו ומופיעות באתר לגבי הודו."
+  },
+  {
+   "title": "Harry Potter TV series on HBO: Who is in the cast, what's different from the movies, and when will the sho",
+   "source": "The Economic Times",
+   "why": "סיכום כללי שכבר פורסם וקיים במערכת."
+  },
+  {
+   "title": "HBO's new Harry Potter series premieres Christmas Day",
+   "source": "NorthcentralPA.com",
+   "why": "ידיעה שכבר דווחה ומופיעה במלואה באתר."
+  },
+  {
+   "title": "What time does the new ‘Harry Potter’ series premiere on HBO Max?",
+   "source": "IMDb",
+   "why": "שאלה טכנית שכבר נענתה בכתבות לוחות הזמנים."
+  },
+  {
+   "title": "Harry Potter and the Philosopher's Stone S01E01 & S01E02 Preview",
+   "source": "Bleeding Cool News",
+   "why": "פרטי הפרקים הראשונים שכבר פורסמו באתר."
+  },
+  {
+   "title": "You Can Watch HBO’s New ‘Harry Potter’ Series for Free This Christmas — But There’s a $120 Catch",
+   "source": "JubileeCast",
+   "why": "חזרה על מבצעי הצפייה ב-DirecTV שכבר דווחו."
+  },
+  {
+   "title": "Where was the Harry Potter HBO series shot? All the filming locations",
+   "source": "The Times",
+   "why": "סקירת אתרי צילום ותיקים שכבר דווחה בהרחבה."
+  },
+  {
+   "title": "Hogwarts awaits! Harry Potter series premieres in India on Christmas Day, check streaming details",
+   "source": "WION",
+   "why": "לוחות זמנים להודו שכבר פורסמו."
+  },
+  {
+   "title": "Harry Potter TV series UK release date and time, how to watch plus full episode schedule",
+   "source": "Daily Express",
+   "why": "מדריך בריטי שכבר דווח וקיים באתר."
+  },
+  {
+   "title": "Harry Potter And The Philosopher's Stone India Release Date, Time, Cast, Episodes - All You Need To Know",
+   "source": "Times Now",
+   "why": "פרטי שידור להודו שכבר פורסמו."
+  },
+  {
+   "title": "Harry Potter Series Premieres for Christmas! HBO Bets Nearly $2 Billion Over 10 Years to Boost Streaming",
+   "source": "VOCO News",
+   "why": "נתוני תקציב והשקעה של HBO שכבר דווחו."
+  },
+  {
+   "title": "How to Watch the New Harry Potter Series When You Can’t Stand J.K. Rowling",
+   "source": "Totally The Bomb",
+   "why": "דיון חוזר בשאלת ההחרמה ורולינג שכבר דווח ומופיע ברשימות."
+  },
+  {
+   "title": "הארי פוטר ואבן החכמים: שמונה פרקים לקראת החזרה להוגוורטס ב-HBO Max",
+   "source": "Sortir à Paris",
+   "why": "מידע על מועדי שידור בצרפת שכבר פורסם."
+  },
+  {
+   "title": "סדרת הענק שכולם חיכו לה מגיעה סוף סוף למסך",
+   "source": "היום",
+   "why": "כותרת כללית ללא תוכן ממשי או מידע חדש."
+  },
+  {
+   "title": "סרטי השבוע בטלוויזיה: סרט פולחן אולטימטיבי ועוד שלוש המלצות",
+   "source": "הארץ",
+   "why": "המלצות צפייה על סרטים אחרים (מועדון קרב, פינצ'ר) ואינו קשור להארי פוטר."
   }
  ],
- "updated": "2026-12-25T01:45+00:00",
+ "updated": "2026-12-25T05:18+00:00",
  "raw": []
 }
