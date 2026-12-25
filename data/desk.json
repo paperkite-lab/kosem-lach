@@ -6500,7 +6500,7 @@
   {
    "cluster": "rowling-controversy",
    "found": "2026-12-25T08:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6554,12 +6554,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-25T09:18+00:00"
+   "updated": "2026-12-25T09:18+00:00",
+   "note": "תגובת נברטילובה רק במקור ג, וההודעה של המבקרת כבר באתר",
+   "opened": "excerpt"
   },
   {
    "cluster": "release-schedule",
    "found": "2026-12-25T08:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6651,12 +6653,14 @@
      "url": "https://www.youtube.com/embed/RIu4sFKGi6E",
      "text": ""
     }
-   ]
+   ],
+   "same_as": "הבכורה כאן: שני הפרקים הראשונים של הארי פוטר עלו הבוקר ב-HBO Max",
+   "note": "אותה עובדה כבר באתר"
   },
   {
    "cluster": "where-to-watch",
    "found": "2026-12-25T08:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6709,12 +6713,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "הבכורה כאן: שני הפרקים הראשונים של הארי פוטר עלו הבוקר ב-HBO Max",
+   "note": "אותה עובדה כבר באתר"
   },
   {
    "cluster": "filming-locations",
    "found": "2026-12-25T08:41+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6767,12 +6773,13 @@
      "excerpt": "Few fictional worlds have inspired quite so many British adventures as Harry Potter. Over the past 25 years, fans have flocked to Scotland's Glenfinnan Viaduct, explored the corridors of Alnwick Castle, and posed for photographs at Platform 9¾ at King's Cross station. Now, with HBO's much-anticipated television adaptation finally here, a new collection of British destinations is preparing for its moment in the spotlight. The series will introduce Dominic McLaughlin as Harry Potter, alongside John Lithgow as Albus Dumbledore and Nick Frost as Rubeus Hagrid. And while much of the filming has taken place at Warner Bros. Studios Leavesden in Hertfordshire, production crews have also ventured into some of Britain's most beautiful corners. From traditional fishing villages to ancient woodland, these locations offer plenty of appeal beyond their wizarding connections. While the exact scenes filmed at some of them remain under wraps, there's no reason why you can't start planning a magical adventure of your own. Where was the new HBO Harry Potter series filmed? With its jewel-toned waters and extraordinary serpentine rock formations, Kynance Cove on Cornwall's Lizard Peninsula hardly needs any cinematic magic to make it look spectacular. The dramatic stretch of coastline has welcomed John Lithgow during filming for the new series, reportedly providing the backdrop for a meeting between Dumbledore and the Flamels. Managed by the National Trust, the cove is a particularly lovely visit in the spring or early autumn, when you can appreciate its beauty without the height of the summer crowds. Follow the South West Coast Path towards Lizard Point for spectacular sea views, keeping an eye out for Cornish choughs along the way. If you're planning to explore the beach, be sure to check tide times beforehand. Also on Cornwall's Lizard Peninsula, the traditional fishing village of Cadgwith has also welcomed Harry Potter's production crew, with scenes involving Harry and the Dursleys r"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פורסם 25.12: קצבייה הפכה לחנות ירקות: כך צולמה סדרת הארי פוטר בעיירה אנגלית"
   },
   {
    "cluster": "premiere-out-now",
    "found": "2026-12-25T08:41+00:00",
-   "status": "new",
+   "status": "used",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6931,12 +6938,13 @@
      "text": ""
     }
    ],
-   "updated": "2026-12-25T09:18+00:00"
+   "updated": "2026-12-25T09:18+00:00",
+   "note": "פורסם 25.12: ביקורות IGN ו-West Australian נוספו לשורת הביקורות, והסבר הפתיחה של גרדינר"
   },
   {
    "cluster": "age-rating",
    "found": "2026-12-25T08:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6979,12 +6987,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-25T09:18+00:00"
+   "updated": "2026-12-25T09:18+00:00",
+   "note": "דירוג אמריקאי, מקור ג; הגיל בישראל כבר באתר",
+   "opened": "חיפוש בנושא, 25.12"
   },
   {
    "cluster": "hbo-max-plans",
    "found": "2026-12-25T08:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -7027,12 +7037,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-25T09:18+00:00"
+   "updated": "2026-12-25T09:18+00:00",
+   "note": "מסלולי מנוי ומחירים, לא חדשות על הסדרה",
+   "opened": "חיפוש בנושא, 25.12"
   },
   {
    "cluster": "general-overview",
    "found": "2026-12-25T08:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7108,12 +7120,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-25T09:18+00:00"
+   "updated": "2026-12-25T09:18+00:00",
+   "note": "סיכומי רקע ומועדים בלי עובדה חדשה; כתבת כלכליסט נבדקה בחיפוש ולא נמצאה",
+   "opened": "excerpt"
   },
   {
    "cluster": "mclaughlin-praise",
    "found": "2026-12-25T08:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7144,12 +7158,14 @@
      "excerpt": "Undated Handout Photo from Harry Potter and the Philosopher's Stone. Pictured: D<span class=\"truncate\"><span class=\"truncate-preview\">ominic McLaughlin as<span class=\"truncate-full-screen\"> Harry Potter See PA Feature SHOWBIZ TV Harry Potter.. WARNING: This picture must only be used to accompany PA Feature SHOWBIZ TV Harry Potter. PA Photo. <i>(Image: Aidan Monaghan/HBO)</i></span></span></span> Undated Handout Photo from Harry Potter and the Philosopher's Stone. Pictured: J<span class=\"truncate\"><span class=\"truncate-preview\">anet McTeer as Miner<span class=\"truncate-full-screen\">va McGonagall with the ensemble cast of Hogwarts students See PA Feature SHOWBIZ TV Harry Potter.. WARNING: This picture must only be used to accompany PA <i>(Image: Aidan Monaghan/HBO)</i></span></span></span> Undated Handout Photo from Harry Potter and the Philosopher's Stone. Pictured: D<span class=\"truncate\"><span class=\"truncate-preview\">aniel Rigby as Verno<span class=\"truncate-full-screen\">n Dursley and Bel Powley as Petunia Dursley See PA Feature SHOWBIZ TV Harry Potter.. WARNING: This picture must only be used to accompany PA Feature <i>(Image: Aidan Monaghan/HBO)</i></span></span></span> Undated Handout Photo from Harry Potter and the Philosopher's Stone. Pictured: J<span class=\"truncate\"><span class=\"truncate-preview\">ohn Lithgow as Albus<span class=\"truncate-full-screen\"> Dumbledore See PA Feature SHOWBIZ TV Harry Potter.. WARNING: This picture must only be used to accompany PA Feature SHOWBIZ TV Harry Potter. PA Photo. <i>(Image: Aidan Monaghan/HBO)</i></span></span></span> Undated Handout Photo from Harry Potter and the Philosopher's Stone. Pictured: P<span class=\"truncate\"><span class=\"truncate-preview\">aapa Essiedu as Seve<span class=\"truncate-full-screen\">rus Snape See PA Feature SHOWBIZ TV Harry Potter.. WARNING: This picture must only be used to accompany PA Feature SHOWBIZ TV Harry Potter. PA Photo. <i>(Image: Aidan Monaghan/HBO)</i></span></span></span> Undated Handout"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "הטקסט שנקרא הוא כיתובי תמונות בלבד, מקור ג",
+   "opened": "excerpt"
   },
   {
    "cluster": "series-vs-movies",
    "found": "2026-12-25T08:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7192,12 +7208,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-25T09:18+00:00"
+   "updated": "2026-12-25T09:18+00:00",
+   "note": "תצפית של האתר על נקודות המבט; כבר באתר שיש סצנות מעבר להארי",
+   "opened": "excerpt"
   },
   {
    "cluster": "cast-salaries-snape",
    "found": "2026-12-25T08:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7228,12 +7246,14 @@
      "excerpt": "With hours left until HBO's 'Harry Potter' premieres, reports are rife that 'Snape,' aka Paapa Essiedu, will leave the show after season 1. Amid the buzz, let's take a look at what the cast was paid. By Juhi Sharma Published: Dec 25, 2026 • Updated: Dec 25, 2026 | 13:32:06 IST See more of our coverage in your search results. Harry Potter is a series of seven novels written by JK Rowling, which was later turned into a film franchise by Warner Bros. The film series grew in popularity among fans, and the world of wizards became an integral part of every child's growing-up years. So, when HBO announced the return of the popular franchise as a television series, fans were excited. However, the makers' decision to cast Paapa Essiedu as 'Severus Snape' in the new Harry Potter series led to severe backlash, with the actor receiving threats telling him to quit. And now, with the new series just around the corner, reports are rife that Paapa will exit the show after Season 1. Amid the buzz, let's take a look at how much he and the rest of the cast were paid for HBO's Harry Potter and the Philosopher's Stone. Harry Potter and the Philosopher's Stone premieres on December 25, 2026, and the intrigue around the series has grown tenfold in recent months. While fans are trying to familiarise themselves with the new cast, a much-asked question is how much the team will earn for Season 1 of the multi-season show. According to a report by The Sun, the lead trio played by Dominic McLaughlin, Arabella Stanton and Alastair Stour will be taking home big paychecks for their respective roles. For those who are not aware, Dominic McLaughlin, who will be seen in the role of the legendary young wizard, 'Harry Potter', will reportedly be taking home GBP 500,000 for the first season. As for Arabella Stanton, who will make her debut in the world of magic as 'Hermione Granger', and Alastair Stout, who will be in the role of the ace wizard and friend, 'Ron Weasley', they will both also take home GB"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שמועה על עזיבת אסיידו, מקור ג בלי אישור",
+   "opened": "excerpt"
   },
   {
    "cluster": "cast-guide",
    "found": "2026-12-25T08:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7264,7 +7284,9 @@
      "excerpt": "A new generation is heading to Hogwarts this Christmas morning! HBO ‘s new Harry Potter show, aka Harry Potter and the Philosopher’s Stone , is now streaming. It’s been 25 years since Harry Potter and the Sorcerer’s Stone introduced us to Daniel Radcliffe, Emma Watson, and Rupert Grint as the iconic trio, Harry, Ron, and Hermione. Over the years, the film series also introduced us to future stars like Robert Pattinson, David Tennant, Cléménce Poesy, and Jamie Campbell Bower. Will the cast of HBO’s Harry Potter reach the same heights? While you might already be familiar with many of the adult stars who made the loaded decision to join Harry Potter — John Lithgow plays Dumbledore, MobLand Season 3 baddies Janet McTeer and Johnny Flynn are Professor McGonagall and Lucius Malfoy, and The Morning Show ‘s Bel Powley as Aunt Petunia — the child stars are all entirely fresh faces. So who’s taking over the iconic roles of Harry, Hermione, Draco, and their friends (and enemies)? Here’s everything you need to know about the new cast of kids terrorizing Hogwarts’ halls… Meet Dominic McLaughlin, Arabella Stanton, Lox Pratt, and the rest of the new Harry Potter show cast… Dominic McLaughlin is the new Harry Potter! Harry Potter is, of course, a young British boy who is orphaned as a baby when his heroic parents stand against the evil Voldemort. After mysteriously defeating Voldemort in the crib, Harry is raised as a “Muggle,” aka non-magical human, with no inkling that he’s not only a wizard, but the most famous one in the world. The tween actor has previously starred in British productions Gifted and Grow , but this marks the first time he’s been seen on such a large, global stage. You can follow McLaughlin @official_dominicmclaughlin . Would Harry Potter have gotten anywhere without the help of his clever friend Hermione? Doubtful! Hermione Granger is the daughter of two Muggle dentists who enters the Wizarding World determined to ace every challenge. While she doesn’t get alon"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מדריך ליהוק, כל השמות כבר בעמוד הליהוקים",
+   "opened": "excerpt"
   }
  ],
  "dropped": [
