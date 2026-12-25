@@ -1,1 +1,92 @@
-[]
+[
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
+  "outlet": "Empire",
+  "author": "",
+  "lang": "en",
+  "url": "https://www.empireonline.com/tv/reviews/harry-potter-and-the-philosophers-stone-2026/",
+  "date": "2026-12-25",
+  "verdict": "pos",
+  "score": "",
+  "read": "partial",
+  "line": "טלוויזיה יוקרתית שנעשתה באהבה; חלק מהמראות פחות קסומים בפעם השנייה",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
+  "outlet": "The Nightly",
+  "author": "Wenlei Ma",
+  "lang": "en",
+  "url": "https://thenightly.com.au/culture/tv/harry-potter-and-the-philosophers-stone-hbo-tv-series-remake-captures-the-magic-of-wizarding-world-c-23338292",
+  "date": "2026-12-25",
+  "verdict": "pos",
+  "score": "",
+  "read": "full",
+  "line": "סדרה נהדרת עם שחקנים ותפאורות מצוינים; הקצב איטי מעט וחלק מהאפקטים חלשים",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
+  "outlet": "The i Paper",
+  "author": "",
+  "lang": "en",
+  "url": "https://inews.co.uk/culture/television/harry-potter-ruined-tv-series-saves-it-4985214",
+  "date": "2026-12-25",
+  "verdict": "pos",
+  "score": "",
+  "read": "full",
+  "line": "ביקורת שנפתחת בציניות ומסתיימת בהתלהבות: סדרה מבריקה, ועדיפה על הסרטים",
+  "spoiler": false,
+  "book": "read"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
+  "outlet": "Sydney Morning Herald",
+  "author": "",
+  "lang": "en",
+  "url": "https://www.smh.com.au/culture/tv-and-radio/harry-potter-hbo-series-review-philosophers-stone-live-up-to-hype-20261225-p61odo.html",
+  "date": "2026-12-25",
+  "verdict": "pos",
+  "score": "",
+  "read": "partial",
+  "line": "עיבוד מצחיק ומרגש, נאמן לספר ועשיר בפרטים",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
+  "outlet": "The Telegraph",
+  "author": "Anita Singh",
+  "lang": "en",
+  "url": "https://uk.news.yahoo.com/harry-potter-just-doesn-t-080000061.html",
+  "date": "2026-12-25",
+  "verdict": "mix",
+  "score": "",
+  "read": "full",
+  "line": "בידור טוב ופתיחה סבירה, אבל הקצב איטי והקסם של הסרטים חסר",
+  "spoiler": false,
+  "book": "unknown"
+ }
+]
