@@ -107,10 +107,30 @@ html[data-theme="dark"] {
   .cd-cap + .cd { margin-top: var(--s-2); }
   .cd-cap.up { font-size: clamp(24px, 2.6vw, 32px); line-height: 1.2; font-weight: 600; }
   .scene .cd-cap.up, .scene .cd.up b { color: #f0b549; }
-  @media (prefers-reduced-motion: no-preference) { .cd.up b { animation: cdUp 2.8s ease-in-out infinite; } }
-  @keyframes cdUp { 50% { text-shadow: 0 0 22px rgba(240, 181, 73, .75); } }
-  .cd-vote { display: inline-grid; gap: 2px; margin-top: var(--s-5); padding: 10px 0; font-size: clamp(20px, 2vw, 26px); font-weight: 600; line-height: 1.3; color: #f8f3e8; text-decoration: none; }
+  @media (prefers-reduced-motion: no-preference) { .cd.up b { animation: cdUp 1.2s steps(1, end) infinite; } }
+  @keyframes cdUp { 0% { opacity: 1; } 62% { opacity: .12; } }
+  .cd-vote { border: 0; background: none; font-family: var(--font-text); text-align: right; cursor: pointer; max-width: 15em; display: inline-grid; gap: 2px; margin-top: var(--s-5); padding: 10px 0; font-size: clamp(20px, 2vw, 26px); font-weight: 600; line-height: 1.3; color: #f8f3e8; text-decoration: none; }
   .cd-vote span { text-decoration: underline; text-decoration-color: #f0b549; text-decoration-thickness: 2px; text-underline-offset: 8px; }
+  .cd-vote[hidden] { display: none; }
+  .cd-vote:focus-visible { outline: 2px solid #f8f3e8; outline-offset: 4px; }
+  .tell__top { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--s-3); padding: var(--s-5) var(--s-5) 0; }
+  .tell__top h2:focus { outline: 0; }
+  .tell__top h2 { margin: 0; font-size: clamp(24px, 4vw, 32px); line-height: 1.25; }
+  .tell form, .tell__res { overflow-y: auto; padding: var(--s-3) var(--s-5) var(--s-5); }
+  .tell fieldset { border: 0; margin: var(--s-5) 0 0; padding: 0; min-width: 0; }
+  .tell legend { padding: 0; margin-bottom: var(--s-3); font-weight: 600; font-size: 18px; }
+  .tell__o { display: flex; flex-wrap: wrap; gap: var(--s-2); }
+  .tell__o label { position: relative; cursor: pointer; }
+  .tell__o input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+  .tell__o span { display: flex; align-items: center; min-height: 46px; padding: 0 var(--s-4); border: 1px solid var(--line-strong); border-radius: var(--r-btn); }
+  .tell__o input:checked + span { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); font-weight: 600; }
+  .tell__o input:focus-visible + span { outline: 2px solid var(--ink); outline-offset: 2px; }
+  .tell .btn { margin-top: var(--s-6); }
+  .tell__m, .tell__res p { color: var(--muted); }
+  .tell__m { min-height: 1.5em; margin: var(--s-3) 0 0; }
+  .tell__r { margin-top: var(--s-5); }
+  .tell__r p { display: flex; justify-content: space-between; margin: 0 0 var(--s-2); color: var(--ink); }
+  .tell__r .bar { display: block; }
   .cd-vote small { font-size: var(--t-small); font-weight: 400; }
   .cd span { font-size: var(--t-small); color: var(--muted); margin-top: var(--s-2); }
 
@@ -564,7 +584,7 @@ html[data-theme="dark"] {
             <div><b id="cdM">–</b><span>דקות</span></div>
             <div><b id="cdS" class="sec">–</b><span>שניות</span></div>
           </div>
-          <a class="cd-vote" id="cdVote" href="#home" hidden><small>כבר ראיתם?</small><span>קוסם לכם? הצביעו</span></a>
+          <button class="cd-vote" id="cdVote" type="button" hidden><small>כבר ראיתם?</small><span id="cdVoteT"></span></button>
         </div>
         </div>
       </div>
@@ -787,6 +807,20 @@ html[data-theme="dark"] {
     </div>
   </div>
 </footer>
+
+<dialog class="find tell" id="tell" aria-labelledby="tellH">
+  <div class="find__box">
+    <div class="tell__top"><h2 id="tellH" tabindex="-1"></h2><button class="x" id="tellX" type="button" aria-label="סגירה">×</button></div>
+    <form id="tellF">
+      <fieldset><legend>קוסם לכם?</legend><div class="tell__o"><label><input type="radio" name="m" value="love"><span>קסום לגמרי</span></label><label><input type="radio" name="m" value="ok"><span>נחמד, לא יותר</span></label><label><input type="radio" name="m" value="no"><span>לא קסם לי</span></label></div></fieldset>
+      <fieldset><legend>מה הכי אהבתם?</legend><div class="tell__o"><label><input type="radio" name="b" value="cast"><span>השחקנים</span></label><label><input type="radio" name="b" value="world"><span>העולם והתפאורה</span></label><label><input type="radio" name="b" value="book"><span>הנאמנות לספר</span></label><label><input type="radio" name="b" value="music"><span>המוזיקה</span></label><label><input type="radio" name="b" value="none"><span>האמת? כלום</span></label></div></fieldset>
+      <fieldset><legend>קראתם את הספר הראשון?</legend><div class="tell__o"><label><input type="radio" name="r" value="read"><span>קראתי</span></label><label><input type="radio" name="r" value="new"><span>לא קראתי</span></label></div></fieldset>
+      <button class="btn btn--primary" type="submit">שליחה</button>
+      <p class="tell__m" id="tellM" role="status"></p>
+    </form>
+    <div class="tell__res" id="tellR" hidden></div>
+  </div>
+</dialog>
 
 <dialog class="find" id="find" aria-label="חיפוש באתר">
   <div class="find__box">
@@ -1383,7 +1417,7 @@ const updLabel=now=>{const m=String(UPDATED||"").match(/^(\d{1,2})\.(\d{1,2})\.(
  const d=+m[1]+"."+ +m[2]+"."+m[3];if(d===ilDate(now))return"מעודכן עד "+m[4];
  if(d===ilDate(now-864e5))return"מעודכן עד אתמול, "+m[4];return"מעודכן עד "+ +m[1]+"."+ +m[2]};
 let cdTarget=null;
-$("cdVote").onclick=e=>{e.preventDefault();$("vote").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})};
+const tellQ=n=>n===2?"מה חשבתם על שני הפרקים הראשונים?":"מה חשבתם על פרק "+n+"?";
 const premAt=now=>{const e=EV.find(e=>e.premiere);return e&&e.ts>now?e:null};
 const render=()=>{const now=Date.now(),s=state(now);
  if($("hero-h").textContent!==s.h)$("hero-h").textContent=s.h;
@@ -1410,8 +1444,8 @@ const render=()=>{const now=Date.now(),s=state(now);
  /* first hour after the premiere: the clock stands on zero with "הסדרה עלתה!"; then it goes away, and for a week after each episode the place invites readers to vote */
  const up1=now>=premiere.ts&&now<premiere.ts+3600e3,lastEp=EV.filter(e=>e.ep&&e.ts<=now).pop();
  $("cd").hidden=$("cdCap").hidden=!prem&&!up1;$("cd").classList.toggle("up",up1);$("cdCap").classList.toggle("up",up1);
- if(up1){$("cdCap").textContent="הסדרה עלתה!";$("cd").setAttribute("aria-label","הספירה לאחור הסתיימה");$("cdD").textContent="0";["cdH","cdM","cdS"].forEach(i=>$(i).textContent="00")}
- $("cdVote").hidden=!(lastEp&&!up1&&now<lastEp.ts+10*864e5);
+ if(up1){$("cdCap").textContent="הפרקים החדשים עלו!";$("cd").setAttribute("aria-label","הספירה לאחור הסתיימה");$("cdD").textContent="0";["cdH","cdM","cdS"].forEach(i=>$(i).textContent="00")}
+ $("cdVote").hidden=!(lastEp&&now>=lastEp.ts+3600e3&&now<lastEp.ts+10*864e5);if(lastEp)$("cdVoteT").textContent=tellQ(lastEp.ep);
  if(prem){$("cdCap").textContent="עד הבכורה";$("cd").setAttribute("aria-label","ספירה לאחור עד הבכורה")}
  const up=EV.filter(e=>e.ts>now).slice(0,3).map(e=>[e.t,rel(e.ts,now)]);
  const upEv=EV.filter(e=>e.ts>now).slice(0,3);
@@ -1524,6 +1558,23 @@ $("vlist").addEventListener("click",async e=>{const b=e.target.closest("[data-vo
   const c=vCounts[k]||{up:0,down:0};c[v]=+j.value||c[v]+1;vCounts[k]=c;myVotes[k]=v;try{localStorage.setItem("hp-votes",JSON.stringify(myVotes))}catch(e){}
   drawVotes();const li=[...$("vlist").children].find(x=>x.dataset.k===k);if(li)li.querySelector(".vres")?.setAttribute("tabindex","-1")}
  catch(err){b.closest(".vb").querySelectorAll("button").forEach(x=>x.disabled=false);const s=document.createElement("span");s.className="vcount";s.textContent="ההצבעה לא נשמרה. אפשר לנסות שוב.";b.closest(".vb").appendChild(s)}});
+/* "מה חשבתם": three taps per episode night, counted in the same counter. Percentages only from 10 answers (tools/REVIEWS.md) */
+{const D=$("tell"),F=$("tellF"),R=$("tellR"),M=$("tellM"),LB={love:"קסום לגמרי",ok:"נחמד, לא יותר",no:"לא קסם לי"};
+ const hit=async k=>{const r=await fetch(AB+"/hit/"+ABNS+"/"+k);if(!r.ok)throw 0};let ep=0;
+ const res=async()=>{F.hidden=true;R.hidden=false;R.innerHTML="<p>רגע, סופרים את התשובות…</p>";const c={};
+  for(const w of["read","new"])for(const m of["love","ok","no"])c[w+m]=await abGet("t"+ep+"-"+w+"-"+m);
+  if(Object.values(c).includes(null)){R.innerHTML="<p>התשובה שלכם נשמרה, תודה! את התוצאות לא הצלחנו לטעון כרגע.</p>";return}
+  const sum=w=>c[w+"love"]+c[w+"ok"]+c[w+"no"],A=sum("read"),B=sum("new"),T=A+B;
+  if(T<10){R.innerHTML=`<p>תודה! ${T<2?"אתם הראשונים שענו":"עד עכשיו ענו "+T}. אחרי 10 תשובות נציג כאן מה חשבו כולם.</p>`;return}
+  const row=(t,a,b)=>{const p=Math.round(a*100/b);return `<div class="tell__r"><p><span>${t}</span><b>${p}%</b></p><span class="bar" aria-hidden="true"><i style="width:${p}%"></i></span></div>`};
+  R.innerHTML=`<p>תודה! ככה ענו ${T} גולשים עד עכשיו:</p>`+Object.keys(LB).map(m=>row(LB[m],c["read"+m]+c["new"+m],T)).join("")+(A>=10&&B>=10?`<p style="margin-top:var(--s-6)">ומי אמר "קסום לגמרי"?</p>`+row("מי שקראו את הספר",c.readlove,A)+row("מי שלא קראו",c.newlove,B):"")};
+ const open=()=>{const now=Date.now(),e=EV.filter(e=>e.ep&&e.ts<=now).pop();if(!e)return;ep=e.ep;$("tellH").textContent=tellQ(ep);D.showModal();$("tellH").focus();if(myVotes["t"+ep])res();else{F.hidden=false;R.hidden=true}};
+ $("cdVote").onclick=open;$("tellX").onclick=()=>D.close();D.addEventListener("click",e=>{if(e.target===D)D.close()});
+ F.onchange=()=>{M.textContent=""};F.onsubmit=async e=>{e.preventDefault();const d=new FormData(F),m=d.get("m"),b=d.get("b"),w=d.get("r");if(!m||!b||!w){M.textContent="נשארה עוד שאלה בלי תשובה.";return}
+  const bt=F.querySelector("[type=submit]");bt.disabled=true;M.textContent="";
+  try{await hit("t"+ep+"-"+w+"-"+m);myVotes["t"+ep]=m;try{localStorage.setItem("hp-votes",JSON.stringify(myVotes))}catch(x){}hit("t"+ep+"-best-"+b).catch(()=>{});await res()}
+  catch(x){M.textContent="התשובה לא נשמרה. אפשר לנסות שוב."}bt.disabled=false};
+ if(new URLSearchParams(location.search).has("tell"))setTimeout(open,0)}
 drawVotes();
 if("IntersectionObserver" in window){const io=new IntersectionObserver(en=>{if(en.some(x=>x.isIntersecting)){io.disconnect();loadVotes()}},{rootMargin:"300px"});io.observe($("vote"))}else loadVotes();
 
