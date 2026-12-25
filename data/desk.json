@@ -1,45 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "opening_sequence_secrets",
-   "found": "2026-12-22T04:09+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 2,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "חשיפת פרטים על סצנת הפתיחה ופרטים קטנים מתוך פרקי הבכורה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "opening_sequence_secrets",
-    "title": "לפי דיווח ב-The Sun: נחשפו סודות רצף הפתיחה של סדרת HBO",
-    "sum": "לפי דיווח ב-The Sun, נחשפו פרטים חדשים על סדרת הטלוויזיה החדשה של הארי פוטר. הדיווח כולל מידע על רצף הפתיחה המפתיע של הסדרה ועל פרטים קטנים נוספים שצופים עלולים לפספס. מידע זה חשוב למעריצים המצפים לכל רמז ויזואלי מהעיבוד החדש של HBO. ההפקה מקפידה לשמור על סודיות סביב האלמנטים הוויזואליים שילוו את הצופים.",
-    "ticker": "סודות חדשים מהפתיחה של סדרת הארי פוטר ב-HBO נחשפים בדיווח חדש",
-    "primary": "https://www.thesun.co.uk/tv/41474362/harry-potter-tv-series-secrets-revealed/",
-    "check": "לוודא שאין ספוילרים מעבר לספר הראשון ושפרטי הפתיחה מדויקים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Sun",
-     "url": "https://www.thesun.co.uk/tv/41474362/harry-potter-tv-series-secrets-revealed/",
-     "title": "Secrets of epic new Harry Potter TV series revealed - from shock opening sequence to tiny details you could easily miss",
-     "published": "2026-12-21T22:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "excerpt": "');content:\"\";height:.9375rem;position:absolute;right:.625rem;top:50%;transform:translateY(-50%);width:.9375rem}.floating-label__input--email.form-error{outline:1px solid var(--wp--custom--utility--color--error)}.inline-module--newsletter input[type=email]{border:1px solid var(--wp--custom--utility--color--light-gray);width:100%}.inline-module--newsletter input[type=submit]{-webkit-appearance:none;-moz-appearance:none;appearance:none;border:2px solid var(--wp--custom--color--button-background);color:var(--wp--custom--color--button-text);cursor:pointer;font-weight:800;line-height:1}.inline-module--newsletter .input-container--floating-label{position:relative}.inline-module--newsletter .floating-label__label-wrap{height:100%;pointer-events:none;position:absolute;top:0;width:100%}.inline-module--newsletter .floating-label__input+.floating-label__label-wrap .floating-label__label{display:block;position:relative;top:50%;transform:translateY(-50%)}@media (prefers-reduced-motion:no-preference){.inline-module--newsletter .floating-label__input+.floating-label__label-wrap .floating-label__label{transition:color .2s ease-out,font-size .2s ease-out,top .2s ease-out}}@media (prefers-reduced-motion:reduce){.inline-module--newsletter .floating-label__input+.floating-label__label-wrap .floating-label__label{transition:none}}.inline-module--newsletter .floating-label__input:not(:-moz-placeholder)+.floating-label__label-wrap .floating-label__label{color:var(--wp--custom--utility--color--dark-gray);font-size:.625rem;opacity:1;top:25%}.inline-module--newsletter .floating-label__input:focus+.floating-label__label-wrap .floating-label__label,.inline-module--newsletter .floating-label__input:not(:placeholder-shown)+.floating-label__label-wrap .floating-label__label{color:var(--wp--custom--utility--color--dark-gray);font-size:.625rem;opacity:1;top:25%}.inline-module--newsletter input[type=email]:hover{border-color:var(--wp--preset--color--black)}.inline-module--newsletter input[type=email",
-     "tier": "ג"
-    }
-   ],
-   "embeds": [],
-   "note": "מקור דרגה ג בלבד, נבדק בחיפוש ולא נמצא מקור א/ב",
-   "updated": "2026-12-22T16:03+00:00",
-   "opened": "חיפוש: רצף הפתיחה"
-  },
-  {
    "cluster": "creators-interview",
    "found": "2026-12-19T17:52+00:00",
    "status": "skipped",
@@ -7002,9 +6963,27 @@
      "stats": null,
      "tier": "ג",
      "excerpt": "Mark Mylod urged skeptics to watch an episode of HBO’s new Harry Potter series, while showrunner Francesca Gardiner reflected on how AI could affect… Mark Mylod, director and executive producer of HBO’s upcoming Harry Potter series, has a direct answer for people questioning the need for another adaptation of J.K. Rowling’s books: give it a chance. Just Jared reported his comments from an interview with People, conducted ahead of the series’ Christmas Day premiere, reports Dukagjini . Asked what he would say to those questioning another version of the beloved books, Mylod replied, “I’d say watch an episode. The work speaks for itself.” He followed that with a statement of confidence in the production: “We’re really, incredibly proud of it.” He also expressed appreciation for the cast and crew and their efforts to establish a distinct tone for this version of the story. Showrunner Francesca Gardiner spoke about the craftsmanship involved in the production, including the creation of elaborate physical sets. Reflecting on how artificial intelligence could affect work on productions of this scale, she said, “We’re all aware that there’s craftsmanship that maybe won’t be used again in a project of this scale with the advent of AI.” Her comment describes a possibility, not a certainty. The first season is titled Harry Potter and the Philosopher’s Stone and adapts the 1997 novel of the same name. Dominic McLaughlin plays Harry Potter, Arabella Stanton plays Hermione Granger, and Alastair Stout plays Ron Weasley. The first two episodes are scheduled to premiere on HBO and HBO Max on Friday (December 25). Subsequent episodes are scheduled to arrive weekly on Sundays beginning January 3. The television series arrives 25 years after the first film in the blockbuster franchise, which starred Daniel Radcliffe, Emma Watson, and Rupert Grint. Source: Just Jared – Celebrity News, Entertainment News & Photos This article has been edited with AI assistance."
+    },
+    {
+     "name": "primetimer.com",
+     "url": "https://www.primetimer.com/news/the-source-material-is-where-it-all-comes-from-paapa-essiedu-on-playing-snape-in-hbo-s-harry-potter",
+     "title": "\"The source material is where it all comes from\": Paapa Essiedu on playing Snape in HBO’s Harry Potter",
+     "published": "2026-12-24T18:48+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "HBO's Harry Potter launches on December 25, 2026, with Paapa Essiedu as Severus Snape. The 36-year-old actor claims J.K. Rowling's writings, not the films, shaped his connection to the storylines. Essiedu told PEOPLE in an exclusive interview: “With full disclosure, my main connection to these stories is through the books rather than through the films, so I don’t know if it’s a blessing or a curse that I don’t have necessarily huge amounts of his performance to draw upon, nor do I have it hanging over me. Because, from what I know of it, it is peerless; it’s brilliant, you know. So the source material is where it all comes from.” He made the remarks while explaining why the books guided him more than Alan Rickman’s performance. He added that the books hold much information and give him “so much potential to mine.” He expects some parts of his version to cross over, while other parts will differ completely. He described having the complete book series as a “different challenge” in October. At a Warner Bros. Leavesden press conference, Paapa Essiedu said the cast cannot “play the future.” He wants Snape’s choices and ties to grow without knowledge of later events. He told PEOPLE: “So, my Severus has got no idea what is going to happen.” That applies even to season two, which is being filmed, although he has still prepared. Paapa Essiedu also warned that trying to “play series seven in series one” would lose viewers. He told PEOPLE that the most challenging part of playing the Potions professor is “still to come.” Possible challenges include staying on broomsticks, finding the voice and not going too far too early. The actor welcomes these tests because the long series gives him time to stretch his choices. Only four books were out when Rickman began playing Snape on film. However, Rowling had given him a key piece of information about the character’s eventual fate. After Rickman died in 2016, Rowling said on Twitter she had explained the word “always” to him. The word"
     }
    ],
-   "embeds": []
+   "embeds": [
+    {
+     "platform": "אינסטגרם",
+     "url": "https://www.instagram.com/reel/DhQDR1fgtQ-",
+     "text": ""
+    }
+   ],
+   "updated": "2026-12-25T01:45+00:00"
   },
   {
    "cluster": "hidden-details-professors",
@@ -7038,9 +7017,21 @@
      "stats": null,
      "tier": "ב",
      "excerpt": "Greer Riddell is a London-based multi-platform entertainment journalist and presenter with nearly 15 years in the media industry. Her work covers comedy, streaming and the evolving media industry in the UK and USA. She works at Collider , covering the latest in film, television and entertainment through interviews, features, reviews and industry coverage. She also freelances for UK outlets including the BBC and hosts and produces Beyond the Screen , a podcast taking an analytical look at what we watch and what it says about us. Available on Apple Podcasts and Spotify, Beyond the Screen has a combined social media following of more than 40K and a monthly social reach of 11M+. New episodes coming soon. In 2026, she has covered titles including Saturday Night Live UK , Rivals , Scrubs , Sweetpea , Stuart Fails to Save the Universe , Ludwig , Only Murders in London , Supergirl and Stranger Things . Greer also reports from arts and culture events and film festivals around the UK, including the Edinburgh Festival Fringe and the Edinburgh TV Festival . Her recent editorial collaborations and brand partnerships include Lionsgate , HBO , Warner Bros ., Sony Pictures , Netflix , Hulu , Sky , Disney+ and TLC . Hogwarts is full of secrets that the trio will discover, but some of the school's most inconspicuous details in HBO's Harry Potter series can be found in its classrooms. Rather than just recreating the version of Hogwarts audiences are used to seeing in the film franchise, the production has designed each teaching space to reflect the personality , quirks, and teaching style of the professor who occupies it. This will allow viewers to learn more about the characters before they even open their mouths. This approach was revealed to Collider's Greer Riddell during an exclusive set visit to Warner Bros. Leavesden in the United Kingdom. HBO's Hogwarts will also include rooms and details that have never previously appeared on-screen , bringing parts of the faculty's everyday "
+    },
+    {
+     "name": "LADbible",
+     "url": "https://www.ladbible.com/entertainment/tv/new-harry-potter-series-characters-episodes-christmas-332630-20261217",
+     "title": "Every character in new Harry Potter series who wasn’t included in the films",
+     "published": "2026-12-25T00:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "The show's creators have promised a faithful adaptation and that means plenty of new characters It's Christmas Day and that means extra excitement for Harry Potter fans, as the first two episodes of the new series dropped this morning. HBO Max has brought back the wizarding world in a new TV series that promises to span all seven of J.K Rowling's books, giving us access to scenes and characters that the films simply didn't have time for. Most of the major cast, bar Lord Voldemort, was confirmed ahead of the pilot episodes, with Dominic McLaughlin, Alastair Stout and Arabella Stanton confirmed as our new golden trio , while we've also got the likes of John Lithgow, Nick Frost and Katherine Parkinson bringing fresh outlooks to beloved characters. But something the new series also promises is bringing some of the more minor characters to life in the film, as fans of the books will know all too well that we missed out on some fairly big names across the eight films, which were released between 2001 and 2011. So, here's a list of the new characters that we're introduced to in the first two episodes of the new series, as well as the likely candidates we'll be introduced to in later series. Although Potterheads might argue that Diggle does actually appear in the film, he doesn't have a speaking role and only appears in the background of The Leaky Cauldron. There's always been a theory about who exactly hugs Vernon Dursley on the street in the books, but it seems to have been confirmed as Diggle, who is portrayed by Jon Furlong in the new series. Diggle and other wizards are out on the streets of Surrey to celebrate the defeat of Voldemort, shortly before Harry turns up on the Dursley's doorstep. He later meets Harry again at The Leaky Cauldron. Spoilers, but he'll also likely be the wizard tasked with escorting the Dursley's to safety before the war with the Dark Lord, but that's only if we make it that far into the future books. Big fans of the books might well remember t"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "updated": "2026-12-25T01:45+00:00"
   },
   {
    "cluster": "streaming-options-philo",
@@ -7185,169 +7176,45 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "rowling-nhs-trans-controversy",
+   "found": "2026-12-25T01:45+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "דיווח חדש על מבקרי טלוויזיה שמחרימים את הסדרה בגלל רולינג מול בעלי טור שמעודדים צפייה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "rowling-nhs-trans-controversy",
+    "title": "עיתונאית מסרבת לצפות בסדרה של HBO כדי לא לתמוך ברולינג",
+    "sum": "מבקרת הטלוויזיה קלי לולר החליטה שלא לצפות בסדרת הארי פוטר החדשה של HBO בשל עמדותיה של המחברת. לדבריה, צפייה בסדרה תעניק תמיכה כלכלית ומורלית לדעותיה של הסופרת על זכויות טרנסג'נדרים. בעקבות זאת, בעלת טור בניו יורק פוסט, קירסטן פלמינג, ביקרה את ההחלטה ועודדה את הקוראים ליהנות מהיצירה. הדיווח פורסם ביחס לדיון הציבורי סביב השקת הסדרה.",
+    "ticker": "מבקרת טלוויזיה מחרימה את סדרת הארי פוטר של HBO בגלל עמדותיה של J.K. רולינג",
+    "primary": "https://www.yahoo.com/entertainment/tv/articles/usa-today-tv-critic-refuses-010032358.html",
+    "check": "לאמת את הציטוט המדויק של קלי לולר ואת התגובה של קירסטן פלמינג בניו יורק פוסט."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/usa-today-tv-critic-refuses-010032358.html",
+     "title": "USA Today TV Critic Refuses to Watch ‘Harry Potter.’ New York Post Columnist Tells Readers to Enjoy It",
+     "published": "2026-12-25T01:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "סינדיקציה",
+     "excerpt": "USA Today TV critic Kelly Lawler says her job usually requires her to watch every culturally significant show. She's making an exception for HBO's Harry Potter and the Philosopher's Stone . To illustrate what she'll sit through for work, Lawler linked to her November 7 review of the second season of Kim Kardashian's Hulu drama All's Fair . She'd called the first season \"absolute garbage.\" In her December 23 column , Lawler argued that tuning in on Christmas Day would benefit J.K. Rowling financially and signal support for the author's views on transgender rights. \"I can simply sit this one out,\" she wrote. That night, New York Post columnist Kirsten Fleming challenged Lawler by name. She called Rowling \"as brave as she is clever\" and told readers, \"So go ahead, enjoy the new Harry Potter series.\" Fleming quoted Lawler's description of Rowling as an \"anti-trans crusader.\" She also accused the critic of referring to a 2020 essay by the author \"without citing what Rowling actually wrote.\" The version published December 23 on Yahoo uses that description. Lawler mentions Rowling's public statements and manifestos, then goes straight to criticism from the advocacy group GLAAD . The updated version on AOL includes excerpts from Rowling's essays between those paragraphs and describes her as an author \"who has spread anti-trans views.\" A note at the end says the column was updated to include Rowling's explanation of her views. Fleming praised Rowling for defending women's spaces despite death threats. \"So I want trans women to be safe. At the same time, I do not want to make natal girls and women less safe,\" Rowling wrote in a June 2020 essay addressing access to bathrooms and changing rooms. Lawler used to line up for midnight book releases. She remembered reading the first chapter by flashlight in the back of her parents' minivan and finishing the book before sunrise. She planned to make her own children wait a year between books so they could experience the same anticipat"
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "Harry Potter's new McGonagall Janet McTeer on following Maggie Smith's legacy",
-   "source": "India Today",
-   "why": "ג'נט מק'טיר בתור מקגונגל כבר דווח בהרחבה באתר"
-  },
-  {
-   "title": "Harry Potter and the Philosopher's Stone - Trailers & Videos",
-   "source": "Rotten Tomatoes",
-   "why": null
-  },
-  {
-   "title": "Robert Eggers Movies Ranked by Tomatometer",
-   "source": "Rotten Tomatoes",
-   "why": "לא קשור לסדרה"
-  },
-  {
-   "title": "The 54 Best Movies to Stream Right Now (December 2026)",
-   "source": "Silver Screen Riot",
-   "why": "לא קשור לסדרה"
-  },
-  {
-   "title": "The Russo Brothers on Starting From Scratch With Avengers: Doomsday",
-   "source": "Rotten Tomatoes",
-   "why": "לא קשור לסדרה"
-  },
-  {
-   "title": "סדרה של עציצים עם חרציות קמלו והצהיבו לכבוד טט (ראש השנה הירחי הווייטנאמי), והותירו את החקלאים חסרי אונים בעודם צפו בפרחיהם גוועים יום אחר יום.",
-   "source": "Vietnam.vn",
-   "why": "כתבת חקלאות فوוייטנאם שאינה קשורה להארי פוטר"
-  },
-  {
-   "title": "\"הכייס האחרון בניו יורק\": ג'ון טורטורו מספק הופעה סוחפת בסרט צנוע על עולם הולך ונעלם",
-   "source": "הארץ",
-   "why": "ביקורת סרט שאינה קשורה לסדרה"
-  },
-  {
-   "title": "Wildwood Reviews",
-   "source": "Rotten Tomatoes",
-   "why": "לא קשור לסדרת הארי פוטר או לעולם הקוסמים."
-  },
-  {
-   "title": "In 2026, Prestige TV shows are here for a good time — not a long time / TV is starting to get over its big-screen identity crisis / Clint Eastwood permeated pop-culture",
-   "source": "TV Tattle",
-   "why": "סקירה כללית על טלוויזיה ללא מידע חדש על הסדרה."
-  },
-  {
-   "title": "'Harry Potter's New Snape Reveals Why He's Ignoring His Character's Future",
-   "source": "Collider",
-   "why": "עמוד פרופיל של כתבת ללא תוכן חדש הממוקד בסדרה."
-  },
-  {
-   "title": "Harry Potter and the Volatile Discourse",
-   "source": "The New York Times",
-   "why": "כותרת ריקה או כתבה ללא טקסט משמעותי."
-  },
-  {
-   "title": "‘Harry Potter’ TV Series: What to Know",
-   "source": "The New York Times",
-   "why": "כתבה ללא טקסט זמין (טיזר ריק)."
-  },
-  {
-   "title": "Harry Potter Returns: Can HBO's TV series live up to the movies?",
-   "source": "USA Today",
-   "why": "כתבה ללא טקסט זמין."
-  },
-  {
-   "title": "What the cast of HBO’s Harry Potter have said about JK Rowling’s trans views",
-   "source": "PinkNews",
-   "why": "נושא מוכר שכבר דווח רבות בנוגע לעמדות השחקנים ורולינג."
-  },
-  {
-   "title": "Harry Potter and the economist's nightmare",
-   "source": "The Economist",
-   "why": "כותרת בלבד ללא טקסט ממשי או מידע חדש."
-  },
-  {
-   "title": "From Harry Potter to Pride and Prejudice: Books adapted into films and series",
-   "source": "Forbes India",
-   "why": "סקירה כללית על עיבודי ספרים לסרטים וסדרות ללא מידע חדש."
-  },
-  {
-   "title": "HBO Max Sets The Pitt Season 3 for January 2027",
-   "source": "www.suaralandak.co.id",
-   "why": "קשור לסדרה אחרת (The Pitt) ולא להארי פוטר."
-  },
-  {
-   "title": "מה סדרת הארי פוטר יכולה לעשות שהסרטים לא הספיקו?",
-   "source": "היום",
-   "why": "טיזר ריק ללא טקסט."
-  },
-  {
-   "title": "דיסני פלוס מכריזה על סדרה של פרויקטים קוריאניים מצופים ביותר לשנת 2027.",
-   "source": "Vietnam.vn",
-   "why": "עוסק בסדרות קוריאניות של דיסני פלוס, לא קשור להארי פוטר."
-  },
-  {
-   "title": "סרט צנוע, 88 דקות בלבד, עם שחקן ראשי שראוי לכל השבחים",
-   "source": "הארץ",
-   "why": "טיזר ריק ללא הקשר לסדרה."
-  },
-  {
-   "title": "Adrian Mole TV series: what critics and viewers think of the new BBC adaptation",
-   "source": "Around Prague",
-   "why": "לא קשור לסדרת הארי פוטר של HBO או לעולם הקסמים."
-  },
-  {
-   "title": "The Liberation | Audience Reviews",
-   "source": "Rotten Tomatoes",
-   "why": "לא קשור להארי פוטר."
-  },
-  {
-   "title": "25 Days of Hogwarts: Snitch Across the Globe | Harry Potter and the Philosopher's Stone | HBO Max",
-   "source": "Harry Potter (יוטיוב)",
-   "why": "סרטון ספירה לאחור רגיל של HBO ללא מידע חדש."
-  },
-  {
-   "title": "Delightful return to the world of Mary Bennet",
-   "source": "Inner East Review",
-   "why": "לא קשור להארי פוטר."
-  },
-  {
-   "title": "Harry Potter star Bel Powley suffered a 'series of miscarriages'",
-   "source": "Daily Mail",
-   "why": "עניין אישי על שחקנית ללא קשר לסדרה או לעולם הקסמים."
-  },
-  {
-   "title": "A new generation takes on the iconic world of Harry Potter",
-   "source": "yoursun.com",
-   "why": "כתבת אווירה כללית ללא מידע חדש שכבר דווח."
-  },
-  {
-   "title": "Inside HBO's new world of 'Harry Potter' − How the magic of Hogwarts was made",
-   "source": "USA Today",
-   "why": "כתבת מאחורי הקלעים כללית שכבר דווחה ברובה."
-  },
-  {
-   "title": "The definitive ranking of all 8 Harry Potter movies worst to best before HBO series premiere",
-   "source": "Yardbarker",
-   "why": "דירוג סרטים ישנים שכבר פורסם ודווח."
-  },
-  {
-   "title": "Who Plays Dumbledore In HBO's Harry Potter TV Series?",
-   "source": "SlashFilm",
-   "why": "סקירה היסטורית על דמבלדור ללא מידע חדש."
-  },
-  {
-   "title": "Why Severus Snape From HBO's Harry Potter Looks So Familiar",
-   "source": "TVLine",
-   "why": "פרופיל על השחקן פאפא אסידו שכבר דווח עליו רבות."
-  },
-  {
-   "title": "Harry Potter and the Corporate Behemoth",
-   "source": "Morning Brew",
-   "why": "אייטם כלכלי כללי."
-  },
-  {
-   "title": "3 Great HBO Max Series to Binge-Watch This Weekend, Dec 26-27 (#2 Stars an Avenger We Missed in 'Doomsday')",
-   "source": "MovieWeb",
-   "why": "המלצות צפייה כלליות לסוף השבוע."
-  },
   {
    "title": "Jumanji: Open World | Audience Reviews",
    "source": "Rotten Tomatoes",
@@ -7487,8 +7354,168 @@
    "title": "Dune : Did Denis Villeneuve “Kill” the Books?",
    "source": "Rotten Tomatoes",
    "why": "דיון על סרטי 'חולית' (Dune) שאינו קשור להארי פוטר."
+  },
+  {
+   "title": "King | Audience Reviews",
+   "source": "Rotten Tomatoes",
+   "why": "עמוד ביקורות קהל ריק מתוכן."
+  },
+  {
+   "title": "Mr. Irrelevant | Audience Reviews",
+   "source": "Rotten Tomatoes",
+   "why": "עמוד ביקורות קהל ריק מתוכן."
+  },
+  {
+   "title": "How to watch Harry Potter and the Philosopher's Stone online for free — stream online from anywhere",
+   "source": "TechRadar",
+   "why": "מדריך צפייה כללי שכבר דווח במגוון גרסאות באתר."
+  },
+  {
+   "title": "Harry Potter series OTT release in India: What time do the first two episodes drop?",
+   "source": "News9live",
+   "why": "מועדי שידור הודו שכבר פורטו במערכת."
+  },
+  {
+   "title": "Forget HBO’s ‘Harry Potter’ series, this iconic scene from the original movie will never be topped",
+   "source": "Polygon.com",
+   "why": "השוואה ישנה לסרטים המקוריים ללא מידע חדש על סדרת HBO."
+  },
+  {
+   "title": "‘Heated Rivalry’ Season 2: 6 Biggest Revelations About Sex Scenes, Shane & Ilya’s Relationship, New Couples & More",
+   "source": "NewsBreak: Local News & Alerts",
+   "why": "עוסק בסדרה אחרת לחלוטין (Heated Rivalry) ואינו קשור להארי פוטר."
+  },
+  {
+   "title": "How to Watch HBO Max’s New ‘Harry Potter’ Series for Free Online",
+   "source": "Billboard",
+   "why": "מדריך טכני על דרכי צפייה חינמיות שדווח בהרחבה."
+  },
+  {
+   "title": "Harry Potter release time (by time zone), preview, and how to watch",
+   "source": "Bam Smack Pow",
+   "why": "פירוט שעות שידור נוסף שכבר קיים במערכת."
+  },
+  {
+   "title": "How to Watch ‘Harry Potter and the Philosopher’s Stone’ TV Show Online for Free",
+   "source": "Rolling Stone",
+   "why": "עוד מדריך צפייה ליום הבכורה ללא מידע חדש."
+  },
+  {
+   "title": "‘Harry Potter’ Takes Over the HBO Max App With New Features (EXCLUSIVE)",
+   "source": "Variety",
+   "why": "עדכון האפליקציה כבר טופל ופורסם בדסק."
+  },
+  {
+   "title": "Why J.K. Rowling Rebooted Harry Potter Just 15 Years After Deathly Hallows",
+   "source": "ScreenRant",
+   "why": "כתבת רקע וניתוח על הסיבות להפקת הריבוט לאחר 15 שנה ללא חדשות קונקרטיות."
+  },
+  {
+   "title": "Discover HBO Max's New Harry Potter Series and Other Must-Watch Titles This Weekend",
+   "source": "AOL.com",
+   "why": "המלצת צפייה סוף-שבוע שגרתית בלי חידושים."
+  },
+  {
+   "title": "Harry Potter: The New Series Premieres Today on HBO Max",
+   "source": "Sortir à Paris",
+   "why": "סיכום מועדי שידור בצרפת שכבר דווחו."
+  },
+  {
+   "title": "HBO weaves a new spell with a made-for-TV Harry Potter",
+   "source": "USA Today",
+   "why": "טיזר ריק מתוכן מתוך USA Today."
+  },
+  {
+   "title": "Will Harry Potter fans who turned on JK Rowling boycott TV show?",
+   "source": "The Times",
+   "why": "כותרת בלבד מאחורי חומת תשלום בנושא החרם שכבר דווח."
+  },
+  {
+   "title": "3 Best Movies To Watch On HBO Max This Christmas Weekend (December 25-27)",
+   "source": "ScreenRant",
+   "why": "המלצת סטרימינג כללית המזכירה את פלטפורמות HBO Max."
+  },
+  {
+   "title": "Harry Potter Cast Guide: Who Plays Harry, Hermione and Ron in the HBO Series",
+   "source": "stupidDOPE",
+   "why": "מדריך ליהוק ריק מתוכן."
+  },
+  {
+   "title": "Harry Potter Cast Addresses Rowling Controversy Ahead of HBO Premiere",
+   "source": "Limapagi",
+   "why": "כתבה ריקה על התייחסות השחקנים למחלוקת רולינג."
+  },
+  {
+   "title": "HBO Launches New Harry Potter Series With Fresh Cast",
+   "source": "Limapagi",
+   "why": "ידיעה ריקה על השקת הסדרה."
+  },
+  {
+   "title": "Harry Potter Cast Address Rowling Debate Ahead of HBO Premiere",
+   "source": "bsinews.id",
+   "why": "כפילות ריקה על דיוני רולינג סביב הבכורה."
+  },
+  {
+   "title": "Harry Potter HBO Series Premiere Time by Country",
+   "source": "Readers Fusion",
+   "why": "טבלת זמני שידור בינלאומיים שכבר פורסמה."
+  },
+  {
+   "title": "Harry Potter Stars Pursue New Careers Beyond HBO Reboot",
+   "source": "Limapagi",
+   "why": "ידיעה ריקה על קריירות השחקנים הצעירים."
+  },
+  {
+   "title": "3 Best HBO Max Series To Binge-Watch This Weekend (Dec 25–27, 2026)",
+   "source": "ScreenRant",
+   "why": "המלצת בינג' שגרתי לסוף השבוע."
+  },
+  {
+   "title": "Rowan Williams’ gentle reminder of Christmas is unfortunate timing for Harry Potter",
+   "source": "The Independent",
+   "why": "טור דעה כללי על חדשות דת ופוליטיקה בבריטניה."
+  },
+  {
+   "title": "Rowling’s gender views draw criticism ahead of HBO’s ‘Harry Potter’ premiere",
+   "source": "Periskopi",
+   "why": "סיכום נוסף של עמדות רולינג והחרמות שכבר דווחו בהרחבה."
+  },
+  {
+   "title": "J.K. Rowling could pocket $50 million a season for a Harry Potter reboot that didn't even need her approval",
+   "source": "Startefacts",
+   "why": "נתונים פיננסיים על שכרה של רולינג שכבר דווחו בעבר."
+  },
+  {
+   "title": "Why some “Harry Potter” readers keep their old books but won’t watch HBO’s series over J.K. Rowling’s views",
+   "source": "Ecostylia",
+   "why": "ראיונות עם מעריצים צרפתים שמסבירים מדוע יחרימו את הסדרה - מידע שכבר טופל."
+  },
+  {
+   "title": "Emma Watson's 'awkward' silence with young star playing Hermione",
+   "source": "Daily Mail",
+   "why": "רכילות ריקה מתוכן על אמה ווטסון."
+  },
+  {
+   "title": "The LA Times Gets 'Obliviated' for Smearing JK Rowling on Eve of Harry Potter Premiere",
+   "source": "Townhall",
+   "why": "טור דעה שמרני המגיב לביקורת התקשורתית על רולינג ערב הבכורה."
+  },
+  {
+   "title": "הארי פוטר: הסדרה החדשה עולה היום ב-HBO Max",
+   "source": "Sortir à Paris",
+   "why": "גרסה בעברית לידיעת ההשקה בצרפת שכבר דווחה."
+  },
+  {
+   "title": "25 שנה לאחר הסרט הראשון: הקסם של הארי פוטר חוזר",
+   "source": "רשת 13",
+   "why": "כותרת כללית מרשת 13 לקראת עליית הסדרה ללא תוכן חדש."
+  },
+  {
+   "title": "העיבוד הטלוויזיוני הזה הוא תכסיס הקסמים הקשה ביותר בהוליווד",
+   "source": "גלובס",
+   "why": "כתבת ניתוח ודיון של גלובס על אתגר הפקת הריבוט."
   }
  ],
- "updated": "2026-12-24T21:28+00:00",
+ "updated": "2026-12-25T01:45+00:00",
  "raw": []
 }
