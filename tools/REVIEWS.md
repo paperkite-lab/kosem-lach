@@ -36,6 +36,9 @@ Do not go around a paywall, a login or a block. Record what is openly visible: h
 ## Freshness
 WebFetch may serve a stored copy, sometimes weeks old: look at retrieved_at in the answer. If it is older than the episode, add ?n=<number> to the address and fetch again; if it is still old, use search with mode "extended".
 
+## Scores: the site itself wins (owner, 26.12.2026)
+A Rotten Tomatoes or Metacritic number is taken only from that site's own page. When an article about the score says something else, the site's own page wins, even if the article looks newer. Open both the series page (/tv/harry_potter_and_the_philosophers_stone) and the season page (/s01), and use the copy with the latest retrieved_at. Link that page as the source. If neither opens, keep the last number taken from the site, with its date, and tell the owner; do not replace it with a number from an article.
+
 ## Record every review in data/reviews.json
 A list, newest first; create it if missing. One object per review:
 {"ep":[1,2],"side":"critic|fan","outlet":"ynet","author":"עינב שיף","lang":"he","url":"...","date":"2026-12-25","verdict":"pos|mix|neg","score":"4/5 or empty","read":"full|partial","line":"what it says, in our own Hebrew words, up to 20 words, no spoilers","spoiler":false,"book":"read|not|unknown"}
