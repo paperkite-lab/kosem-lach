@@ -5,6 +5,149 @@
    2
   ],
   "side": "critic",
+  "outlet": "Irish Times",
+  "author": "Ed Power",
+  "lang": "en",
+  "url": "https://www.irishtimes.com/culture/tv-radio/2026/12/26/harry-potter-and-the-philosophers-stone-review-soulless-shameless-cash-grab-lacks-lustre/",
+  "date": "2026-12-26",
+  "verdict": "neg",
+  "score": "",
+  "read": "full",
+  "line": "אפקטים נוראיים, קצב משונה ומבוגרים לא משכנעים; ניסיון להרוויח על המותג",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
+  "outlet": "The Washington Post",
+  "author": "",
+  "lang": "en",
+  "url": "https://www.washingtonpost.com/style/2026/12/26/hbo-harry-potter-is-everything-fans-wanted-its-all-too-much/",
+  "date": "2026-12-26",
+  "verdict": "mix",
+  "score": "",
+  "read": "partial",
+  "line": "לפי הכותרת הגלויה: כל מה שהמעריצים רצו, וזה יותר מדי",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
+  "outlet": "GameStar",
+  "author": "Natalie Schermann",
+  "lang": "de",
+  "url": "https://www.gamestar.de/artikel/harry-potter-hbo-folge-1-und-2-review,3465630.html",
+  "date": "2026-12-25",
+  "verdict": "pos",
+  "score": "",
+  "read": "partial",
+  "line": "התכוננה לביקורת שלילית והתרשמה לטובה; החיות הממוחשבות נראות מלאכותיות",
+  "spoiler": false,
+  "book": "read"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
+  "outlet": "Observatório do Cinema",
+  "author": "João Micheloni",
+  "lang": "pt",
+  "url": "https://observatoriodocinema.com.br/criticas/harry-potter-critica-serie-hbo-max/",
+  "date": "2026-12-25",
+  "verdict": "pos",
+  "score": "4/5",
+  "read": "full",
+  "line": "התחלה טובה מאוד אבל לא מכריעה; קטעים ארוכים ואפקטים מלאכותיים",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
+  "outlet": "MemorableTV",
+  "author": "Andrew Martins",
+  "lang": "en",
+  "url": "https://www.memorabletv.com/news/harry-potter-premiere-review-hbo-starts-godrics-hollow-gives/",
+  "date": "2026-12-25",
+  "verdict": "pos",
+  "score": "",
+  "read": "full",
+  "line": "הארי הוא תגלית והרמיוני הורחבה יפה; סיפור המשנה החדש הוא הטעות היחידה",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   2
+  ],
+  "side": "critic",
+  "outlet": "The Review Geek",
+  "author": "Greg Wheeler",
+  "lang": "en",
+  "url": "https://www.thereviewgeek.com/harrypotter-s1e2review/",
+  "date": "2026-12-25",
+  "verdict": "pos",
+  "score": "3.5",
+  "read": "full",
+  "line": "אופטימיות זהירה; נאמן לספר, אבל החקירה של דמבלדור מיותרת",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "fan",
+  "outlet": "Geeks + Gamers",
+  "author": "Marvin Montanaro",
+  "lang": "en",
+  "url": "https://geeksandgamers.com/review-hbos-harry-potter-is-a-mixed-bag-of-magical-moments-and-monumental-missteps/",
+  "date": "2026-12-26",
+  "verdict": "pos",
+  "score": "6/10",
+  "read": "full",
+  "line": "תערובת: הילדים מצוינים, האגריד וסנייפ מאכזבים",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "fan",
+  "outlet": "Não Sei Nada",
+  "author": "Phelipe Melo",
+  "lang": "pt",
+  "url": "https://naoseinada.com.br/2026/12/25/critica-harry-potter-episodios-1-2/",
+  "date": "2026-12-25",
+  "verdict": "pos",
+  "score": "9/10",
+  "read": "full",
+  "line": "אהב מאוד: איזון טוב בין נוסטלגיה לחידוש, וקצב שנותן לסצנות מקום",
+  "spoiler": false,
+  "book": "read"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
   "outlet": "ישראל היום",
   "author": "נעמה רק",
   "lang": "he",

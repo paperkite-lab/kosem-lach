@@ -7400,7 +7400,7 @@
   {
    "cluster": "rt-scores",
    "found": "2026-12-26T18:41+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7442,12 +7442,14 @@
      "excerpt": "Two viewers sat down on Christmas Day, watched the first episode of HBO's Harry Potter and made practically the same observation about it. One gave it half a star. The other gave it four. Does everybody hate the new Harry Potter ? No. On Christmas Day, Rotten Tomatoes had the first season at 83% with critics and 75% with viewers . That's 23 critics' reviews and at least 100 audience ratings. The really interesting number is over on Metacritic. When I checked the breakdown of all 586 user ratings , the show had a fairly respectable 7.1 out of 10. Here's how many people had actually landed anywhere near the fence. That's nearly nine times as many people in the red as in the middle. And if you want to know how the hell you can watch the same two hours of television as somebody else and come away with the opposite opinion, I'd start with Vernon Dursley. Chris Columbus got Harry to Hogwarts inside an hour. At roughly the same point in the HBO series, the boy still has to buy a wand, open a bank vault and work out how to get through a brick wall. The rave in the headline belongs to Michael Hogan, who gave the premiere five stars in The Guardian . Here's what he made of all that time in Little Whinging. \"Almost the entire first episode is devoted to Harry's life with the Dursleys and it's a hoot, as much suburban sitcom as fantasy drama.\" The cash grab verdict came from The Independent . Nick Hilton had seen both episodes too, right up to Harry's first night in Gryffindor Tower. His review ends on this note . \"There are sparks of new magic, sure, but mostly this feels like distended, but hugely profitable, fanfiction.\" On Serializd you can give each episode its own star rating. ruby426 gave The Boy Who Lived half a star . This is the verdict on the hour it took to get Harry his Hogwarts letter. \"pacing drags like crazy too, took a whole hour just to get nowhere.\" And now for the four-star review. This is saracosta05's entire assessment of the same episode . \"they put 10 mi"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ציון מעודכן נלקח מהאתר עצמו",
+   "opened": "excerpt"
   },
   {
    "cluster": "episode-2-review",
    "found": "2026-12-26T18:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7478,12 +7480,14 @@
      "excerpt": "HBO’s new Harry Potter series takes another major step into the wizarding world with its second episode, titled “The Sorting Hat”. Released on December 25, 2026, alongside the season premiere, the 63-minute episode follows Harry Potter as he explores Diagon Alley, boards the Hogwarts Express and finally arrives at the school where his life is about to change. While the first episode introduced Harry’s difficult childhood with the Dursleys and revealed that he was a wizard, Episode 2 focuses on his first experiences in the magical community. It also gives viewers a closer look at characters who will become central to his journey, including Ron Weasley, Hermione Granger and Neville Longbottom. The episode follows the early chapters of J.K. Rowling’s Harry Potter and the Philosopher’s Stone , while adding scenes that expand the experiences of characters beyond Harry’s perspective. Hermione’s difficulty making friends is one of its most touching additions. Her decision to help Neville find his missing toad, Trevor, reveals a kinder and more vulnerable side of the young witch. The episode begins where the premiere left off, with Harry and Hagrid exploring Diagon Alley. The colourful shops, magical objects and bustling streets introduce Harry to a world that he has only just discovered. The production design gives the location a detailed appearance, making the shopping trip one of the episode’s visual highlights. Harry also meets Professor Quirinus Quirrell, played by Luke Thallon. Unlike the version audiences eventually see at Hogwarts, Quirrell is not wearing his familiar turban during this encounter. The meeting offers an early glimpse of the character before his darker connection to Lord Voldemort becomes clearer. At Gringotts Wizarding Bank, Harry discovers the fortune his parents left behind. However, his reaction is not simply excitement over the enormous amount of gold in his vault. He hopes to find something that belonged to James and Lily Potter, particularly ph"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "סיכום עלילה של הפרק בלי דעה ברורה, ולא ביקורת"
   },
   {
    "cluster": "general-reception",
    "found": "2026-12-26T18:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7553,12 +7557,15 @@
      "url": "https://www.youtube.com/embed/DgVW9W2AfUk",
      "text": ""
     }
-   ]
+   ],
+   "same_as": "81% ב-Rotten Tomatoes: הציון של סדרת הארי פוטר ירד קצת, ועדיין מעל הסרט הראשון",
+   "note": "כבר באתר",
+   "opened": "excerpt"
   },
   {
    "cluster": "rowling-reaction",
    "found": "2026-12-26T18:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7600,12 +7607,15 @@
      "excerpt": "It took Chris Columbus a little over two and a half hours to tell the story of Harry Potter 's first year at Hogwarts School of Witchcraft and Wizardry back in 2001. A quarter of a century later, Francesca Gardiner and Mark Mylod have been afforded the luxury of eight episodes of television to do exactly the same thing. Naturally, there's been an awful lot of discussion over the course of Christmas Day about which of the two adaptations of Harry Potter and the Philosopher's Stone has done a better job of bringing the book to life . Well, as it happens, the woman who wrote the thing has weighed in on the matter herself. Taking to X on Christmas Day, following the release of the first two episodes of Harry Potter on HBO Max , J.K. Rowling responded to a post from Spencer Morgan , the son of British broadcaster Piers Morgan , who'd gotten all of 30 minutes into the first episode before declaring the series \"an absolute masterpiece.\" Rowling, meanwhile, had apparently made her mind up considerably earlier than that. “I said to my family before we pressed play: ‘this time, we did it right.’” Now, quite what Columbus and the rest of the creative team behind the original eight Harry Potter movies will make of the inclusion of the words \"this time\" in that particular sentence is anybody's guess. Rowling didn't elaborate on what, if anything, she felt the previous adaptation had gotten wrong. Rowling also took time to praise Paapa Esseidu , stating that the actor \"so gets it\" and that that she loves Johnny Flynn 's sunglasses-clad Lucius Malfoy, while she saved special praise for the new Golden Trio, describing Dominic McLaughlin as \"extraordinary\", Arabella Stanton as \"outstanding\" and Alastair Stout as \"perfect as Ron, funny and vulnerable, just spot on\". Expanding on Esseidu, Rowling stated: \" The only thing that matters is whether the actor truly understands and can embody the character. The amount of melanin in Snape’s skin is irrelevant . What matters is whether he can"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "רולינג צפתה בהארי פוטר עם המשפחה: \"הפעם עשינו את זה נכון\"",
+   "note": "כבר באתר",
+   "opened": "excerpt"
   },
   {
    "cluster": "bel-powley-petunia",
    "found": "2026-12-26T18:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7647,12 +7657,14 @@
      "excerpt": "[This story contains spoilers from the first two episodes of HBO ‘s Harry Potter series.] It’s a testament to the acting chops of Bel Powley and Daniel Rigby that HBO’s first Harry Potter episode is such a fabulous Dursley showcase. “It’s a total joy and thrill,” Powley begins to The Hollywood Reporter about the fleshed-out world of Privet Drive that audiences get to enjoy in HBO’s hotly anticipated opener of their Potter reboot . “These are such wonderful characters, and it’s been so great getting to explore the comedic side of these scenes, but also delve into a bit more of the backstory of why they are as cruel as they are,” she continues. “And I think the form of television just gives the kind of time and space to really delve into all of these brilliant and wonderful details.” Related Stories TV 'Harry Potter' Review: HBO's Sumptuous, Detail-Rich Series Adaptation Is Exactly What Fans Have Been Begging For News Russell Brand's Company Could Be Dissolved Within Weeks Indeed, Powley and Rigby truly get to sink their teeth into the ’90s naughtiness of Petunia and Vernon Dursley in Francesca Gardiner’s new-era adaptation of J.K. Rowling’s bestsellers. Lumped with the magical son of her late sister, Lily, Petunia is adamant that Harry (newcomer Dominic McLaughlin) should be denied the same rights and comforts as their petulant and spoilt Dudley (Amos Kitson), lest they encourage what she calls the same “freakiness” that led to her sibling’s downfall. But the gut-wrenching hopelessness we feel watching McLaughlin’s character attempt to defy his cupboard-under-the-stairs existence is lightened by brilliant comedic work from Powley’s high-strung Petunia and Rigby’s buffoonish Vernon. And we’re privy to some brilliant goings-on in the Dursley house that were not depicted in the original films, in which Fiona Shaw and Richard Griffiths play the middle-class housewife and drill salesman. “It’s a real gift as a performer to have so much more material to work with and to ge"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "החלק החדש בראיון לא נפתח במקור; האבל על האחות כבר באתר מ-7.12"
   },
   {
    "cluster": "uk-viewership-record",
    "found": "2026-12-26T18:41+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7694,12 +7706,14 @@
      "excerpt": "Arabella Stanton takes on the role of Hermione in the new series More than 2.7 million people in the UK watched the opening episode of the new Harry Potter TV series on its first day of streaming, underlining how traditional Christmas Day viewing patterns have changed. The King's Christmas message, broadcast in its traditional 3pm slot on several different channels and platforms, remained a focal point of the day and was watched by at least 5 million this year. But the worldwide release of the first two episodes of HBO Max's Harry Potter and the Philosopher's Stone saw two notable TV breakthroughs - the first time a show not from BBC One or ITV made it into the 10 most-watched programmes on the day, and the first streamed-only show to make it on that list. Festive specials of Michael McIntyre's Wheel, Strictly Come Dancing and Call the Midwife helped the BBC dominate the day's viewing. And EastEnders, driven by a Max Branning storyline first referenced in a flash-forward episode at the start of 2026, comfortably won the battle of the big-three soaps. ITV's biggest Christmas Day show, for the second year running, was the quiz show The 1% Club. 2. Michael McIntyre's Christmas Wheel (BBC) - 3.5m 3. Strictly Come Dancing Christmas Special (BBC) - 3.4m 4. Call the Midwife: Sisters in Arms (BBC) - 3.3m 8. Harry Potter and the Philosopher's Stone (HBO) - 2.7m (streaming numbers) There is little doubt that the TV event of this Christmas - and possibly setting a precedent for years to come - was the worldwide premiere of the new adaptation of Harry Potter and the Philosopher's Stone. The opening episode was the first opportunity for viewers to see Dominic McLaughlin, Alastair Stout and Arabella Stanton take on the roles of Harry, Ron and Hermione, at the start of what will turn out to be seven full series. They were joined by adult stars including John Lithgow as Dumbledore, Janet McTeer as Minerva McGonagall, Paapa Essiedu as Severus Snape and Nick Frost as Hagrid. Warwick "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פורסם, ככותרת ראשית",
+   "opened": "excerpt"
   },
   {
    "cluster": "premature-changes",
    "found": "2026-12-26T18:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7774,12 +7788,15 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "\"זו תמיד הייתה הפתיחה\": יוצרת הסדרה מסבירה למה היא מתחילה ככה",
+   "note": "כבר באתר",
+   "opened": "excerpt"
   },
   {
    "cluster": "set-details-secrets",
    "found": "2026-12-26T18:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7810,12 +7827,15 @@
      "excerpt": "After a monster publicity campaign, Harry Potter has finally premiered on HBO. The lavishly appointed series, based on J.K. Rowling’s first Wizarding World novel, Harry Potter and the Philosopher’s Stone , was filmed on an extravagant set at Warner Bros. Studios Leavesden. To bring Hogwarts and the Muggle world to life, an army of artisans have poured their attention into intimate features that may never be seen on screen. Deadline toured the set to record some of these extraordinary details. Scroll on to discover some of the gems you almost certainly missed in the first two episodes of Harry Potter. J.K. Rowling’s books have been mined for tiny details, but HBO has also deviated from the mother text. One of the best examples of this is the staff room, which is not seen in the films and is underdeveloped in the novels. On the wall are passive-aggressive notes written by professors. “Try using a cleaning charm on your mug,” one implores. Above a snake-shaped pretzel, another notice reads: “Do not eat other teachers’ personal items.”"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "חדר מורים בהוגוורטס: ההפקה בנתה חלל שלא נראה בסרטים",
+   "note": "כבר באתר",
+   "opened": "excerpt"
   },
   {
    "cluster": "filming-locations",
    "found": "2026-12-26T18:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7846,12 +7866,15 @@
      "excerpt": "As HBO’s “Harry Potter” TV series bring fans back into the Wizarding world, the new show transformed a handful of towns and cities across the U.K. into a magical backdrop. The majority of filming on the new series took place at Warner Bros. Studios Leavesden due to the difficulty of moving the massive operation beyond the set, with EP Tim Wellspring explaining that “with an operation that size, it’s such a big thing to move around the country … it just gets, very, very expensive.” “We’d like to go on location to expand our universe, but with 300 children, their chaperones, teachers and everything else that comes with it, it’s a massive, massive operation,” Wellspring said during a set visit. “So we are very, very careful about what we choose to go on location to expand the … look of the whole show.” That said, there are a number of spots across the U.K. that were specially selected to be featured in the “Harry Potter” series. Check them out below. Featuring some of the U.K.’s biggest soundstages, Warner Bros. Studios Leavesden is the home to the majority of the “Harry Potter” sets. It includes the Leaky Cauldron, Diagon Alley, Gringotts Bank and the entirety of Hogwarts, including the Quidditch arena. The studio is also home to the school constructed for the child actors, who will spend about a decade filming the series, should the plan of filming a season per book in J.K. Rowling’s series continue to be HBO’s directive. Production traveled into London’s Borough High Street in Southwark in August 2025, per the BBC , which reported that Dominic McLaughlin and Nick Frost, who play Harry an Hagrid, respectively, were seen alongside their doubles. At Borough High Street sits the entrance to the Leaky Cauldron, the wizard-friendly pub that provides a gateway to Diagon Alley and the Wizarding world. Production shut down shops and streets for 24 hours in Hoddesdon, Hertfordshire in Sept. 2025, per the Daily Mail , as the series captured the fictional town Little Whinging, "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "207 תפאורות ומגדלור בצרפת: איפה צולמה סדרת הארי פוטר",
+   "note": "כבר באתר",
+   "opened": "excerpt"
   },
   {
    "cluster": "book-differences",
    "found": "2026-12-26T18:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7937,12 +7960,15 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "הסדרה מול הסרט: 48 הבדלים בשני הפרקים הראשונים",
+   "note": "כבר באתר",
+   "opened": "excerpt"
   },
   {
    "cluster": "fan-reactions",
    "found": "2026-12-26T18:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7973,12 +7999,15 @@
      "excerpt": "HBO and Skydance are hoping to recapture the magic of the wizarding world with “Harry Potter and the Philosopher’s Stone,” an eight-episode adaptation of the first book in the series. Has the return to Hogwarts lived up to the hype? After the first two episodes dropped on Christmas Day, the response has been cautiously enthusiastic, with even some skeptics admitting that the show has won them over. For some, the controversial reboot offered an opportunity to recapture the magic of their childhoods, and even share it with a new generation. Gone are the Hermione, Ron and Harry that millennials grew up with (made infamous by stars Emma Watson, Rupert Grint and Daniel Radcliffe, respectively). Now, Arabella Stanton, Alastair Stout and Dominic McLaughlin have stepped into the roles. Many longtime fans of the book series were surprised by how much they enjoyed the new show. “As a massive Harry Potter nerd, I was always skeptical about the new series on HBO,” one viewer shared on X . “But so far, I’m utterly blown away by how good it is. Funny, book accurate and just such a great watch. Really impressed.” Some found themselves immediately impressed, describing the series as “ excellent ,” an “ absolute masterpiece ” and “ already better than the movies .” Others were hesitant to admit that they liked the show better than they had expected to. “I’ve watched the two episodes of the new Harry Potter series and I can confirm that it’s impeccable and succeeded my expectations massively,” one fan shared on TikTok . Critics also delivered largely positive reviews, with the show garnering 83% on Rotten Tomatoes’ aggregated critic score. The Guardian ’s Michael Hogan wrote that the TV show is “Confident, thrilling and, yes, magical. Blimey, Harry, they’ve only gone and pulled it off.” Variety’s TV critic Aramide Tinubu expressed similar sentiments in her review, writing: “Intricate and comprehensive, HBO’s ‘Harry Potter’ proves to book and film loyalists that some reboots and redos"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "מה אומרים המעריצים על הארי פוטר: שבחים לנאמנות לספר, ויש מי שמתגעגעים לסרטים",
+   "note": "כבר באתר",
+   "opened": "excerpt"
   },
   {
    "cluster": "episode-3-schedule",
    "found": "2026-12-26T18:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -8009,12 +8038,15 @@
      "excerpt": "Adapted from J.K. Rowling’s bestselling novels, Harry Potter and the Philosopher’s Stone is the first book in this wildly popular series, following a young orphan called Harry Potter who discovers on his eleventh birthday that he’s actually a wizard. After years of living with the Dursleys, Harry enrols at Hogwarts School of Witchcraft and Wizardry, where he strikes up a friendship with Ron Weasley and Hermione Granger and begins learning more about his past. If you’ve been following this one over the weeks, you may be curious to find out when the next episode is releasing. Well, wonder no more! Here is everything you need to know about episode 3 of Harry Potter season 1, including the release date, time and where you can watch this. Harry Potter and the Philosopher’s Stone is available to watch on the HBO channel and HBO Max. For those watching internationally, Harry Potter is also available on HBO Max in the UK, as well as through NOW TV. The episode will be available to stream at the same time as the premiere in the US. Episode 3 of Harry Potter Season 1 will drop on Sunday 3rd January 2027 at approximately 8pm (ET) / 5pm (PT). Subtitles should be available from launch too. For those watching in the UK and further east, this will drop a day later and be simulcast, with the time scheduled for Monday 4th January at 1am (GMT). Episode 3 is expected to be around 54 minutes long in total, picking up with Harry settling into life at Hogwarts. Harry Potter and the Philosopher’s Stone has been scheduled for 8 episodes in total. Following the double-bill premiere on Christmas Day, new chapters will then be releasing weekly from 3rd January. Expect these remaining chapters to spend more time exploring Hogwarts and its various characters, along with the mystery involving the Philosopher’s Stone. With that in mind, after this one drops, there will be 5 more episodes to go after this one. Expect plenty more magic, mystery and adventure to come as Harry’s first year at Hogwart"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "הבכורה כאן: שני הפרקים הראשונים של הארי פוטר עלו ב-HBO Max",
+   "note": "כבר באתר",
+   "opened": "excerpt"
   },
   {
    "cluster": "dumbledore-new-scene",
    "found": "2026-12-26T18:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -8051,12 +8083,15 @@
      "url": "https://www.youtube.com/embed/5wUzpKCAD6k",
      "text": ""
     }
-   ]
+   ],
+   "same_as": "הסדרה מול הסרט: 48 הבדלים בשני הפרקים הראשונים",
+   "note": "כבר באתר",
+   "opened": "excerpt"
   },
   {
    "cluster": "showrunners-explanation",
    "found": "2026-12-26T18:41+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -8098,12 +8133,14 @@
      "excerpt": "Twenty-five years after Daniel Radcliffe, Emma Watson, and Rupert Grint first stepped onto the Hogwarts Express, HBO's Harry Potter television series has officially premiered, and it is making a clear statement from frame one. Harry Potter series season 1 features eight episodes depicting the scenes from The Philosopher’s Stone. The series does not simply retell the 2001 classic. Rather, it uses the length of a television format to explore J.K. Rowling's original text in greater depth, while for the very first time daring to move beyond Harry's point of view. Showrunner Francesca Gardiner and director Mark Mylod revealed they added entirely original scenes partly to deepen character backstories and take advantage of their acclaimed adult cast, including John Lithgow as Albus Dumbledore and Janet McTeer as Minerva McGonagall. By expanding the world beyond Harry’s eyes, the premiere builds a richer emotional foundation before the trio ever reaches Hogwarts. Instead of beginning directly on a quiet night at Privet Drive, the premiere opens with Voldemort's fateful attack on the Potter home in Godric's Hollow, an event that is only referenced in fragmented flashbacks much later in the film series. The sequence conveys the immediate dread of the First Wizarding War, depicting the tragedy that left Harry orphaned before cutting to the stark, mundane reality of the Dursley household. In one of the premiere's most emotional additions, Harry (Dominic McLaughlin) sneaks away from the Dursleys to a local phone booth, frantically flipping through heavy phone books and calling every listing with the surname \"Potter\" in the quiet hope of finding living relatives. Mylod explained that the scene was specifically designed to establish Harry's \"emotional nadir\"—underscoring his profound isolation and longing for family before magic ever enters his life. For the first time in any adaptation, the series enters the homes of Harry's future best friends before the term begins. In their li"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פורסם: הסצנות של הרמיוני",
+   "opened": "excerpt"
   },
   {
    "cluster": "episode-durations",
    "found": "2026-12-26T18:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -8141,7 +8178,10 @@
      "text": "View this post on Instagram A post shared by HBO Max (@hbomax)",
      "account": "@hbomax"
     }
-   ]
+   ],
+   "same_as": "כמה זמן לפנות ביום שישי? שני הפרקים הראשונים: שעתיים ושמונה דקות",
+   "note": "כבר באתר",
+   "opened": "excerpt"
   }
  ],
  "dropped": [
