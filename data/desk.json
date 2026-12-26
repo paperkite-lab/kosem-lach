@@ -3655,7 +3655,7 @@
   {
    "cluster": "nick-frost-hagrid",
    "found": "2026-12-24T14:41+00:00",
-   "status": "skipped",
+   "status": "used",
    "level": "דואר",
    "scores": {
     "new": 0,
@@ -3700,7 +3700,7 @@
    "embeds": [],
    "updated": "2026-12-24T15:54+00:00",
    "opened": "excerpt",
-   "note": "מקור ג' בלבד, ראיון פודקאסט לא אומת; נבדק בחיפוש, אין מקור מספיק"
+   "note": "פורסם 26.12 לפי ראיון ב-Variety שנקרא במלואו"
   },
   {
    "cluster": "london-filming-locations-itinerary",
@@ -7032,7 +7032,7 @@
   {
    "cluster": "reviews-roundup",
    "found": "2026-12-26T15:41+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7524,12 +7524,13 @@
      "name": "Matteo Senatore"
     }
    ],
-   "updated": "2026-12-26T15:52+00:00"
+   "updated": "2026-12-26T15:52+00:00",
+   "note": "שולב בידיעות 26.12: המגזינים, הביקורות בישראל והמעריצים"
   },
   {
    "cluster": "episode-1-recap",
    "found": "2026-12-26T15:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7635,12 +7636,14 @@
      "name": "Midgard Times 🎬"
     }
    ],
-   "updated": "2026-12-26T15:52+00:00"
+   "updated": "2026-12-26T15:52+00:00",
+   "note": "סיכום הפרק כבר באתר",
+   "same_as": "סיכום פרק 1 של הארי פוטר: עם ספוילרים או בלי, אתם בוחרים"
   },
   {
    "cluster": "episode-2-recap",
    "found": "2026-12-26T15:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7693,12 +7696,14 @@
      "excerpt": "In Harry Potter and the Philosopher’s Stone episode 2, Hagrid takes Harry through Diagon Alley to get all the stuff that the latter needs before beginning the scholastic year at Hogwarts, and also because Hagrid needs to acquire a secret item (it’s not that secret; it’s in the title) that Dumbledore wants. To buy anything at Diagon Alley, Harry needs money; so, they head to Gringotts Wizarding Bank, because that’s where the Potters had stashed all their money, and it’s also where the Philosopher’s Stone is being kept. En route to the bank, they meet Quirinus Quirrell, the professor of Defense against the Dark Arts (an interaction that was supposed to happen in the Leaky Cauldron, as per the book), who barely manages to introduce himself because he has been a nervous wreck ever since he ran into a hag. Then they reach Gringotts, which is run entirely by goblins (also, there’s a dragon in there as well). Griphook, an employee there, is tasked with taking Harry and Hagrid to the kid’s vault, and then to Vault 713. Once Harry has filled up his pouch with all the knuts, sickles, and galleons he could fit in there, the trio heads to 713, and Hagrid pockets the Philosopher’s Stone. With that out of the way, Hagrid takes off to have a drink, while Harry goes to Madam Malkin’s Robes for All Occasions to get his school uniform sorted out. That’s when he runs into Draco Malfoy, who slanders Hagrid, Half-blooded people (wizards and witches with mixed magical and Muggle ancestry), and Hufflepuff (one of the four houses of Hogwarts) in the same breath. En route to Ollivanders, Harry inquires about racism in the wizarding world and anti-Hufflepuff sentiments, both of which are rubbished by Hagrid. They stop at the pet shop to get Hedwig, and then they meet up with Ollivander, who gives Harry his wand. The unique thing about the wand is that it’s a twin of Voldemort’s wand; both of their wands have a feather from the same phoenix (Fawkes, Dumbledore’s pet) in their cores. Which mea"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "סיכום הפרק כבר באתר",
+   "same_as": "סיכום פרק 2 של הארי פוטר: עם ספוילרים או בלי, אתם בוחרים"
   },
   {
    "cluster": "rotten-tomatoes",
    "found": "2026-12-26T15:41+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7796,12 +7801,13 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-26T15:52+00:00"
+   "updated": "2026-12-26T15:52+00:00",
+   "note": "פורסם 26.12: 81% מ-26 ביקורות, נבדק מול כמה מקורות"
   },
   {
    "cluster": "rowling-reaction",
    "found": "2026-12-26T15:41+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7852,12 +7858,13 @@
      "name": "J.K. Rowling"
     }
    ],
-   "updated": "2026-12-26T15:52+00:00"
+   "updated": "2026-12-26T15:52+00:00",
+   "note": "פורסם 26.12 לפי Variety"
   },
   {
    "cluster": "episode-3-schedule",
    "found": "2026-12-26T15:52+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7888,12 +7895,14 @@
      "excerpt": "Fans who finished the first two episodes of HBO's Harry Potter on Christmas Day now have a wait ahead. There is no new episode this weekend. Episode 3 reaches the UK at 1am on Monday 4 January 2027, a few hours after it airs on Sunday evening in the United States. Here is every remaining date, what critics and viewers made of the opening, and where to watch. This guide has no plot spoilers. • UK release: Monday 4 January 2027 at 1am. • US release: Sunday 3 January at 8pm ET. • Where to watch: HBO Max, including through Sky and NOW. • Season 1 has eight episodes, and the finale reaches the UK on Monday 8 February. • The first two episodes averaged 2.7 million UK viewers on Christmas Day, according to figures released by the BBC. • Rotten Tomatoes score: 83% from early reviews. Episode 3 arrives at 1am on Monday 4 January 2027. Many guides give the date as Sunday 3 January, which is correct for the United States. HBO releases each episode at the same moment around the world, and 8pm in New York is 1am the next day in London. The early hour means most families will watch it later that day. The episode stays on the service after release, so there is no need to stay up. The season opened with a double episode on Christmas morning. The other six arrive one at a time, every Monday in the UK. US listings give episode 3 a running time of 54 minutes. That is a little shorter than the first two, which run for just over an hour each. The series is on HBO Max, which launched in the UK in March 2026. There are three main ways to get it: • HBO Max: subscribe directly through its website or app. • Sky: HBO Max is included with Sky Ultimate TV and some other Sky packages. • NOW: choose the membership that includes HBO Max, as the basic Entertainment plan may not. Prices depend on the plan and on current offers, so check before you sign up. The series is not on BBC iPlayer, Netflix or Disney+. The launch averaged 2.7 million viewers in the UK, according to figures released by the BBC"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מועד פרק 3 כבר באתר",
+   "same_as": "ומה עכשיו? HBO פרסמה טריילר לפרקים הבאים של הארי פוטר"
   },
   {
    "cluster": "nick-frost-hagrid",
    "found": "2026-12-26T15:52+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7924,12 +7933,13 @@
      "excerpt": "SPOILER ALERT: This story contains plot details from the first two episodes of “ Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. In the first episode of HBO’s “Harry Potter” series, Nick Frost ‘s lovable half-giant Hagrid delivers one of the franchise’s signature lines: “You’re a wizard, Harry.” It’s up there with some of the most famous fantasy movie quotes of all time, like “Luke, I am your father,” “You shall not pass” and “I am Inigo Montoya.” But Frost had to live up to the high bar set by original Hagrid actor Robbie Coltrane, who fans fell in love with 25 years ago in “Harry Potter and the Sorcerer’s Stone.” “I’m aware that people love what Robbie did, and what Robbie did was Hagrid from J.K. Rowling’s book,” Frost tells Variety . “I want to honor what Robbie did because it was lovely, funny and brilliant. But I also get a chance to be other things.” Frost stars in the HBO remake of “Harry Potter” alongside Dominic McLaughlin as Harry, Alastair Stout as Ron, Arabella Stanton as Hermione, John Lithgow as Dumbledore and Janet McTeer as McGonagall. They all appear in the first episode of the series, which begins with Hagrid arriving on a flying motorcycle to deliver baby Harry to the doorstep of his Aunt Petunia and Uncle Vernon’s house to grow up as a normal boy. As fans of the books and original movies know well by now, Harry soon uncovers his magical abilities and is invited to Hogwarts, but Petunia and Vernon try to stop him. They take him to a remote island to keep the Hogwarts letters away, but Hagrid finds him and delivers the famous line, “You’re a wizard, Harry.” In this version, though, he sticks to the original book’s reading of “Harry, you’re a wizard.” He also bends Vernon’s shotgun in half and causes a pig’s tail to grow on Harry’s cousin Dudley’s rear after eating Hagrid’s birthday cake for Harry. Hagrid then takes the young wizard to Diagon Alley for his first taste of the wizarding world. There, Harry learns all about Hogwar"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פורסם 26.12 לפי ראיון ב-Variety שנקרא במלואו"
   },
   {
    "cluster": "real-wizards-easter-eggs",
    "found": "2026-12-26T15:52+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7960,12 +7970,13 @@
      "excerpt": "In a nod to pop culture icons, Harry Potter showrunner Francesca Gardiner has inducted a group of “real wizards” into the HBO universe. With the approval of various estates, eagle-eyed viewers can look out for references to actual heroes from the Muggle world. Scroll on to see the stars woven into the Wizarding World. In a poster on Diagon Alley, a Dolly Parton gig is advertised. A bust of David Bowie is on display in the Hogwarts library. “Tim Curry Live On Stage — December 21, 1992,” reads a poster on Diagon Alley. Diana appears on the front of a newspaper as Rubeus Hagrid and Harry Potter ride the London Underground. Eagle-eyed viewers will spot BBC journalist Nick Robinson presenting a news bulletin in the Harry Potter series. If you don’t recognize him, it’s because his character has rather more hair. Prince is another live act advertised on Diagon Alley. “Limited tickets available — exclusive show!” reads the poster. The French peasant girl turned military leader is depicted in Hogwarts. Get our Breaking News Alerts and Keep your inbox happy. Deadline is a part of PMX Global, LLC, a subsidiary of Penske Media Corporation. © 2026 Deadline Hollywood, LLC. All rights reserved."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פורסם 26.12 לפי Deadline"
   },
   {
    "cluster": "snape-introduction",
    "found": "2026-12-26T15:52+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7996,7 +8007,9 @@
      "excerpt": "SPOILER ALERT! This post contains details from the first two episodes of HBO ‘s Harry Potter and the Philosopher’s Stone. Harry Potter and the Philosopher’s Stone takes its time getting viewers to Hogwarts School of Witchcraft and Wizardry, which delays the introduction of some major characters, including Paapa Essideu’s Professor Severus Snape. After a unique opening, the first episode unfolds largely in line with the first 20 minutes of the film and the first five chapters of the book, meaning that it ends with Harry (played in this adaptation by Dominic McLaughlin) and Hagrid (Nick Frost) arriving at Diagon Alley. Harry and his fellow classmates don’t arrive at Hogwarts until the last third of the second episode, which does not leave much time for interactions inside the castle. Related Stories News J.K. Rowling Responds To Comments About HBO's Harry Potter Series Cast News 'Harry Potter': What The Critics Are Saying About HBO's Big-Budget TV Adaptation Of J. K. Rowling's Book Series After the sorting hat sequence, Harry and the rest of the students have sat down for their feast with the teachers seated at the head of the Great Hall. Everyone is there except for Essiedu’s Snape. As he enters the hall and approaches the table, he catches Harry’s eye. Watch on Deadline Those who are familiar with the franchise will already know what happens next, as it plays out almost identically to the film and the book. As Snape approaches the table and makes eye contact with Harry, the young wizard feels a shooting pain run through his head, which he blames on the Potionsmaster, paying no mind to the man beside him — Professor Quirinus Quirrell (played by Luke Thallon). Essiedu has big shoes to fill playing Snape in the television show, stepping into the shoes of Alan Rickman, who played the professor to great acclaim in the movies. In a recent interview, the actor told Deadline that he has been reading Madly, Deeply: The Alan Rickman Diaries during production on Season 2 of Ha"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "הכניסה של סנייפ כבר בסיכום הפרק",
+   "same_as": "סיכום פרק 2 של הארי פוטר: עם ספוילרים או בלי, אתם בוחרים"
   }
  ],
  "dropped": [
