@@ -1,237 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "wizarding-world-1991",
-   "found": "2026-12-24T00:46+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 0,
-    "interesting": 1
-   },
-   "why": "סקירה היסטורית-עלילתית על מצב עולם הקוסמים בשנת 1991 לקראת נאמנות הסדרה לספרים.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "wizarding-world-1991",
-    "title": "סדרת הארי פוטר של HBO תשחזר את עולם הקסמים של שנת 1991",
-    "sum": "סדרת הטלוויזיה החדשה של HBO תישאר נאמנה לספרים ותחזיר את הצופים אל שנת 1991, השנה שבה החל הארי פוטר את לימודיו בהוגוורטס. בעוד הסרטים בחרו בעיצוב מודרני יותר, ההפקה החדשה תשלב אופנה וטרנדים אותנטיים מאותה תקופה. באותה עת, עולם הקסמים התאושש זה עשור מעלייתו הראשונה של ולדמורט, כאשר אלבוס דמבלדור כיהן כמנהל בית הספר וקורנליוס פאדג' כשר הקסמים.",
-    "ticker": "סדרת הארי פוטר של HBO תציג את עולם הקסמים כפי שהיה ב-1991",
-    "primary": "https://gamerant.com/harry-potter-wizarding-world-1991/",
-    "check": "לוודא את נתוני הרקע ההיסטוריים של עולם הקסמים בשנת 1991 לפי המקור."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "GameRant",
-     "url": "https://gamerant.com/harry-potter-wizarding-world-1991/",
-     "title": "Harry Potter: Everything Happening in the Wizarding World in 1991",
-     "published": "2026-12-23T21:13+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "While Harry Potter technically starts in 1981 on Halloween with the downfall of Lord Voldemort and subsequent wizarding celebrations, the story quickly jumps to Harry's perspective in 1991, the year he began his new life at Hogwarts. While the movies opted for a contemporary 2000s setting, the HBO series will be sticking to the books and transporting us all back to 1991 with authentic fashion and trends. Before jumping into this new adaptation or delving back into the Harry Potter books , it can be a good idea to learn about the state of the Wizarding World in 1991 , while also taking a glance at the Muggle world of 1991. In 1991, the Wizarding World was a decade past Lord Voldemort's first reign of terror , and normality had been restored for the most part. Cornelius Fudge was a year into his tenure as Minister for Magic, having taken over from Millicent Bagnold in 1990. While Barty Crouch Senior had previously been tipped for the top job, the events surrounding his son had halted his ambitions in the Ministry. At Hogwarts, Albus Dumbledore was the headmaster, as he had been for decades. The only known addition to the teaching faculty was Quirinus Quirrell , newly appointed as Defence Against the Dark Arts professor after a year's sabbatical exploring the wider magical world. It's theorized that he may have taught a different subject before his travels, as the staff and older pupils are familiar with him. Meanwhile, Nymphadora Tonks and Charlie Weasley had recently graduated from Hogwarts . In the 1990-1991 Hogwarts Quidditch Cup, Gryffindor had been flattened by Slytherin , with Oliver Wood and the Weasley twins on the team, while Alicia Spinnet had only been a reserve. 1991 is 101 years after the start of Hogwarts Legacy in 1890 . Unlike the movies, HBO's Harry Potter is firmly set in the 1990's, and those who lived through that decade will recognize cars, clothing, and technology from the era . However, aside from the fashion, what was happening in the Muggle wo"
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
-  },
-  {
-   "cluster": "philosophers-vs-sorcerers-stone",
-   "found": "2026-12-24T00:46+00:00",
-   "status": "skipped",
-   "level": "דואר",
-   "scores": {
-    "new": 1,
-    "important": 0,
-    "interesting": 1
-   },
-   "why": "סקירה על ההיסטוריה מאחורי שינוי שם הספר בארצות הברית.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "philosophers-vs-sorcerers-stone",
-    "title": "ג'יי קיי רולינג הודתה: מתחרטת על שם הספר הראשון בארצות הברית",
-    "sum": "הסופרת ג'יי קיי רולינג חשפה בעבר כי היא מצטערת על הסכמתה לשנות את שם הספר הראשון ל\"אבן הקוסמים\" בארצות הברית. ההוצאה האמריקאית Scholastic דרשה את השינוי בספטמבר 1998 כדי להבהיר לילדים שהעלילה עוסקת בקסמים. העורך האמריקאי ארתור א. לוין הסביר ב-2007 כי השם הבריטי המקורי \"אבן החכמים\" עלול היה לבלבל קוראים ולגרום להם לחשוב שמדובר בספר פילוסופיה. לוין עצמו הציע תחילה לקרוא לספר \"הארי פוטר ובית הספר לקסמים\", אך רולינג הציעה את השם החלופי שנבחר בסוף.",
-    "ticker": "רולינג חושפת למה שונה שם הספר הראשון בארה\"ב לאבן הקוסמים",
-    "primary": "https://startefacts.com/news/why-harry-potter-philosophers-stone-is-called-sorcerers-stone",
-    "check": "לאמת את נסיבות מתן השם ואת תאריך ההצהרה של העורך ארתור א. לוין."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Startefacts",
-     "url": "https://startefacts.com/news/why-harry-potter-philosophers-stone-is-called-sorcerers-stone",
-     "title": "Why is Harry Potter and the Philosopher's Stone called Sorcerer's Stone? Rowling later admitted, 'I wish I hadn't agreed'",
-     "published": "2026-12-23T20:43+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Two American editions of the first Harry Potter book have the same publisher, the same illustrator and even the same painting of the Hogwarts Express on the cover. They can't agree on the title. Harry Potter and the Philosopher's Stone became Harry Potter and the Sorcerer's Stone in the U.S. because Scholastic wanted kids to know at a glance that the book was about magic. J.K. Rowling suggested \"Sorcerer's Stone\" herself. Her American editor, Arthur A. Levine, told The Leaky Cauldron in 2007 that people who'd heard the British title and then read the book kept telling him they'd expected something quite different. \"If you think about marketing a book, it is possible that someone hears 'Philosopher's Stone' and thinks it's a book about philosophy.\" A philosopher's stone was already a perfectly good magical object long before Harry got his Hogwarts letter. Alchemists believed it could turn base metals into gold and produce an elixir of life. Rowling gave her stone both jobs. Levine was happy to leave the stone off the cover altogether. He proposed Harry Potter and the School of Magic . Rowling countered with Sorcerer's Stone, and Scholastic published it in September 1998, a year after Bloomsbury published the British original. The closest thing to Levine's first choice turned up in France. The French edition that same year was called Harry Potter à l'école des sorciers , or Harry Potter at the School of Wizards . In a 1999 Barnes & Noble interview, Rowling recalled trying out several titles with Levine. \"He wanted something more suggestive of magic in the title, so we tried a few alternatives and my favorite was 'sorcerer's stone.'\" Two years later, a reader in a BBC Red Nose Day chat asked whether the change bothered her. \"To be honest, I wish I hadn't agreed now, but it was my first book...\" She was so grateful to have a book deal, she explained, that she wanted to keep her publishers happy. The key word in that 1999 answer is alternatives. She'd picked her favorite"
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
-  },
-  {
-   "cluster": "ynet-magic-remבns",
-   "found": "2026-12-24T00:46+00:00",
-   "status": "skipped",
-   "level": "דואר",
-   "scores": {
-    "new": 1,
-    "important": 0,
-    "interesting": 1
-   },
-   "why": "כותרת קצרה מ-YNET ללא תוכן משמעותי חדש.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "ynet-magic-remבns",
-    "title": "לפי דיווח ב-YNET: התייחסות לעולם הקסמים של הארי פוטר",
-    "sum": "אתר YNET פרסם כתבה תחת הכותרת \"הקסם שנשאר\" העוסקת בעולם הקסמים של הארי פוטר. מעריצים סקרנים עשויים למצוא עניין בבחינת האופן שבו המורשת של הסדרה ממשיכה להעסיק את התקשורת הישראלית לקראת הפקת סדרת הטלוויזיה של HBO. נכון לע강ה, הטקסט המלא אינו מפרט מעבר לכך.",
-    "ticker": "כתבה ב-YNET בוחנת את הקסם שנותר סביב עולם הארי פוטר",
-    "primary": "https://www.ynet.co.il/yedioth/article/yokra14999917",
-    "check": "לוודא אם פורסם תוכן נוסף בכתבה זו שטרם הוזן למערכת."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "YNET",
-     "url": "https://www.ynet.co.il/yedioth/article/yokra14999917",
-     "title": "הקסם שנשאר",
-     "published": "2026-12-23T22:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "א",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "דרגת דואר: סחורה/דעה/מקור ג, נבדק לפי הקטע והכותרת, בלי עובדה חדשה על הסדרה"
-  },
-  {
-   "cluster": "series-vs-movies-differences",
-   "found": "2026-12-24T07:50+00:00",
-   "status": "dup",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 1
-   },
-   "why": "סקירה מפורטת של הבדלים מהספרים והסרטים כולל אזכור פיבס ופרטי העיבוד.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "series-vs-movies-differences",
-    "title": "שני הפרקים הראשונים בסדרת הפנטזיה של HBO יעלו ב-25 בדצמבר 2026",
-    "sum": "סדרת הטלוויזיה החדשה של HBO תציג את אותו הסיפור של הסרטים אך עם צוות שחקנים חדש ויותר זמן מסך. העונה הראשונה תכלול שמונה פרקים, והיא מתחילה מחדש מההתחלה מבלי להמשיך את הסרטים הקודמים. הטריילרים חושפים בין היתר את הופעתו של הפולטרגייסט פיבס, שסצנות שלו הושמטו מהסרט ב-2001. כמו כן, מצנפת המיון מדברת דרך קרע ליד השוליים בדיוק כפי מתואר בספר.",
-    "ticker": "שני הפרקים הראשונים של סדרת HBO יעלו בשידור מיוחד ב-25 בדצמבר 2026",
-    "primary": "https://adigitalboom.com/culture/harry-potter-series-vs-movies/",
-    "check": "לוודא את שמות הדמויות המדויקים לפי התרגום של גילי בר-הלל ואת זמני השידור הרשמיים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Digital Boom",
-     "url": "https://adigitalboom.com/culture/harry-potter-series-vs-movies/",
-     "title": "Harry Potter Series vs. the Movies: What Is Different",
-     "published": "2026-12-24T04:55+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "HBO’s Harry Potter series tells the same story as the movies with a new cast and more time: eight episodes for the first book, against one film of 152 minutes. It starts over from the beginning and does not continue the films. The first two episodes arrive on Friday, December 25, 2026, at 3 a.m. ET. Until then, the differences below are the ones the trailers and the makers have shown, so there are no episode spoilers here. The title may catch you out when you search. The show keeps the original British name even in the US, where the book and the film say Sorcerer’s Stone. Peeves is the big one. Rik Mayall was cast as the poltergeist for the 2001 film, but his scenes were cut and never released . This time he is in the final trailer. HarryPotter.com’s breakdown of the September teaser picks out more moments from the book: The Sorting Hat follows the page too. It talks through a rip near the brim, the way the book describes it. A few scenes come from neither the films nor the book. We see Hermione walk through the Hogwarts Express before she meets Harry and Ron, and the two boys have a pillow fight in their dormitory. McGonagall gives Harry advice in a private meeting, and she and Dumbledore talk about how to prepare the students. You also get inside the Burrow early. Ron’s school letter arrives at the Weasleys’, in a house that the books don’t mention until nearly a year later. Yes, and fans noticed. When HBO released a clip of the welcome feast, some complained that the Great Hall is dimmer and less colorful than in the first film, TVLine reported . Others disliked the way the food pops up from under the table. HarryPotter.com had already called the feast’s roast dinner accurate to the book, in September. Mylod says the show was built by hand, with no AI. Warwick Davis is, as Professor Flitwick again. Behind the camera, David Heyman produced all eight films and is an executive producer here. The show also shoots at Leavesden, the studio outside London where the film"
-    }
-   ],
-   "embeds": [],
-   "same_as": "הבמאי מארק מיילוד: \"אנחנו לא מנסים להחליף את הסרטים\"",
-   "note": "מדריך הבדלים מאתר דרגה ג; פיבס ומצנפת המיון כבר באתר, אין עובדה חדשה.",
-   "opened": "excerpt"
-  },
-  {
-   "cluster": "release-schedule-time",
-   "found": "2026-12-24T07:50+00:00",
-   "status": "dup",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 1
-   },
-   "why": "פירוט מדויק של שעות שידור גלובליות, פלטפורמות ומבנה הפרקים.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "release-schedule-time",
-    "title": "העונה הראשונה של הארי פוטר תעלה בבכורה עולמית ב-25 בדצמבר 2026",
-    "sum": "חברת HBO תשיק את סדרת הטלוויזיה החדשה ב-25 בדצמבר 2026 עם שני פרקים ראשונים בשידור בינלאומי. העונה הראשונה, המבוססת על הספר הראשון, תכלול שמונה פרקים שיופצו לאחר מכן מדי שבוע. הפרקים יעלו בשעה 3:00 לפנות בוקר לפי שעון החוף המזרחי בארצות הברית וישודרו בערוץ HBO ובשירות הסטרימינג HBO Max. הפורמט הטלוויזיוני יאפשר לצוות היצירתי להציג את הדמויות והמיקומים מתוך הספר לעומת הסרטים.",
-    "ticker": "הסדרה תעלה ב-HBO Max ב-25 בדצמבר ותמשיך עם פרקים שבועיים",
-    "primary": "https://marketingtrending.asoworld.com/en/discover/hbo-s-harry-potter-series-to-premiere-on-december-25-with-two-episodes/",
-    "check": "לוודא את שעת ההשקה המדויקת בישראל לפי שעון ה-GMT שצוין."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Forbes",
-     "url": "https://www.forbes.com/sites/erikkain/2026/12/23/harry-potter-hbo-max-release-date-time-episode-schedule/",
-     "title": "‘Harry Potter’ Season 1 Premiere Release Time: Here’s When The New Show Comes Out On HBO Max",
-     "published": "2026-12-23T23:29+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": ""
-    },
-    {
-     "name": "FandomWire",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yNVJUWjVxMGZFeHg4eEk4WDlfaWo3WVRfTlpkRmtKOTJtVmxTLVFwSk9ZT01tNXJ1cHp1NzdXdzNNMmVXYzNtMEFFUHJpcjRVeDgxSktVZmdtUTFicG1PSzZ5Wl8wbjZVaURGaktQa0lRZmRkODl5eFRB?oc=5",
-     "title": "Harry Potter Season 1 Release Schedule: When Do New Episodes Come Out on HBO Max?",
-     "published": "2026-12-24T04:36+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    },
-    {
-     "name": "ASO World",
-     "url": "https://marketingtrending.asoworld.com/en/discover/hbo-s-harry-potter-series-to-premiere-on-december-25-with-two-episodes/",
-     "title": "HBO Harry Potter Series Premieres December 25, 2026: Cast, Episodes & Trailer",
-     "published": "2026-12-24T04:03+00:00",
-     "via": "גוגל חדשות",
-     "primary": true,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "HBO’s new Harry Potter television series is set to make its global debut on December 25, 2026, bringing audiences back to the Wizarding World just in time for Christmas. The first season, officially titled Harry Potter and the Philosopher’s Stone , will launch with two episodes on Christmas Day, followed by weekly releases. The eight-episode series is a new television adaptation of J.K. Rowling’s first Harry Potter novel. It introduces a new cast as Harry, Hermione and Ron begin their journey at Hogwarts School of Witchcraft and Wizardry. The premiere is scheduled for 12:00 a.m. PT / 3:00 a.m. ET / 8:00 a.m. GMT on December 25. The series will air on HBO and stream on HBO Max in markets where the service is available. The first season follows the story of Harry Potter, a boy who has grown up believing he is an ordinary child. His life changes when he receives a letter inviting him to attend Hogwarts, where he discovers his magical abilities and begins to uncover the secrets surrounding his past. Unlike the original film adaptation, the television format gives the creative team more room to explore the characters, locations and smaller storylines from the book. In a behind-the-scenes feature released ahead of the premiere, showrunner Francesca Gardiner and director Mark Mylod discussed their approach to bringing the story to television. Gardiner said the longer format allows the series to spend more time with the characters and explore details that could not receive as much attention in the films. The production has also placed an emphasis on building an immersive version of the Wizarding World. The Hogwarts Express, for example, was brought to life with a functioning train, while the creative team developed more than 100 distinct wand movements for different spells and magical actions. The new series features a largely new generation of actors in the central roles. The adult cast includes several familiar names. John Lithgow plays Albus Dumbledore, Janet McTeer take"
-    },
-    {
-     "name": "MEAWW",
-     "url": "https://meaww.com/when-is-harry-potter-coming-out-on-hbo-reboot-how-many-episodes-harry-potter-and-the-philosophers-stone-release-date-plot-cast-arabella-stanton-dominic-mclaughlin",
-     "title": "‘Harry Potter and the Philosopher’s Stone’: Release date, time, plot and everything to know about HBO’s series",
-     "published": "2026-12-24T03:35+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "This Christmas couldn't be more exciting for ‘ Harry Potter ’ fans, as HBO is bringing the magical world back with a new series based on J.K. Rowling 's beloved books. Fans may remember that the seven novels were adapted into eight movies, with the final film, ‘Harry Potter and the Deathly Hallows’, split into two parts. But this time, HBO is taking a different route. Developed by Francesca Gardiner, the reboot plans to adapt each book across a separate season, starting with ‘Harry Potter and the Philosopher's Stone’ (Season 1), which is premiering soon. So, it's time to return to Hogwarts! Here's everything viewers need to know. HBO’s ‘ Harry Potter and the Philosopher’s Stone ’ premieres in the US on Friday, December 25, with its first two episodes dropping at 3:00 a.m. ET (12:00 a.m. PT) on HBO and HBO Max . After the two-episode premiere, the series will follow a weekly release schedule, with new episodes airing every Sunday from January 3 through February 7 at 8:00 p.m. ET/PT. According to Warner Bros. , the official Season 1 logline reads: “There is nothing special about Harry Potter - or so his Aunt Petunia tells him. But when a mysterious letter of admission to Hogwarts School of Witchcraft and Wizardry arrives, it opens the door to a hidden world of magic, friendship and adventure. Yet behind Hogwarts’ enchanted walls lie dark secrets. Harry must find the courage to prove himself against the darkest wizard of all.” ‘Harry Potter and the Philosopher’s Stone’ cast is quite a long list. Season 1 stars Dominic McLaughlin as Harry Potter, Arabella Stanton as Hermione Granger, Alastair Stout as Ron Weasley, John Lithgow as Albus Dumbledore, Janet McTeer as Minerva McGonagall, Paapa Essiedu as Severus Snape, Nick Frost as Rubeus Hagrid, Rory Wilmot as Neville Longbottom, Lox Pratt as Draco Malfoy, Leo Earley as Seamus Finnigan, Elijah Oshin as Dean Thomas, Tristan Harland as Fred Weasley, Gabriel Harland as George Weasley, Ruari Spooner as Percy Weasley, Alessia L"
-    }
-   ],
-   "embeds": [
-    {
-     "platform": "יוטיוב",
-     "url": "https://www.youtube.com/embed/5wUzpKCAD6k",
-     "text": ""
-    }
-   ],
-   "same_as": "כמה זמן לפנות ביום שישי? שני הפרקים הראשונים: שעתיים ושמונה דקות",
-   "note": "מועד ושעת הבכורה (25.12, 10:00 בישראל), 8 פרקים ושבועי – כבר באתר.",
-   "opened": "excerpt"
-  },
-  {
    "cluster": "hbo-budget-and-strategy",
    "found": "2026-12-24T07:50+00:00",
    "status": "dup",
@@ -8176,184 +7945,189 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "vernon-dursley-actor",
+   "found": "2026-12-26T20:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "כתבת פרופיל על השחקן המגלם את ורנון דרסלי ופרויקטים נוספים שלו.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "vernon-dursley-actor",
+    "title": "דניאל ריגבי מגלם את ורנון דרסלי בסדרה של HBO",
+    "sum": "השחקן הבריטי דניאל ריגבי מגלם את דמותו של ורנון דרסלי בסדרת \"הארי פוטר\" החדשה של HBO, כך לפי דיווח באתר TVLine. מעריצי הספר הראשון יזהו את ורנון כמנהל חברת המקדחות והמוגל העקשן שנאבק במכתבי הקבלה להוגוורטס שמציפים את ביתו. ריגבי מגיע לעולם הקסמים במקביל להשתתפותו בשנת 2026 בסדרה \"בלייד ראנר 2099\" ובסרט \"Cold Storage\". בעבר השתתף גם בהפקות כמו \"נל העריקה\" ו-\"After Ever After\".",
+    "ticker": "לפי דיווח ב-TVLine, דניאל ריגבי מגלם את ורנון דרסלי בסדרת \"הארי פוטר\" של HBO",
+    "primary": "",
+    "check": "לאמת מול HBO או סוכנות השחקן האם ליהוקו של דניאל ריגבי לתפקיד ורנון דרסלי הוכרז רשמית."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "TVLine",
+     "url": "https://www.tvline.com/2340794/vernon-dursley-harry-potter-hbo-series-actor-daniel-rigby/",
+     "title": "Why Vernon Dursley From HBO's Harry Potter Looks So Familiar",
+     "published": "2026-12-26T14:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": "When we meet Vernon Dursley in the first few chapters of \"Harry Potter and the Sorcerer's Stone,\" the drill company director is having a terrible time. Those infernal letters inviting his nephew Harry to attend wizard school just won't stop flooding his house. In real life, however, Daniel Rigby — who plays Vernon in HBO's new \"Harry Potter\" series — is on a great run. \"Harry Potter\" isn't the only major franchise Rigby appears in in 2026. Fans of Prime Video's \"Blade Runner 2099\" will recognize the British comedian as Felix, the replicant assistant chief of the LAPD. In February, he also appeared in Jonny Campbell's sci-fi flick \"Cold Storage\" alongside Joe Keery and Liam Neeson. Rigby brushed up against on-screen magic before he was cast as the Wizarding World's most disagreeable Muggle. He appeared on two episodes of the Disney+ series \"Renegade Nell,\" which follows a young woman (Louisa Harland) who gains superhuman powers from a sprite (Nick Mohammed). He also starred in two installments of the Sky Original TV specials \"After Ever After,\" which checked in on fairy tale characters after their happy endings. Some other titles you may recognize Rigby from include \"Eric & Ernie,\" \"Summerwater,\" \"The Witchfinder,\" and \"Landscapers.\" Before landing the role of Vernon Dursley, Daniel Rigby was perhaps best known for his portrayal of Eric Morecambe — one half of the acclaimed British comedy duo Morecambe and Wise — in the 2011 BBC biopic \"Eric & Ernie.\" Rigby won a BAFTA TV Award for his performance, beating out the likes of Matt Smith (\"Doctor Who\"), Benedict Cumberbatch (\"Sherlock\"), and Jim Broadbent (\"Any Human Heart\") for the honor. \"The most daunting thing about the job was the weight of expectation,\" Rigby told the BBC after his win. \"So many people held Morecambe and Wise with such great love because they associated them with family and Christmas. The pressure was immense.\" The same thing can be said of \"Harry Potter,\" which debuts on Christmas Day . Still, Rig"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "fred-george-casting",
+   "found": "2026-12-26T20:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "חשיפת השחקנים התאומים שיגלמו את פרד וג'ורג' ויזלי.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "fred-george-casting",
+    "title": "דיווח: התאומים טריסטן וגבריאל הרלנד יגלמו את פרד וג'ורג'",
+    "sum": "התאומים טריסטן וגבריאל הרלנד יגלמו את האחים פרד וג'ורג' ויזלי בסדרה של HBO, לפי דיווח באתר Nacionale. עבור קהל המעריצים, הבחירה בשני אחים תאומים במציאות מחזירה למסך את צמד המתיחות האהוב של בית גריפינדור. בשלב זה טרם פורסמו פרטים נוספים על אודות ליהוקם או ניסיונם המקצועי.",
+    "ticker": "לפי דיווח ב-Nacionale, התאומים טריסטן וגבריאל הרלנד לוהקו לתפקידי פרד וג'ורג'",
+    "primary": "",
+    "check": "לוודא האם קיים אישור רשמי מטעם HBO או הפקת הסדרה לליהוקם של טריסטן וגבריאל הרלנד."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-plays-fred-and-george-weasley-hbo-harry-potter-harland-twins-weasley-family-cast",
+     "title": "Who plays Fred and George in HBO's Harry Potter? Real-life twins Tristan and Gabriel Harland",
+     "published": "2026-12-26T17:40+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": ""
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "lithgow-dumbledore-voice",
+   "found": "2026-12-26T20:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ראיון בלעדי עם ג'ון לית'גו על עיצוב הקול של דמבלדור.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "lithgow-dumbledore-voice",
+    "title": "ג'ון לית'גו מסביר איך פיצח את הקול של דמבלדור בסדרה",
+    "sum": "השחקן ג'ון לית'גו הסביר כיצד עיצב ופיצח את קולו של אלבוס דמבלדור לקראת השתתפותו בסדרה של HBO, בריאיון בלעדי לאתר People. עיצוב קולו של מנהל הוגוורטס נחשב לפרט מסקרן במיוחד עבור מעריצים העוקבים אחר אופן בניית הדמות האהובה והמורכבת. הדברים מעניקים מבט ראשון לתהליך העבודה של השחקן הוותיק לקראת כניסתו לנעליו של הקוסם הדגול.",
+    "ticker": "ג'ון לית'גו חשף בריאיון ל-People כיצד עיצב את קולו של אלבוס דמבלדור בסדרה",
+    "primary": "https://people.com/john-lithgow-explains-dumbledore-voice-harry-potter-series-exclusive-12402760",
+    "check": "לפתוח את הריאיון הבלעדי ב-People ולוודא את הציטוטים המדויקים של לית'גו על אודות העבודה הקולית."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "People.com",
+     "url": "https://people.com/john-lithgow-explains-dumbledore-voice-harry-potter-series-exclusive-12402760",
+     "title": "How John Lithgow Mastered Dumbledore’s Voice in New ‘Harry Potter’ Series (Exclusive)",
+     "published": "2026-12-26T14:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": ""
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "frost-hagrid-prep",
+   "found": "2026-12-26T20:41+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "פרט טרי ומעניין על ההכנה של ניק פרוסט לתפקיד האגריד.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "frost-hagrid-prep",
+    "title": "ניק פרוסט כתב \"האגריד\" 8,000 פעמים עד שזכה בתפקיד",
+    "sum": "השחקן ניק פרוסט סיפר כי כתב את המילה \"האגריד\" 8,000 פעמים כדי לזמן לעצמו את התפקיד בסדרת הטלוויזיה של HBO, לפי דיווח ב-Detroit Free Press. עבור המעריצים שמצפים לשובו של שומר הקרקעות החם של הוגוורטס, מדובר בהמחשה מובהקת למחויבותו הגדולה לדמות עוד טרם הליהוק. פרוסט עתיד להיכנס לדמותו של רובאוס האגריד בעיבוד הטלוויזיוני החדש.",
+    "ticker": "לפי Detroit Free Press, ניק פרוסט כתב את השם \"האגריד\" 8,000 פעמים כדי לזמן את התפקיד",
+    "primary": "",
+    "check": "לאמת את מקור הציטוט של ניק פרוסט ב-Detroit Free Press וההקשר המדויק שבו הדברים נאמרו."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Detroit Free Press",
+     "url": "https://www.freep.com/story/entertainment/tv-streaming/2026/12/26/nick-frost-manifested-hagrid-role-new-hbo-harry-potter-series/93199734007/",
+     "title": "Nick Frost wrote down 'Hagrid' 8,000 times before landing 'Harry Potter' TV role",
+     "published": "2026-12-26T13:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": ""
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "celebrity-wizards-cameo",
+   "found": "2026-12-26T20:41+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "חשיפה מרעישה על הופעתם של דייוויד בואי, דולי פרטון ופרינס כקוסמים בסדרה.",
+   "spoiler": true,
+   "draft": {
+    "cluster": "celebrity-wizards-cameo",
+    "title": "דייוויד בואי, פרינס ודולי פרטון ישולבו כקוסמים בסדרה של HBO",
+    "sum": "סדרת \"הארי פוטר\" של HBO תציג אזכורים לכך שאגדות המוזיקה דייוויד בואי, פרינס ודולי פרטון היו למעשה קוסמים ומכשפות, לפי דיווח ב-TVLine המסתמך על וראייטי. עזבונותיהם של האמנים אישרו את המהלך, שנועד לחבר את עולם הקוסמים לתרבות הפופולרית של העולם האמיתי. במסגרת זו יוצב פסל של בואי בספריית הוגוורטס לצד ז'אן ד'ארק, ובסמטת דיאגון ייתלו בעונה השנייה כרזות להופעה של פרינס מחוץ לבנק גרינגוטס. הסדרה צפויה לעלות לשידור ב-HBO וב-HBO Max בחג המולד של שנת 2026.",
+    "ticker": "דיווח: סדרת \"הארי פוטר\" תחשוף כי דייוויד בואי, פרינס ודולי פרטון היו קוסמים",
+    "primary": "",
+    "check": "לאמת מול הדיווח המקורי של Variety את עניין אישור העזבונות ופרטי האזכורים המתוכננים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "TVLine",
+     "url": "https://www.tvline.com/2352503/hbo-harry-potter-reveal-dolly-parton-prince-david-bowie-wizards/",
+     "title": "HBO's Harry Potter Series Reveals Prince, Dolly Parton And Other Celebrities Are Wizards",
+     "published": "2026-12-25T22:12+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": "It's been revealed that HBO's \"Harry Potter\" series is going to make references to real-world pop culture, with the show set to reveal that at least three late musical legends were actually wizards and witches. According to Variety , Dolly Parton, David Bowie, and Prince will each receive references in the new show that portray them as secret members of the Wizarding World, with their respective estates having given their blessing. The in-depth report from the Hollywood trade states that a bust of Bowie will be on display in the new version of the Hogwarts library, right next to one of Joan of Arc. It also mentions that posters advertising a Prince gig in Diagon Alley will be visible outside Gringotts, the wizarding bank, in Season 2 of the series, which is already in production. The specifics of Parton's reference were not mentioned, so viewers will no-doubt be on the lookout for it when the show debuts on HBO and HBO Max on Christmas Day, 2026 . These are just some of the changes the Harry Potter series will make , particularly regarding approaching the books in a more grounded fashion and folding real cultural figures and events into the world of the show. For example, a Nirvana tour poster will be visible near the Leaky Cauldron at one stage, and, in perhaps the strangest real-world nod of the bunch, Harry's uncle, Vernon Dursley (Daniel Rigby), will be shown reading the British newspaper The Daily Mail while on the toilet. While their larger-than-life musical reputations were certainly earned, Prince, Dolly Parton, and David Bowie were also known to have some fun by portraying themselves as unorthodox, pseudo-magical characters on the screen. Bowie had the most examples over his career, with film roles like the extraterrestrial Thomas Jerome Newton in \"The Man Who Fell to Earth,\" the Goblin King Jareth in \"Labyrinth,\" and a sorcerer-scientist version of Nikola Tesla in Christopher Nolan's \"The Prestige.\" Bowie would also perform in his alien rock star persona Z"
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "Young Washington | Audience Reviews",
-   "source": "Rotten Tomatoes",
-   "why": "לא קשור לסדרה של HBO."
-  },
-  {
-   "title": "Why is HBO remaking Harry Potter as a TV series? A decade-long bet on one book per season",
-   "source": "Nacionale",
-   "why": "סיפור ישן שכבר דווח על ההחלטה לעבד ספר בכל עונה."
-  },
-  {
-   "title": "Does Cliff Booth die at the end of The Further Mis-Adventures of Cliff Booth? The ending explained",
-   "source": "Nacionale",
-   "why": "לא קשור להארי פוטר."
-  },
-  {
-   "title": "Meet Paapa Essiedu, who plays Severus Snape in HBO’s Harry Potter series",
-   "source": "South China Morning Post",
-   "why": "סיפור ישן שחזר לסבב על פאפא אסידו ומכתב התמיכה בטרנסג'נדרים."
-  },
-  {
-   "title": "The Harry Potter obsession is back, and so is the merchandise",
-   "source": "The Star Press",
-   "why": "כתבת שגרת מוצרים כללית ללא חדשות."
-  },
-  {
-   "title": "Who is Bel Powley? The Morning Show actor plays Aunt Petunia in HBO's Harry Potter",
-   "source": "Nacionale",
-   "why": "פרופיל שחקנית ישן שפורסם כבר."
-  },
-  {
-   "title": "Who plays Harry Potter in the HBO series? Dominic McLaughlin, a Scottish actor cast at 11",
-   "source": "Nacionale",
-   "why": "כתבת פרופיל ישנה על הליהוק של מקלאפלין."
-  },
-  {
-   "title": "Harry Potter TV series review: What the new Harry Potter HBO series promises that the films couldn't deliver",
-   "source": "The Economic Times",
-   "why": "כתבה של The Economic Times המכילה פרסומת ואייטמים שאינם קשורים להארי פוטר."
-  },
-  {
-   "title": "Werwulf First Reviews: A Dark, Twisted, Grimy Tale That Will Push Your Buttons",
-   "source": "Rotten Tomatoes",
-   "why": "עוסק בסרט אחר לגמרי (Werwulf של רוברט אגרס) ואינו קשור להארי פוטר."
-  },
-  {
-   "title": "Harry Potter And The Philosopher's Stone Weeks Ahead Trailer Released As First Reviews Finally Drop",
-   "source": "SFFGazette.com",
-   "why": "חזרה על ידיעה קודמת שכבר טופלה בדסק לגבי שחרור טריילר וביקורות."
-  },
-  {
-   "title": "Where was HBO's Harry Potter series filmed? Leavesden studios, plus villages and coves across England",
-   "source": "Nacionale",
-   "why": "מידע שכבר פורסם ודווח בהרחבה על אתרי הצילום של הסדרה."
-  },
-  {
-   "title": "Is there a Cliff Booth book? Tarantino's novel The Adventures of Cliff Booth is already out",
-   "source": "Nacionale",
-   "why": "עוסק בספר של קוונטין טרנטינו ואינו קשור להארי פוטר."
-  },
-  {
-   "title": "HBO’s ‘Harry Potter’ cast: Meet the new Harry, Ron, Hermione, and more",
-   "source": "Entertainment Weekly",
-   "why": "מדריך ליהוק שכבר הוצג ודווח באתר מזמן."
-  },
-  {
-   "title": "‘Harry Potter’ Season 1 Release Schedule: When Do New Episodes of the HBO Series Come Out?",
-   "source": "People.com",
-   "why": "מידע על לוח השידורים שכבר פורסם ומופיע באתר."
-  },
-  {
-   "title": "Who plays Vernon Dursley in HBO's Harry Potter? Daniel Rigby, the BAFTA winner from Black Mirror",
-   "source": "Nacionale",
-   "why": "מידע על השחקן דניאל ריגבי בתפקיד ורנון דורסלי שכבר פורסם."
-  },
-  {
-   "title": "The ‘Harry Potter’ HBO series is finally here: Where to stream the first two episodes now",
-   "source": "NJ.com",
-   "why": "הפניה לצפייה בפרקים שכבר דווחה וקיימת באתר."
-  },
-  {
-   "title": "Can you buy HBO's Harry Potter series without HBO Max? Not yet, so here's the cheapest way to watch it",
-   "source": "Nacionale",
-   "why": "מידע על אפשרויות רכישת סטרימינג שאינו מהווה חדשה מרכזית."
-  },
-  {
-   "title": "Who plays Hermione and Ron in HBO's Harry Potter? Meet Arabella Stanton and Alastair Stout",
-   "source": "Nacionale",
-   "why": "היכרות עם השחקנים שכבר פורסמה וקיימת במערכת."
-  },
-  {
-   "title": "Harry Potter HBO Episode 2 Review - Harry Hates Snape Because He’s Black - YouTube",
-   "source": "Howl.link",
-   "why": "סרטון יוטיוב דל בתוכן או פולמוסי ללא ערך חדשותי."
-  },
-  {
-   "title": "HBO Harry Potter Reviews: Is It Worth Watching? Full Schedule",
-   "source": "USA Herald",
-   "why": "מדריך לוח שידורים כללי ללא מידע חדש."
-  },
-  {
-   "title": "HBO Max Harry Potter series review: first two episodes verdict",
-   "source": "Around Prague",
-   "why": "כותרת כפולה ללא טקסט משמעותי נוסף."
-  },
-  {
-   "title": "Harry Potter on HBO: what critics make of the first two episodes and how the story opens",
-   "source": "Around Prague",
-   "why": "כתבה ממוחזרת או כותרת ריקה מתוכן חדש."
-  },
-  {
-   "title": "‘Harry Potter’ Episode 1 Recap: What Is Diagon Alley?",
-   "source": "Digital Mafia Talkies",
-   "why": "סיכום פרק 1 כבר קיים באתר."
-  },
-  {
-   "title": "HBO’s ‘Harry Potter’ Debuts With A Surprising Rotten Tomatoes Score As The First Reviews Pour In",
-   "source": "Forbes",
-   "why": "כותרת בלבד בלי תוכן חדש מעבר לנתונים הקיימים."
-  },
-  {
-   "title": "Review | My 3 a.m. existential Harry Potter crisis",
-   "source": "The Washington Post",
-   "why": "טור דעה אישי ללא מידע חדש."
-  },
-  {
-   "title": "Harry Potter and the Philosopher’s Stone TV review — diminishing returns",
-   "source": "Financial Times",
-   "why": "ביקורת שלילית שכבר מיוצגת בסיכום המבקרים."
-  },
-  {
-   "title": "Why critics are wrong about the new Harry Potter TV show",
-   "source": "The Daily Telegraph",
-   "why": "כתבת דעה שאינה מוסיפה עובדות חדשות."
-  },
-  {
-   "title": "Critics have weighed in on HBO's new Harry Potter series, and now so has Potter author J.K. Rowling. \n\nRead more below.",
-   "source": "Facebook",
-   "why": "קישור כפול לתגובת רולינג שכבר דווחה."
-  },
-  {
-   "title": "What J.K. Rowling and Critics Say About HBO's 'Harry Potter'",
-   "source": "Tempo.co English",
-   "why": "סיכום חדשותי שכבר טופל."
-  },
-  {
-   "title": "Harry Potter And The Philosopher's Stone Rotten Tomatoes Score Revealed As New Trailer Previews Weeks Ahead",
-   "source": "IMDb",
-   "why": "כותרת שיווקית הממחזרת מידע קיים."
-  },
-  {
-   "title": "HBO's 'Harry Potter and the Philosopher's Stone' Overtakes Almost Entire Film Series With Its Rotten Tomatoes Score",
-   "source": "Parade Magazine",
-   "why": "חזרה על נתוני הציון ברוטן טומטוס."
-  },
-  {
-   "title": "HBO’s ‘Harry Potter’ Official Rotten Tomatoes Score After Debut",
-   "source": "Men's Journal",
-   "why": "חזרה על נתוני הציון ברוטן טומטוס."
-  },
-  {
-   "title": "HBO Harry Potter Reviews: Critics Mostly Cheer Christmas Premiere as Rotten Tomatoes Score Tops Original Film",
-   "source": "International Business Times Australia",
-   "why": "סיכום מבקרים שכבר דווח בהרחבה."
-  },
-  {
-   "title": "HBO's 'Harry Potter' Series Scores 83% on Rotten Tomatoes, Surpassing 7 Films",
-   "source": "AOL.co.uk",
-   "why": "השוואת דירוגים שכבר פורסמה."
-  },
-  {
-   "title": "Harry Potter And The Philosopher's Stone First Reviews Revealed As Epic New Trailer Previews The Weeks Ahead",
-   "source": "IMDb",
-   "why": "כותרת כפולה ללא תוכן חדש."
-  },
   {
    "title": "HBO's Harry Potter Season 1 Beats WB Adaptation With Rotten Tomatoes Score Debut",
    "source": "IMDb",
@@ -8478,8 +8252,183 @@
    "title": "Petunia’s Complex Feelings About Harry",
    "source": "Harry Potter (יוטיוב)",
    "why": "ראיון פודקאסט ישן שכבר דווח באתר."
+  },
+  {
+   "title": "When will HBO release Harry Potter viewership numbers? What to expect for US ratings",
+   "source": "Nacionale",
+   "why": "שאלה כללית על נתוני צפייה בלי לספק נתונים חדשים."
+  },
+  {
+   "title": "9 Magical Harry Potter Filming Locations You Can Visit in Real Life",
+   "source": "Country Living Magazine",
+   "why": "מידע ממוחזר על אתרי צילום שכבר דווח עליהם בהרחבה."
+  },
+  {
+   "title": "JK Rowling criticises Harry Potter movie franchise while celebrating new series",
+   "source": "The Independent",
+   "why": "כבר יש דיווחים רבים על תגובת רולינג ומשפחתה שכבר קיימים באתר."
+  },
+  {
+   "title": "HBO's Harry Potter Series Reveals A New Side Of Hermione The Movies Never Showed",
+   "source": "SlashFilm",
+   "why": "ניתוח שכבר קיים במערכת על ההרחבה בדמותה של הרמיוני."
+  },
+  {
+   "title": "J.K. Rowling on New HBO 'Harry Potter' Series: 'This Time, We Did It Right'",
+   "source": "Complex",
+   "why": "ציטוטים שכבר פורסמו על תגובת רולינג לבכורה."
+  },
+  {
+   "title": "JK Rowling’s silent influence is everywhere in the new Harry Potter",
+   "source": "The Times",
+   "why": "כותרת בלבד ללא תוכן חדש המופיע במערכת."
+  },
+  {
+   "title": "HBO’s ‘Harry Potter’ Series Just Had a Very Big 24 Hours",
+   "source": "Collider",
+   "why": "נתוני 2.7 מיליון הצופים כבר מופיעים באתר."
+  },
+  {
+   "title": "'Harry Potter' episode release schedule: When does episode 3 come out?",
+   "source": "Türkiye Today",
+   "why": "לוח השידורים של הפרקים כבר פורסם וקיים באתר."
+  },
+  {
+   "title": "J.K. Rowling Takes a Swipe at Original 'Harry Potter' Movies While Praising HBO's New Series: 'This Time, We Did It Right'",
+   "source": "Parade Magazine",
+   "why": "חזרה על דברי רולינג שפורסמו בהרחבה."
+  },
+  {
+   "title": "How HBO Began Its Decadelong Adaptation of ‘Harry Potter’",
+   "source": "WSJ",
+   "why": "כתבת רקע כללית שכבר טופלה."
+  },
+  {
+   "title": "Exclusive: The set and production of the new Harry Potter series are nothing short of incredible",
+   "source": "Digital Spy",
+   "why": "סיור כתבים באולפנים שכבר דווח עליו בהרחבה."
+  },
+  {
+   "title": "6 Harry Potter Scenes That The HBO Series Did Better Than The Movies",
+   "source": "ScreenRant",
+   "why": "השוואה לסרטים שכבר דווחה וקיימת באתר."
+  },
+  {
+   "title": "J.K. Rowling Hypes Up HBO's Harry Potter & Shades Original Movies: 'This Time, We Did it Right'",
+   "source": "Comic Book Resources",
+   "why": "עוד מאמר על התגובה של רולינג שכבר דווחה."
+  },
+  {
+   "title": "J.K. Rowling heaps praise on HBO’s new Harry Potter show, fiercely defends its most controversial casting",
+   "source": "Page Six",
+   "why": "שילוב תגובת רולינג והגנה על ליהוק סנייפ שכבר קיימים באתר."
+  },
+  {
+   "title": "J.K. Rowling Praises New Harry Potter Series With Apparent Dig at Films",
+   "source": "Newsweek",
+   "why": "חזרה על דברי רולינג שפורסמו."
+  },
+  {
+   "title": "J.K. Rowling Takes a Subtle Jab at the 'Harry Potter' Movies While Praising HBO’s New Reboot",
+   "source": "Polygon.com",
+   "why": "עוד מאמר סיכום על פוסטים של רולינג שכבר דווחו."
+  },
+  {
+   "title": "Is 2.7 million good for HBO's Harry Potter? How it compares with House of the Dragon",
+   "source": "Nacionale",
+   "why": "השוואת רייטינג שכבר נדונה."
+  },
+  {
+   "title": "Why Professor Quirrell Doesn't Wear His Turban In HBO's Harry Potter Premiere",
+   "source": "SlashFilm",
+   "why": "הסבר על קווירל והטורבן שכבר קיים במערכת."
+  },
+  {
+   "title": "J.K. Rowling Defends Alan Rickman’s ‘Harry Potter’ Replacement: “We Don’t Need an Alan Tribute Act”",
+   "source": "Collider",
+   "why": "הגנת רולינג על ליהוק סנייפ שכבר דווחה בהרחבה."
+  },
+  {
+   "title": "HBO Max Crowns Harry Potter King of Streaming Following New Reboot",
+   "source": "Collider",
+   "why": "סקירת השקה כללית שכבר טופלה."
+  },
+  {
+   "title": "HBO’s New ‘Harry Potter’ Golden Trio Officially Gets the Funko Pop! Treatment",
+   "source": "Collider",
+   "why": "בובות פונקו חדשות שכבר מופיעות ברשימת 'כבר באתר'."
+  },
+  {
+   "title": "When Is ‘Harry Potter and the Philosopher’s Stone’ Episode 3 Streaming on HBO Max?",
+   "source": "Popped News",
+   "why": "מועדי שידור פרק 3 לפי אזורי זמן שכבר פורסמו."
+  },
+  {
+   "title": "The hidden detail Harry Potter fans missed in the first episode",
+   "source": "HELLO!",
+   "why": "ביצי פסחא ופיטר פטיגרו בפרק הראשון שכבר דווחו."
+  },
+  {
+   "title": "HBO's Harry Potter Premiere Makes A Major Change To Ron Weasley's Introduction",
+   "source": "SlashFilm",
+   "why": "הצגת דמותו של רון וההבדלים מהסרטים שכבר דווחו."
+  },
+  {
+   "title": "Forget Game of Thrones, HBO's New Fantasy Series Is the Most-Watched Show on Streaming in Just 1 Day",
+   "source": "Comic Book Resources",
+   "why": "השוואת נתוני צפייה שכבר דווחה."
+  },
+  {
+   "title": "It's Finally Here: Instant Reaction To The New HBO Harry Potter Series",
+   "source": "Barstool Sports",
+   "why": "תגובות ראשונות ופודקאסטים שכבר קיימים."
+  },
+  {
+   "title": "How many people watched the HBO Harry Potter premiere? BBC puts UK audience at 2.7 million",
+   "source": "Nacionale",
+   "why": "נתוני ה-BBC שכבר פורסמו."
+  },
+  {
+   "title": "25 Years Later, HBO’s ‘Harry Potter’ Is Finally Bringing Back What the Movies Left Out",
+   "source": "Men's Journal",
+   "why": "כתבת מגזין כללית שכבר טופלה."
+  },
+  {
+   "title": "Fantasy, period drama and horror shows all feature the South West",
+   "source": "BBC",
+   "why": "דיווח מקומי בדרום מערב אנגליה שכבר דווח."
+  },
+  {
+   "title": "J.K. Rowling Defends Harry Potter's New Snape Amid Ongoing Controversy: 'He's Phenomenal'",
+   "source": "Comic Book Resources",
+   "why": "עוד אזכור לתמיכת רולינג בפאפא אסידו שכבר קיים במערכת."
+  },
+  {
+   "title": "HBO’s Harry Potter TV Series Drops a Major Easter Egg About [SPOILER]",
+   "source": "E! News",
+   "why": "פספוס החולדה/פיטר פטיגרו בפרק הראשון שכבר דווח בהרחבה."
+  },
+  {
+   "title": "Why HBO’s New Harry Potter Series Isn’t Called ‘The Sorcerer’s Stone’",
+   "source": "Men's Journal",
+   "why": "הסבר על שם הסדרה שכבר נדון."
+  },
+  {
+   "title": "Rowling on Harry Potter series: This time we did it right",
+   "source": "The Telegraph",
+   "why": "כתבת הטלגרף על תגובת רולינג שכבר דווחה."
+  },
+  {
+   "title": "The Harry Potter TV cast vs the films – who did it better?",
+   "source": "The Telegraph",
+   "why": "השוואת שחקנים של הטלגרף שכבר קיימת במערכת."
+  },
+  {
+   "title": "Meet the cast of HBO's Harry Potter – from a new golden trio to a returning original film star",
+   "source": "HELLO!",
+   "why": "מדריך ליהוק כללי שכבר פורסם."
   }
  ],
- "updated": "2026-12-26T20:25+00:00",
+ "updated": "2026-12-26T20:41+00:00",
  "raw": []
 }
