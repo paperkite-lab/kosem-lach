@@ -5,6 +5,162 @@
    2
   ],
   "side": "critic",
+  "outlet": "Infobae España",
+  "author": "Elena L. Villalvilla",
+  "lang": "es",
+  "url": "https://www.infobae.com/espana/cultura/2026/12/26/critica-de-harry-potter-y-la-piedra-filosofal-hbo-le-da-una-segunda-vida-al-nino-que-sobrevivio-con-un-perfeccionismo-al-que-le-falta-alma/",
+  "date": "2026-12-26",
+  "verdict": "mix",
+  "score": "",
+  "read": "full",
+  "line": "מושלמת מדי וחסרת נשמה; מכבדת את המקור יותר משהיא מוסיפה",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
+  "outlet": "Pixel Twelve",
+  "author": "Sophie Mitchell",
+  "lang": "en",
+  "url": "https://pixeltwelve.com/articles/harry-potter-hbo-episodes-1-2-review",
+  "date": "2026-12-26",
+  "verdict": "pos",
+  "score": "7.5/10",
+  "read": "full",
+  "line": "הארי מחזיק את הסדרה; יותר מדי תחנות אצל הדרסלים",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   2
+  ],
+  "side": "critic",
+  "outlet": "GameRant",
+  "author": "Joe Grantham",
+  "lang": "en",
+  "url": "https://gamerant.com/harry-potter-season-1-episode-2-recap-review/",
+  "date": "2026-12-26",
+  "verdict": "pos",
+  "score": "",
+  "read": "full",
+  "line": "הסדרה שוב מצדיקה את קיומה; אהב את סמטת דיאגון ואת הרמיוני",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   2
+  ],
+  "side": "critic",
+  "outlet": "Decider",
+  "author": "Evan Davis",
+  "lang": "en",
+  "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/harry-potter-episode-2-recap-130000308.html",
+  "date": "2026-12-26",
+  "verdict": "mix",
+  "score": "",
+  "read": "full",
+  "line": "אהב את הסצנות של הרמיוני; ביקורת על הקשר לרולינג ועל סיפור המשנה",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1
+  ],
+  "side": "critic",
+  "outlet": "Decider",
+  "author": "Evan Davis",
+  "lang": "en",
+  "url": "https://www.aol.com/articles/harry-potter-episode-1-recap-000000000.html",
+  "date": "2026-12-26",
+  "verdict": "mix",
+  "score": "",
+  "read": "full",
+  "line": "דרסלים אנושיים והארי עיקש, אבל הסצנות מהספר מרגישות כהעתקה",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "fan",
+  "outlet": "D. Golden Conlin",
+  "author": "D. Golden Conlin",
+  "lang": "en",
+  "url": "https://www.dgoldenconlin.com/post/hbo-s-harry-potter-review-slightly-more-faithful-to-the-books-but-missing-their-magic",
+  "date": "2026-12-26",
+  "verdict": "mix",
+  "score": "",
+  "read": "full",
+  "line": "נאמנה לספר מעט יותר מהסרט, אבל הקסם חסר",
+  "spoiler": false,
+  "book": "read"
+ },
+ {
+  "ep": [
+   1
+  ],
+  "side": "fan",
+  "outlet": "Only Comic Universe",
+  "author": "Daniel Lewandowski",
+  "lang": "en",
+  "url": "https://www.onlycomicuniverse.com/harry-potter-the-boy-who-lived-review/",
+  "date": "2026-12-26",
+  "verdict": "pos",
+  "score": "10/10",
+  "read": "full",
+  "line": "פרק מושלם בעיניו, עם דרסלים עמוקים יותר",
+  "spoiler": false,
+  "book": "not"
+ },
+ {
+  "ep": [
+   1
+  ],
+  "side": "fan",
+  "outlet": "Fandom Pulse",
+  "author": "Jon Del Arroz",
+  "lang": "en",
+  "url": "https://www.fandompulse.com/p/hbos-harry-potter-episode-1-review",
+  "date": "2026-12-26",
+  "verdict": "mix",
+  "score": "",
+  "read": "full",
+  "line": "פתיחה טובה אבל איטית; הסרט עדיין עדיף",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   2
+  ],
+  "side": "fan",
+  "outlet": "Winter Is Coming",
+  "author": "Cristina Lia Trujillo",
+  "lang": "en",
+  "url": "https://winteriscoming.net/harry-potter-and-the-philosophers-stone-show-vs-book-episode-2",
+  "date": "2026-12-26",
+  "verdict": "pos",
+  "score": "",
+  "read": "full",
+  "line": "טוב מהפרק הראשון: מצחיק, מהיר ובטוח יותר",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
   "outlet": "Irish Times",
   "author": "Ed Power",
   "lang": "en",
@@ -32,6 +188,148 @@
   "score": "",
   "read": "partial",
   "line": "לפי הכותרת הגלויה: כל מה שהמעריצים רצו, וזה יותר מדי",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "fan",
+  "outlet": "Geeks + Gamers",
+  "author": "Marvin Montanaro",
+  "lang": "en",
+  "url": "https://geeksandgamers.com/review-hbos-harry-potter-is-a-mixed-bag-of-magical-moments-and-monumental-missteps/",
+  "date": "2026-12-26",
+  "verdict": "pos",
+  "score": "6/10",
+  "read": "full",
+  "line": "תערובת: הילדים מצוינים, האגריד וסנייפ מאכזבים",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
+  "outlet": "ישראל היום",
+  "author": "נעמה רק",
+  "lang": "he",
+  "url": "https://www.israelhayom.co.il/culture/tv/article/22142811",
+  "date": "2026-12-26",
+  "verdict": "mix",
+  "score": "",
+  "read": "full",
+  "line": "עיצוב כיפי ומקורי, אבל הפתיחה בינונית, לא מרגשת והאפקטים חלשים",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
+  "outlet": "The Hollywood Reporter",
+  "author": "Robyn Bahr",
+  "lang": "en",
+  "url": "https://www.hollywoodreporter.com/tv/tv-reviews/harry-potter-review-hbo-series-jk-rowling-1236783996/",
+  "date": "2026-12-26",
+  "verdict": "pos",
+  "score": "",
+  "read": "full",
+  "line": "הגרסה הנאמנה והעשירה בפרטים שקוראי הספרים חיכו לה; ספק לגבי לית'גו",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
+  "outlet": "WION",
+  "author": "Snigdha Sweta Behera",
+  "lang": "en",
+  "url": "https://www.wionews.com/entertainment/hollywood/harry-potter-episodes-1-2-review-a-charming-return-to-the-wizarding-world-with-familiar-magic-1798248619875",
+  "date": "2026-12-26",
+  "verdict": "mix",
+  "score": "",
+  "read": "full",
+  "line": "התחלה מבטיחה למדי, אבל הקצב מקרטע ונוסטלגיה לבדה לא תספיק",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
+  "outlet": "ClutchPoints",
+  "author": "Shounak Chakrabarti",
+  "lang": "en",
+  "url": "https://clutchpoints.com/editorials/harry-potter-hbo-tv-series-premiere-recap-review-explained",
+  "date": "2026-12-26",
+  "verdict": "pos",
+  "score": "",
+  "read": "full",
+  "line": "צפייה מהנה, עם קצב שנגרר לפעמים ואפקטים לא אחידים",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1,
+   2
+  ],
+  "side": "critic",
+  "outlet": "Infobae",
+  "author": "Uriel Monterrubio",
+  "lang": "es",
+  "url": "https://www.infobae.com/entretenimiento/2026/12/25/harry-potter-esta-de-vuelta-luces-y-sombras-de-sus-primeros-dos-episodios-en-hbo-max/",
+  "date": "2026-12-25",
+  "verdict": "pos",
+  "score": "",
+  "read": "full",
+  "line": "ההצלחות רבות מהטעויות; הפרק השני איטי מאוד",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1
+  ],
+  "side": "critic",
+  "outlet": "GameRant",
+  "author": "Joe Grantham",
+  "lang": "en",
+  "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/harry-potter-season-1-episode-142614706.html",
+  "date": "2026-12-25",
+  "verdict": "pos",
+  "score": "",
+  "read": "full",
+  "line": "ממליץ בלי היסוס; אהב את הדרסלים ואת הארי",
+  "spoiler": false,
+  "book": "unknown"
+ },
+ {
+  "ep": [
+   1
+  ],
+  "side": "fan",
+  "outlet": "Mary & Blake",
+  "author": "Blake",
+  "lang": "en",
+  "url": "https://maryandblake.com/harry-potter-hbo-episode-1-review-phone-book-scene/",
+  "date": "2026-12-25",
+  "verdict": "pos",
+  "score": "",
+  "read": "full",
+  "line": "התחלה נהדרת; עוד לא בטוח שהיא טובה מהסרט",
   "spoiler": false,
   "book": "unknown"
  },
@@ -112,24 +410,6 @@
    2
   ],
   "side": "fan",
-  "outlet": "Geeks + Gamers",
-  "author": "Marvin Montanaro",
-  "lang": "en",
-  "url": "https://geeksandgamers.com/review-hbos-harry-potter-is-a-mixed-bag-of-magical-moments-and-monumental-missteps/",
-  "date": "2026-12-26",
-  "verdict": "pos",
-  "score": "6/10",
-  "read": "full",
-  "line": "תערובת: הילדים מצוינים, האגריד וסנייפ מאכזבים",
-  "spoiler": false,
-  "book": "unknown"
- },
- {
-  "ep": [
-   1,
-   2
-  ],
-  "side": "fan",
   "outlet": "Não Sei Nada",
   "author": "Phelipe Melo",
   "lang": "pt",
@@ -141,78 +421,6 @@
   "line": "אהב מאוד: איזון טוב בין נוסטלגיה לחידוש, וקצב שנותן לסצנות מקום",
   "spoiler": false,
   "book": "read"
- },
- {
-  "ep": [
-   1,
-   2
-  ],
-  "side": "critic",
-  "outlet": "ישראל היום",
-  "author": "נעמה רק",
-  "lang": "he",
-  "url": "https://www.israelhayom.co.il/culture/tv/article/22142811",
-  "date": "2026-12-26",
-  "verdict": "mix",
-  "score": "",
-  "read": "full",
-  "line": "עיצוב כיפי ומקורי, אבל הפתיחה בינונית, לא מרגשת והאפקטים חלשים",
-  "spoiler": false,
-  "book": "unknown"
- },
- {
-  "ep": [
-   1,
-   2
-  ],
-  "side": "critic",
-  "outlet": "The Hollywood Reporter",
-  "author": "Robyn Bahr",
-  "lang": "en",
-  "url": "https://www.hollywoodreporter.com/tv/tv-reviews/harry-potter-review-hbo-series-jk-rowling-1236783996/",
-  "date": "2026-12-26",
-  "verdict": "pos",
-  "score": "",
-  "read": "full",
-  "line": "הגרסה הנאמנה והעשירה בפרטים שקוראי הספרים חיכו לה; ספק לגבי לית'גו",
-  "spoiler": false,
-  "book": "unknown"
- },
- {
-  "ep": [
-   1,
-   2
-  ],
-  "side": "critic",
-  "outlet": "WION",
-  "author": "Snigdha Sweta Behera",
-  "lang": "en",
-  "url": "https://www.wionews.com/entertainment/hollywood/harry-potter-episodes-1-2-review-a-charming-return-to-the-wizarding-world-with-familiar-magic-1798248619875",
-  "date": "2026-12-26",
-  "verdict": "mix",
-  "score": "",
-  "read": "full",
-  "line": "התחלה מבטיחה למדי, אבל הקצב מקרטע ונוסטלגיה לבדה לא תספיק",
-  "spoiler": false,
-  "book": "unknown"
- },
- {
-  "ep": [
-   1,
-   2
-  ],
-  "side": "critic",
-  "outlet": "ClutchPoints",
-  "author": "Shounak Chakrabarti",
-  "lang": "en",
-  "url": "https://clutchpoints.com/editorials/harry-potter-hbo-tv-series-premiere-recap-review-explained",
-  "date": "2026-12-26",
-  "verdict": "pos",
-  "score": "",
-  "read": "full",
-  "line": "צפייה מהנה, עם קצב שנגרר לפעמים ואפקטים לא אחידים",
-  "spoiler": false,
-  "book": "unknown"
  },
  {
   "ep": [

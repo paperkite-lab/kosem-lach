@@ -6877,7 +6877,7 @@
   {
    "cluster": "rotten-tomatoes-reviews",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -6908,12 +6908,14 @@
      "excerpt": "Two days after its premiere, HBO's Harry Potter has split the critics. Two episodes of Harry Potter and the Philosopher's Stone debuted on HBO Max on Christmas Day. As of Saturday, the season had an 81% score among the 26 critics tracked by Rotten Tomatoes . The audience score, however, is just 66%. Episode 3 drops Jan. 3. The Guardian's Michael Hogan gave the show five stars. \"Precision-tooled for yuletide viewing, it is perfectly cast, visually polished and confidently paced,\" he wrote, according to IndieWire . Aramide Tinubu at Variety selected the series as a critics' pick. \"Intricate and comprehensive, HBO's 'Harry Potter' proves to book and film loyalists that some reboots and redos are worth embracing,\" she wrote, NBC News reported . Robyn Bahr at The Hollywood Reporter said that for longtime readers, the show \"appears to finally be the luxuriantly faithful and detail-rich screen version we have been begging for.\" Ben Travers at IndieWire gave the series a D+. He wrote that it \"feels so focused on recreation that it's forgotten how to create.\" Chase Hutchinson at TheWrap called it \"an exercise in brand management that never once justifies its existence,\" according to NBC News . In Britain, the Telegraph's Anita Singh gave it three stars, writing that it \"lacks the wow factor\" of the first film. The Independent's Nick Hilton went with two and called it a \"pointless cash grab,\" the BBC reported . Plenty of fans posted on social media that the series won them over. \"As a massive Harry Potter nerd, I was always skeptical about the new series on HBO,\" one viewer wrote on X, according to NBC News . \"But so far, I'm utterly blown away by how good it is.\" Not everyone wanted a do-over. \"i genuinely do not see the point of remaking harry potter,\" one user wrote on X. The last movie came out in 2011. Several reviews also took on J.K. Rowling, an executive producer on the series. Her views on gender identity are widely criticized as transphobic, a label she rejects. Tra"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ציון הקהל בעמוד האתר עצמו הוא 77%, לא 66%",
+   "same_as": "81% ב-Rotten Tomatoes: הציון של סדרת הארי פוטר ירד קצת, ועדיין מעל הסרט הראשון"
   },
   {
    "cluster": "rowling-snape-casting",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6977,12 +6979,13 @@
      "account": "@jk_rowling",
      "name": "J.K. Rowling"
     }
-   ]
+   ],
+   "note": "פורסם: רולינג עונה למי שמתנגד לסנייפ החדש: \"תראו באיזו שלמות הוא מגלם אותו\""
   },
   {
    "cluster": "funko-merch",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -7013,12 +7016,14 @@
      "excerpt": "Happy Boxing Day! Get ready to clear some shelf space, Potterheads! Funko has officially unveiled a brand-new wave of POP! Television vinyl figures inspired by HBO’s Original Series, Harry Potter and the Philosopher’s Stone that debuted yesterday. Bringing the magic of the new series straight to your desk or display case, the debut lineup features the Golden Trio themselves, ready to kick off their very first year at Hogwarts. Each figure in the new collection retails for $14.99 and captures the young witches and wizards in Funko’s signature stylized design: The Harry Potter and the Philosopher’s Stone POP are available for pre-order now, with shipping on 28 December. Whether you are a longtime POP! collector or starting a fresh display for the new television series, these three are an easy Accio for any Wizarding World shelf. by Ashlynn Webb Happy Boxing Day! Get ready to clear some shelf space, Potterheads! Funko has officially unveiled a brand-new wave of POP! Televisi by Ashylynn Webb Grab your wand and get ready to match some gems! Zynga’s Harry Potter: Puzzles & Spells is wrapping up 2026 with a packed ca by Ashlynn Webb Just in time for Christmas Eve, a brand-new boutique is bringing a fresh wave of wizarding fashion to Place Cachée at Universal Ep"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מוצרים, לא חדשות על הסדרה",
+   "opened": "excerpt"
   },
   {
    "cluster": "release-schedule",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -7060,12 +7065,14 @@
      "excerpt": "HBO ‘s new Harry Potter series premiered yesterday, whisking folks back to Hogwarts with a new cast playing the iconic roles of Harry ( Dominic McLaughlin ), Ron ( Alastair Stout ), and Hermione ( Arabella Stanton ). However, hardcore Harry Potter fans might be a little bit lost when it comes to what happens next. That’s because only the first two episodes of Harry Potter Season 1 are currently streaming on HBO Max. Harry Potter Season 1, Episode 1 opens back in Godric’s Hallow on October 31, 1980: the day Voldemort arrived at the Potter house in the hopes of killing baby Harry. Instead, the infant managed to not only survive the massacre, but he also destroyed Voldemort through some mysterious magical means. We then follow Harry as he struggles to fit into the Muggle world, under the “care” of his Aunt Petunia (Bel Powley) and Uncle Vernon (Daniel Ridgby), until Hagrid (Nick Frost) arrives with his Hogwarts letter. Harry Potter Season 1, Episode 2 finally follows Harry to Hogwarts, where he meets Ron, Hermione, Draco Malfoy (Lox Pratt), and Neville Longbottom (Rory Wilmot). The second episode ends with the First Years heading to their respective dorms, eagerly awaiting their first day of school at Hogwarts. Can’t wait to find out what happens next to Harry, Ron, and his new pals? Dying to get out of the Gryffindor common room so you can explore Hogwarts? Confused why you can’t watch more Harry Potter ? Here’s everything you need to know about when the next episode of the new Harry Potter series comes out … There are eight hour-long episodes in the first season of HBO’s Harry Potter TV series. The first two episodes are now streaming on HBO Max. Future episodes will come out on Sunday nights at 8 p.m. ET, beginning Jan. 3, 2027. Harry Potter Season 1 Episode 3 comes out Sunday, Jan. 3, 2027 at 8 p.m. ET on HBO and HBO Max. Confused by when each and every episode of Harry Potter Season 1 comes out? Here’s an episode guide so you don’t miss a single episode of Harry P"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לוח השידורים כבר בעמוד הפרקים",
+   "opened": "excerpt"
   },
   {
    "cluster": "phone-box-scene",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 0,
@@ -7118,12 +7125,13 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פורסם: הבמאי של הארי פוטר מסביר למה הוסיף לפרק הראשון סצנה שאין בספר"
   },
   {
    "cluster": "book-differences-tracker",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 0,
@@ -7165,12 +7173,14 @@
      "excerpt": "Whether the story is being brought to the big screen or small, when it comes to any book-to-screen adaptation , changes are inevitable, and HBO's Harry Potter series isn't immune to that. Having read the books countless times, part of the fun for me with these first two episodes was spotting what details were included in the series, especially if they'd been left out of the original movie. There were also numerous additions to the start of Harry Potter and the Philosopher's Stone that weren't even in the book (or if they were, they were just a mention, not necessarily a scene). To be clear, I'm not here to itemize every single change or addition made by this new TV series. For this list, I'm focusing on the major ones that I think have an impact on the story and what we might expect from the series in general. I absolutely love how much time we got with the Dursleys at the start of Season 1, and how funny some of their scenes are. Oh, this family is as unlikable as they were in the original movie, but the TV show gives us so much more to detest (and laugh at). We get to see Vernon doing boring drill things at work (and funny drill things when blocking off the door's mail slot), and becoming more and more unhinged with denial when the letters start arriving. We get to see Petunia seeming to experience a range of emotions as she starts to detect her nephew's magical abilities. At times, it's like she knows everything Vernon is doing is for naught, but she's also trying to maintain a sense of order and support. We also get to see Harry's dynamic with Dudley, who bullies him as much a home as he does at school. The show added a lighter tone to many of these scenes, however, they also really helped to set up Harry as a character who is starved for love, a decent place to sleep, friends at school, and any real knowledge of who he is. Book readers get a better sense of how much Harry's early years have shaped him and informed how he goes into his first year of Hogwarts, an"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רשימות הבדלים; העיקריים כבר באתר (48 ההבדלים, סיכומי הפרקים, שדה \"מה שונה מהספר\")",
+   "opened": "excerpt"
   },
   {
    "cluster": "episode-2-review",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -7201,12 +7211,13 @@
      "excerpt": "Harry Potter and the Philosopher’s Stone has a second Christmas present for us. The Sorting Hat takes Harry (Dominic McLaughlin) from a bank to a boarding school, and it’s a better hour than the first: funnier, faster, and much surer about when to follow J.K. Rowling’s book and when to wander off the path. Our live recap covers what happens. We’re here to check its homework. In the book, Gringotts greets its customers with a menacing poem engraved on the doors. Here, the doors read out their terms and conditions, and Hagrid (Nick Frost) simply plays them at double speed, the way you’d race through a Spotify podcast or a YouTube video. Nobody has ever read the T&Cs, but at last someone has found the right button. The goblins have changed, too. The film versions were criticized for echoing antisemitic caricatures, but these goblins are diverse. The cart ride to the vaults passes the Tube, which isn’t in the book, but it gives Dumbledore’s London Underground scar a whole new meaning. Then comes one tiny brown package in a huge, empty room. That’s faithful, and it tells you the season’s story right from the off: something this small, guarded this hard, is going to be a big problem. The show stages the robbery itself. The book never goes there; Harry hears about it secondhand, from Ron and a newspaper cutting. It’s proof that an adaptation can be faithful, original, and surprising all at once. When Dumbledore (John Lithgow) turns up to investigate, a goblin positively fawns over him. We took it as a subtle smirk at Rowling’s post-publication revelation that Dumbledore is gay . That goblin’s gaydar is not off. Hagrid is the real comic relief. His “nice stiff glass of ... tea” isn’t in the book, though his need for a pick-me-up is, and he’s playing it as a long-suffering parent, which is exactly what lots of people watching will be. The robes that adjust themselves are a lovely effect, while the introduction to Draco Malfoy is even better. Harry and Draco (Lox Pratt) aren’"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נרשם ב-reviews.json כביקורת מעריצים"
   },
   {
    "cluster": "episode-1-review",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -7237,12 +7248,14 @@
      "excerpt": "On Christmas morning, HBO left a baby on our doorstep with a letter and high expectations. The first episode of Harry Potter and the Philosopher’s Stone is called “The Boy Who Lived.” That title is taken from J.K. Rowling’s first chapter of the book of the same name, but the opening scene comes from the seventh book, proving that HBO isn't scared of mixing things up. On the page, we’re trapped inside Voldemort’s head; on screen, we’re left out in the street, watching the windows flash green like any other trick-or-treater. Then the episode spends an hour getting Harry (Dominic McLaughlin) from the cupboard under the stairs to the door to Diagon Alley. Our live recap has the play-by-play of the episode. Let's go through what’s changed from the book(s). The show depicts the opening section of the book, Vernon’s dull, gray, owl-infested Tuesday, which the 2001 film skips. Petunia (Bel Powley) reports that baby Dudley can say “more” and almost said “ham.” In the book, his new word is “shan’t,” but actually \"more ham\" says Dudley a whole lot more. Vernon (Daniel Rigby) has too nice a car. It’s very Slytherin, but way too classy for a man whose great passion is drills. The Dursleys aren’t gross enough across the board. In the movie, they were almost caricatures, but it worked spectacularly well, and this lot could stand to let themselves go. Bel Powley’s Petunia is interestingly sympathetic here, smiling slightly at Harry after her cold glare. Then later, she actually cries when talking about her sister. This makes more sense for a TV series than a movie series, since it has to live with her longer. Whether or not it will pay off here—to be confirmed. Dumbledore (John Lithgow) is metal. The book sends him down Privet Drive in a purple cloak and high-heeled boots; Lithgow wears more black than his film predecessors. Not bad. McGonagall (Janet McTeer) has broad shoulders the book never mentions but that the films also lean into, and she’ll need them to manage the class of 1"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "השוואה לספר; הפתיחה מהספר השביעי נוספה לפרק 1, השאר כבר בסיכום הפרק",
+   "opened": "excerpt"
   },
   {
    "cluster": "snape-mysterious-vibe",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -7273,12 +7286,14 @@
      "excerpt": "As most fans will agree, Professor Snape is a complex character, but he’s also extremely suspicious (especially for new viewers). In the HBO series, he makes his first appearance in the Great Hall, and we immediately get a glimpse of the vibe he exudes. Snape is portrayed as stern, with an intense stare and almost sinister demeanor. So when Harry has a rather unpleasant vision as he looks toward the faculty table, it’d be easy to suspect Snape as the culprit. For those familiar with the plot from the books, it’s still a significant moment, but there’s also another layer to this scene. Both episodes so far have done a lot to establish a murky, mysterious atmosphere at Hogwarts. It’s fair to expect this moment to be integral to the plot, especially this early in the series. Going back into more detail, when Harry looks at Snape and has a vision, audiences are expecting to see what that vision is. But this time, Harry’s vision is kept secret. This stirs the mystery and keeps audiences on their toes, not sure just what to expect. It will be interesting to see how it all plays out—especially for fans who prefer the original Harry Potter movies . And everything starts coming into play during one of the most important scenes early in the Wizarding World’s lore . Can you guess what it is? The Sorting Feast is, in one sense, supposed to mark the beginning of Harry’s Hogwarts story, but it’s also where Snape is introduced (and this time played by Paapa Essiedu). Snape’s setup makes him appear to be a very sinister-looking person. This fits well given both the books’ lore and previous movie portrayals. And right from the get-go, Harry looks over at the staff table, sees Snape, and basically gets a feeling that this professor is going to be a problem for him. Harry may not know exactly why or how, but it’s seemingly fate at this point. This is certainly an intriguing idea: Harry is at Hogwarts, in an entirely new situation, and there’s already something very wrong with this pic"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ניחוש של כותב, בלי מידע מההפקה",
+   "opened": "excerpt"
   },
   {
    "cluster": "israel-reviews",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -7309,12 +7324,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "הגרסה האנגלית של ביקורת ynet",
+   "same_as": "הביקורות בישראל על הארי פוטר: ב-ynet ובישראל היום מתקשים למצוא את הקסם"
   },
   {
    "cluster": "rowling-family-reaction",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -7371,12 +7388,14 @@
      "account": "@Independent",
      "name": "The Independent"
     }
-   ]
+   ],
+   "note": "אותם פוסטים",
+   "same_as": "רולינג צפתה בהארי פוטר עם המשפחה: \"הפעם עשינו את זה נכון\""
   },
   {
    "cluster": "snape-vs-rickman",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -7407,12 +7426,14 @@
      "excerpt": "As HBO's Harry Potter reimagines J.K. Rowling’s iconic Wizarding World, one of the most discussed aspects of the latest production is the decision to appoint Paapa Essiedu as potions master Severus Snape, taking on a part previously played by the late Alan Rickman. Rather than emulating Alan Rickman's iconic portrayal, Paapa Essiedu has developed his own take on the Hogwarts teacher and presented a very different character to those familiar with the original. Disclaimer: This article is based on the author's opinions. Readers' discretion is advised.** One of the most recognized ways that Snape is introduced in Harry Potter and the Philosopher’s Stone is when Harry looks up and sees Snape watching him from across the Great Hall at Hogwarts. Without moving or speaking, Alan Rickman establishes a sense of unease and portrays Snape as an enigmatic and potentially dangerous person, someone that Harry should avoid. Alan Rickman’s calm demeanour and penetrating stare contribute significantly to this effect and establish him as a potential culprit, sidelining Professor Quirrell's appearance on the scene, who was later revealed as a secret vessel for Lord Voldemort. By contrast, Essiedu presents a more animated and expressive Snape. Again, Snape dislikes Harry and is suspicious of him but Essiedu avoids replicating Rickman’s largely theatrical approach. Beneath Essiedu's more animated style, there appears to be greater emotional involvement, suggesting Essiedu's Snape recognizes Harry's mother, Lily, in him, the woman he once loved. As mentioned above, Alan Rickman’s portrayal emphasised a controlled and somewhat distant persona. His low, measured voice and limited body language contributed to a highly stylised portrayal of Snape. Indeed, he seldom raised his voice when reprimanding others and conveyed his power by his appearance alone. HBO's Harry Potter 's Snape provides a more youthful and emotionally open version. Paapa Essiedu conveys Snape’s sardonic and impatient natu"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "טור דעה בלי עובדה חדשה",
+   "opened": "excerpt"
   },
   {
    "cluster": "episodes-1-2-faq",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 0,
@@ -7443,12 +7464,14 @@
      "excerpt": "Spoilers ahead for episodes 1 and 2 of HBO’s Harry Potter and the Philosopher’s Stone . Two episodes in, the questions are not about the big stuff. The casting is settled, Hogwarts looks right, and everybody has made peace with the wands. No, the questions are about four small moments. A phone box. A vault. A missing turban. And a professor who shows up very, very late to dinner. So here they are, answered properly: what happens on screen, what the book actually says, and, in the places where this is the honest answer, what the show has not told us yet. If you want the full play-by-play first, here is my episode 1 recap and my episode 2 recap , and our running book-to-screen differences tracker is keeping score of every change. Short answer: because the show invented it. The scene is not in the book, and it is not in the 2001 film either. Here is what happens. At the zoo, in the middle of Dudley’s birthday, Harry spots a 10p piece on the ground. That night, after the Dursleys have locked him in his cupboard, he slips out, runs through the rain to a phone box, and works his way through the Potters in the phone book, asking strangers if they knew his parents. The names above his are already crossed off. He has clearly been doing this for a while, with whatever scraps of money he can find, and nobody he reaches knows anything. Fans who froze the frame caught one more detail: among the crossed-off entries there is a single one left uncrossed, “Potter Y, Croxton Road.” Whether the show ever pays that off, it has not said. The scene does grow out of a real book moment, though. In chapter 2 of Philosopher’s Stone , “The Vanishing Glass,” Harry is lying in his cupboard after the zoo trip daydreaming that some unknown relation might turn up one day and take him away. The book leaves that longing as a thought. Showrunner Francesca Gardiner has said she wanted Harry’s longing for family turned into something he actually does, and director Mark Mylod has tied the calls to the q"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותה סצנה",
+   "same_as": "phone-box-scene"
   },
   {
    "cluster": "rumors-debunked",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -7479,12 +7502,14 @@
      "excerpt": "Premiere week produced almost as many rumors as reviews, so here is the scorecard. The Snape exit story is false. The mystery new character has no evidence behind her at all. The “record-breaking” premiere has no numbers behind it yet. And nobody — nobody — has been cast as Voldemort. Five claims are doing the rounds right now. Each one gets its verdict up front, before the claim itself, because that is the order you deserve to read them in. Start with the verdict, because this one is not close: there is no Snape exit. No announcement, no trade report, no statement from HBO, Warner Bros. or Essiedu’s representatives. Nothing. Here is where it actually came from. On Christmas Eve, an X account called Craving Chaos posted that Essiedu had “reportedly confirmed” the first season would be his last, citing personal reasons and the weight of a decade-long schedule. The post pulled in more than 9,000 likes, and other accounts reposted it — some helpfully adding the word “confirmed,” which is a word doing a lot of unpaid work there. The account’s own bio describes it as a parody. It regularly publishes invented entertainment news written in breaking-news style, and this post offered no source, no interview and no statement, because there isn’t one. Gulf News published a fact-check on December 25 taking the claim apart, and Indiatimes flagged the parody bio the same day. Meanwhile, the actual Snape gave the actual answer a week earlier. At the London premiere on December 16, Essiedu talked about the production in the present tense: “We’re halfway through series two now.” Actors who have quit a show do not usually describe being halfway through filming its next season. One reason the fake landed: real cast changes do exist, and they blurred together. Kit Harington replaced Nicholas Hoult as Lockhart for season 2 after a scheduling conflict, and Bonnie Hill takes over Ginny from Gracie Cochrane. A major cast guide even headlined a “star exiting ahead of Season 2” — about those"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "הפרכה של שמועה מחשבון פרודיה; לא מפיצים אותה",
+   "opened": "excerpt"
   },
   {
    "cluster": "godric-hollow-opening",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 0,
@@ -7537,7 +7562,8 @@
      "excerpt": "The HBO adaptation premiered on Christmas Day The director of the new HBO Harry Potter adaptation has spoken about an opening scene on the show. Mark Mylod directed the HBO adaptation of the children's book series into a TV show, after it was previously adapted into a series of eight movies. The show premiered on Christmas Day, and the opening focussed on the antagonist of the series, rather than the titular hero, in a creative decision which has left some fans scratching their heads. Mylod has spoken about this decision in an interview with TIME , saying: \"Obviously the first book has a degree of innocence appropriate for their first year at Hogwarts . \"Specifically the opening scene [of the show], which is pulled forward from the seventh book, is the inciting incident of the story, the start of Harry’s journey. \"But it also enabled us to introduce some of that darkness to balance the tone across the first season.\" The director added that he had been hesitant to take on the job initially. \"When the opportunity came up, I was immediately framing a polite refusal because of how much the books mean to people across the world,\" he said. \"But it became irresistible as the ideas started fermenting.\" Mylod also spoke about the involvement of Harry Potter author JK Rowling with the show. \"She’s an executive producer,\" he said. \"She had to approve me and Francesca [Gardiner], the writer [and showrunner]. Then she receives all the scripts and gives any feedback.\" It comes after the director of the first two Harry Potter films Chris Columbus has said that he thinks that the legacy of Harry Potter has been 'tainted' by the controversy surrounding JK Rowling's views on transgender people, which she denies are transphobic. “Oh, God, yeah. Of course it bothers me,” Columbus told Variety in an interview which was published as he received a star on the Hollywood Walk of Fame. “We were in a very rarefied time when we did Harry Potter . It was all about love and embracing everyone.” "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נוסף לפרק 1: הפתיחה לקוחה מהספר השביעי"
   },
   {
    "cluster": "hermione-house",
@@ -7614,7 +7640,7 @@
   {
    "cluster": "quirrell-voldemort-turban",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -7656,12 +7682,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ניחוש עלילתי של כותב, וספוילר להמשך",
+   "opened": "excerpt"
   },
   {
    "cluster": "voldemort-actor-ashley-bagley",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7692,12 +7720,13 @@
      "excerpt": "The actor shared a behind-the-scenes look for the complicated prosthetics he wore in the first episode The Harry Potter HBO show opens with one of the most iconic scenes from the books and films, Voldemort showing up at Godric’s Hollow to kill the Potters, however many fans will be wondering which actor played the villainous character considering HBO have yet to announce any casting. The Harry Potter show has debuted to near-unanimous glowing reviews, sitting at an 83% on Rotten Tomatoes with The Guardian having given the show a perfect five stars. In the opening few episodes we are given a lot of Dominic McLaughlin as Harry, Nick Frost as Hagrid , and even some John Lithgow and Janet McTeer as Dumbledore and McGonnogal, but just the briefest glimpses of Voldemort, played by Ashley Bagley in the first episode. Bagley is likely not the permanent casting for ‘ he-who-shall-not-be-named ’, but the actor has spoken out on Instagram about being given the role for the vital opening scene of the series. The actor and model shared a behind-the-scenes look at his transformation into Voldemort, which in the case of the first episode simply extended to a freaky looking arm as he was cloaked for the majority of shots. Bagley said: “I can say this with a whole heart, the team that put this project together are the best in the world. “Harry Potter was a dream project to work on and will continue to be one I’m so grateful to be a part of.” He also posted a shot of his name in the credits credited as ‘Dark Figure’ with the caption: “Today’s a good day.” Bagley is a relative unknown, having appeared in small unnamed roles in projects such as Netflix’s Ladies First and Elliot’s Story. The long-term future of the role has been hotly debated, however the series doesn’t need to fully cast someone into the role (beyond a younger Tom Riddle, already cast as Billy Barratt, and the back of Quirrell’s head) until season four of the show, which at the current rate will be at least five years "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פורסם: השחקן אשלי באגלי על התפקיד שלו בפרק הראשון של הארי פוטר: \"פרויקט חלום\""
   },
   {
    "cluster": "episodes-1-2-explained",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 0,
@@ -7728,12 +7757,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "סיכום פרקים בלי ציטוט או מידע מההפקה",
+   "opened": "https://eksukoon.com/harry-potter-episode-1-2-explained-ending/"
   },
   {
    "cluster": "peter-pettigrew-cameo",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7764,12 +7795,13 @@
      "excerpt": "Director Mark Mylod has confirmed the easter egg is genuine too and it has huge repercussions for the series The Harry Potter HBO show has kicked off to a hugely successful start, with the first season debuting to an impressive 83% on Rotten Tomatoes and viewers flocking to HBO to watch the first two episodes of the series. Even the most ardent of Harry Potter fans will have missed several major easter eggs in the first couple episodes though, including the inclusion of Peter Pettigrew in the very first scene of the series. The scene itself is just a couple minutes long but is full of huge references to the wider series as it involves Voldemort rocking up to Godric’s Hollow and trying to kill the Potter family. Beyond the obvious, showing Voldemort for the first time played by actor Ashley Bagley , fans have noticed details such as the mobile above Harry’s cot displaying a stag in his room, an animal that would go on to become his patronus in later years. The most obvious and important easter egg in the scene though is a blink-and-you’ll-miss-it cameo from Peter Pettigrew, the friend of the Potters turned literal rat. In the later flashback that shows Hagrid arriving at the house a rat runs across the scene, with director Mark Mylod has confirmed was the villainous Pettigrew. For those who haven’t read the books, watched the films, or simply forgot, Peter Pettigrew was one of the ‘Marauders’, a group made up of the James Potter, Sirius Black, Remus Lupin, and Peter Pettigrew. All four can turn into animals, Lupin is a werewolf and the other three learned ‘animagus’ to turn into animals and keep him company. James turned into a stag, Sirius a dog, and Peter a rat. Unsurprisingly, the rat turned on the others and gave up James and Lily Potter’s location to Voldemort, leading to their deaths. J.K. Rowling then later confirmed that Pettigrew returned to Godric’s Hollow to retrieve Voldemort’s wand, explaining his appearance. Him appearing at Godric’s Hollow is a pretty "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פורסם כפריט עם לחצן ספוילרים, אומת בריאיון ב-TIME"
   },
   {
    "cluster": "kids-recasting-rumor",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 0,
@@ -7800,12 +7832,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אין הודעה חדשה של HBO",
+   "opened": "https://www.nacionale.com/en/articles/will-hbo-harry-potter-kids-be-recast-as-they-grow-up-ages-season-gaps"
   },
   {
    "cluster": "lucius-malfoy-casting",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -7836,12 +7870,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ליהוק ידוע",
+   "same_as": "הצצה ראשונה: ג'וני פלין כלוציוס מאלפוי בטיזר החדש של HBO"
   },
   {
    "cluster": "dursleys-portrayal",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -7872,12 +7908,14 @@
      "excerpt": "By the end of the second episode of HBO's new Harry Potter series , which premiered Friday, something unexpected was afoot: Someone had expelliarmus'd my loathing of the Dursleys. Blame it on the holidays or the warm glow of nostalgia, but all of a sudden, the two characters whose presence I'd merely tolerated in the books and movies became ones I actively enjoyed ? Characters for whom I now had thoughts and feelings other than contempt and \"When are we going to be done with this so we can get to Hogwarts\"? Let me back up a minute for anyone who might need a catch-up. In the globally popular children's saga that started as books and was adapted into movies before HBO took a stab, Petunia Dursley is Harry's maternal aunt. Harry's wizard parents are killed when he's a baby, so he's brought to live with his mother's sister, Petunia; her husband, Vernon; and their son, Dudley. The Dursleys are not wizards and do not believe in magic — they're \"muggles,\" in the parlance of the story — and they treat Harry very badly. Vernon and Petunia punish Harry and dote on Dudley (who sucks, by the way), never missing an opportunity to remind the lonely orphan that he's a second-class citizen in their home. They don't even give him his own bedroom; he sleeps in a closet under the house's main stair. In the films and the books, the Dursleys are a part of the story to be endured. They're villains, sure, but cartoonish and boring-by-design ones. We're supposed to meet them, hate them, and rejoice when Harry finally gets rescued and swept off to Hogwarts School of Witchcraft and Wizardry to assume his true place among other magic-minded kids. In the TV adaptation, however, Aunt Petunia and Uncle Vernon are... different. Still mean to Harry, of course, and still vehemently against engaging in any talk of their nephew's budding magical abilities. But they're also fuller versions of the characters than we saw when Fiona Shaw and Richard Griffiths played them (excellently) in the movies, and"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "טור דעה; השבחים לדרסלים כבר בפרק 1",
+   "opened": "https://www.tvline.com/2356641/harry-potter-hbo-tv-series-care-dursley-family/"
   },
   {
    "cluster": "hedwig-changes",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -7908,12 +7946,13 @@
      "excerpt": "Don't pick out a Hogwarts-approved pet if you haven't seen the first two episodes of \"Harry Potter and the Philosopher's Stone\" on HBO. Spoilers ahead! There are a lot of familiar plot beats in \"Harry Potter and the Philosopher's Stone,\" HBO's blockbuster adaptation of the Harry Potter novels and films that sets out to devote an entire season to each of the best-selling books. Harry, now played by Dominic McLaughlin, spends an unhappy decade living with his mean aunt and uncle before a friendly half-giant named Rubeus Hagrid (Nick Frost) shows up on Harry's 11th birthday to reveal that the boy is a wizard set to attend Hogwarts School of Witchcraft and Wizardry. Harry is stunned, but the school year is also starting in mere months, and he needs supplies ... so Hagrid takes him to London's magical thoroughfare Diagon Alley , home to the shops that sell the wands, robes, books, and other accoutrements that Harry needs for his classes. Hogwarts students are also allowed to choose from a pre-approved list of pet categories — cat, owl, or toad, officially — and in every edition of Harry Potter until this point, Harry delightedly chooses a snowy owl that he names Hedwig. In \"Harry Potter and the Philosopher's Stone,\" though, a tiny owlet catches Harry's attention in Diagon Alley and gets mad when he so much looks at one of her cohorts, at which point he chooses Hedwig and raises her into the snowy owl we all know and love. It's a small adjustment, but a sweet one; Harry brings Hedwig back to the Muggle world and carefully oversees her evolution into an adult. Not only does it deepen their bond, but this change makes one thing clear — this TV show is a truly comprehensive Potter adaptation. Anyone who's even slightly familiar with the Harry Potter universe knows that, throughout Harry's wonderful but tumultuous years studying at Hogwarts, Hedwig is his constant. Not only is she his connection to the outside world whether he's at school or stuck at home with his Muggle aunt"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נכנס לשדה \"מה שונה מהספר\" של פרק 2"
   },
   {
    "cluster": "cast-guide-summary",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 0,
@@ -7944,12 +7983,14 @@
      "excerpt": "A new cohort of students and faculty has officially entered Hogwarts via HBO's Harry Potter series , which aired its first two episodes on December 25. Long before we got our first look at the new actors portraying the familiar characters of the film franchise (and then some), speculation ran rampant online, with many trying to see how they would compare to the original Harry Potter cast. Led by newcomers Dominic McLaughlin, Arabella Stanton, and Alastair Stout, the divisive reboot is now in full swing, with the first season expected to run until February 7 and a second season already filming in London—with additional casting additions and recasts also announced. Whether you plan to tune in, are merely curious about who plays whom in the show (especially since the series includes characters that only book readers will recognize), or simply want to see how the cast of the new HBO Harry Potter series compares to the actors from the original film saga, we've got you covered with a side-by-side guide. Below, meet the cast of HBO's Harry Potter and the Philosopher's Stone and learn what they've done before. Following a months-long search across the United Kingdom and Ireland, newcomer Dominic McLaughlin landed and plays the titular role of Harry Potter, which was brought to life by English actor Daniel Radcliffe in the original film saga. Much like Radcliffe when he landed the job, McLaughlin was reportedly 11 at the time of his casting and is 12 by the premiere of the first season. Hailing from Scotland, Harry Potter is McLaughlin's third on-screen project following BBC's Gifted and Sky's Grow , the latter alongside fellow Harry Potter castmate Nick Frost . And that's not his only connection to the Harry Potter world—McLaughlin also appeared alongside Ralph Fiennes (a.k.a. Lord Voldemort in the original film saga) in the Royal Highland Centre's Macbeth. McLaughlin trained at the Performance Academy Scotland. You can follow him on Instagram here . Also 11 when cast, Engl"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מדריך שחקנים בלי עובדה חדשה",
+   "opened": "excerpt"
   },
   {
    "cluster": "vernon-dursley-actor",
    "found": "2026-12-26T20:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7980,12 +8021,14 @@
      "excerpt": "When we meet Vernon Dursley in the first few chapters of \"Harry Potter and the Sorcerer's Stone,\" the drill company director is having a terrible time. Those infernal letters inviting his nephew Harry to attend wizard school just won't stop flooding his house. In real life, however, Daniel Rigby — who plays Vernon in HBO's new \"Harry Potter\" series — is on a great run. \"Harry Potter\" isn't the only major franchise Rigby appears in in 2026. Fans of Prime Video's \"Blade Runner 2099\" will recognize the British comedian as Felix, the replicant assistant chief of the LAPD. In February, he also appeared in Jonny Campbell's sci-fi flick \"Cold Storage\" alongside Joe Keery and Liam Neeson. Rigby brushed up against on-screen magic before he was cast as the Wizarding World's most disagreeable Muggle. He appeared on two episodes of the Disney+ series \"Renegade Nell,\" which follows a young woman (Louisa Harland) who gains superhuman powers from a sprite (Nick Mohammed). He also starred in two installments of the Sky Original TV specials \"After Ever After,\" which checked in on fairy tale characters after their happy endings. Some other titles you may recognize Rigby from include \"Eric & Ernie,\" \"Summerwater,\" \"The Witchfinder,\" and \"Landscapers.\" Before landing the role of Vernon Dursley, Daniel Rigby was perhaps best known for his portrayal of Eric Morecambe — one half of the acclaimed British comedy duo Morecambe and Wise — in the 2011 BBC biopic \"Eric & Ernie.\" Rigby won a BAFTA TV Award for his performance, beating out the likes of Matt Smith (\"Doctor Who\"), Benedict Cumberbatch (\"Sherlock\"), and Jim Broadbent (\"Any Human Heart\") for the honor. \"The most daunting thing about the job was the weight of expectation,\" Rigby told the BBC after his win. \"So many people held Morecambe and Wise with such great love because they associated them with family and Christmas. The pressure was immense.\" The same thing can be said of \"Harry Potter,\" which debuts on Christmas Day . Still, Rig"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רקע על השחקן, בלי חדשות על הסדרה",
+   "opened": "excerpt"
   },
   {
    "cluster": "fred-george-casting",
    "found": "2026-12-26T20:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -8016,12 +8059,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ליהוק מ-2025, לא חדש",
+   "opened": "https://www.nacionale.com/en/articles/who-plays-fred-and-george-weasley-hbo-harry-potter-harland-twins-weasley-family-cast"
   },
   {
    "cluster": "lithgow-dumbledore-voice",
    "found": "2026-12-26T20:41+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -8052,7 +8097,8 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פורסם: ג'ון לית'גו מסביר את הקול של דמבלדור: אנגלית של לפני מאה שנה"
   },
   {
    "cluster": "frost-hagrid-prep",
@@ -8093,7 +8139,7 @@
   {
    "cluster": "celebrity-wizards-cameo",
    "found": "2026-12-26T20:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -8124,7 +8170,9 @@
      "excerpt": "It's been revealed that HBO's \"Harry Potter\" series is going to make references to real-world pop culture, with the show set to reveal that at least three late musical legends were actually wizards and witches. According to Variety , Dolly Parton, David Bowie, and Prince will each receive references in the new show that portray them as secret members of the Wizarding World, with their respective estates having given their blessing. The in-depth report from the Hollywood trade states that a bust of Bowie will be on display in the new version of the Hogwarts library, right next to one of Joan of Arc. It also mentions that posters advertising a Prince gig in Diagon Alley will be visible outside Gringotts, the wizarding bank, in Season 2 of the series, which is already in production. The specifics of Parton's reference were not mentioned, so viewers will no-doubt be on the lookout for it when the show debuts on HBO and HBO Max on Christmas Day, 2026 . These are just some of the changes the Harry Potter series will make , particularly regarding approaching the books in a more grounded fashion and folding real cultural figures and events into the world of the show. For example, a Nirvana tour poster will be visible near the Leaky Cauldron at one stage, and, in perhaps the strangest real-world nod of the bunch, Harry's uncle, Vernon Dursley (Daniel Rigby), will be shown reading the British newspaper The Daily Mail while on the toilet. While their larger-than-life musical reputations were certainly earned, Prince, Dolly Parton, and David Bowie were also known to have some fun by portraying themselves as unorthodox, pseudo-magical characters on the screen. Bowie had the most examples over his career, with film roles like the extraterrestrial Thomas Jerome Newton in \"The Man Who Fell to Earth,\" the Goblin King Jareth in \"Labyrinth,\" and a sorcerer-scientist version of Nikola Tesla in Christopher Nolan's \"The Prestige.\" Bowie would also perform in his alien rock star persona Z"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותה עובדה",
+   "same_as": "דיווח: דיוויד בואי, דולי פרטון ופרינס מופיעים בסדרה כקוסמים"
   }
  ],
  "dropped": [
