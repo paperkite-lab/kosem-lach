@@ -453,6 +453,12 @@ html[data-theme="dark"] {
   .ctabs__panel p { margin: 0 0 12px; font: 400 16px/1.5 var(--font-text); color: var(--ink); }
   .ctabs__go { font: 400 25px/1 "Gveret Levin", var(--font-display); color: var(--ink) !important; text-decoration: none !important; border-bottom: 2px solid var(--h1); }
   #worth.empty { display: none !important; }
+  /* the owner's own review: a card above the critics, never counted with them */
+  .mine { display: grid; gap: 6px; max-width: 760px; margin: 0 0 var(--s-6); padding: clamp(20px, 3vw, 30px); border: 1px solid var(--line-strong); border-radius: var(--r-lg); background: var(--surface); color: var(--ink); text-decoration: none; }
+  .mine:hover { border-color: var(--ink); }
+  .mine b { font: 600 clamp(26px, 4vw, 36px)/1.15 var(--font-display); }
+  .mine__k, .mine__p { color: var(--muted); }
+  .mine__go { font-weight: 600; text-decoration: underline; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 5px; }
   .worth { max-width: 760px; display: grid; gap: 10px; padding: clamp(20px, 3vw, 36px); border: 1px solid var(--line-strong); border-radius: var(--r-lg); background: var(--surface); }
   .worth__q { margin: 0; font: 500 clamp(20px, 2.2vw, 26px)/1.2 var(--font-display); color: var(--muted); }
   .worth__a { margin: 0; font: 500 clamp(34px, 5.4vw, 62px)/1.05 var(--font-display); letter-spacing: -.015em; color: var(--ink); text-wrap: balance; }
@@ -744,6 +750,7 @@ html[data-theme="dark"] {
       <div class="section-head">
         <h2 id="feed-h">הביקורות. <span class="muted">לחיצה על שורה פותחת את הפירוט: מה אומרים בעד, מה אומרים נגד, ומקורות.</span></h2>
       </div>
+      <a class="mine" href="review/episodes-1-2/"><span class="mine__k">הביקורת שלי, פרקים 1–2</span><b>כמעט בבית</b><span class="mine__p">הפתיחה הנהדרת, הדרסלים הפרווה, המצנפת ששרה והכתוביות שחסרו לי. מאת איתמר לב-אוחנה.</span><span class="mine__go">לביקורת המלאה <span aria-hidden="true">←</span></span></a>
       <div class="filters">
         <div class="filters" id="topics" role="group" aria-label="סינון לפי נושא" style="margin:0"></div>
         <label class="search"><span class="sr-only">חיפוש בביקורות</span><input id="q" type="search" placeholder="חיפוש: סנייפ, צימר, פיבס" autocomplete="off"></label>
@@ -758,6 +765,7 @@ html[data-theme="dark"] {
   <section class="section fit first" data-view="episodes" id="episodes-v" aria-labelledby="ep-h" hidden>
     <div class="wrap">
       <div class="section-head"><h2 id="ep-h">ביקורות לפי פרק. <span class="muted">מתעדכן אחרי כל פרק חדש.</span></h2></div>
+      <a class="mine" href="review/episodes-1-2/"><span class="mine__k">הביקורת שלי, פרקים 1–2</span><b>כמעט בבית</b><span class="mine__p">הפתיחה הנהדרת, הדרסלים הפרווה, המצנפת ששרה והכתוביות שחסרו לי. מאת איתמר לב-אוחנה.</span><span class="mine__go">לביקורת המלאה <span aria-hidden="true">←</span></span></a>
       <label class="watch ep-only" hidden>הסתרת ספוילרים. צפיתי עד: <select class="wsel" aria-label="עד איזה פרק צפית"></select></label>
       <div class="chart" id="chart" hidden></div>
       <ul class="rows meter" id="eps"></ul>

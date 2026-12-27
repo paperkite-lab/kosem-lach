@@ -135,3 +135,7 @@ The hero does all of this by itself from EVENTS; do not edit it by hand: 10:00-1
 
 ## EPISODE SUMMARY WITH A SPOILER SWITCH (requested by the owner 2026-12-25)
 An ITEMS row may carry spoil:"...". The row then opens on sum (spoiler-free) with two buttons, "בלי ספוילרים" / "עם ספוילרים"; the second shows spoil. Rules: t and sum never hold plot details, every plot detail goes only in spoil, no ep on such a row, and every line rests on a reliable recap that was read in full (the official harrypotter.com first). Never quote spoil in a message to the owner.
+
+
+## THE OWNER'S REVIEW (review/, .mine card)
+review/episodes-1-2/ is Itamar's own signed review, approved by him. Never edit it, never add it to data/reviews.json, never count it in any score or total. The .mine cards in #reviews and #episodes link to it: leave them in place.
