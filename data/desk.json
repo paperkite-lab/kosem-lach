@@ -6759,7 +6759,7 @@
   {
    "cluster": "frost-hagrid-prep",
    "found": "2026-12-26T20:41+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6803,7 +6803,7 @@
    ],
    "embeds": [],
    "updated": "2026-12-27T06:29+00:00",
-   "note": "ממתין לאישור (נשלח 27.12, 10:56)"
+   "note": "פורסם 27.12 באישור איתמר"
   },
   {
    "cluster": "movieweb-review-remake",
@@ -6982,7 +6982,7 @@
   {
    "cluster": "rowling-lgbtq-clash",
    "found": "2026-12-26T23:59+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7041,7 +7041,7 @@
     }
    ],
    "updated": "2026-12-27T06:29+00:00",
-   "note": "ממתין לאישור (נשלח 27.12, 10:56)"
+   "note": "פורסם 27.12 באישור איתמר"
   },
   {
    "cluster": "streaming-record-hbo",
@@ -7595,7 +7595,7 @@
   {
    "cluster": "season-2-filming-update",
    "found": "2026-12-27T06:29+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -7639,7 +7639,7 @@
    ],
    "embeds": [],
    "updated": "2026-12-27T08:41+00:00",
-   "note": "ממתין לאישור (נשלח 27.12, 10:56)"
+   "note": "פורסם 27.12 באישור איתמר"
   },
   {
    "cluster": "emmy-predictions-hbo",
@@ -7828,7 +7828,7 @@
   {
    "cluster": "ginny-harry-romance-hint",
    "found": "2026-12-27T06:29+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -7861,7 +7861,7 @@
     }
    ],
    "embeds": [],
-   "note": "ממתין לאישור (נשלח 27.12, 10:56)"
+   "note": "פורסם 27.12 באישור איתמר"
   },
   {
    "cluster": "soundtrack-review",
