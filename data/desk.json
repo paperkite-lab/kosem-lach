@@ -1,184 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "new-trio-preparation",
-   "found": "2026-12-24T21:28+00:00",
-   "status": "used",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "כתבת פרופיל על השלישייה הראשית החדשה ודרכם לתפקיד.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "new-trio-preparation",
-    "title": "מאלפים את הקסם: השחקנים הצעירים של הארי פוטר מתכוננים למסך",
-    "sum": "דומיניק מקלאפלין, אלאסטר סטורט וארבלה סטנטון נבחרו לגלם את השלישייה הראשית בסדרת הארי פוטר של HBO מתוך למעלה מ-40,000 מתמודדים. השחקנים הצעירים, שלפני כן היו להם רק קרדיטים משחק מעטים, הגיעו לתפקידים הנחשקים וכעת פניהם מופיעות על שלטי חוצות ברחבי העולם. שני הפרקים הראשונים יעלו ביום חג המולד ויחזירו את הזיכיון למרכז הבמה התרבותית.",
-    "ticker": "השחקנים החדשים של הארי, רון והרמיוני מספרים על המעבר מאלמוניות לתפקידי ענק",
-    "primary": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-actors-interview-tv-series-dominic-mclaughlin-1236778255/",
-    "check": "לוודא את שמות השחקנים הצעירים המלאים ואת נתוני הליהוק המדויקים מתוך הראיון."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-actors-interview-tv-series-dominic-mclaughlin-1236778255/",
-     "title": "The New ‘Harry Potter’ Trio Prepares to Stupefy Us All",
-     "published": "2026-12-24T16:37+00:00",
-     "via": "הזנת האתר",
-     "primary": false,
-     "stats": null,
-     "tier": "א",
-     "excerpt": "Two years ago, Dominic McLaughlin, Alastair Stout and Arabella Stanton were living (relatively) ordinary lives. The three kids, with only a couple of acting credits between them, had thrown their names in the hat for HBO ‘s big-budget TV series reboot of Harry Potter . One of the world’s most beloved franchises was set to enter a new era, and the search began for a new core trio of Harry, Ron and Hermione who would be able to fill the rather large boots of former child stars Daniel Radcliffe, Rupert Grint and Emma Watson from the original movies. Related Stories TV 'Maxton Hall' Stars Break Down the Finale's Big Takedown and Debate Why Mortimer Hated Ruby TV Paapa Essiedu and Janet McTeer Aren't Emulating 'Harry Potter' Icons Alan Rickman, Maggie Smith -- But They Are Paying Poignant Tributes In December 2026, with the first two episodes of Harry Potter and the Philosopher’s Stone premiering on Christmas Day and likely to capture the cultural zeitgeist once more, McLaughlin, Stout and Stanton are no longer those ordinary kids. They beat more than 40,000 peers to land three of the most iconic roles in the fantasy genre and now have their faces blown up on billboards around the world. Just last week, they ushered in this generation’s Harry Potter at a spellbinding world premiere in central London — fresh-faced and with parents proudly watching on, the image of them smiling for photographers while the Hogwarts gates towered above was uncannily similar to Radcliffe, Grint and Watson on the precipice of global stardom in 2001. Based on the first of J.K. Rowling’s books, Harry Potter and the Philosopher’s Stone boasts a wealth of British and American talent around Scotsman McLaughlin and his English pals Stout and Stanton. Among them are John Lithgow as Dumbledore , Paapa Essiedu as Snape, Nick Frost as Hagrid and Janet McTeer as McGonagall. Showrunner Francesca Gardiner, who has spoken about finding her dream cast in these children, is adapting all of the books over the "
-    }
-   ],
-   "embeds": [],
-   "note": "פורסם 25.12: רון של הסרטים כתב לרון של הסדרה: רופרט גרינט שלח מכתב לאליסטר סטאוט"
-  },
-  {
-   "cluster": "release-schedule-details",
-   "found": "2026-12-24T21:28+00:00",
-   "status": "used",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 1
-   },
-   "why": "פירוט מדויק של שעות ולוחות הזמנים לשידור פרקי הבכורה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "release-schedule-details",
-    "title": "מתנה לחג: HBO חושפת את מועדי שידור פרקי סדרת הארי פוטר",
-    "sum": "רשת HBO הודיעה כי שני הפרקים הראשונים בסדרת הארי פוטר יעלו לבכורה ב-25 בדצמבר בשעות הבוקר המוקדמות. העונה הראשונה תכלול שמונה פרקים, כאשר לאחר פרק הבכורה ישודר מדי יום ראשון פרק חדש החל מ-3 בינואר. העיבוד החדש לספריה של ג'יי. קיי. רולינג מציג קשת שחקנים חדשה הכוללת את דומיניק מקלאפלין, ארבלה סטנטון ואלאסטר סטורט.",
-    "ticker": "לוח שידורים מלא לסדרת הארי פוטר החדשה של HBO בסטרימינג ובטלוויזיה",
-    "primary": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episode-release-schedule/",
-    "check": "לוודא את שעות השידור המדויקות לפי אזורי זמן שונים ולעשות התאמה לשון המקומית."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "TheWrap",
-     "url": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episode-release-schedule/",
-     "title": "‘Harry Potter’ Release Schedule: When Do New Episodes of the HBO Show Come Out?",
-     "published": "2026-12-24T18:00+00:00",
-     "via": "הזנת האתר",
-     "primary": true,
-     "stats": null,
-     "tier": "א",
-     "excerpt": "HBO will give “Harry Potter” fans a Christmas gift as the first two episodes of the new series drop on the morning of Dec. 25. The new TV adaptation of J.K. Rowling’s book series will introduce Dominic McLaughlin as Harry Potter, Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley, alongside John Lithgow as Albus Dumbledore, Janet McTeer as Minerva McGonagall, Paapa Essiedu as Severus Snape and Nick Frost as Rubeus Hagrid. Get all the details on when “Harry Potter” will hit HBO and HBO Max below. The first two episodes of “Harry Potter” drop Christmas Day. HBO will ditch its evening airings as it release “Harry Potter” first thing on Christmas day. The first two episodes will be available on Friday, Dec. 25 at 12:00 a.m. PT/3:00 a.m. ET/8:00 a.m. GMT on HBO and HBO Max. There are eight episodes in the first season. After the global debut, new episodes of “Harry Potter” will drop a new episode weekly on Sundays at 5 p.m. PT/8 p.m. ET and at 1 a.m. GMT on Mondays. After the Christmas debut, “Harry Potter” will break for just over a week before returning on Sunday, Jan. 3. New episodes will roll out every Sunday there after, making the release schedule break down like so: Yes, “Harry Potter” scored an early Season 2 green light at HBO in May, and production has been underway since the fall."
-    },
-    {
-     "name": "Polygon.com",
-     "url": "https://www.polygon.com/harry-potter-tv-series-hbo-release-date-time/",
-     "title": "HBO's new Harry Potter officially arrives on Christmas Day — here's when you can watch",
-     "published": "2026-12-24T17:30+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "HBO's new Harry Potter TV series is finally here. Harry Potter and the Philosopher's Stone , a new live-action version of the seven-book fantasy series, arrives this week on HBO and HBO Max, giving Potterheads something new to enjoy on Christmas Day and through early 2027. The new Harry Potter series won't bring back many of the familiar faces from the Warner Bros. film series . It will instead feature an all-new cast of wizards, witches, and sorcerers, led by fresh faces Dominic McLaughlin as Harry Potter, Arabella Stanton as Hermione Granger, and Alastair Stout as Ron Weasley. Harry Potter and the Philosopher's Stone officially arrives on Christmas Day, kicking off an eight-episode debut season. Here's the official logline for HBO's new Harry Potter : There is nothing special about Harry Potter — or so his Aunt Petunia tells him. But when a mysterious letter of admission to Hogwarts School of Witchcraft and Wizardry arrives, it opens the door to a hidden world of magic, friendship and adventure. Yet behind Hogwarts’ enchanted walls lie dark secrets. Harry must find the courage to prove himself against the darkest wizard of all. HBO has confirmed the specific release times of Harry Potter and the Philosopher's Stone in the U.S., Canada, and around the globe. In North America, Harry Potter and the Philosopher's Stone will debut with two episodes on Dec. 25, at 12 a.m. PST/3 a.m. EST, meaning Potterheads should have some fresh wizarding content to wake up to on Christmas morning. Other premiere times confirmed by HBO include: After the Harry Potter series' two-episode debut, new episodes will premiere weekly as follows: HBO has also confirmed that new seasons of Harry Potter won't arrive annually. In addition to nitty-gritty details about when Harry Potter and the Philosopher's Stone is coming, HBO also released a batch of new images from the TV show. Here's a new look at the show, and its brand-new Harry, Ron, Hermione, Dumbledore, and Snape. The series stars Domini"
-    },
-    {
-     "name": "Decider",
-     "url": "https://decider.com/2026/12/24/harry-potter-series-what-time-come-out-hbo-how-to-watch/",
-     "title": "What time will the new ‘Harry Potter and the Philosopher’s Stone’ series be on HBO?",
-     "published": "2026-12-24T20:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": true,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "It’s the most wonderful time of the year as we prepare for the series premiere of Harry Potter and the Philosopher’s Stone ! Written by Francesca Gardiner and based on the immensely popular book series , the latest iteration of the franchise stars Dominic McLaughlin as Harry Potter as we head to the magical world of Hogwarts. “There is nothing special about Harry Potter – or so his Aunt Petunia tells him,” the official logline states , “but when a mysterious letter of admission to Hogwarts School of Witchcraft and Wizardry arrives, it opens the door to a hidden world of magic, friendship and adventure.” Also starring Alastair Stout, Arabella Stanton, Lox Pratt, John Lithgow, Janet McTeer, Paapa Essiedu, and Nick Frost, Harry Potter and the Philosopher’s Stone is finally coming to a screen near you. From release time to streaming info, here’s how to watch all the fun on HBO. The first two episodes of the hotly anticipated new Harry Potter series premiere December 25 on HBO and HBO Max. Who’s ready to spend Christmas morning with Harry Potter?! The first two episodes of Harry Potter and the Philosopher’s Stone debut December 25 at 3:00 a.m. ET (12:00 a.m. PT) on HBO and will be available to stream on HBO Max . The first season consists of eight episodes. Future episodes of Harry Potter and the Philosopher’s Stone drop Sunday nights at 8:00 p.m. ET on HBO and HBO Max. If you’re new to HBO Max , you can sign up for as low as $10.99/month with ads, but an ad-free subscription will cost $18.49/month. If you want to stream even more and save a few bucks a month while you’re at it, we recommend subscribing to one of the discounted Disney+ Bundles with Hulu and HBO Max. With ads, the bundle costs $21.99/month and without ads, $34.99/month. Yes! You can add HBO Max to your Prime Video account for $10.99/month (with ads) or $18.49/month (no ads, live sports). Per HBO: “There is nothing special about Harry Potter – or so his Aunt Petunia tells him. But when a mysterious letter "
-    },
-    {
-     "name": "Sortir à Paris",
-     "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/241961-harry-potter-and-the-sorcerer-s-stone-gets-a-trailer-ahead-of-its-arrival-on-hbo-max",
-     "title": "Harry Potter and the Sorcerer’s Stone: Eight episodes for a return to Hogwarts on HBO Max",
-     "published": "2026-12-24T18:13+00:00",
-     "via": "גוגל חדשות",
-     "primary": true,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "HBO unveiled the trailer for the first season of Harry Potter and the Philosopher’s Stone on December 8, 2026. The series will premiere on HBO Max on Christmas Day. The video is accompanied by new images, including behind-the-scenes photos. The first two episodes of this fantasy series will be available in France on HBO Max on December 25, 2026, at 9 a.m. Raised by the Dursleys, Harry’s life is turned upside down when a letter invites him to attend Hogwarts School of Witchcraft and Wizardry. The season has 8 episodes, but they won’t all be released at once. After the 2 episodes released on Christmas Day, a new episode will be released every Monday at 2:00 a.m. French time, overnight from Sunday to Monday, from January 4 through February 8, 2027, inclusive. The first season adapts J.K. Rowling’s first novel, which was previously brought to the screen in the 2001 film Harry Potter and the Philosopher’s Stone . HBO plans to devote one season to each novel, giving more room to the characters, subplots and elements left out of the films. At Hogwarts, Harry befriends Ron Weasley and Hermione Granger. His discovery of the wizarding world takes a different turn when he comes face to face with the secrets surrounding the Philosopher’s Stone. The main trio is played by Dominic McLaughlin as Harry Potter, Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley. Alongside them, John Lithgow plays Albus Dumbledore, Janet McTeer plays Minerva McGonagall, Paapa Essiedu portrays Severus Snape and Nick Frost plays Rubeus Hagrid. Warwick Davis plays Filius Flitwick, Katherine Parkinson plays Molly Weasley and Johnny Flynn plays Lucius Malfoy. Bel Powley and Daniel Rigby play Petunia and Vernon Dursley. Lox Pratt plays Draco Malfoy, Rory Wilmot plays Neville Longbottom, Leo Earley plays Seamus Finnigan and Elijah Oshin plays Dean Thomas. Tristan and Gabriel Harland play the twins Fred and George Weasley, while Ruari Spooner and Gracie Cochrane play their brother Percy a"
-    }
-   ],
-   "embeds": [
-    {
-     "platform": "יוטיוב",
-     "url": "https://www.youtube.com/embed/5wUzpKCAD6k",
-     "text": ""
-    },
-    {
-     "platform": "יוטיוב",
-     "url": "https://www.youtube.com/embed/5wUzpKCAD6k",
-     "text": ""
-    },
-    {
-     "platform": "יוטיוב",
-     "url": "https://www.youtube.com/embed/sat39TUh8x8",
-     "text": ""
-    },
-    {
-     "platform": "יוטיוב",
-     "url": "https://www.youtube.com/embed/gckZozxZKo8",
-     "text": ""
-    }
-   ],
-   "note": "פורסם 25.12: הבכורה כאן: שני הפרקים הראשונים של הארי פוטר עלו ב-HBO Max"
-  },
-  {
-   "cluster": "general-premiere-guide",
-   "found": "2026-12-24T21:28+00:00",
-   "status": "dup",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "סקירה כללית על מה שצריך לדעת לקראת עליית הסדרה ביום חג המולד.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "general-premiere-guide",
-    "title": "מתחילים מחדש: פרקי הבכורה של הארי פוטר מגיעים ל-HBO",
-    "sum": "חברת HBO חשפה את הפרטים המלאים לקראת עליית סדרת הפנטזיה החדשה המבוססת על ספרי הארי פוטר. הפרקים הראשונים יעלו ביום המולד ויציגו את השחקנים הצעירים דומיניק מקלאפלין, ארבלה סטנטון ואלאסטר סטורט בתפקידי הארי, הרמיוני ורון. השחקנים סיפרו לאחרונה בראיונות על ההתרגשות הגדולה להגשים חלום ילדות ולהיכנס לעולם הקסמים של הוגוורטס.",
-    "ticker": "המדריך המלא לסדרת הארי פוטר החדשה של HBO לקראת הבכורה בחג המולד",
-    "primary": "https://www.today.com/popculture/tv/harry-potter-hbo-series-release-time-cast-reviews-what-know-rcna616280",
-    "check": "לוודא את הציטוטים של השחקנים הצעירים מהופעתם בתקשורת."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "TODAY.com",
-     "url": "https://www.today.com/popculture/tv/harry-potter-hbo-series-release-time-cast-reviews-what-know-rcna616280",
-     "title": "What to Know About HBO’s New Harry Potter Series Debuting on Christmas",
-     "published": "2026-12-24T17:50+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Harry Potter fans are getting a very special Christmas gift this year. The first two episodes of the new HBO original series “Harry Potter and the Philosopher’s Stone” premiere on HBO Max at 3 a.m. ET on Dec. 25. The eight-episode series, which features an all new cast , depicts Harry Potter and pals Hermione Granger and Ron Weasley as young children in their beginning days at Hogwarts School of Witchcraft and Wizardry, HBO has revealed. Together the trio navigate the mysterious, and powerful, worlds of magic and friendship. The series stars newcomers Dominic McLaughlin as Harry Potter, Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley. Earlier this month, the three young actors visited TODAY , where they opened up about how it was a dream come true to play the beloved trio, who were originally portrayed by Daniel Radcliffe, Rupert Grint and Emma Watson in the Harry Potter film franchise. In a move that would make bookish Hermione proud, Stanton revealed she started reading the Harry Potter novels several years ago. She also wore a Hermione Granger costume for a “book day” at her school. “If I told my 6- or 7-year-old self that I’d be playing Hermione a few years, I don’t know what I do,” Stanton said. Stout and McLaughlin said they had dressed up as their characters for Halloween in the past. The adult actors in the series, which is based on J.K. Rowling’s bestselling Harry Potter novels, include Paapa Essiedu as Severus Snape, Nick Frost as Rubeus Hagrid, Janet McTeer as Minerva McGonagall, Luke Thallon as Professor Quirrell. John Lithgow plays Hogwarts headmaster and master wizard Albus Dumbledore. In March, Lithgow told The New York Times that he nearly quit the series after facing a backlash over Rowling’s controversial remarks about the transgender community, which has caused several of the film franchise’s stars to distance themselves from her. Ultimately, Lithgow concluded, the new series is “clearly on the side of the angels, against in"
-    },
-    {
-     "name": "The Hollywood Reporter",
-     "url": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/",
-     "title": "When and Where to Watch ‘Harry Potter and the Philosopher’s Stone’ TV Reboot",
-     "published": "2026-12-25T02:56+00:00",
-     "via": "הזנת האתר",
-     "primary": false,
-     "stats": null,
-     "tier": "א",
-     "excerpt": "If you purchase an independently reviewed product or service through a link on our website, The Hollywood Reporter may receive an affiliate commission. It’s time to return to the halls of Hogwarts . The big-budget Harry Potter TV reboot debuts with a two-part premiere on Dec. 25, at 12 a.m. PT/3 a.m. ET, on HBO and HBO Max , with plans starting at $10.99 per month . While the service doesn’t offer a free trial of its own, there is a little-known workaround: HBO Max is included in DirecTV’s Premier package (its top-tier Signature package ), which does offer a five-day free trial period. This means fans can catch the first two episodes at absolutely no cost. Following the (early morning) Christmas Day premiere, season one’s six remaining episodes will air weekly on Sundays starting Jan. 3, at 5 p.m. PT/8 p.m. ET. The eight-episode season is based on J.K. Rowling’s debut novel, Harry Potter and the Philosopher’s Stone . Related Stories TV The New 'Harry Potter' Trio Prepares to Stupefy Us All TV Jake Paul vs. Cédric Doumbé Livestream: Where to Watch the Christmas Eve Boxing Match Online At a Glance: How to Watch Harry Potter and the Philosopher’s Stone 2026 TV Series The first two episodes of the eight-episode Harry Potter and the Philosopher’s Stone TV reboot premiere on Dec. 25, at 12 a.m. PT/3 a.m. ET, on HBO and HBO Max , with packages starting at $10.99 per month. Following the series’ Christmas Day premiere, its six remaining episodes will air weekly on Sundays starting Jan. 3, at 5 p.m. PT/8 p.m. ET. And while HBO Max doesn’t offer a free trial of its own, there is a little-known workaround. HBO Max is included in DirecTV’s top-tier Signature package , the Premier package , and offers a five-day free trial period. This means fans can catch the first two episodes at absolutely no cost. To claim the free trial, select your preferred Signature package . Once it prompts you to choose how many Gemini devices you’d like to connect, you’ll select “0 – Stream without th"
-    }
-   ],
-   "embeds": [],
-   "updated": "2026-12-25T05:18+00:00",
-   "same_as": "הבכורה כאן: שני הפרקים הראשונים של הארי פוטר עלו ב-HBO Max",
-   "note": "אותה עובדה כבר באתר"
-  },
-  {
    "cluster": "no-ai-confirmation",
    "found": "2026-12-24T21:28+00:00",
    "status": "dup",
@@ -8461,89 +8283,117 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "isaacs-blesses-flynn-lucius",
+   "found": "2026-12-27T14:40+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "ג'ייסון אייזקס נותן את ברכת הדרך لج'וני פלין בתפקיד לუციוס מאלפוי - חדש ומעניין מאוד.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "isaacs-blesses-flynn-lucius",
+    "title": "ג'ייסון אייזקס מברך את ג'וני פלין על תפקיד לוקיוס מאלפ",
+    "sum": "השחקן שגילם בעבר את לוקיוס מאלפ, ג'ייסון אייזקס, העניק את ברכתו לג'וני פלין שנבחר לגלם את הדמות בסדרת ההפקות החדשה של HBO. המהלך חשוב למעריצים שעוקבים אחרי חילופי השחקנים בין הסרטים המקוריים לגרסת הטלוויזיה. הפרטים פורסו באתר Nacionale.",
+    "ticker": "ג'ייסון אייזקס מוסר את ברכתו לג'וני פלין על גילום לוקיוס מאלפ בסדרה",
+    "primary": "https://www.nacionale.com/en/articles/what-did-jason-isaacs-say-about-johnny-flynn-lucius-malfoy-hbo-harry-potter",
+    "check": "לאמת האם מדובר בהודעה רשמית או בדיווח חדשותי נוסף."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/what-did-jason-isaacs-say-about-johnny-flynn-lucius-malfoy-hbo-harry-potter",
+     "title": "What did Jason Isaacs say about Johnny Flynn as Lucius Malfoy? The films' Lucius gave his blessing",
+     "published": "2026-12-25T20:40+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": ""
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "molly-weasley-criticism",
+   "found": "2026-12-27T14:40+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "ביקורת מעריצים חדשה ברשת על דמותה של מולי וויזלי בגילומה של קתרין פארקינסון.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "molly-weasley-criticism",
+    "title": "מעריצים מביעים ביקורת על ליהוק קתרין פרקינסון למולי וויזלי",
+    "sum": "בעקבות עליית סדרת הארי פוטר של HBO, מעריצים ברשתות החברתיות העלו שאלות לגבי בחירתה של קתרין פרקינסון לתפקיד מולי וויזלי במקום ג'ולי וולטרס. הדיון החל לאחר פרק הבכורה של 'הארי פוטר ואבן החכמים' ביום חג המולד, כאשר חלק מהצופים טענו שהדמות חסרה את החמימות המוכרת מהסרטים ותוארה כ-'אמא מיניאליסטית עצבנית'. הביקורת מתמקדת בין היתר בסצנת המפגש של הארי עם מולי בתחנת קינגס קרוס. לפי דיווח ב-Fashion Times UK, הליהוק מעורר שיח ער ברשת על אופייה של אם משפחת וויזלי בסדרה.",
+    "ticker": "ביקורת ברשת על עיצוב דמותה של מולי וויזלי בסדרת הטלוויזיה של HBO",
+    "primary": "https://www.fashiontimes.co.uk/hbo-molly-weasley-katherine-parkinson-fan-reaction-1770476",
+    "check": "לוודא את תאריך שידור הפרק והאם התגובות מבוססות על קטעים רשמיים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Fashion Times UK",
+     "url": "https://www.fashiontimes.co.uk/hbo-molly-weasley-katherine-parkinson-fan-reaction-1770476",
+     "title": "'Molly Is Supposed To Feel Like Home': Harry Potter Fans Question HBO's New Mrs Weasley, Call Her An 'Irritated Millennial Mum'",
+     "published": "2026-12-27T14:12+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Harry Potter fans are struggling to connect with HBO's new Molly Weasley , with some viewers saying the beloved mother of the Wizarding World is missing the warmth that made her such an important character in the original films. Katherine Parkinson, who takes over the role previously played by Julie Walters, has become the subject of online debate following the Christmas Day premiere of Harry Potter and the Philosopher's Stone . While the new adaptation has received considerable praise for its performances and closer attention to the books , Molly's introduction has left some viewers underwhelmed. A discussion circulating on social media has drawn attention to the criticism, with fans questioning whether Parkinson's interpretation captures the nurturing personality they associate with the Weasley family matriarch. Some have even described her as an 'irritated millennial mum,' suggesting that her portrayal feels more impatient than maternal. One of the biggest criticisms concerns Molly's interaction with Harry at King's Cross Station, where the young wizard approaches her for help finding Platform Nine and Three-Quarters. In the original story, Molly's kindness towards Harry is an important early indication that he will eventually find a family in the Weasleys. Her gentle guidance and welcoming nature establish the emotional connection that becomes central to his relationship with the family. Some viewers felt the HBO version lacked that same warmth. In a discussion on Reddit's r/HarryPotterHBO community, one viewer described Molly as 'a bit... Flat. Not very motherly and warm, just very to the point.' Another questioned the chemistry between the character and her children, saying that the portrayal did not immediately give them the maternal connection they expected. A separate viewer admitted being disappointed by the station scene, writing that Molly did not give them the 'maternal vibes' they wanted to see when she helped Harry. The criticism has also extended to "
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "screenrant-ron-theory-ended",
+   "found": "2026-12-27T14:40+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "ניתוח חדש מבית ScreenRant על סגירת תיאוריות ישנות סביב רון וויזלי בעקבות פרקי הבכורה.",
+   "spoiler": true,
+   "draft": {
+    "cluster": "screenrant-ron-theory-ended",
+    "title": "HBO פותרת תיאוריות ותיקות סביב דמותו של רון וויזלי בעונה 1",
+    "sum": "הפרקים הראשונים של סדרת הארי 'פוטר' ב-HBO מספקים למעריצים הצצה להרחבות עלילתיות שלא נראו בסרטים המקוריים. שואו-ראנרית הסדרה פראנצ'סקה גרדינר משתמשת במבנה הטלוויזיוני כדי לחקור פרטים קטנים וליצור סצנות חדשות. עבור מעריצים הדבקים בספרי הסדרה, ההרחבה מאפשרת לראות צדדים חדשים בחייו של הארי טרם הגעתו להוגוורטס. לפי דיווח ב-ScreenRant, התוספות בעונה הראשונה משנות את האופן שבו הקהל חווה מחדש את עולם הקוסמים.",
+    "ticker": "סדרת HBO מרחיבה את עולם הקוסמים ומציגה סצנות חדשות שלא נראו בסרטים",
+    "primary": "https://screenrant.com/hbo-harry-potter-ron-dirt-nose-mystery-solved/",
+    "check": "לוודא את מלוא הפרטים על הסצנות הנוספות שצוינו בכתבה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "url": "https://screenrant.com/hbo-harry-potter-ron-dirt-nose-mystery-solved/",
+     "title": "HBO's Harry Potter Puts An End To A Long-Running Ron Weasley Theory",
+     "published": "2026-12-27T14:15+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "Warning! Spoilers ahead for Harry Potter season 1, episode 2. When HBO first announced it was readapting all seven Harry Potter books as a lavish, big-budget streaming series, it seemed pointless. The movie adaptations were as close to perfect as you could hope for, and all those resources could’ve been allocated to telling a story that hasn’t already been told. But now that HBO’s Harry Potter show is here , and it’s actually really good, I’m reevaluating my stance on its pointlessness. It’s been 15 years since Daniel Radcliffe last played Potter. There’s a whole generation of kids who aren’t familiar with this character, and an eight-episode season of television has a lot more breathing room than a feature film. Expanding Harry Potter into a TV series has given showrunner Francesca Gardiner a chance to extrapolate little details and write new scenes between the existing scenes and explore corners of the world we’ve never gotten to see. In just the first two episodes, we’ve seen more of the Dursleys, more of Harry’s pre-Hogwarts school life, and more of Dumbledore’s extracurricular duties. It was heartbreaking to see Harry use 10p he found at the zoo to ring the last Potter in the phonebook in the hope of finding anyone else he can call family. It was fascinating to see what it looks like when a muggle is invited to study at Hogwarts. Professor McGonagall comes to visit Hermione’s parents while she’s dictating a letter to her local M.P., and broaches the subject as delicately as you’d expect. In the original book, Harry Potter and the Philosopher’s Stone , when Harry meets Ron Weasley on the Hogwarts Express, there’s a smudge on Ron’s nose . His mother, Molly, tries to clean it off at the station, and Hermione points out that the dirt is still on his nose as the train is pulling into the station. The source of the dirt was never specifically explained in the book, but HBO’s remake has provided an explanation. Over the years, there have been many fan theories about t"
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "JK Rowling defends casting of Paapa Essiedu as Snape in latest ‘Harry Potter’ adaptation",
-   "source": "The News International",
-   "why": "כפול עם ידיעות אחרות על תגובת רולינג לסנייפ."
-  },
-  {
-   "title": "Fans say Dominic McLaughlin surpasses Daniel Radcliffe in portrayal of Harry Potter in HBO series",
-   "source": "AOL.co.uk",
-   "why": "השוואות בין השחקנים שכבר טופלו."
-  },
-  {
-   "title": "HBO's New 'Harry Potter' TV Series: 10 Fun Facts Every Fan Should Know After the Magical Christmas Debut",
-   "source": "International Business Times Australia",
-   "why": "סיכום עובדות שכבר פורסמו על הבכורה."
-  },
-  {
-   "title": "Is Paapa Essiedu leaving Harry Potter after season 1? No confirmation; the claim began as a parody post",
-   "source": "Nacionale",
-   "why": "שמועה שהוכחה כפארודיה וכבר טופלה."
-  },
-  {
-   "title": "HBO's Harry Potter Star Daniel Rigby Begged To Fall Down the Stairs as Vernon",
-   "source": "IGN",
-   "why": "פרט מאחורי הקלעים שכבר דווח באתר."
-  },
-  {
-   "title": "Rowling impressed by new Harry Potter series despite earlier casting controversy",
-   "source": "TodayPress.tv",
-   "why": "דעת משפחתה של רולינג על הסדרה כבר קיימת באתר."
-  },
-  {
-   "title": "'Harry Potter' Snape Paapa Essiedu on new HBO show, racist backlash",
-   "source": "USA Today",
-   "why": "חזרה על ראיונות עם השחקן שכבר סוקרו."
-  },
-  {
-   "title": "Who Plays Voldemort In Harry Potter And The Philosopher's Stone? BTS Photos Uncloak The Dark Lord",
-   "source": "ComicBookMovie.com",
-   "why": "זהה לידיעה מס' 7 שכבר ממוינת."
-  },
-  {
-   "title": "Rowling praises HBO's 'Harry Potter,' defends new Snape casting",
-   "source": "헤럴드경제",
-   "why": "עוד אזכור לפוסט של רולינג שכבר דווח."
-  },
-  {
-   "title": "Harry Potter & The Philosopher’s Stone premiers on HBO: Where to watch leading star Dominic McLaughlin’s d",
-   "source": "The Economic Times",
-   "why": "סיכום בכורה כללי שאינו מוסיף מידע."
-  },
-  {
-   "title": "Avengers: Doomsday Director Has A Blunt Response To MCU Haters As Marvel Movie Dominates The Box Office",
-   "source": "ComicBookMovie.com",
-   "why": "עוסק ביקום קולנועי אחר (מארוול) ואינו קשור להארי פוטר."
-  },
-  {
-   "title": "Avengers: Doomsday Passes $500 Million At U.S. Box Office; BTS Photo Reveals New Look At [Spoiler]",
-   "source": "ComicBookMovie.com",
-   "why": "עוסק במארוול ואינו קשור לסדרה."
-  },
-  {
-   "title": "Werwulf: A First Look At Aaron Taylor-Johnson's Werewolf Transformation Has Leaked Online — Spoilers",
-   "source": "ComicBookMovie.com",
-   "why": "לא קשור לעולם הארי פוטר."
-  },
-  {
-   "title": "HARRY POTTER AND THE PHILOSOPHER'S STONE Trailer Teases the Magic and Madness Coming to Hogwarts",
-   "source": "NewsBreak: Local News & Alerts",
-   "why": "נתונים כספיים וביקורות שכבר דווחו."
-  },
-  {
-   "title": "JK Rowling hits out at 'Harry Potter' film franchise in post praising new HBO series",
-   "source": "Indy100",
-   "why": "חזרה על הציוץ של רולינג שכבר דווח בהרחבה."
-  },
-  {
-   "title": "JK Rowling praises HBO Max’s new Harry Potter TV series",
-   "source": "The Independent",
-   "why": "כותרת כללית על תגובת רולינג שכבר טופלה."
-  },
   {
    "title": "J.K. Rowling Praises HBO's 'Harry Potter' Series, Implies It Outshines Original Films",
    "source": "AOL.co.uk",
@@ -8763,8 +8613,88 @@
    "title": "דווקא כשהארי פוטר סוטה מהספרים, הקסם מתרחש",
    "source": "היום",
    "why": "כתבה שכבר דווחה על השינויים מהספרים."
+  },
+  {
+   "title": "Harry Potter TV series: fans cheer, critics split after the first two episodes",
+   "source": "Around Prague",
+   "why": "כבר מופיע במערכת עם כותרת מקבילה ולא מחדש דבר."
+  },
+  {
+   "title": "‘Harry Potter’ Rotten Tomatoes Audience Scores Tie ‘Sorcerer’s Stone’",
+   "source": "Forbes",
+   "why": "ציון רוטן טומייטוס כבר דווח בהרחבה באתר."
+  },
+  {
+   "title": "Harry Potter show’s mystery Voldemort actor revealed – but there’s a catch",
+   "source": "The Independent",
+   "why": "זהות השחקן שגלם את וולדמורט כבר פורסמה ודווחה בהרחבה."
+  },
+  {
+   "title": "Who Plays McGonagall in HBO’s Harry Potter? Janet McTeer",
+   "source": "Digital Boom",
+   "why": "פרטי התלבושת של מקגונגל והשחקנית ג'אנט מקמティア כבר טופלו בדסק."
+  },
+  {
+   "title": "Why is Paapa Essiedu's casting as Snape controversial? The backlash Rowling is answering",
+   "source": "Nacionale",
+   "why": "המחלוקת סביב ליהוק סנייפ והתשובות של רולינג כבר דווחו."
+  },
+  {
+   "title": "HBO’s Harry Potter series brings Rowling’s magical world to life with lavish sets and promising young cast",
+   "source": "Malay Mail",
+   "why": "סקירת ביקורת כללית שכבר מופיעה במערכת תחת גרסאות דומות."
+  },
+  {
+   "title": "Can you ruin the wonder of “Harry Potter”?",
+   "source": "The Economist",
+   "why": "כתבת דעה כללית ללא מידע חדש."
+  },
+  {
+   "title": "מחבר הספרים \"הארי פוטר\" לבדו \"מקיף\" קהל שלא אוהב את סנייפ החדש.",
+   "source": "Vietnam.vn",
+   "why": "תגובת רולינג וציוני המשפחה כבר פורסמו ודווחו בהרחבה."
+  },
+  {
+   "title": "\"הארי פוטר\" מתקשה לרגש ומפשלת בנקודה קריטית",
+   "source": "היום",
+   "why": "ביקורת ישראלית שכבר קיימת במאגר הכתבות באתר."
+  },
+  {
+   "title": "מתי ואיפה אפשר לצפות בפרק השלישי בסדרת הטלוויזיה של הארי פוטר?",
+   "source": "Vietnam.vn",
+   "why": "מועד שידור הפרק השלישי כבר פורסם בלוחות השידורים שלנו."
+  },
+  {
+   "title": "האגדה נמשכת: הארי פוטר מגיע לטלוויזיה - והמעריצים הצעירים והבוגרים בטירוף",
+   "source": "כאן 11",
+   "why": "סיקור כללי של תאגיד השידור על עליית הסדרה שכבר דווח."
+  },
+  {
+   "title": "פרופסור סנייפ מהארי פוטר מפלג את הדעות אחרי שני הספרים הראשונים.",
+   "source": "Vietnam.vn",
+   "why": "הפתיחה בגודריק'ס הולו כבר סוקרה בהרחבה בפרקי הסיכום."
+  },
+  {
+   "title": "הקסם חזר: הארי פוטר כובש מחדש את המסך",
+   "source": "רשת 13",
+   "why": "אזכור שגרתי בערוץ מקומי שכבר דווח."
+  },
+  {
+   "title": "הארי פוטר ואבן החכמים - רשמים ראשוניים",
+   "source": "IGN Israel",
+   "why": "רשמים ראשונים של IGN ישראל שכבר מופיעים ברשימות."
+  },
+  {
+   "title": "עומר אדם מפתיע אחרי הדיווחים על סכסוך: דואט עם אושר כהן",
+   "source": "ice (אייס)",
+   "why": "אייטם רכילות ישראלי שאינו קשור לסדרה של HBO (אזכור אגבי בלבד בכותרת צדדית)."
+  },
+  {
+   "title": "ג'יי קיי רולינג במסר למעריצים: \"הפעם עשינו את זה כמו שצריך\"",
+   "source": "סרוגים",
+   "why": "האמירה של רולינג 'הפעם עשינו את זה כמו שצריך' כבר פורסמה ודווחה."
   }
  ],
- "updated": "2026-12-27T13:56+00:00",
+ "updated": "2026-12-27T14:40+00:00",
  "raw": []
 }
