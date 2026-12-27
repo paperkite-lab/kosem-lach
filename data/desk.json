@@ -8021,7 +8021,7 @@
   {
    "cluster": "peeves-casting",
    "found": "2026-12-27T13:56+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -8058,7 +8058,10 @@
      "url": "https://www.youtube.com/embed/5wUzpKCAD6k",
      "text": ""
     }
-   ]
+   ],
+   "same_as": "הטריילר האחרון: פיבס, פלאפי והצצה לוולדמורט",
+   "opened": "excerpt",
+   "note": "פיבס ופיטר סרפינוביץ' כבר באתר; הכתבה היא מאמר דעה בלי עובדה חדשה"
   },
   {
    "cluster": "hbosnewharrypottergoldentriorevealtheirfavouritemoviesandtheirchoicesarecomplete",
@@ -8287,7 +8290,7 @@
   {
    "cluster": "isaacs-blesses-flynn-lucius",
    "found": "2026-12-27T14:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -8318,7 +8321,9 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "https://www.nacionale.com/en/articles/what-did-jason-isaacs-say-about-johnny-flynn-lucius-malfoy-hbo-harry-potter",
+   "note": "מיחזור: כל אמירות אייזקס בכתבה ישנות, מ-2025; אין אמירה חדשה מאז הבכורה"
   },
   {
    "cluster": "molly-weasley-criticism",
