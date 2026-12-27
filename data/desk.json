@@ -6402,7 +6402,7 @@
   {
    "cluster": "hermione-house",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -6445,12 +6445,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-27T13:56+00:00"
+   "updated": "2026-12-27T13:56+00:00",
+   "opened": "excerpt",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "goblins-design",
    "found": "2026-12-26T20:25+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -6493,12 +6495,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-27T13:56+00:00"
+   "updated": "2026-12-27T13:56+00:00",
+   "opened": "excerpt",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "movieweb-review-remake",
    "found": "2026-12-26T23:59+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6607,12 +6611,14 @@
      "text": ""
     }
    ],
-   "updated": "2026-12-27T13:56+00:00"
+   "updated": "2026-12-27T13:56+00:00",
+   "note": "אותה עובדה כבר באתר",
+   "same_as": "Variety והוליווד ריפורטר התלהבו מהארי פוטר, IndieWire נתן ציון D+"
   },
   {
    "cluster": "fans-critics-split",
    "found": "2026-12-26T23:59+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6694,12 +6700,14 @@
      "text": ""
     }
    ],
-   "updated": "2026-12-27T11:40+00:00"
+   "updated": "2026-12-27T11:40+00:00",
+   "note": "אותה עובדה כבר באתר",
+   "same_as": "מה אומרים המעריצים על הארי פוטר: שבחים לנאמנות לספר, ויש מי שמתגעגעים לסרטים"
   },
   {
    "cluster": "sfgate-review",
    "found": "2026-12-26T23:59+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6748,12 +6756,14 @@
      "text": "View this post on Instagram"
     }
    ],
-   "updated": "2026-12-27T06:29+00:00"
+   "updated": "2026-12-27T06:29+00:00",
+   "opened": "excerpt",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "rowling-reaction-pushback",
    "found": "2026-12-26T23:59+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6829,12 +6839,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-27T13:56+00:00"
+   "updated": "2026-12-27T13:56+00:00",
+   "note": "אותה עובדה כבר באתר",
+   "same_as": "חשבון פרודיה צחק על הארי פוטר, והתשובה של רולינג עוררה ביקורת"
   },
   {
    "cluster": "remake-key-scene-review",
    "found": "2026-12-26T23:59+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6910,12 +6922,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-27T13:56+00:00"
+   "updated": "2026-12-27T13:56+00:00",
+   "opened": "excerpt",
+   "note": "נבדק: אין עובדה חדשה או ספוילר/ניחוש, לא פורסם"
   },
   {
    "cluster": "fandom-dilemma-sheknows",
    "found": "2026-12-26T23:59+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6969,12 +6983,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-27T08:41+00:00"
+   "updated": "2026-12-27T08:41+00:00",
+   "opened": "excerpt",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "industry-praise-sriram",
    "found": "2026-12-26T23:59+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7017,12 +7033,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-27T13:56+00:00"
+   "updated": "2026-12-27T13:56+00:00",
+   "opened": "כותרת וסיכום בדסק",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "rowling-original-cast-dig",
    "found": "2026-12-26T23:59+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7120,12 +7138,14 @@
      "name": "J.K. Rowling"
     }
    ],
-   "updated": "2026-12-27T11:40+00:00"
+   "updated": "2026-12-27T11:40+00:00",
+   "note": "אותה עובדה כבר באתר",
+   "same_as": "רולינג צפתה בהארי פוטר עם המשפחה: \"הפעם עשינו את זה נכון\""
   },
   {
    "cluster": "cast-tragedies-reminder",
    "found": "2026-12-26T23:59+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -7156,12 +7176,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "כותרת וסיכום בדסק",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "cast-salaries-estimates",
    "found": "2026-12-26T23:59+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7192,12 +7214,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "כותרת וסיכום בדסק",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "sorting-hat-song",
    "found": "2026-12-27T06:29+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -7228,12 +7252,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותה עובדה כבר באתר",
+   "same_as": "המנגינה של הסרטים חוזרת: נעימת הדוויג נשמעת גם בסדרת הארי פוטר"
   },
   {
    "cluster": "emmy-predictions-hbo",
    "found": "2026-12-27T06:29+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -7264,12 +7290,14 @@
      "excerpt": "By providing your information, you agree to our Terms of Use and our Privacy Policy . We use vendors that may also process your information to help provide our services. The Harry Potter film franchise never won an Oscar . But the new HBO show could cast a spell upon Emmy voters. Thanks to award-winning talents like John Lithgow , Paapa Essiedu , and Janet McTeer in front of the camera, and producer-writers Francesca Gardiner and Jon Brown and producer-director Mark Mylod behind the scenes, Harry Potter and the Philosopher's Stone has the perfect mix of awards buzz. The first two episodes premiered on Christmas Day , with the remaining six episodes airing Sunday nights from Jan. 3 to Feb. 7. Let's dive into the instant Emmy predictions for Harry Potter Season 1: From Game of Thrones to Westworld to The Last of Us , Emmy voters love big-budget HBO dramas full of technical wizardry. Harry Potter should be right up their alley. But there's a catch: J.K. Rowling is eligible as a producer if the show gets in for Best Drama Series. The Harry Potter author has become a lightning rod on social media for her anti-transgender views — and the studio is standing behind her. Although Rowling didn't write any of the scripts, she claimed on X , \"I've worked closely with the extremely talented writers.\" Related Stories New ‘Harry Potter’ series casts ‘a spectacular spell,’ say critics Casting director Carmen Cuba on the magic of ‘Club Kid’ discoveries and the state of the Best Casting Oscar category The full reins belong to co-showrunners Gardiner and Brown. They won Emmy Awards for producing Succession (2022 and '23), with Gardiner also getting in for Killing Eve (2019), and Brown for Mountainhead (2025). Harry Potter brings the producers back into the HBO family, and it'll be their names (not Rowling's) that the Emmy campaigners hope will stick with voters. Newcomers Dominic McLaughlin as Harry Potter, Alastair Stout as Ron Weasley, and Arabella Stanton as Hermione Granger beat o"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "sorting-hat-voice",
    "found": "2026-12-27T06:29+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -7300,12 +7328,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "כותרת וסיכום בדסק",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "weasley-twins-casting",
    "found": "2026-12-27T06:29+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -7336,12 +7366,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "כותרת וסיכום בדסק",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "soundtrack-review",
    "found": "2026-12-27T06:29+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -7372,12 +7404,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "כותרת וסיכום בדסק",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "production-facts-budget",
    "found": "2026-12-27T06:29+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -7453,12 +7487,14 @@
      "name": "Steven Weintraub"
     }
    ],
-   "updated": "2026-12-27T11:40+00:00"
+   "updated": "2026-12-27T11:40+00:00",
+   "opened": "excerpt",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "ollivander-casting",
    "found": "2026-12-27T06:29+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -7489,12 +7525,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "כותרת וסיכום בדסק",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "voldemort-casting-mystery",
    "found": "2026-12-27T06:29+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -7565,12 +7603,14 @@
      "text": ""
     }
    ],
-   "updated": "2026-12-27T13:56+00:00"
+   "updated": "2026-12-27T13:56+00:00",
+   "note": "אותה עובדה כבר באתר",
+   "same_as": "וולדמורט הבוגר: עוד לא נבחר שחקן"
   },
   {
    "cluster": "dursley-fake-wedding",
    "found": "2026-12-27T06:29+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -7601,12 +7641,14 @@
      "excerpt": "Petunia Dursley and Vernon Dursley’s new actors had to fake a wedding to secure wedding photos in the new Harry Potter series Bel Powley and Daniel Rigby tell PEOPLE about the behind-the-scenes nuptials The first two episodes of Harry Potter and the Philosopher’s Stone are now streaming on HBO Petunia and Vernon Dursley’s wedding photos in the new Harry Potter series were the real deal — sort of. Speaking with PEOPLE about their roles as the titular wizard’s legal guardians, actors Bel Powley and Daniel Rigby reveal they indeed staged a “full-on” fake wedding behind the scenes to capture their characters’ wedding portraits. “We had a full-on wedding to do all of our wedding photos and baby photos,” Powley, 34, says. “We spent a whole day where we got married, and we had fake parents, and we held hands.” “We’d just met,” she adds, before laughing. “We had a baby Dudley.” As Rigby, 44, adds: “That was a good day.” For the new series’ first season, Harry Potter and the Philosopher’s Stone , Powley and Rigby take on the roles made famous by Fiona Shaw and Richard Griffiths in the original Potter films. Powley says the series “allows more time and space for these details to sort of breathe,” as Rigby jokes that “getting to know the Dursleys better is not something that anyone really wants to do.” “But it’s just good to find out more about their motivation and what makes them tick,” he says. “It’s great that the stuff at the beginning of book one is given so much space to breathe, so you really get that depth of story.” Speaking with PEOPLE back in 2024, Shaw reacted to news of the new series. “How dare you,” she joked, before clarifying, “I wish them well.” “I mean, can stories be retold? They must be retold over time,” Shaw said. “It seems to me no time [has passed] since we told it, but maybe it’s [for] a whole new generation.” The new series is led by Dominic McLaughlin as Harry, Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley, with its first-se"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ממתין לאישור (נשלח 27.12, 19:58): חתונה בדיונית של הדרסלים",
+   "opened": "excerpt"
   },
   {
    "cluster": "merchandising-hasbro",
    "found": "2026-12-27T08:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -7637,12 +7679,14 @@
      "excerpt": "Posted in: Collectibles , Hasbro | Tagged: harry potter , HBO Hasbro adds Hermione Granger to its new Harry Potter figure lineup with a 5-inch collectible featuring real fabric clothing. Not every young witch arrives at Hogwarts knowing exactly where she belongs, but Hermione Granger certainly wasn't going to let that stop her. From discovering the magical world to proving herself as one of Harry and Ron's most trusted friends, Hermione quickly became an essential part of the Wizarding World. Now, HBO is preparing to introduce her story to a new generation with its upcoming series, Harry Potter and the Philosopher's Stone . With the new adaptation set to bring fans back to the books, Hasbro is also getting ready to welcome a new generation of Hogwarts students with a fresh lineup of collectible figures. Hermione is now coming to life as a new 5-inch action figure featuring impressive detail, likeness, and 20 points of articulation. Her Hogwarts uniform gets some extra attention with a real fabric robe featuring the school crest, a flowing cape, and a hood, while even her plaid skirt is made of fabric. She also comes equipped with her iconic wand and a school bag featuring her name on the tag. Hermione will join Harry Potter and Ron Weasley to complete the Golden Trio, and pre-orders are already live on Hasbro Pulse for $29.99. \"Capture the magic of Hermione's first year at Hogwarts with this collectible Wizarding World Icons action figure. Inspired by season 1 of the Harry Potter HBO Original Series, this 5-inch Hermione Granger figure features premium detail, iconic student robe, and a plaid skirt made with real fabric. Poseable head, arms, legs, and torso give her 20 points of articulation for dynamic poses like raising her wand to show her classmates exactly how a charm is done. Hermione also comes with her wand and school bag, which she can hold in her hand.\" Enjoyed this? Please share on social media!"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "emma-watson-update",
    "found": "2026-12-27T08:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -7685,12 +7729,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-27T13:56+00:00"
+   "updated": "2026-12-27T13:56+00:00",
+   "opened": "excerpt",
+   "note": "נבדק: אין עובדה חדשה או ספוילר/ניחוש, לא פורסם"
   },
   {
    "cluster": "merchandising-funko",
    "found": "2026-12-27T08:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -7721,12 +7767,14 @@
      "excerpt": "Funko Pops! of Ron, Harry and Hermione based on \"Harry Potter and the Philosopher's Stone\" TV series. Harry Potter and the Philosopher's Stone , the first season of HBO/HBO Max's TV show based on J.K. Rowling's seven Harry Potter books, is getting Funko Pops! based on the core trio of characters. Episodes 1 and 2 of Harry Potter and the Philosopher's Stone premiered on HBO and HBO Max on Christmas Day. The series stars Dominic McLaughlin as Harry Potter, Alistair Stout as Ron Weasley and Arabella Stanton as Hermione Granger. 'Harry Potter' Season 1 Release Schedule Covers First Book And Expands J.K. Rowling's Story, EP Says Funko announced on Saturday that Pops! of Harry, Ron and Hermione are available for pre-order on the company's retail site and other major retailers. The stylized vinyl figure of Harry — accompanied by his owl, Hedwig — stands 4 inches in height, while Ron is 3.9 inches tall and Hermione is 3.8 inches tall. Both Ron and Hermione are holding their signature wands. The Funko Pop! figures of Harry, Ron and Hermione retail for $14.99 each. The figures are expected to ship on Jan. 28, 2027. Packaged versions of Ron, Harry and Hermione Funko Pops! based on \"Harry Potter and the Philosopher's Stone\" TV series. Critics began giving their takes on Harry Potter and the Philosopher's Stone on Friday, and so far the series has nabbed mostly positive reviews on Rotten Tomatoes . Currently, the series has earned an 81% \"fresh\" critics' score on RT , while the audience score was 77% \"hot\" based on its first 100 verified user ratings on the site's Popcornmeter. However, that score has now dropped to 64% \"hot\" on RT's Popcornmeter based on 1,000 verified user ratings. 'Harry Potter' Series' Rotten Tomatoes Audience Score Comes In Far Below Critics And J.K. Rowling's Marks Funko's announcement of its first three Harry Potter and the Philosopher's Stone releases comes days after Hasbro announced its first assortment of action figures based on the TV series. In addi"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "dominic-mclaughlin-harry",
    "found": "2026-12-27T11:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7757,12 +7805,14 @@
      "excerpt": "Arielle Port has been covering TV for ScreenRant since August 2024, but watching and arguing about television her whole life. With a particular passion for sitcoms, Arielle brings an industry insider’s perspective to her coverage of the small screen. Currently an MFA candidate in UCLA’s Producers Program, Arielle is building on her professional experience developing and producing content for Netflix ( Firefly Lane , Brazen ) and Hallmark ( The Santa Stakeout , A Christmas Treasure ). Her love of storytelling became a professional pursuit at the University of Pennsylvania, where she fell in with the team behind the student-run web series Classless TV . It was a gateway drug. She lives in Los Angeles with her boyfriend and, more importantly, her cat, Boseman. It feels like the weight of the world rests on Harry Potter's shoulders, or, ironically, on those of whichever child actor is cast as the Boy Who Lived. Daniel Radcliffe has been synonymous with the role for an entire generation, but now Dominic McLaughlin is taking up the mantle in HBO’s Harry Potter TV Show. Adapting the Harry Potter books for the screen means losing the narration that gave readers a window into Harry's thoughts, feelings, and insecurities. Warner Bros.’ Harry Potter movies had to condense intricate plots and hundreds of pages into a digestible movie, often sacrificing character nuance in favor of spectacle. In the first few movies, Harry primarily served as the audience's entry point into the wizarding world - extraordinary things happened around him, but the movies rarely explored how he felt. Radcliffe also had the unenviable task of bringing to life a character whose full story had yet to be written, since the Harry Potter book and movie releases overlapped . Nearly twenty years after the publication of The Deathly Hallows , with Harry's story not only known but exhaustively dissected by fans, HBO has the opportunity to bring more of its nuances to life than ever before. Audiences already k"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותה עובדה כבר באתר",
+   "same_as": "דומיניק מקלוקלין על הארי שלו: חצוף ושנון, ועם צד פגיע ורגשי"
   },
   {
    "cluster": "quirrell-casting-luke",
    "found": "2026-12-27T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7793,12 +7843,14 @@
      "excerpt": "Luke Thallon is the English actor who plays Professor Quirrell in HBO’s Harry Potter. If you do not recognise him, that is normal. Before this, almost nobody had seen him on a screen, although theatre fans in London have been talking about him for years. Now everybody is asking about the nervous teacher with the turban. Here is who Luke Thallon is, why people who go to the theatre were excited, and what makes his Quirrell different. There is one marked book spoiler further down. He grew up in Surrey as the son of two professional volleyball players. Sport was not his plan, and neither was acting at first. He wanted to be a dentist. In the end he went to the Guildhall drama school and finished in 2017. Success came fast. In the same year he was nominated for the Emerging Talent prize at the Evening Standard Theatre Awards for the play Albion. Later he won the Clarence Derwent Award for Leopoldstadt, a big family drama by Tom Stoppard. Look at that list again. There is one tiny film part and no TV series at all before Harry Potter. HBO gave one of the most important roles of the first season to a man whom TV viewers had never met. For this character, that is perfect. You have no idea what to expect from him. He first appears in Diagon Alley, where he meets Harry. He is polite, tense and a little too interested. Hagrid explains that he has been like this since a bad experience on his travels. Next time we see him he is at the teachers’ table at Hogwarts, and he is wearing a turban. The show does not comment on it. It just lets you notice. We explained why it matters in who broke into Gringotts . In the 2001 film Ian Hart played him with a strong stammer and wide eyes, so he was almost a comic figure. Thallon is quieter. He looks tired, and there are moments when the nervousness goes away for half a second and something cold is left. The missing turban is also closer to the book, where he starts wearing it after the first meeting. Skip this part if you are new to the st"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "israel-hayom-review",
    "found": "2026-12-27T11:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7885,12 +7937,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-27T13:56+00:00"
+   "updated": "2026-12-27T13:56+00:00",
+   "note": "אותה עובדה כבר באתר",
+   "same_as": "הביקורות בישראל על הארי פוטר: ב-ynet ובישראל היום מתקשים למצוא את הקסם"
   },
   {
    "cluster": "streaming-records-hbo",
    "found": "2026-12-27T11:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7932,12 +7986,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אותה עובדה כבר באתר",
+   "same_as": "הארי פוטר היא סדרת HBO הנצפית ביותר בבריטניה מאז סוף \"משחקי הכס\""
   },
   {
    "cluster": "snape-paapa-essiedu",
    "found": "2026-12-27T11:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7980,12 +8036,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-27T13:56+00:00"
+   "updated": "2026-12-27T13:56+00:00",
+   "note": "אותה עובדה כבר באתר",
+   "same_as": "הביקורות על סנייפ החדש: בטיימס ובגרדיאן התלהבו, בטלגרף פחות"
   },
   {
    "cluster": "ep3-mystery-preview",
    "found": "2026-12-27T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -8016,7 +8074,9 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "כותרת וסיכום בדסק",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "peeves-casting",
@@ -8066,7 +8126,7 @@
   {
    "cluster": "hbosnewharrypottergoldentriorevealtheirfavouritemoviesandtheirchoicesarecomplete",
    "found": "2026-12-27T13:56+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -8105,12 +8165,14 @@
      "account": "@movieclips__1",
      "name": "Movie Clips"
     }
-   ]
+   ],
+   "opened": "excerpt",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "harrypotterisnotmagacoded",
    "found": "2026-12-27T13:56+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -8141,12 +8203,14 @@
      "excerpt": "4. Progressives are rewriting Harry Potter to settle scores with its creator. Credit: HBO It’s the festive season, when everything from shop windows to scented candles and hot beverages gets the Nutcracker treatment. But what if I were to tell you that E.T.A. Hoffmann, the author of the original fairytale, wasn’t a terribly nice person? That he was a raging alcoholic, a married man who lusted after one of his 14-year-old music student and embedded his fantasies in his fiction? How’s your caramel nutcracker latte tasting now? Don’t worry — this is not another hand-wringing piece on whether one can like good art (or festive drinks) while hating the originator. With Hoffmann, as with so many others, the situation is complex. The harsh judgments he faced during his own lifetime were primarily responses to his supposedly “unhealthy” art, while his later rehabilitation was aided by the appearance of fictionalized versions of himself in others’ works. The relationship between biography, reception and art changes in accordance with shifting historical and cultural contexts. This might not be moral — we, like the artist, have our prejudices — but it keeps the art alive. J.K. Rowling’s Harry Potter books — plus the films, and now the HBO series — have been subject to some swift reinterpretations in recent times. This is in light of Rowling’s “hateful” views on trans issues — or, to put it more accurately, her compassionate views on women’s rights. The latest example comes from a Christmas Day article in the New York Times, which complains that “Harry Potter used to be magic. Now it’s toxic”. Apparently, with the new HBO series, many parents are “faced with a dilemma: Should they let their own kids, curious about Potter, watch it?” No one writes these pieces because they genuinely believe such parents are asking themselves “has ‘Harry Potter’ become irrevocably MAGA-coded?” It’s because they’d like to plant the idea in anxious parents’ heads. They know that no one in their rig"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "מהאריפוטרועדקפלןהכינוישהפךלנשקנגדהציונותהדתית",
    "found": "2026-12-27T13:56+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -8177,12 +8241,14 @@
      "excerpt": "אהבתם? עוד תכנים בלעדיים באפליקציה של כיפה. הורידו עכשיו שני אירועים גדולים קרו בסוף השבוע האחרון - הראשון היה הפגנת ימין נוספת שהתרחשה ברחוב קפלן פינת בגין בתל אביב, אליה לפי הדיווחים הגיעו הפעם יותר ממאה אלף איש, כשהאירוע החל שוב במחאה לגיטימית והתגלגל בסופו לקבוצה של קיצונים שנהגו באלימות; והשני היה עלייתה של הסדרה החדשה של \"הארי פוטר\" בשירות הסטרימינג HBO. נדמה ששני האירועים האלה התכנסו ביחד רק כדי שיהיה אפשר לצלול למושג מכוער שמלווה את מדינת ישראל בשנים האחרונות ומקורו בעולמו הקסום של הארי פוטר - \"אוכלי מוות\". אוכלי המוות מוצגים לראשונה בסדרת הספרים בספר הרביעי, כמשרתיו הנאמנים של לורד האופל וולדמורט. הם מבצעים מעשי זוועה, פועלים להפצת האידיאולוגיה הגזענית של אדונם ומייצגים את הצד האפל של עולם הקוסמים - בהתאם לגישתה השמרנית של המחברת ג'יי קיי רולינג, שאמנם הציגה מספר דמויות עגולות בסדרה, אך עשתה הבחנה ברורה בין מה שטוב למה שרע. ואוכלי המוות ואדונם המרושע הם בבירור בצד השלילי, ללא אפשרות לגאולה. בישראל, המונח פרץ לחיינו באוגוסט 2024, זאת בעקבות פרסומים ברשתות החברתיות של קצינת בריאות נפש (קב\"נית) מ חטיבת אלכסנדרוני , עדי אנגרט, שכינתה קבוצות בציונות הדתית \"כת של אוכלי מוות\". ההתבטאות של אנגרט עוררה סערה ציבורית, והיא אף הודחה משירות המילואים בעקבותיה, אך לצערנו הוא תפס בשיח הציבורי גם מעבר. מבקרים משמאל ומחנה המרכז משתמשים בו לעיתים כדי לתקוף גורמים בימין ובציונות הדתית, בטענה שהם מקדשים הקרבה ומוות בשדה הקרב על פני הצלת חיים או הגעה לעסקאות חטופים. הנקודה האירונית בסיפור היא שאותו מחנה, שמתיימר להיות \"ליברלי\", נוקט פה כאמור באותה הגישה השמרנית שאפיינה את רולינג עצמה - בכינוי \"אוכלי מוות\" גלום כל הרע בעיניהם של מתנגדי הכיפות הסרוגות, בלי להשאיר להם פתח לכפרה. מבחינתם, הציבור הסרוג הופך למקשה אחת: מי שמקדש את המוות, מעדיף הקרבה על פני הצלת חיים, ולעיתים אף נתפס כמשתמט או כאלים. אין מקום להבחין בין אדם לאדם, בין עמדה אחת לאחרת או בין אלפי אנשים שמשרתים במילואים לבין מי שבוחרים באלימות. בשעה שהם מכנים אנשים חובשי כיפה באותו הכינוי - שחזר לאופנה לאחרונה עם הפגנות הימין - הם מתעלמים מהתרומה האדירה של אותו הציבור ליישוב הארץ, לשירות המילואים ולהגנה על המדינה. אוכלי המ"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "האריפוטרקסםלאיכוללהצילאתהכלכלה",
    "found": "2026-12-27T13:56+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -8213,12 +8279,14 @@
      "excerpt": "סדרת הארי פוטר הייתה בעבר תופעת הוצאה לאור עולמית. עם זאת, העיבוד הטלוויזיוני החדש של הספרים ספג ביקורת על חוסר יצירתיות. כאשר הארי פוטר מנופף בשרביטו בסדרת הטלוויזיה החדשה לחג המולד של HBO, צופים רבים עשויים לתהות האם גרסה זו עומדת בציפיות של ג'יי קיי רולינג. כיצד מתנהגים שחקני הילדים? האם משחקי הקווידיץ' מרתקים מספיק? הסדרה מקבלת ביקורות מעורבות רבות. צילום: FT. מעבר לעולמו הקסום והצבעוני, הארי פוטר משקף גם היבטים מרתקים של הכלכלה , החיים החברתיים והארגון של קהילת הקוסמים הבריטית. בפרשנות לציון חזרתו של הארי פוטר למסך הגדול, הציע ה\"אקונומיסט\" נקודת מבט שונה: ניתן לראות את הסדרה גם כאלגוריה על מדיניות כלכלית לא יעילה. מנקודת מבט זו, האיום הגדול ביותר על קהילת הקוסמים הבריטית הגיע לא רק מוולדמורט ואוכלי המוות שלו, אלא גם מעצם האופן שבו החברה אורגנה ופעלה. עיבוד הטלוויזיה של HBO לסדרת רבי המכר של הארי פוטר ספג ביקורת על חוסר מושך, קצב איטי וממושך, מה שנותן את הרושם שהוא מתמקד יותר בניצול מסחרי מאשר בהחייאת הסיפור הקלאסי. ג'ון לית'גו הופך לאלבוס דמבלדור עם מראה מסנוור. צילום: FT. שמונת סרטי הארי פוטר שהופקו על ידי האחים וורנר בין השנים 2001 ו-2011 נותרו סדרת העיבודים הקולנועיים המכניסות ביותר, עם סך של 7.8 מיליארד דולר ברחבי העולם, כולל 440 מיליון ליש\"ט מבריטניה בלבד. מעריצים ברחבי העולם , שגדלו עם ספריה וסרטיה של ג'יי קיי רולינג, הפכו כיום למבוגרים המביאים את ילדיהם לאטרקציות רשמיות בנושא הארי פוטר, סיורים על סטים של סרטים וחנויות מזכרות. עם המשיכה המסחרית המתמשכת שלה, HBO מחזירה את סדרת הארי פוטר למסך הגדול. בגרסה החדשה מככבים דומיניק מקלפלין בתפקיד הארי פוטר, אראבלה סטנטון בתפקיד הרמיוני גריינג'ר, ואלסטר סטאוט בתפקיד רון וויזלי. למרות עיצוב התפאורה המורכב, התלבושות, האפקטים המיוחדים והמשחק, הסרט ספג ביקורת על היותו נאמן מדי לחומר המקור, חסר הפתעה ויצירתיות. רבים מהפרטים הנוספים על הדמויות לא באמת הציעו נקודות מבט חדשות, אלא בעיקר חזרו על דברים שהקהל כבר ידע. לדברי וויל לויד, הסדרה החדשה היא יותר ניסיון לנצל כל פרט בספרים כדי לרצות את המעריצים מאשר יצירה עם שאיפות אמנותיות משלה. קוראים נאמנים עשויים ליהנות מחזרתה של הוגוורטס, אך קהלים אחרים עשויים להטיל ספק בנחיצות "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "הואעשה360הדמותשגיתיתפישרמאוהבתבה",
    "found": "2026-12-27T13:56+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -8249,12 +8317,14 @@
      "excerpt": "גיתית פישר לא ניסתה להסתיר את ההתלהבות שלה לקראת עליית הסדרה החדשה \"הארי פוטר ואבן החכמים\" ב-HBO Max, ואפילו פתחה את הריאיון בהשקה של yes בעקיצה קלאסית למי שעדיין מתקשה להתמצא בעולם הקוסמים. כשנשאלה מה הביא אותה לאירוע, ענתה בחיוך: \"בחור אנונימי בשם הארי. הארי פוטר למי שמכיר\" — וכשעלתה התהייה מי בכלל לא מכיר, פסקה: \"רק אפסים. רק אפסים לא מכירים\". לדבריה, האהבה למותג כבר מזמן לא מסתכמת בצפייה מהצד. יחד עם חברתה הטובה והקומיקאית שיר ראובן, היא יוצאת לסיבוב נוסף סביב הספרים בפודקאסט משותף שנולד בעקבות הסדרה החדשה — אחרי שלראובן כבר היה פודקאסט שניתח את כל הסדרה. כשנשאלה מדוע \"הארי פוטר\" מצליח לייצר קונצנזוס רחב כל כך, תיארה פישר יצירה שמבוססת על עומק רגשי וקוהרנטיות: \"היא פשוט מאוד־מאוד־מאוד עמוקה, מנומקת... וטובה. זאת אומרת שהיא עובדת על הרגש ודוהרת עליו בצורה כמו שהיא עשתה בספרים\". בהמשך אף הסכימה להשוואה המפתיעה בין ספריה של ג'יי קיי רולינג לבין המקורות היהודיים — בזכות ריבוי השכבות והפרשנות האינסופית: \"זה מאוד תנ״ך. אפשר ורצוי נראה לי... יש שם משהו גם שהוא סיפור מיתולוגי, כמו הסיפורים שלנו בתנ״ך\". על השאלה איזו דמות הייתה בוחרת, בחרה פישר בזווית טיפולית במיוחד: \"אני הייתי רוצה להיות הפסיכולוגית של סנייפ. אני הייתי שמחה לשלוח אותו לטיפול ולטפל בו\". לצד זאת, היא ציינה שהיא אוהבת את התהליך כולו שסנייפ עובר — וכשעלתה הביקורת ברשת על השינויים מהספר ועל הבחירה בשחקן שחור לתפקיד, סיכמה ברוח קלילה: \"בסוף צריך לזכור שזה לא התנ״ך. מותר לשנות, מותר לעדכן, כדאי. זו אומנות, היא צריכה להיות חיה, ואני חושבת שאנחנו מהר מאוד נתרגל ונסלח על אי־הדיוק הזה מהספר\". הריאיון עם פישר נערך על רקע הקרנת בכורה חגיגית שערכה בסוף השבוע חברת yes במובילנד בתל אביב לסדרה החדשה \"הארי פוטר ואבן החכמים\" של HBO Max — במקביל להשקה העולמית. 25 שנים אחרי עליית הסרט הראשון לקולנוע, המותג עושה את המעבר למסך הקטן וזמין לצופי yes במסגרת שירות HBO Max. אל האירוע בתל אביב נהרו סלבס רבים ומעריצים מכל רחבי הארץ, שנכנסו לאווירת הוגוורטס בזכות תפאורה ורקעים בהשראת הסדרה. לצד עוגה ענקית בעיצוב הספר, נרשמה גם אטרקציה מיוחדת: המנטליסט ניר חיימוביץ' שקרא במחשבותיהם של חלק מהידוענים מתוך הספר."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ממתין לאישור (נשלח 27.12): גיתית פישר, זווית ישראלית",
+   "opened": "excerpt"
   },
   {
    "cluster": "היאאהבתחייבראלמליחהפשוטעבווידוימפתיע",
    "found": "2026-12-27T13:56+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -8285,7 +8355,9 @@
      "excerpt": "בר אלמליח מ\" הפשוטע \" לא ממהר להצטרף לחגיגות האופוריה סביב העיבוד הטלוויזיוני החדש ל \"הארי פוטר\" , אבל כשמזמינים אותו לעולם הקוסמים הוא עושה חריג. בריאיון לאתר סרוגים הודה אלמליח כי בדרך כלל הוא לא מגיע לאירועים מהסוג הזה — אך הפעם התקשה לסרב. לדבריו, החיבור שלו למותג מגיע ממקום קלאסי ונגיש: \"אני מאוד בייסיק, אז אני קראתי הארי פוטר , דמדומים ומשחקי הרעב. כן, אני כאילו ממש גדלתי על זה — זה הספר שגרם לי לקרוא\". כשנשאל על ההבדל בין הסדרות, ציין כי מדובר ביצירות שונות מהותית, אך כאלה שהצליחו להשתלב עמוק בתרבות הפופ ולהוביל קוראים אל הספרים. למרות הנוסטלגיה, אלמליח שומר על איפוק לקראת הגרסה החדשה: \"אני בעיקר חשדן, אני כאילו מחכה לראות מה יהיה, אני לא יודע\". לדבריו, הסרטים המקוריים כבר הפכו לקלאסיקה שהוא צופה בהם בלופים — בין היתר בזכות אמה ווטסון, שאותה הגדיר \"אהבת חיי\" — אך הוא רואה פוטנציאל בהרחבה: \"יש הרבה מקום להרחיב, דברים שהיו בספרים ולא נכנסו או היו ממש בנגיעה, פה אפשר להתעמק אליהם\". כשנשאל איזו דמות הכי קרובה ללבו, סימן אלמליח בלי היסוס את הרמיוני גריינג'ר (\"אין, היא אהבה שלי\"), והוסיף כי מלבד הטיזר עדיין לא נחשף לפריים מהסדרה — כך שנותר לראות אם יצליחו להפיג את החשדנות שלו."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "נבדק: אין עובדה חדשה או ספוילר/ניחוש, לא פורסם"
   },
   {
    "cluster": "isaacs-blesses-flynn-lucius",
@@ -8328,7 +8400,7 @@
   {
    "cluster": "molly-weasley-criticism",
    "found": "2026-12-27T14:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -8359,12 +8431,14 @@
      "excerpt": "Harry Potter fans are struggling to connect with HBO's new Molly Weasley , with some viewers saying the beloved mother of the Wizarding World is missing the warmth that made her such an important character in the original films. Katherine Parkinson, who takes over the role previously played by Julie Walters, has become the subject of online debate following the Christmas Day premiere of Harry Potter and the Philosopher's Stone . While the new adaptation has received considerable praise for its performances and closer attention to the books , Molly's introduction has left some viewers underwhelmed. A discussion circulating on social media has drawn attention to the criticism, with fans questioning whether Parkinson's interpretation captures the nurturing personality they associate with the Weasley family matriarch. Some have even described her as an 'irritated millennial mum,' suggesting that her portrayal feels more impatient than maternal. One of the biggest criticisms concerns Molly's interaction with Harry at King's Cross Station, where the young wizard approaches her for help finding Platform Nine and Three-Quarters. In the original story, Molly's kindness towards Harry is an important early indication that he will eventually find a family in the Weasleys. Her gentle guidance and welcoming nature establish the emotional connection that becomes central to his relationship with the family. Some viewers felt the HBO version lacked that same warmth. In a discussion on Reddit's r/HarryPotterHBO community, one viewer described Molly as 'a bit... Flat. Not very motherly and warm, just very to the point.' Another questioned the chemistry between the character and her children, saying that the portrayal did not immediately give them the maternal connection they expected. A separate viewer admitted being disappointed by the station scene, writing that Molly did not give them the 'maternal vibes' they wanted to see when she helped Harry. The criticism has also extended to "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
   },
   {
    "cluster": "screenrant-ron-theory-ended",
    "found": "2026-12-27T14:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -8395,7 +8469,9 @@
      "excerpt": "Warning! Spoilers ahead for Harry Potter season 1, episode 2. When HBO first announced it was readapting all seven Harry Potter books as a lavish, big-budget streaming series, it seemed pointless. The movie adaptations were as close to perfect as you could hope for, and all those resources could’ve been allocated to telling a story that hasn’t already been told. But now that HBO’s Harry Potter show is here , and it’s actually really good, I’m reevaluating my stance on its pointlessness. It’s been 15 years since Daniel Radcliffe last played Potter. There’s a whole generation of kids who aren’t familiar with this character, and an eight-episode season of television has a lot more breathing room than a feature film. Expanding Harry Potter into a TV series has given showrunner Francesca Gardiner a chance to extrapolate little details and write new scenes between the existing scenes and explore corners of the world we’ve never gotten to see. In just the first two episodes, we’ve seen more of the Dursleys, more of Harry’s pre-Hogwarts school life, and more of Dumbledore’s extracurricular duties. It was heartbreaking to see Harry use 10p he found at the zoo to ring the last Potter in the phonebook in the hope of finding anyone else he can call family. It was fascinating to see what it looks like when a muggle is invited to study at Hogwarts. Professor McGonagall comes to visit Hermione’s parents while she’s dictating a letter to her local M.P., and broaches the subject as delicately as you’d expect. In the original book, Harry Potter and the Philosopher’s Stone , when Harry meets Ron Weasley on the Hogwarts Express, there’s a smudge on Ron’s nose . His mother, Molly, tries to clean it off at the station, and Hermione points out that the dirt is still on his nose as the train is pulling into the station. The source of the dirt was never specifically explained in the book, but HBO’s remake has provided an explanation. Over the years, there have been many fan theories about t"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "נבדק: אין עובדה חדשה או ספוילר/ניחוש, לא פורסם"
   }
  ],
  "dropped": [
