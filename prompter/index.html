@@ -16,6 +16,7 @@ body.nomirror video#cam{transform:none}
 #scroll{padding:18px 22px 60vh;will-change:transform}
 #scroll p{font-size:var(--fs,30px);line-height:1.35;font-weight:700;margin-bottom:.9em;text-shadow:0 1px 3px #000}
 #scroll p.cam{color:#e2a53c}
+.seal{display:block;width:100%;background:#e2a53c;color:#1b2128;font-weight:700;font-size:20px;padding:16px;margin-bottom:26px;border:0}
 #marker{position:fixed;top:calc(env(safe-area-inset-top) + 18px);right:4px;width:4px;height:calc(var(--fs,30px)*1.35);background:#e2a53c;border-radius:2px;opacity:.8}
 #bar{position:fixed;left:0;right:0;bottom:0;padding:12px 14px calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:10px;background:linear-gradient(transparent,rgba(0,0,0,.75))}
 button{font:inherit;color:#fff;background:rgba(40,40,40,.8);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:10px 12px;font-size:15px}
@@ -59,7 +60,7 @@ h2{font-size:20px;color:#e2a53c}
   <label>גובה אזור הטקסט <input type="range" id="ph" min="20" max="60" step="1"></label>
   <label>מראה (תמונת מראה בתצוגה) <input type="checkbox" id="mir"></label>
   <p class="hint">כל שורה היא משפט. שורה שמתחילה ב־# מופיעה בזהב, לסימון קטע שמצלמים עם הפנים.</p>
-  <div class="row"><button data-s="3" onclick="location.href='?v=3'">סרטון 3: ההכנה</button><button data-s="4" onclick="location.href='?v=4'">סרטון 4: עוד יומיים</button><button data-s="5" onclick="location.href='?v=5'">סרטון 5: הדמויות</button><button data-s="6" onclick="location.href='?v=6'">פרקים 1–2 בדקה</button></div>
+  <div class="row"><button data-s="3" onclick="location.href='?v=3'">סרטון 3: ההכנה</button><button data-s="4" onclick="location.href='?v=4'">סרטון 4: עוד יומיים</button><button data-s="5" onclick="location.href='?v=5'">סרטון 5: הדמויות</button><button data-s="6" onclick="location.href='?v=6'">פרקים 1–2 בדקה</button><button data-s="7" onclick="location.href='?v=7'">מצנפת המיון</button></div>
   <textarea id="txt"></textarea>
   <div class="row"><button id="reset">טקסט מקורי</button><button class="gold" id="close">שמירה וחזרה</button></div>
 </div>
@@ -113,8 +114,20 @@ const SCRIPTS={
 ובפרק השני מגיעים להוגוורטס, ומצנפת המיון, סוף סוף, שרה!
 ומיד אחרי המיון, משהו קטן שממש עצבן אותי: דמבלדור קם ואומר באנגלית את ארבע המילים המשוגעות שלו מהספר. בתרגום לעברית הן פטפוטים, בלאבוש, קוקו, שפיץ. ישבתי וחיכיתי לראות אותן בכתוביות. והן לא שם! ריבונו של עולם, המילים כבר כתובות!
 אז קסם לי? עוד לא עד הסוף. אבל אז, ממש בסוף הפרק השני, יש רגע שהארי מרגיש סוף סוף בבית. ופתאום גם אני, קצת. ובשביל הרגע הזה אני ממשיך לפרק הבא.
-ומה אתכם? באתר מחכות לכם שלוש שאלות קצרות על הפרקים. הקישור בפרופיל. אז... קוסם לכם?`
+ומה אתכם? באתר מחכות לכם שלוש שאלות קצרות על הפרקים. הקישור בפרופיל. אז... קוסם לכם?`,
+ 7:`ביקשתי מבינה מלאכותית להיות מצנפת המיון, ולהגיד עליי גם משהו מביך.
+אני מנחש שהיא תשלח אותי ל...
+# תגיד את הבית שאתה מנחש
+השאלה המדויקת מחכה לכם בתיאור. תשאלו גם אתם, ותשלחו לחבר שאתם בטוחים לאיזה בית הוא שייך.
+מוכנים?
+[[1]]
+והסיבה המביכה...
+[[2]]
+# מבט למצלמה, שתי שניות
+את זה אני מכחיש.`
 };
+const SEALED={1:'15TXpNec16TXkNejIQrXm9eZINeb16nXkNeq15Qg157XqteX15nXnCDXntep15TXlSwg15DXqteUINec15Ag16LXldeW15Eg15DXldeq15Ug16LXkyDXqdeS150g15TXpNeo15gg15TXm9eZINen15jXnyDXmdeV16nXkSDXkdee16fXldedLg==',2:'15vXmSDXl9eZ15vXmdeqINec16HXk9eo15Qg15TXlteQ16og15vXnCDXm9eaINeU16jXkdeUINeW157Xnywg15XXnteUINep15TXm9eZINeU16LXodeZ16cg15DXldeq15og15HXodeV16Mg15TXmdeUINeU15vXqteV15HXmdeV16ou'};
+const unseal=k=>new TextDecoder().decode(Uint8Array.from(atob(SEALED[k]),c=>c.charCodeAt(0)));
 const Q=new URLSearchParams(location.search).get('v'),V=SCRIPTS[Q]?Q:'3',DEFAULT=SCRIPTS[V],TK='txt_'+V;
 document.querySelectorAll('[data-s]').forEach(x=>x.classList.toggle('gold',x.dataset.s===V));
 const $=id=>document.getElementById(id);
@@ -124,18 +137,18 @@ let S={txt:store.get(TK,DEFAULT),fs:store.get('fs',30),sp:store.get('sp',38),ph:
 let y=0,playing=false,last=0,stream=null,rec=null,chunks=[],blob=null,t0=0,timer=null;
 function render(){
   const sc=$('scroll');sc.innerHTML='';
-  S.txt.split('\n').map(s=>s.trim()).filter(Boolean).forEach(l=>{const p=document.createElement('p');if(l.startsWith('#')){p.className='cam';l=l.replace(/^#\s*/,'')}p.textContent=l;sc.appendChild(p)});
+  S.txt.split('\n').map(s=>s.trim()).filter(Boolean).forEach(l=>{const m=l.match(/^\[\[(\d)\]\]$/);if(m&&SEALED[m[1]]){const b=document.createElement('button');b.className='seal';b.textContent='✉ התשובה סגורה. לחיצה פותחת';b.onclick=()=>{const f=document.createElement('div');unseal(m[1]).split('\n').forEach(t=>{const q=document.createElement('p');q.textContent=t;f.appendChild(q)});b.replaceWith(f)};sc.appendChild(b);return}const p=document.createElement('p');if(l.startsWith('#')){p.className='cam';l=l.replace(/^#\s*/,'')}p.textContent=l;sc.appendChild(p)});
   document.documentElement.style.setProperty('--fs',S.fs+'px');
   document.documentElement.style.setProperty('--ph',S.ph+'vh');
   document.body.classList.toggle('nomirror',!S.mir);
   apply();
 }
 function apply(){$('scroll').style.transform=`translateY(${-y}px)`}
-function loop(ts){if(playing){const dt=last?(ts-last)/1000:0;y+=S.sp*dt;const max=$('scroll').scrollHeight-40;if(y>max){y=max}apply()}last=ts;requestAnimationFrame(loop)}
+function loop(ts){if(playing){const dt=last?(ts-last)/1000:0;y+=S.sp*dt;const max=$('scroll').scrollHeight-40;if(y>max){y=max}const sl=document.querySelector('.seal');if(sl)y=Math.min(y,Math.max(0,sl.offsetTop-18));apply()}last=ts;requestAnimationFrame(loop)}
 requestAnimationFrame(loop);
 function setPlay(v){playing=v;$('pause').textContent=v?'⏸ עצירה':'▶ המשך'}
 $('pause').onclick=()=>setPlay(!playing);
-$('restart').onclick=()=>{y=0;apply()};
+$('restart').onclick=()=>{y=0;render()};
 $('faster').onclick=()=>{S.sp=Math.min(120,S.sp+6);store.set('sp',S.sp)};
 $('slower').onclick=()=>{S.sp=Math.max(10,S.sp-6);store.set('sp',S.sp)};
 // drag text to adjust position
@@ -172,7 +185,7 @@ function fname(){const ext=(blob.type.includes('mp4')?'mp4':'webm');const d=new 
 $('save').onclick=async()=>{const f=new File([blob],fname(),{type:blob.type});
   if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]})}catch(e){}}else $('dl').click()};
 $('dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=fname();document.body.appendChild(a);a.click();a.remove()};
-$('again').onclick=()=>{$('preview').pause();$('done').classList.remove('open');y=0;apply();startCam()};
+$('again').onclick=()=>{$('preview').pause();$('done').classList.remove('open');y=0;render();startCam()};
 render();startCam();
 </script>
 </body>
