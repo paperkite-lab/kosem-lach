@@ -456,6 +456,8 @@ html[data-theme="dark"] {
   #worth.empty { display: none !important; }
   /* the owner's own review: a card above the critics, never counted with them */
   .mine { display: grid; gap: 6px; max-width: 760px; margin: 0 0 var(--s-6); padding: clamp(20px, 3vw, 30px); border: 1px solid var(--line-strong); border-radius: var(--r-lg); background: var(--surface); color: var(--ink); text-decoration: none; }
+  .worth + .mine { margin: var(--s-5) 0 0; }
+  @media (min-width: 1024px) { #worth .wrap { display: grid; grid-template-columns: 7fr 5fr; gap: var(--s-6); } #worth .worth, #worth .mine { max-width: none; margin: 0; } #worth .mine { align-content: center; } }
   .mine:hover { border-color: var(--ink); }
   .mine b { font: 600 clamp(26px, 4vw, 36px)/1.15 var(--font-display); }
   .mine__k, .mine__p { color: var(--muted); }
@@ -609,6 +611,7 @@ html[data-theme="dark"] {
         <p class="worth__why" id="worthWhy"></p>
         <a class="ln__more" href="#episodes">לכל הביקורות על הפרק <span aria-hidden="true">←</span></a>
       </article>
+      <a class="mine" href="review/episodes-1-2/"><span class="mine__k">הביקורת שלי, פרקים 1–2</span><b>כמעט בבית</b><span class="mine__p">הפתיחה הנהדרת, הדרסלים הפרווה, המצנפת ששרה והכתוביות שחסרו לי. מאת איתמר לב-אוחנה.</span><span class="mine__go">לביקורת המלאה <span aria-hidden="true">←</span></span></a>
     </div>
   </section>
   <section class="section fit latest-sec" data-view="home" id="latest" aria-labelledby="leadH">

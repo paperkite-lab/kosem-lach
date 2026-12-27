@@ -138,4 +138,4 @@ An ITEMS row may carry spoil:"...". The row then opens on sum (spoiler-free) wit
 
 
 ## THE OWNER'S REVIEW (review/, .mine card)
-review/episodes-1-2/ is Itamar's own signed review, approved by him. Never edit it, never add it to data/reviews.json, never count it in any score or total. The .mine cards in #reviews and #episodes link to it: leave them in place.
+review/episodes-1-2/ is Itamar's own signed review, approved by him. Never edit it, never add it to data/reviews.json, never count it in any score or total. The .mine cards in the home view (#worth), #reviews and #episodes link to it: leave them in place.
