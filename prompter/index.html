@@ -26,6 +26,8 @@ body.recording #rec i{width:28px;height:28px;border-radius:6px}
 .side{display:flex;flex-direction:column;gap:8px;min-width:92px}
 #time{position:fixed;top:calc(env(safe-area-inset-top) + var(--ph,34vh) + 8px);left:12px;font-size:14px;background:rgba(229,56,59,.9);padding:3px 9px;border-radius:8px;display:none;direction:ltr}
 body.recording #time{display:block}
+#qual{position:fixed;left:12px;bottom:calc(166px + env(safe-area-inset-bottom));font-size:14px;font-weight:700;padding:5px 11px;border-radius:9px;background:rgba(30,110,60,.9);display:none}
+#qual.bad{background:#e5383b;font-size:17px;right:12px;text-align:center;padding:10px}
 #count{position:fixed;inset:0;display:none;align-items:center;justify-content:center;font-size:140px;font-weight:800;color:#e2a53c;text-shadow:0 4px 20px #000}
 #panel,#done{position:fixed;inset:0;background:rgba(10,12,15,.96);display:none;flex-direction:column;padding:calc(20px + env(safe-area-inset-top)) 18px calc(20px + env(safe-area-inset-bottom));gap:12px;overflow:auto}
 #panel.open,#done.open{display:flex}
@@ -47,6 +49,7 @@ h2{font-size:20px;color:#e2a53c}
 <div id="marker"></div>
 <div id="time">00:00</div>
 <div id="count"></div>
+<div id="qual"></div>
 <div id="bar">
   <div class="side"><button id="pause">⏸ עצירה</button><button id="restart">⟲ להתחלה</button></div>
   <button id="rec" aria-label="הקלטה"><i></i></button>
@@ -180,6 +183,9 @@ async function startCam(){
   try{
     stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user',width:{ideal:1920},height:{ideal:1080},frameRate:{ideal:30}},audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}});
     $('cam').srcObject=stream;
+    const q=stream.getVideoTracks()[0].getSettings(),mn=Math.min(q.width||0,q.height||0),e=$('qual');
+    e.style.display='block';e.className=mn>=1080?'':'bad';
+    e.textContent=mn>=1080?'איכות צילום: גבוהה ✓':'האיכות נמוכה ('+mn+'). סגרו אפליקציות שמשתמשות במצלמה ורעננו את העמוד לפני הצילום';
   }catch(e){$('err').style.display='flex';$('err').textContent='אין גישה למצלמה. צריך לאשר גישה למצלמה ולמיקרופון (בהגדרות הטלפון ← ספארי ← מצלמה ומיקרופון), ואז לרענן את העמוד.'}
 }
 function pickType(){const t=['video/mp4;codecs=avc1,mp4a','video/mp4','video/webm;codecs=vp9,opus','video/webm'];return t.find(x=>window.MediaRecorder&&MediaRecorder.isTypeSupported(x))||''}
@@ -201,7 +207,8 @@ function fname(){const ext=(blob.type.includes('mp4')?'mp4':'webm');const d=new 
 $('save').onclick=async()=>{const f=new File([blob],fname(),{type:blob.type});
   if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f]})}catch(e){}}else $('dl').click()};
 $('dl').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=fname();document.body.appendChild(a);a.click();a.remove()};
-$('again').onclick=()=>{$('preview').pause();$('done').classList.remove('open');y=0;render();startCam()};
+let saved=false,ask=false;['save','dl'].forEach(i=>$(i).addEventListener('click',()=>{saved=true}));
+$('again').onclick=()=>{if(!saved&&!ask){ask=true;$('again').textContent='הצילום עוד לא נשמר. לחיצה נוספת תמחק אותו';return}saved=false;ask=false;$('again').textContent='הקלטה חדשה';$('preview').pause();$('done').classList.remove('open');y=0;render();startCam()};
 render();startCam();
 </script>
 </body>
