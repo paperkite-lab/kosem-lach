@@ -1,524 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "mclaughlin-praise",
-   "found": "2026-12-25T08:41+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "דומניק מקלפלין (הארי פוטר) מקבל שבחים חמים מאגדת הוליוודית.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "mclaughlin-praise",
-    "title": "דומיניק מקלאפלין המגלם את הארי פוטר קיבל שבחים מג'ון לית'גו",
-    "sum": "השחקן הצעיר דומיניק מקלאפלין, שלוהק לתפקיד הארי פוטר בסדרת הטלוויזיה החדשה של HBO, זכה לשבחים מפתיעים מצד אגדת הוליווד ג'ון לית'גו. עבור מעריצי הסדרה, מדובר באינדיקציה מעניינת על רמת הכישרון הצעיר שנבחר להוביל את היצירה החדשה בטירה. הידיעה מתפרסמת לקראת עליית סדרת הפנטזיה שמבוססת על עולמו של הקוסם הצעיר.",
-    "ticker": "שבחים להארי פוטר החדש: דומיניק מקלאפלין זכה להערכה מג'ון לית'גו",
-    "primary": "https://www.glasgowtimes.co.uk/entertainment/tv_radio/26824914.dominic-mclaughlin-praised-john-lithgow-ahead-harry-potter-show/",
-    "check": "לוודא את נוסח השבחים המדויק ולקבל אישור על ההקשר שבו נאמרו הדברים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Glasgow Times",
-     "url": "https://www.glasgowtimes.co.uk/entertainment/tv_radio/26824914.dominic-mclaughlin-praised-john-lithgow-ahead-harry-potter-show/",
-     "title": "Cambuslang boy playing Harry Potter receives incredible praise from Hollywood legend",
-     "published": "2026-12-25T06:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Undated Handout Photo from Harry Potter and the Philosopher's Stone. Pictured: D<span class=\"truncate\"><span class=\"truncate-preview\">ominic McLaughlin as<span class=\"truncate-full-screen\"> Harry Potter See PA Feature SHOWBIZ TV Harry Potter.. WARNING: This picture must only be used to accompany PA Feature SHOWBIZ TV Harry Potter. PA Photo. <i>(Image: Aidan Monaghan/HBO)</i></span></span></span> Undated Handout Photo from Harry Potter and the Philosopher's Stone. Pictured: J<span class=\"truncate\"><span class=\"truncate-preview\">anet McTeer as Miner<span class=\"truncate-full-screen\">va McGonagall with the ensemble cast of Hogwarts students See PA Feature SHOWBIZ TV Harry Potter.. WARNING: This picture must only be used to accompany PA <i>(Image: Aidan Monaghan/HBO)</i></span></span></span> Undated Handout Photo from Harry Potter and the Philosopher's Stone. Pictured: D<span class=\"truncate\"><span class=\"truncate-preview\">aniel Rigby as Verno<span class=\"truncate-full-screen\">n Dursley and Bel Powley as Petunia Dursley See PA Feature SHOWBIZ TV Harry Potter.. WARNING: This picture must only be used to accompany PA Feature <i>(Image: Aidan Monaghan/HBO)</i></span></span></span> Undated Handout Photo from Harry Potter and the Philosopher's Stone. Pictured: J<span class=\"truncate\"><span class=\"truncate-preview\">ohn Lithgow as Albus<span class=\"truncate-full-screen\"> Dumbledore See PA Feature SHOWBIZ TV Harry Potter.. WARNING: This picture must only be used to accompany PA Feature SHOWBIZ TV Harry Potter. PA Photo. <i>(Image: Aidan Monaghan/HBO)</i></span></span></span> Undated Handout Photo from Harry Potter and the Philosopher's Stone. Pictured: P<span class=\"truncate\"><span class=\"truncate-preview\">aapa Essiedu as Seve<span class=\"truncate-full-screen\">rus Snape See PA Feature SHOWBIZ TV Harry Potter.. WARNING: This picture must only be used to accompany PA Feature SHOWBIZ TV Harry Potter. PA Photo. <i>(Image: Aidan Monaghan/HBO)</i></span></span></span> Undated Handout"
-    }
-   ],
-   "embeds": [],
-   "note": "הטקסט שנקרא הוא כיתובי תמונות בלבד, מקור ג",
-   "opened": "excerpt"
-  },
-  {
-   "cluster": "series-vs-movies",
-   "found": "2026-12-25T08:41+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "השוואה מפורטת בין הסדרה החדשה לסרטים המקוריים לקראת הצפייה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "series-vs-movies",
-    "title": "סדרת הארי פוטר של HBO תציג קצב איטי יותר מסרטי הקולנוע",
-    "sum": "חברת HBO תשיק את סדרת הארי פוטר החדשה שלה, שתכלול פרקים ראשונים המקבילים באורכם לסרט הקולנוע משנת 2001. לפי דיווח ב-BollywoodShaadis, ההפקה הארוכה תאפשר ליוצרים להעמיק בפרטים הקטנים של העלילה מבלי למהר. עבור המעריצים, המשמעות היא שהקצב האיטי יותר ייתן מקום לרגעים השקטים של הסיפור ולאירועים המוכרים בספר הראשון.",
-    "ticker": "קצב איטי ופרטים עמוקים: כך סדרת HBO תהיה שונה מסרטי הארי פוטר המקוריים",
-    "primary": "https://www.bollywoodshaadis.com/articles/hbo-harry-potter-reboot-87994",
-    "check": "לאמת את נתוני משך הזמן המדויקים של הפרקים הראשונים והשוואתם לסרט המקורי."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "BollywoodShaadis",
-     "url": "https://www.bollywoodshaadis.com/articles/hbo-harry-potter-reboot-87994",
-     "title": "'Harry Potter' HBO Series Vs The OG Movies, Six Major Differences Fans Should Know Before Watching",
-     "published": "2026-12-25T06:10+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "HBO's 'Harry Potter' series will soon be out, and Potterheads cannot contain their excitement. Amid the buzz, let's look at how the series will differ from the original films. By Juhi Sharma Published: Dec 25, 2026 • Updated: Dec 25, 2026 | 11:41:40 IST See more of our coverage in your search results. 25 years after Daniel Radcliffe, Emma Watson, and Rupert Grint first became the heart and soul of every kid's childhood, the golden trio 'Harry', 'Ron', and 'Hermione' are all set to return, but this time with a brand-new series and cast. While the series announcement initially left fans divided, their excitement seems to have grown with the countdown. And now, with release just hours away, let's take a quick look at how the series will differ from the original films. The first and most obvious difference between the HBO TV series and the film franchise is the pacing. With long-form production, the makers will have more scope to explore the story's finer details. HBO's first two episodes of Harry Potter and the Philosopher's Stone alone are almost equivalent to the 2001 movie, which was 2 hours and 32 minutes. So the show's slower pace lets quiet moments shine through, rather than simply highlighting the main plot points. The series will also be introducing a more intricate Hogwarts. The school of magic is about to get even more exciting, with the series featuring never-before-seen characters, including 'Peeves the Poltergeist', whose notorious mischief is expected to cause chaos across Hogwarts, and 'Professor Binns', the ghost who teaches History of Magic. The adaptation has also reworked certain scenes to stay closer to the source material. One such instance of the same would be that in the novels, 'Harry' and 'Draco Malfoy' first meet in Diagon Alley, instead of at Hogwarts as shown in the movie. The series is also expected to explore 'Harry's' life before Hogwarts as well as the seven Philosopher’s Stone obstacles, which means more magic for the Potterheads. Anoth"
-    },
-    {
-     "name": "GamesRadar+",
-     "url": "https://www.gamesradar.com/entertainment/hbo/hbos-harry-potter-show-will-show-more-of-ron-and-hermiones-perspectives-to-widen-the-aperture-of-the-story-says-writer/",
-     "title": "HBO's Harry Potter show will show more of Ron and Hermione's perspectives to \"widen the aperture\" of the story, says writer",
-     "published": "2026-12-25T08:30+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "The Harry Potter movies are largely told from Harry's perspective. This is understandable, as the title states: the story is all about him. But with eight episodes per season, HBO has a lot more room to play with other characters' storylines, and just by the first two episodes, we can already tell that the Harry Potter TV show will somewhat break away from Harry's point of view. Warning: the following contains spoilers for the first two episodes of Harry Potter and the Philosopher's Stone , so make sure you have caught up before reading on, and make sure to read our Harry Potter and the Philosopher's Stone review. From the very first scene in the new series, we can tell that this retelling is going to be different from the previous on-screen adaptation. We spend a lot more time with other characters and learn about events such as Hermione and Ron being accepted to Hogwarts and the break-in at Gringotts Wizarding Bank in real time, rather than finding out about them when Harry does. So, does that mean the show will remain more faithful to its source material and stray away from its big-screen predecessor? We get into that below, with comments from writer Francesca Gardiner. Since just two episodes have been released at this point, the jury is still out on whether the show will cover more than what just affects Harry, but there is plenty of evidence to prove that it just might. The series premiere opens with the murder of Harry's parents, Lily and James Potter. In the movies, this is revealed in a flashback when Harry learns the truth about 20 minutes into the first movie. But in the show, we see it seemingly from Voldemort's perspective, following him up to the house. Later, after a mysterious figure breaks into Gringotts bank, we witness Professor Dumbledore visit the bank and investigate the scene. We don't learn that an intruder has attempted to steal the Philosopher's Stone until later on in the film. However, the biggest piece of evidence has to be when Professo"
-    }
-   ],
-   "embeds": [],
-   "updated": "2026-12-25T09:18+00:00",
-   "note": "תצפית של האתר על נקודות המבט; כבר באתר שיש סצנות מעבר להארי",
-   "opened": "excerpt"
-  },
-  {
-   "cluster": "cast-salaries-snape",
-   "found": "2026-12-25T08:41+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "דיווח על שכר השחקנים והשמועות סביב עזיבתו האפשרית של פאפא אסיידו (סנייפ) אחרי עונה 1.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "cast-salaries-snape",
-    "title": "פפה אסידו יפרוש מתפקיד סוורוס סניייפ לאחר העונה הראשונה ב-HBO",
-    "sum": "השחקן פפה אסידו, שלוהק לגלם את סוורוס סנייפ בסדרת הארי פוטר, צפוי לעזוב את ההפקה עם סיום העונה הראשונה. לפי דיווח ב-BollywoodShaadis, ההחלטה מגיעה לאחר שספג ביקורת קשה ואיומים מצד מעריצים בעקבות ליהוקו. סדרת הטלוויזיה של HBO ופרק הבכורה שלה מתוכננים לעלות בדיוק לקראת חג המולד.",
-    "ticker": "סוף לדרמת הליהוק: פפה אסידו צפוי לעזוב את תפקיד סנייפ בסדרת HBO",
-    "primary": "https://www.bollywoodshaadis.com/articles/harry-potter-cast-salaries-revealed-paapa-essiedu-exit-after-season-1-87996",
-    "check": "לבדוק האם יש הודעה רשמית מהשחקן או מההפקה לגבי עזיבתו אחרי העונה הראשונה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "BollywoodShaadis",
-     "url": "https://www.bollywoodshaadis.com/articles/harry-potter-cast-salaries-revealed-paapa-essiedu-exit-after-season-1-87996",
-     "title": "'Harry Potter' Cast Salaries Revealed Amid Speculation Around Paapa Essiedu's Exit After Season 1",
-     "published": "2026-12-25T08:01+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "With hours left until HBO's 'Harry Potter' premieres, reports are rife that 'Snape,' aka Paapa Essiedu, will leave the show after season 1. Amid the buzz, let's take a look at what the cast was paid. By Juhi Sharma Published: Dec 25, 2026 • Updated: Dec 25, 2026 | 13:32:06 IST See more of our coverage in your search results. Harry Potter is a series of seven novels written by JK Rowling, which was later turned into a film franchise by Warner Bros. The film series grew in popularity among fans, and the world of wizards became an integral part of every child's growing-up years. So, when HBO announced the return of the popular franchise as a television series, fans were excited. However, the makers' decision to cast Paapa Essiedu as 'Severus Snape' in the new Harry Potter series led to severe backlash, with the actor receiving threats telling him to quit. And now, with the new series just around the corner, reports are rife that Paapa will exit the show after Season 1. Amid the buzz, let's take a look at how much he and the rest of the cast were paid for HBO's Harry Potter and the Philosopher's Stone. Harry Potter and the Philosopher's Stone premieres on December 25, 2026, and the intrigue around the series has grown tenfold in recent months. While fans are trying to familiarise themselves with the new cast, a much-asked question is how much the team will earn for Season 1 of the multi-season show. According to a report by The Sun, the lead trio played by Dominic McLaughlin, Arabella Stanton and Alastair Stour will be taking home big paychecks for their respective roles. For those who are not aware, Dominic McLaughlin, who will be seen in the role of the legendary young wizard, 'Harry Potter', will reportedly be taking home GBP 500,000 for the first season. As for Arabella Stanton, who will make her debut in the world of magic as 'Hermione Granger', and Alastair Stout, who will be in the role of the ace wizard and friend, 'Ron Weasley', they will both also take home GB"
-    }
-   ],
-   "embeds": [],
-   "note": "שמועה על עזיבת אסיידו, מקור ג בלי אישור",
-   "opened": "excerpt"
-  },
-  {
-   "cluster": "cast-guide",
-   "found": "2026-12-25T08:41+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 0
-   },
-   "why": "מדריך היכרות עם צוות השחקנים החדש והוותיק של הסדרה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "cast-guide",
-    "title": "הכוכבים הצעירים של הוגוורטס נחשפים במדריך הליהוק המלא של HBO",
-    "sum": "השחקנים הצעירים שיובילו את סדרת הארי פוטר החדשה של HBO נחשפו לציבור עם עליית התוכנית לשידור בחג המולד. לצד פרצופים מוכרים כמו ג'ון לית'גו בתפקיד דמבלדור וג'נט מקטיאר בתפקיד פרופסור מקגונגל, הליהוק החדש מציג פנים חדשות לגמרי בתפקידי הילדים בהוגוורטס. הפרויקט המסקרן מזמין דור חדש של מוגלגים ומעריצים לצפות מחדש בהרפתקאותיהם של הדמויות האהובות.",
-    "ticker": "הדור הבא של הוגוורטס: כל הפרטים על הליהוק החדש בסדרת הארי פוטר",
-    "primary": "https://decider.com/2026/12/25/hbo-harry-potter-series-cast-guide/",
-    "check": "לוודא את רשימת השחקנים המלאה והופעות האורח הקודמות שלהם בסדרות אחרות."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Decider",
-     "url": "https://decider.com/2026/12/25/hbo-harry-potter-series-cast-guide/",
-     "title": "‘Harry Potter’ series cast guide: Meet Arabella Stanton, Dominic McLaughlin, and more",
-     "published": "2026-12-25T08:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "A new generation is heading to Hogwarts this Christmas morning! HBO ‘s new Harry Potter show, aka Harry Potter and the Philosopher’s Stone , is now streaming. It’s been 25 years since Harry Potter and the Sorcerer’s Stone introduced us to Daniel Radcliffe, Emma Watson, and Rupert Grint as the iconic trio, Harry, Ron, and Hermione. Over the years, the film series also introduced us to future stars like Robert Pattinson, David Tennant, Cléménce Poesy, and Jamie Campbell Bower. Will the cast of HBO’s Harry Potter reach the same heights? While you might already be familiar with many of the adult stars who made the loaded decision to join Harry Potter — John Lithgow plays Dumbledore, MobLand Season 3 baddies Janet McTeer and Johnny Flynn are Professor McGonagall and Lucius Malfoy, and The Morning Show ‘s Bel Powley as Aunt Petunia — the child stars are all entirely fresh faces. So who’s taking over the iconic roles of Harry, Hermione, Draco, and their friends (and enemies)? Here’s everything you need to know about the new cast of kids terrorizing Hogwarts’ halls… Meet Dominic McLaughlin, Arabella Stanton, Lox Pratt, and the rest of the new Harry Potter show cast… Dominic McLaughlin is the new Harry Potter! Harry Potter is, of course, a young British boy who is orphaned as a baby when his heroic parents stand against the evil Voldemort. After mysteriously defeating Voldemort in the crib, Harry is raised as a “Muggle,” aka non-magical human, with no inkling that he’s not only a wizard, but the most famous one in the world. The tween actor has previously starred in British productions Gifted and Grow , but this marks the first time he’s been seen on such a large, global stage. You can follow McLaughlin @official_dominicmclaughlin . Would Harry Potter have gotten anywhere without the help of his clever friend Hermione? Doubtful! Hermione Granger is the daughter of two Muggle dentists who enters the Wizarding World determined to ace every challenge. While she doesn’t get alon"
-    }
-   ],
-   "embeds": [],
-   "note": "מדריך ליהוק, כל השמות כבר בעמוד הליהוקים",
-   "opened": "excerpt"
-  },
-  {
-   "cluster": "reviews-roundup",
-   "found": "2026-12-25T11:18+00:00",
-   "status": "used",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "ביקורת ראשונה מקיפה מהגארדיאן שמשבחת את הסדרה ומכתירה אותה כהצלחה גדולה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "reviews-roundup",
-    "title": "ביקורות ראשונות קובעות: סדרת הארי פוטר של HBO מספקת את הסחורה",
-    "sum": "הביקורות המרכזיות על שני הפרקים הראשונים של סדרת הארי פוטר ב-HBO מציגות תמונת מצב חיובית למדי. המבקרים מציינים כי הפורמט הטלוויזיוני החדש מאפשר נאמנות גבוהה לספרים של ג'יי קיי רולינג ועומק עלילתי שלא התאפשר בסרטים. במקביל, צוות השחקנים והבימוי של מרק מיילוד זוכים לשבחים על יצירת חוויה מהנה ומסוגננת.",
-    "ticker": "הביקורות משבחות את העיבוד הטלוויזיוני של HBO: נאמן לספרים ומרשים ויזואלית",
-    "primary": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
-    "check": "לאמת את שמות המבקרים והציטוטים המדויקים מתוך הביקורות של הגארדיאן, האינדפנדנט ו-TVLine."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Guardian",
-     "url": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
-     "title": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
-     "published": "2026-12-25T10:45+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "א",
-     "excerpt": "​Bigger, better and far more fun than the films, the starry (and goosebump-inducing) new series about The Boy Who Lived casts a spectacular spell indeed I t’s been six years and 40,000 auditions in the making. It cost a reported £20m an episode. Trailers called it “the most eagerly awaited series in TV history”. No pressure, then, Harry Potter and the Philosopher’s Stone. Thankfully, this is truly spectacular television that casts a captivating spell. Confident, thrilling and, yes, magical. Blimey, Harry, they’ve only gone and pulled it off. Any doubts, controversies or casting complaints are forgotten by the first frame. Harry Potter has a fandom that knows every line of every novel, but this will surely exceed their wildest expectations. More faithful to JK Rowling’s beloved books and more fun than the films, this nostalgic box of delights feels like coming home. It takes what its director, Mark Mylod, describes as a “books-plus” approach, digging deep into the source material. The blockbuster films found it increasingly hard to condense Rowling’s chunky tomes into two-and-a-half-hour movies. Each story can now sprawl across eight hours of prestige TV, which enables the show to luxuriate in its lush, loving detail. This version tickles parts of the Potterverse the films couldn’t reach. The two-episode premiere heralds a fresh take on the wizarding world from writer and showrunner Francesca Gardiner (like Mylod, a Succession alumna) – and the series leaps into vivid life straight from the pages of the books, sometimes verbatim. We meet The Boy Who Lived (Dominic McLaughlin) as a 10-year-old orphan, being neglectfully raised at 4 Privet Drive by uptight Uncle Vernon (Daniel Rigby, harrumphing behind the Daily Mail) and bitter Aunt Petunia (Bel Powley, all passive-aggression and shoulder-pads). Harry’s not only confined to the Cupboard Under the Stairs but being tormented as a “freak” by spoilt cousin Dudley, AKA “Ickle Diddykins” (a star-making turn from Amos Kitson"
-    },
-    {
-     "name": "The Independent",
-     "url": "https://www.independent.co.uk/arts-entertainment/tv/reviews/harry-potter-hbo-series-review-jk-rowling-b3106298.html",
-     "title": "HBO’s Harry Potter is a beautiful but pointless cash grab – review",
-     "published": "2026-12-25T10:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "א",
-     "excerpt": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. I always assumed they’d remake Harry Potter , I just didn’t think I’d live to see it. Yet here I am, at the ripe old age of 33, reviewing a rebooted, reimagined, repurposed Harry Potter . The twist? It’s a TV show. Six episodes on HBO Max , dropping between Christmas Day and early February, which will bring the adventures of the boy wizard to a new (well, actually, the same) generation. Do you need me to introduce the plot of Harry Potter and the Philosopher’s Stone ? Alright, fine. Harry Potter (Dominic McLaughlin) is a normal English schoolboy being raised by his miserable Aunt Petunia (Bel Powley) and her horrible husband, Uncle Vernon (Daniel Rigby). Except, of course, he’s actually a wizard who accidentally defeated a powerful dark sorcerer when he was just a baby. Turning 11 means it’s time for him to reunite with Albus Dumbledore (John Lithgow) the headmaster of Hogwarts, a magical boarding school where he will be a star pupil. “You think you’re off to paradise?” Petunia spits at him. “You have no idea.” Among the surprises waiting for Harry are three-headed dogs, fire breathing dragons, and two new best friends, Ron Weasley (Alastair Stout) and Hermione Granger (Arabella Stanton). Who, you might be wondering, is this for? JK Rowling ’s book and its original adaptation were clearly marketed at preteen children, yet this new series opens with a sequence – the murder of Harry’s parents Lily and James Potter – that is genuinely eerie. There is also a switch in focalisation: where the books (almost) exclusively unfold through Harry’s eyes, here we get storylines told from Dumbledore’s perspective. It is a shift clearly designed to attract nostalgic millennials, not least as they are now the parents to Potter ’s core audience. But most children will find the pacing patience-testing. The first two episodes bring the action towards Harry’s first "
-    },
-    {
-     "name": "TVLine",
-     "url": "https://www.tvline.com/2356267/harry-potter-hbo-tv-series-season-1-review/",
-     "title": "Harry Potter And The Philosopher's Stone Review: Like It Or Not, HBO's Series Adaptation Is Off To A Magical Start",
-     "published": "2026-12-25T10:15+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "א",
-     "excerpt": "It's possible that the following sentence will upset more readers than it delights, but I'm going to come out and say it anyway: The new \"Harry Potter\" TV show is very good. It's only under the rarest, most specific set of circumstances that a project's positive review would cause frustration instead of glee — and yet, those are the circumstances that this \"Harry Potter\" series finds itself in, three-and-a-half years after HBO officially greenlit a TV show based on J.K. Rowling's beloved novels. Many fans, understandably, can't get on board with the project at all due to Rowling's transphobic political views . Others simply hold the books — and, more importantly, the film adaptations from the 2000s — too dear, resulting in endless social media scrutiny of the HBO show's perceived shortcomings. (Where did you all learn so much about color grading?) The comments section of every casting announcement, behind-the-scenes photo, or teaser trailer shared over the months has been just as likely to include Why are they even making this? cynicism as it has any genuine excitement for the project. So, whether you're in the Rowling boycott camp, the \"But we already have the movies!\" camp, or somewhere else on the \"hard pass\" side of things, it might be aggravating to see the show get praised at all. But the first two episodes of \"Harry Potter and the Philosopher's Stone\" are now available on HBO Max, and you don't need Veritaserum to get this out of me: These two hours make a spellbinding first impression. HBO's take on \"Harry Potter\" was described from the jump as a \"faithful\" adaptation of J.K. Rowling's work, and I'm relieved to find that \"Philosopher's Stone\" really is loyal to the original text. A sizable chunk of Episode 1, for instance, follows Vernon Dursley (a very entertaining Daniel Rigby) as he nervously takes stock of some bizarre events happening around England during his work day — scenes that not only open Rowling's debut novel, but were entirely left out of Chri"
-    },
-    {
-     "name": "The Economic Times",
-     "url": "https://m.economictimes.com/entertainment/ott/harry-potter-and-the-philosophers-stone-review-is-the-tv-series-better-than-the-films-heres-what-fans-are-saying-after-first-two-episodes/articleshow/137037256.cms",
-     "title": "Harry Potter And The Philosopher’s Stone review: Is the TV series better than the films? Here's what fans",
-     "published": "2026-12-25T10:01+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Listen to this article in summarized format"
-    },
-    {
-     "name": "The Statesman",
-     "url": "https://www.thestatesman.com/entertainment/harry-potter-and-the-philosophers-stone-review-hbos-magical-reboot-brings-hogwarts-back-to-life-with-a-fresh-spell-1503678486.html",
-     "title": "Harry Potter and the Philosopher’s Stone Review: HBO’s magical reboot brings Hogwarts back to life with a fresh spell",
-     "published": "2026-12-25T10:35+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Returning to the Wizarding World after more than two decades feels like revisiting an old friend. But HBO’s Harry Potter and the Philosopher’s Stone is not simply a nostalgic trip. It offers a fresh visual experience while paying close attention to the details that made J.K. Rowling’s books so special. From Harry’s miserable childhood at Privet Drive to his first glimpse of Hogwarts, the series takes its time establishing the magical world. And that is perhaps its biggest strength. The opening establishes a striking contrast between the wizarding community celebrating Voldemort’s downfall and Harry Potter, who remains completely unaware of his importance. At the Dursleys’ home, Harry continues to be treated as an unwanted child while Dudley receives all the affection. The series captures this lack of empathy particularly well, including Harry’s excitement at getting a proper bedroom after years of sleeping in a cupboard. The arrival of Hogwarts letters brings some hilarious moments. Vernon Dursley’s desperate attempts to stop the letters, eventually taking his family to a remote lighthouse, are entertaining. Hagrid’s unexpected arrival makes things even funnier, although Harry is initially terrified of the enormous stranger. The most touching part is Harry discovering the truth about his parents. His eagerness to know who they were makes the moment particularly emotional. Harry’s first visit to Diagon Alley is among the visual highlights. The setting looks noticeably different from the original films, but it has its own charm and feels closer to the world described in the books. Gringotts Wizarding Bank, Ollivanders and the magical shopping experience bring the Wizarding World alive. Harry’s first wand, his excitement about getting Hedwig and his uncertainty about being a wizard are beautifully woven into the journey. The mysterious Gringotts theft also adds an element of intrigue, reminding viewers that something bigger is happening beyond Harry’s immediate adventu"
-    },
-    {
-     "name": "GamesRadar+",
-     "url": "https://www.gamesradar.com/entertainment/fantasy-shows/harry-potter-season-1-review/",
-     "title": "Harry Potter season 1 review: \"A deeper adaptation, even if it's currently missing the magic of the movies\"",
-     "published": "2026-12-25T11:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "HBO's more book-faithful adaptation of Harry Potter is bigger but not necessarily better than its big-screen predecessor. Dominic McLaughlin makes a good first impression as Harry, but the adult cast is largely lacking. And while it's a handsomely mounted production, after two episodes it's yet to make a compelling case for its existence. Adult cast pale in comparison to their movie counterparts New story elements aren't that interesting yet Hans Zimmer's score lacks John Williams' wonder Why you can trust GamesRadar+ Our experts review games, movies and tech over countless hours, so you can choose the best for you. Find out more about our reviews policy. Mired in controversy due to its contentious author, the first season of HBO's uber-expensive Harry Potter adaptation has arrived with plenty of baggage. On the basis of the debut season's first two episodes – the full extent made available for review – there's little evidence so far that this lavish, extended adaptation is likely to supplant the beloved movies. Taking a languid eight hours to tell the somewhat slight story of first book Harry Potter and the Philosopher's Stone – a task the movie adequately achieved in two and a half hours – the premiere episodes are already littered with expansions, diversions and the seeds of all-new subplots that don't so much flesh out the world as divert the attention away from Harry perspective, often to little end. What the team behind HBO's Harry Potter TV show have undeniably got right, however, is its young cast. Dominic McLaughlin, Arabella Stanton and Alastair Stout are excellent as Harry, Hermione and Ron respectively. Better, arguably, than the original Golden Trio were back in 2001. But where the kids shine, the adult cast currently exist in the shadow of their movie counterparts, with too many performances coming across as surface facsimiles of ones we've seen before. Covering roughly the first quarter of the decidedly non-episodic novel, structurally these debut epi"
-    },
-    {
-     "name": "Telegraph India",
-     "url": "https://www.telegraphindia.com/entertainment/hogwarts-looks-magical-in-new-hbo-series-but-it-doesnt-feel-like-home/cid/2196100",
-     "title": "‘Harry Potter and the Philosopher’s Stone’ Ep 1-2 review: Hogwarts looks magical, but doesn’t feel like home",
-     "published": "2026-12-25T10:43+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    },
-    {
-     "name": "Totally The Bomb",
-     "url": "https://totallythebomb.com/harry-potter-series-reviews/",
-     "title": "Harry Potter Series Reviews, Explained: Four Stars From The Times, and Every Critic Agrees on the New Harry",
-     "published": "2026-12-25T09:29+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "The first full reviews of HBO’s Harry Potter and the Philosopher’s Stone are in, and they split in a very specific way: every critic so far says the new kids work, and the fight is over everything around them. The Times gave the Christmas Day premiere four stars out of five, while SFG Media called it well made and solid, then spent most of its review asking why it needed to exist at all. Quick honesty note before the scores: this is a roundup of critic reviews published on December 25, 2026, not my own review. The episodes only went live at 3 a.m. ET this morning. There isn’t one yet. As of Christmas morning, December 25, 2026, Rotten Tomatoes’ Season 1 page shows no Tomatometer and no Popcornmeter score at all. That is by HBO’s design: the network held screeners back to prevent leaks, so critics and viewers got the first two episodes at the same moment, 12 a.m. PT / 3 a.m. ET today. Full reviews are only now filing, so any aggregate score will take a little while to form, and the first version of it will rest on a small number of reviews. For comparison, the 2001 film sits at 80% from 196 critic reviews on Rotten Tomatoes, with an 82% audience score. The series has a high bar and, so far, no number. Four stars out of five, and the headline was “full of magical thrills.” The Times opened by apologizing to Daniel Radcliffe and calling Dominic McLaughlin “a big improvement” in the role: a real kid, by turns sullen, enthused, scared and cheeky, where Radcliffe was, in the review’s words, often as wooden as a Hogwarts floorboard. The review did flag the age gamble: McLaughlin was 13 when he filmed the season, two years older than Radcliffe was for the first film, which helps now and could complicate the later seasons. The Times also praised the grounded, naturalistic take (earthier language, early-Nineties period details), John Lithgow’s more urgent Dumbledore, Nick Frost leaning into Hagrid’s touchy-feely side, and Paapa Essiedu’s rock star entrance as Snape. Its one r"
-    },
-    {
-     "name": "Pakistan Connect",
-     "url": "https://thepakistanconnect.com/harry-potter-tv-series-review/",
-     "title": "Harry Potter TV Series Review: Episodes 1 & 2 Recap",
-     "published": "2026-12-25T10:28+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "The magical world of Harry Potter has returned with a new HBO television adaptation. The series begins with two episodes of Harry Potter and the Philosopher’s Stone . It introduces a new generation of actors to the famous fantasy story. The first two episodes premiered on December 25, 2026. They begin Harry’s journey from an unhappy childhood to the magical world. The new adaptation brings familiar characters and important moments back to television. HBO’s final trailer offers a glimpse of Hogwarts and the mysterious return of Voldemort. The first episode, titled “The Boy Who Lived,” introduces Harry Potter and his difficult life. He lives with the Dursley family, who treat him unfairly. Harry does not understand why strange things happen around him. His life changes when he receives an acceptance letter from Hogwarts School of Witchcraft and Wizardry. The letter reveals that Harry is a wizard. It also introduces him to a world he never knew existed. The episode builds the story around Harry’s discovery. It establishes his background and prepares viewers for his magical journey. The new Harry Potter trailer has sparked mixed reactions, with some fans criticising its casting, visuals, and similarities to the original films. Harry Potter TV series trailer draws Major Fan Backlash The second episode, titled “The Sorting Hat,” takes Harry closer to his new life. He enters the magical world and begins his journey towards Hogwarts. The episode introduces the famous school and its traditions. Harry meets other young students and learns about the four Hogwarts houses. The Sorting Hat ceremony becomes an important moment in his new beginning. The episode also develops the foundation for Harry’s friendships. These relationships will become important throughout his time at Hogwarts. Dominic McLaughlin plays Harry Potter in the new adaptation. Arabella Stanton takes the role of Hermione Granger. Alastair Stout appears as Ron Weasley. The adult cast includes John Lithgow as Albu"
-    },
-    {
-     "name": "Absolute Geeks",
-     "url": "https://www.absolutegeeks.com/reviews/hbos-harry-potter-and-the-philosophers-stone-review-lumos-hogwarts-has-never-looked-brighter/",
-     "title": "HBO's Harry Potter and the Philosopher's Stone review: Lumos! Hogwarts has never looked brighter",
-     "published": "2026-12-25T10:46+00:00",
-     "via": "גוגל חדשות",
-     "primary": true,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Harry Potter is back, and this time he has brought luggage, an owl and roughly 25 years of fan expectations. HBO’s Harry Potter and the Philosopher’s Stone returns to the very beginning, to the letters, the platform and the castle that ruined ordinary school for an entire generation. Nothing about double maths has felt the same since we learned that some kids were getting Charms and Potions instead. The obvious question is why anyone would retell a story so many of us can already recite, complete with dramatic pauses. After the first two episodes, I have my answer: there was far more in that book than the movies ever had time to show us. This is the Wizarding World with room to stretch, like a Hogwarts staircase that finally stopped moving long enough for you to explore the floor above. I went in with my arms folded and my inner critic polishing his wand. I came out grinning like a first-year who just got his own broomstick, quietly working out how fast I could reread the books before the next episode. If that sounds like a strong opening statement, good. The rest of this review explains why I mean it. The show is true to the book, and television is the reason it can be. Season one runs to eight episodes, so the team behind it isn’t sprinting from one famous scene to the next with one eye on the clock and the other on the runtime. The films always felt like someone speedrunning a beloved RPG, hitting every boss fight but skipping half the side quests. Here, the side quests are back. The team is not afraid to let the story breathe, and so many more of the book’s details make it to the screen because of it. We also get new backstory, including glimpses of Ron and Hermione that we haven’t seen before. For anyone who has read these books until the spines gave up, it is the equivalent of finding an extra chapter tucked inside your old copy. As someone who loves this world, I found it an absolute pleasure to watch. Every extra beat feels like it belongs, rather than paddi"
-    },
-    {
-     "name": "SlashFilm",
-     "url": "https://www.slashfilm.com/2353136/harry-potter-season-1-review-hbo-tv-series/",
-     "title": "Harry Potter Season 1 Review: HBO Tries To Recapture The Magic",
-     "published": "2026-12-25T11:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "At this point in pop culture history, the landscape feels like a constantly whirling ouroboros , or a snake eating its own tail. Even movies with undeniable creative and artistic merit are, whether you know it or not, based on existing intellectual property. 2025's Best Picture winner \"One Battle After Another\" is based on \"Vineland\" by Thomas Pynchon. Denis Villeneuve's \"Dune\" movies are truly beautiful spectacles, and all of them are based on Frank Herbert's science fiction novels. The Marvel Cinematic Universe might be in shambles after the poor reception of \"Avengers: Doomsday,\" but it's built its kingdom on the back of decades of comic books, and even movies from Emma Stone's (delightful) weird girl era like \"Bugonia\" and \"Poor Things\" are adapted content. It's hard to not feel ... cynical about all of this repackaging at a certain point. That's why I suppose it's not entirely unsurprisingly that we're doing Harry Potter again, barely 15 years after the original film franchise wrapped up in 2011. Helmed by Francesca Gardiner as showrunner and Mark Mylod as the season's exclusive director, \"Harry Potter and the Philosopher's Stone,\" the first season of HBO's massively expensive and wholly ambitious adaptation of the book series by anti-trans activist and author Joanne \"J.K.\" Rowling, is finally here. So is it ... good? That's a genuinely complicated question. \"Harry Potter and the Philosopher's Stone\" is an objectively well-produced, well-crafted, and well-acted production; it also feels creatively bankrupt from top to bottom. I like most of the casting choices, I'm shocked that it generally looks better than the trailers made it seem ( generally ), and my millennial heart couldn't help but feel swept up in, well, the magic. Still, does it justify its own existence? Ahead of the release of \"Harry Potter and the Philosopher's Stone,\" critics and gawkers — myself included! — expressed valid concerns about how sludgy and AI-adjacent the trailers made the series loo"
-    },
-    {
-     "name": "Daily Mail",
-     "url": "https://www.dailymail.com/tvshowbiz/article-16390771/HBO-Harry-Potter-review-JK-Rowling-Christopher-Stevens.html",
-     "title": "CHRISTOPHER STEVENS reviews HBO's Harry Potter adaptation",
-     "published": "2026-12-25T09:58+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    },
-    {
-     "name": "HELLO!",
-     "url": "https://www.hellomagazine.com/film/942461/hbos-harry-potter-is-on-track-to-be-better-than-the-movies-and-book-fans-will-be-thrilled/",
-     "title": "HBO's Harry Potter is on track to be better than the movies – and book fans will be thrilled",
-     "published": "2026-12-25T11:11+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "When HBO announced that they were adapting Harry Potter for a TV show, they promised a 'book-plus approach' to the story – and with eight episodes allowing for time that the movies didn't have to expand into all the finer details of the novels, they have certainly succeeded. As far as the first two episodes go, which is all critics were allowed to watch before the Christmas Day premiere, the show hit all of the right notes and exceeded all of my expectations. It's a big call, I know, to say that the show is better than the movies after just two episodes – but seeing the story play out so closely to the novel while simultaneously expanding on the universe was a joy to watch – and I think fans of the books will be particularly pleased. From the opening scene, I realised that HBO were standing on business when they hired Succession screenwriter Francesca Gardiner as the showrunner. Instead of opening on Vernon's day at work, or McGonagall's vigil as a cat on Privet Drive (don't worry, both are to come), we instead begin our story on Halloween 1981 in Godric's Hollow, as the towering figure of evil approaches a little cottage house. We're left outside the house as screams are heard from inside, then moments later, the upstairs explodes and a baby begins to scream, masterfully launching us into Harry's tragic origins and utterly capturing this reviewer's attention. If that didn't set the tone for a series that is taking the books seriously, then we meet the Dursleys. Plenty of time is spent establishing Harry's home life with his Muggle family – and not only is it immediately apparent in these scenes that Dominic McLaughlin is the perfect Harry Potter , downtrodden yet cheeky as he antagonises his pampered cousin and irritates his aunt and uncle, but Uncle Vernon and Aunt Petunia are played to absolute perfection. While in the movie version Harry's Muggle relatives are caricatures of hapless, neglectful villains, in the TV show they are much more grounded. They have no t"
-    },
-    {
-     "name": "The New York Times",
-     "url": "https://www.nytimes.com/2026/12/25/arts/television/harry-potter-and-the-philosophers-stone-hbo.html",
-     "title": "‘Harry Potter’ as a Period Drama? HBO Leans on ’90s Nostalgia.",
-     "published": "2026-12-25T10:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "א",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [
-    {
-     "platform": "יוטיוב",
-     "url": "https://www.youtube.com/embed/5wUzpKCAD6k",
-     "text": ""
-    }
-   ],
-   "note": "מוזג לידיעת הביקורות"
-  },
-  {
-   "cluster": "ep-2-recap",
-   "found": "2026-12-25T11:18+00:00",
-   "status": "used",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 1
-   },
-   "why": "סיכום וסקירה מפורטת של פרק 2 (סמטת דיאגון וגרינגוטס).",
-   "spoiler": true,
-   "draft": {
-    "cluster": "ep-2-recap",
-    "title": "ביקורת פרק 2: הארי ומאגווריד מבקרים בסמטת סמטת דיאגון ובגרינגוטס",
-    "sum": "הפרק השני של סדרת הארי פוטר ב-HBO, ששודר ביום חג המולד, לוקח את הדמויות לסמטת דיאגון ולבנק גרינגוטס. הארי, בגילומו של דומיניק מקלאפלין, פוגש יחד עם האגריד את פרופסור קווירל ואת הגובלין גריפוק בדרך לכספת 713. הביקורת מציינת כי גרסה זו של קווירל מציגה שינויים חזותיים לעומת המוכר מהסרטים.",
-    "ticker": "הפרק השני של סדרת הארי פוטר ב-HBO מציג את המסע של הארי לגרינגוטס ולסמטת דיאגון",
-    "primary": "https://www.thereviewgeek.com/harrypotter-s1e2review/",
-    "check": "לוודא את הפרטים המדויקים על הפגישה עם קווירל וההגעה לכספת 713 בגרינגוטס."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "TVLine",
-     "url": "https://www.tvline.com/2356532/harry-potter-hbo-tv-series-season-1-episode-2-recap/",
-     "title": "HBO's Harry Potter And The Philosopher's Stone Reopens Hogwarts' Doors In Episode 2 — Read Recap",
-     "published": "2026-12-25T10:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "א",
-     "excerpt": "If, somehow, this recap is your sole source of information about what happens in \"Harry Potter and the Philosopher's Stone\" — not just the HBO series, but also J.K. Rowling's 30-year-old novel and the feature film that was released in 2001 — well, let me first say that I'm honored! (And a little confused!) Second, allow me to gently redirect you to my Episode 1 recap before you scroll through any of what's below; otherwise, you'll be more turned around than a Nimbus 2000 at a windy Quidditch match. All caught up? Excellent, because we're heading to Diagon Alley. Episode 2 of HBO's buzzy \"Harry Potter\" show, which released early Christmas Day along with the series premiere, picks up on the beloved fictional street where wizards and witches do their most important shopping. Not long into their Diagon Alley visit, Harry (Dominic McLaughlin) and Hagrid (Nick Frost) run into Quirinus Quirrell (Luke Thallon), who will be Harry's Defense Against the Dark Arts professor at Hogwarts. He seems like a nervous guy, but there's also a bit of a glint in his eye when he first encounters Harry... and that's all I'll say about that for now. (But if you know, you know.) Hagrid takes Harry to Gringotts Wizarding Bank, where Harry is shocked to learn he's inherited a pretty massive fortune from his late parents. But even though the money is great, he's disappointed not to have any family photos or other sentimental items that would offer him some memories of his parents. This part puzzles me a little: Hagrid tells Harry that everything in his childhood home was destroyed during Voldemort's attack, but we plainly saw in Episode 1 that that wasn't the case, no? Didn't only part of the house's upper level explode? Regardless, the men move on to Gringotts vault No. 713, where Hagrid scoops up a little bag that's sitting in the middle of the otherwise empty vault. That'll be important later on in the show. More key characters make their debuts at Diagon Alley, including fellow Hogwarts firs"
-    },
-    {
-     "name": "The Review Geek",
-     "url": "https://www.thereviewgeek.com/harrypotter-s1e2review/",
-     "title": "Harry Potter – Season 1 Episode 2 Recap & Review",
-     "published": "2026-12-25T10:08+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Episode 2 of Harry Potter starts with us in Diagon Alley, with Hagrid receiving a letter from Dumbledore, giving him an important task to retrieve something from Gringotts Bank. As Hagrid fumbles with a key, he drops it on the ground. Professor Quirrell shows up and picks the key up for him, with this version of Quirrell noticeably not wearing a turban or concealing the back of his head. Hagrid does tell Harry though that Quirrell has never been the same since having a run-in with a hag. Eventually, they show up at Gringotts, where Harry gets his first look at the goblins. Hagrid hands over the note to the cashier and Griphook is brought out to take Harry down to his vault. On the way, they pass through part of the London Underground before Harry sees inside his vault first-hand. After marvelling at all the gold, they continue on, with Harry and Hagrid passing a dragon in the distance. Griphook eventually takes them down to Vault 713, where he explains that they only check whether anyone is trapped inside these vaults every 10 years. Hagrid then retrieves a mysterious little package before they head back to Diagon Alley. Next, Harry gets himself measured up for his robes at Madam Malkin’s, where he meets Draco Malfoy. Whilst getting fitted for robes, Draco badmouths Hagrid, bringing up how he’s always getting drunk and setting fire to his bed. He also sneers at those who aren’t familiar with Hogwarts. It’s here that Hagrid explains the four houses to Harry and how all the wrong’uns seemingly end up in Slytherin. They eventually pick up Hedwig as a birthday present for Harry before it’s onto Ollivanders for Harry to pick up his wand. Hagrid accompanies him inside, and Ollivander brings up the various different wands, including those belonging to Harry’s parents and how Hagrid’s wand was snapped when he was expelled. As for Harry, he tries numerous wands but none of them seem to work. Ollivander eventually opens up a cabinet and brings out a particular wand that produ"
-    }
-   ],
-   "embeds": [],
-   "note": "סיכום פרק 2"
-  },
-  {
-   "cluster": "ep-1-reactions",
-   "found": "2026-12-25T11:18+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "אינדיטיימס מדווח על תגובות מעריצים וסצנת הטלפון הנסתרת שנוספה בסדרה.",
-   "spoiler": true,
-   "draft": {
-    "cluster": "ep-1-reactions",
-    "title": "המעריצים מגיבים: רגעים חדשים ומרגשים בפרק הבכורה של HBO",
-    "sum": "מעריצי הארי פוטר הגיבו בהתלהבות רבה ברשתות החברתיות על פרק הבכורה של סדרת HBO. הצופים ציינו לשבח את ההתחלה המפתיעה בביתו של ולדמורט בגודריקז הולו, וכן את הכניסה המחודשת והנוסטלגית של האגריד בגלומו של ניק פרוסט. רבים מהם תיארו את הפרק כחוויה מרגשת ונאמנה למקור.",
-    "ticker": "המעריצים ברשתות החברתיות מגיבים לפרק הראשון של סדרת הארי פוטר ב-HBO",
-    "primary": "https://www.news9live.com/entertainment/ott/harry-potter-and-the-philosophers-stone-x-review-hbo-jiohotstar-3036633",
-    "check": "לאמת את כינויי החשבונות ברשתות החברתיות שציטוטיהם הובאו בידיעות."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Indiatimes",
-     "url": "https://www.indiatimes.com/trending/harry-potter-season-1-episode-1-2-recap-ending-explained-how-does-harry-discover-his-magical-past-and-what-dangerous-secret-awaits-him-at-hogwarts/articleshow/137038396.html",
-     "title": "Harry Potter season 1 episode 1-2 recap & ending explained: How does Harry discover his magical past and what dangerous secret awaits him at Hogwarts?",
-     "published": "2026-12-25T11:02+00:00",
-     "via": "גוגל חדשות",
-     "primary": true,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "HBO adding a brand new scene where Harry sneaks out at night daily to make a phone call trying to find out whereabouts his parents was so emotional#HarryPotter https://t.co/tdvBCKoJKx As a massive Harry Potter nerd, I was always skeptical about the new series on HBO. But so far, I’m utterly blown away by how good it is. Funny, book accurate and just such a great watch. Really impressed. #HarryPotter Not HBO paying respect to the original 2001 film by giving Hagrid the exact same iconic entrance. The lighting, the music, Nick Frost’s presence was everything#HarryPotter https://t.co/Hf5KS6fAhD NEW TRAILER FOR HBO's HARRY POTTER AND THE PHILOSOPHER'S STONE https://t.co/emtpepQUNt Just watched episode one of the new Harry Potter series and it really changes things right from the start 🚨👀​Here are the biggest moments that stood out to me:•​The opening jumps straight into Voldemort destroying Harry's home.•​Voldemort gets an early glimpse where he spares a little boy trying to grab his football.​That new opening title card with the purple and blue sky looks incredible.•​Dumbledore on Privet Drive meeting McGonagall feels straight out of the books.•​They actually kept the book-accurate scene of Harry running from the boys and ending up on the roof out of nowhere.​Seeing baby Harry, the toast to the boy who lived, and the new young Harry side by side with the original cast really feels like the end of an era...1/2"
-    },
-    {
-     "name": "News9live",
-     "url": "https://www.news9live.com/entertainment/ott/harry-potter-and-the-philosophers-stone-x-review-hbo-jiohotstar-3036633",
-     "title": "Harry Potter and the Philosopher’s Stone X review: Potterheads call HBO series a ‘masterpiece’",
-     "published": "2026-12-25T10:04+00:00",
-     "via": "גוגל חדשות",
-     "primary": true,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "New Delhi: Christmas just got a little more magical for Potterheads! HBO’s much-awaited television adaptation, Harry Potter and the Philosopher’s Stone , has finally made its debut on JioHotstar, and the early reactions are pouring in. From the chilling opening sequence featuring Voldemort at Godric’s Hollow to Hagrid’s nostalgic entrance, the series has seemingly struck the right chord with fans of the wizarding world. While comparisons with the original films were inevitable, several viewers have praised the new adaptation for its attention to detail, emotional storytelling and newly introduced sequences. Taking to X (formerly Twitter), several Potterheads shared their first impressions of the HBO series, with some even suggesting that the television adaptation could surpass the original film franchise. One user wrote, “Starting the entire series with Voldemort actually entering Godric’s Hollow and killing Lily and James, didn’t expect that #HarryPotter.” “Watching Hagrid explain how he rescued baby Harry and how Voldemort couldn’t k!ll him hits so hard every single time #HarryPotter,” wrote another. A fourth user shared, “This new Harry Potter title card is so iconic and beautiful omg #HarryPotter.” “I was NOT prepared for how gorgeous and chaotic the Weasley house looks in the show, talking, roaming potatoes and owls flying everywhere?! #HarryPotter,” commented another. Praising Voldemort’s introduction, a viewer wrote, “Voldemort’s first appearance in Godric’s Hollow. He spares the life of a boy who went to fetch a football. #HarryPotter #HarryPotterHBO.” Defending the television adaptation against comparisons with the films, a fan wrote, “and someone said the series won’t be as good as the Harry Potter movies??? even this intro sells it off! This is going to be peak! #HarryPotter #MerryChristmas.” Another viewer highlighted a newly introduced sequence, writing, “HBO adding a brand new scene where Harry sneaks out at night daily to make a phone call trying to f"
-    }
-   ],
-   "embeds": [
-    {
-     "platform": "X",
-     "url": "https://x.com/oyemnassxo/status/2136386561877192862",
-     "text": "HBO adding a brand new scene where Harry sneaks out at night daily to make a phone call trying to find out whereabouts his parents was so emotional#HarryPotter https://t.co/tdvBCKoJKx — sanmeyo (@oyemnassxo) December 25, 2026",
-     "account": "@oyemnassxo",
-     "name": "sanmeyo"
-    },
-    {
-     "platform": "X",
-     "url": "https://x.com/mitch_fretton/status/2136400003589628143",
-     "text": "As a massive Harry Potter nerd, I was always skeptical about the new series on HBO. But so far, I’m utterly blown away by how good it is. Funny, book accurate and just such a great watch. Really impressed. #HarryPotter — Mitch Fretton (@mitch_fretton) December 25, 2026",
-     "account": "@mitch_fretton",
-     "name": "Mitch Fretton"
-    },
-    {
-     "platform": "X",
-     "url": "https://x.com/oyemnassxo/status/2136375482560172407",
-     "text": "Not HBO paying respect to the original 2001 film by giving Hagrid the exact same iconic entrance. The lighting, the music, Nick Frost’s presence was everything#HarryPotter https://t.co/Hf5KS6fAhD — sanmeyo (@oyemnassxo) December 25, 2026",
-     "account": "@oyemnassxo",
-     "name": "sanmeyo"
-    },
-    {
-     "platform": "X",
-     "url": "https://x.com/WW_Direct/status/2136404109129609709",
-     "text": "NEW TRAILER FOR HBO's HARRY POTTER AND THE PHILOSOPHER'S STONE https://t.co/emtpepQUNt — Wizarding World Direct (@WW_Direct) December 25, 2026",
-     "account": "@WW_Direct",
-     "name": "Wizarding World Direct"
-    },
-    {
-     "platform": "X",
-     "url": "https://x.com/ReignOfBateman/status/2136388818169475182",
-     "text": "Just watched episode one of the new Harry Potter series and it really changes things right from the start 🚨👀​Here are the biggest moments that stood out to me:•​The opening jumps straight into Voldemort destroying Harry's home.•​Voldemort gets an early glimpse where he spares a little boy trying to grab his football.​That new opening title card with the purple and blue sky looks incredible.•​Dumbledore on Privet Drive meeting McGonagall feels straight out of the books.•​They actually kept the bo",
-     "account": "@ReignOfBateman",
-     "name": "ᴅᴇᴀᴅ ᴋɪʟʟᴇʀ"
-    },
-    {
-     "platform": "X",
-     "url": "https://x.com/oyemnassxo/status/2136382965504709084",
-     "text": "Starting the entire series with Voldemort actually entering Godric’s Hollow and killing Lily and James, didn’t expect that #HarryPotter https://t.co/zZ7Qq864w2 — sanmeyo (@oyemnassxo) December 25, 2026",
-     "account": "@oyemnassxo",
-     "name": "sanmeyo"
-    },
-    {
-     "platform": "X",
-     "url": "https://x.com/oyemnassxo/status/2136375482560172407",
-     "text": "Not HBO paying respect to the original 2001 film by giving Hagrid the exact same iconic entrance. The lighting, the music, Nick Frost’s presence was everything #HarryPotter https://t.co/Hf5KS6fAhD — sanmeyo (@oyemnassxo) December 25, 2026",
-     "account": "@oyemnassxo",
-     "name": "sanmeyo"
-    },
-    {
-     "platform": "X",
-     "url": "https://x.com/jlinzombie/status/2136372591539732599",
-     "text": "Primeira aparição do Voldemort em Godric’s Hollow. Ele poupa a vida de um menino que foi buscar uma bola de futebol. #HarryPotter #HarryPotterHBO https://t.co/QUtq0PIWiK — Lindley | Final Boy 👻 (@jlinzombie) December 25, 2026",
-     "account": "@jlinzombie",
-     "name": "Lindley | Final Boy 👻"
-    },
-    {
-     "platform": "X",
-     "url": "https://x.com/jlinzombie/status/2136377205118697890",
-     "text": "Os bruxos comemorando a m#rte do Voldemort nas ruas. Eu sempre quis ver isso ♥️ #HarryPotter #HarryPotterHBO https://t.co/w3Fi0GHUB5 — Lindley | Final Boy 👻 (@jlinzombie) December 25, 2026",
-     "account": "@jlinzombie",
-     "name": "Lindley | Final Boy 👻"
-    },
-    {
-     "platform": "X",
-     "url": "https://x.com/MatteoSenatore2/status/2136382484908544118",
-     "text": "Primo episodio CAPOLAVORO. Non avrei mai pensato di dirlo ma potremmo essere di fronte a qualcosa di molto più grande dei film. Il dettaglio con cui viene presentato il trio è da brividi. Unico problema: non mi abituerò mai alla nuova traduzione. @harrypotter #HarryPotter — Matteo Senatore (@MatteoSenatore2) December 25, 2026",
-     "account": "@MatteoSenatore2",
-     "name": "Matteo Senatore"
-    }
-   ],
-   "opened": "excerpt",
-   "note": "לקט פוסטים מאתרים בדרגה ג; אין מקור מספיק לתיאור תגובת המעריצים"
-  },
-  {
    "cluster": "new-scenes-changes",
    "found": "2026-12-25T11:18+00:00",
    "status": "dup",
@@ -8059,44 +7541,6 @@
    "opened": "excerpt"
   },
   {
-   "cluster": "hbo-streaming-numbers",
-   "found": "2026-12-28T03:15+00:00",
-   "status": "new",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "דיווח על כך שהסדרה מקום ראשון ב-HBO Max ותוכנית העשור של הפלטפורמה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "hbo-streaming-numbers",
-    "title": "הסדרה החדשה של הארי פוטר מובילה את נתוני הצפייה של HBO",
-    "sum": "לפי דיווח ב-Collider, סדרת הארי פוטר של HBO הפכה לסדרה המובילה בשירות הסטרימינג HBO Max בארצות הברית ובעולם. נתוני צפייה רשמיים טרם פורסמו, אך הפקת הענק מסתמנת כשבירת שיאים עבור הפלטפורמה השנה. הצלחת הסדרה משתלבת בתוכנית העשור של הרשת לזיכיון ומעידה כי הקהל הרחב אינו נרתע ממחלוקות סביב יוצרים בולטים. ההצלחה מגיעה לצד סדרות בולטות נוספות כמו Lanterns ו-A Knight of the Seven Kingdoms.",
-    "ticker": "הארי פוטר כובש את פסגת הסטרימינג של HBO",
-    "primary": "https://collider.com/hbo-harry-potter-streaming-success-december-2026/",
-    "check": "לאמת את נתוני הצפייה הרשמיים לכשיפורסמו על ידי HBO."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Collider",
-     "url": "https://collider.com/hbo-harry-potter-streaming-success-december-2026/",
-     "title": "HBO’s ‘Harry Potter’ Debuts to Very Magical Streaming Numbers",
-     "published": "2026-12-28T00:45+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "In his time at Collider, he has covered everything from Marvel to the Oscars, and Marvel at the Oscars. He also writes obsessively about the box office, charting the many hits and misses that are released weekly, and how their commercial performance shapes public perception. He has also helped drive diversity by writing stories about the multiple Indian film industries, with a goal of introducing audiences to a whole new world of cinema. The year's biggest television event lived up to the hype; Harry Potter is the number-one show on HBO Max both domestically and worldwide. While official viewership figures have yet to be released , the show is poised to break records for HBO during a year in which the platform has released the very successful Lanterns and A Knight of the Seven Kingdoms . HBO is firmly in its franchise era and has indicated that it has a 10-year plan for the Harry Potter show. Interestingly, the new show is the second major Hollywood title in about as many months that has proven one thing: general audiences aren't bothered by controversies surrounding certain prominent creatives , especially when they've had a major influence on the culture. Harry Potter author J.K. Rowling 's involvement with the new show has been controversial, but folks still tuned in on Christmas Day to watch the first two episodes. Rowling, whose views on trans rights and feminism have been divisive, to say the least, serves as an executive producer on the new Harry Potter show, while Francesca Gardiner and Mark Mylod handle the primary creative duties . The series arrives only a few weeks after Ebenezer , starring Johnny Depp . The Christmas-themed horror film grossed $150 million worldwide against a reported budget of less than $40 million, marking Depp's comeback​​​​​​​ after nearly a decade away from the mainstream​​​​​​​ . Interestingly, Depp's last major Hollywood movie was a Wizarding World adventure written by Rowling. The new Harry Potter series arrives 15 years after t"
-    }
-   ],
-   "embeds": [],
-   "note": "מעקב (איתמר, 28.12): לא אושר כרגע; הדיווח על מקום ראשון ב-HBO Max כנראה יאומת. להציע שוב כשיש נתוני צפייה רשמיים או מקור שמצהיר מאיפה הנתון",
-   "opened": "excerpt"
-  },
-  {
    "cluster": "harry-potter-hbo-reviews-general",
    "found": "2026-12-28T11:40+00:00",
    "status": "skipped",
@@ -8133,42 +7577,6 @@
    "embeds": [],
    "opened": "excerpt",
    "note": "ביקורת חיובית אחת (Irish Examiner), לא כותרת. עוד לא רשומה ב-reviews.json, להוסיף בעדכון הביקורות הבא"
-  },
-  {
-   "cluster": "rowling-parody-reply",
-   "found": "2026-12-28T11:40+00:00",
-   "status": "new",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "רולינג מגיבה בהרחבה ומביעה עמדה על הסערה סביב חשבון הפרודיה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "rowling-parody-reply",
-    "title": "ג'יי קיי רולינג הגיבה בחריפות למבקריה ברשת",
-    "sum": "הסופרת ג'יי קיי רולינג יצאה נגד מבקרים שלא זיהו כי ציוץ שהגיבה לו היה פארודיה. רולינג טענה כי חוסר ההבנה מעיד על היעדר חשיבה ביקורתית בקרב מתנגדיה. הדיון ברשתות החברתיות התעורר בעקבות עליית שני הפרקים הראשונים של הסדרה החדשה ב-HBO.",
-    "ticker": "רולינג מגיבה למבקרים שלא זיהו פארודיה ברשת",
-    "primary": "https://www.thepinknews.com/2026/12/28/jk-rowling-if-only-response-critics/",
-    "check": "לוודא את נוסח הציוצים המקוריים של רולינג והחשבון הפארודי."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "PinkNews",
-     "url": "https://www.thepinknews.com/2026/12/28/jk-rowling-if-only-response-critics/",
-     "title": "JK Rowling mocks critics of her ‘if only’ reply: ‘Speaks very highly of your intelligence’",
-     "published": "2026-12-28T06:26+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "JK Rowling has hit back at people who criticised her reply (Getty Images) JK Rowling has mocked the people who criticised her “if only” reply to a parody trans account, accusing them of an “absence of critical thinking”. On Christmas Day, an account called Dr Dame Katy Denise, which has a trans flag in its name, joked that it had “litcherally died twice” watching HBO’s Harry Potter. Rowling replied: “If only.” Some people read that as wishing death on trans people. Others pointed out that the account is a parody that makes fun of trans activism. On Saturday (26 December), Rowling responded with sarcasm. “The fact that none of you can spot that the dame is a parody – ‘litcherally dying of Harry Potter’ – speaks very highly of your intelligence and totally refutes the idea that your movement runs on hyperbole, hysteria and an absence of critical thinking,” she wrote. For some, the parody was never the point. “Personally don’t think it matters if it’s an inside joke – that somehow makes it kinda worse that she is intentionally and outwardly saying things like this,” one person wrote on X, the Daily Mail reports . The first two episodes of the new series arrived on HBO Max on Christmas Day. Rowling, who is an executive producer, said her family gave it four 10 out of 10s and one 12 out of 10."
-    }
-   ],
-   "embeds": []
   },
   {
    "cluster": "paapa-essiedu-snape",
@@ -8220,42 +7628,6 @@
    "note": "שמועה מפוסט ברשת, מקורות דרגה ג בלבד. הכתבות עצמן כותבות שאין אישור מהשחקן או מ-HBO. נבדק גם בחיפוש, אין מקור מספיק"
   },
   {
-   "cluster": "madam-hooch-casting",
-   "found": "2026-12-28T11:40+00:00",
-   "status": "new",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "חשיפת השחקנית שתגלם את מאדאם הוץ'.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "madam-hooch-casting",
-    "title": "לואיז ברילי תגלם את המורה קוץ בצד סדרת הארי פוטר של HBO",
-    "sum": "אתר Nacionale דיווח כי השחקנית לואיז ברילי, המוכרת מתפקידה כמולי הופר בסדרה שרלוק, תגלם את דמותה של המורה קוץ בסדרת הטלוויזיה החדשה של HBO על עולם הקסמים. הליהוק מעניק למעריצי הסדרה הצצה ראשונה לפניה של מורת הקווידיץ' שתלמד את הארי פוטר את רזי התעופה על מטאטא בספר הראשון. הידיעה מתפרסמת במסגרת ההכנות והליהוקים לקראת עליית הסדרה המבוססת על ספריו של הארי פוטר.",
-    "ticker": "לפי דיווח, לואיז ברילי משרלוק תגלם את מורת הקווידיץ' בסדרה החדשה",
-    "primary": "https://www.nacionale.com/en/articles/who-plays-madam-hooch-hbo-harry-potter-louise-brealey-sherlock-molly-hooper",
-    "check": "לאמת את הדיווח מול הודעה רשמית מטעם HBO או הסוכנות של השחקנית לפני פרסום סופי."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Nacionale",
-     "url": "https://www.nacionale.com/en/articles/who-plays-madam-hooch-hbo-harry-potter-louise-brealey-sherlock-molly-hooper",
-     "title": "Who plays Madam Hooch in HBO's Harry Potter? Louise Brealey, Molly Hooper in Sherlock",
-     "published": "2026-12-28T11:32+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    }
-   ],
-   "embeds": []
-  },
-  {
    "cluster": "ginny-weasley-recasting",
    "found": "2026-12-28T11:40+00:00",
    "status": "dup",
@@ -8294,6 +7666,136 @@
    "note": "ההחלפה והשמות כבר באתר, הכתבה לא מוסיפה עובדה חדשה"
   },
   {
+   "cluster": "hbo-streaming-numbers",
+   "found": "2026-12-28T03:15+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "דיווח על כך שהסדרה מקום ראשון ב-HBO Max ותוכנית העשור של הפלטפורמה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "hbo-streaming-numbers",
+    "title": "הסדרה החדשה של הארי פוטר מובילה את נתוני הצפייה של HBO",
+    "sum": "לפי דיווח ב-Collider, סדרת הארי פוטר של HBO הפכה לסדרה המובילה בשירות הסטרימינג HBO Max בארצות הברית ובעולם. נתוני צפייה רשמיים טרם פורסמו, אך הפקת הענק מסתמנת כשבירת שיאים עבור הפלטפורמה השנה. הצלחת הסדרה משתלבת בתוכנית העשור של הרשת לזיכיון ומעידה כי הקהל הרחב אינו נרתע ממחלוקות סביב יוצרים בולטים. ההצלחה מגיעה לצד סדרות בולטות נוספות כמו Lanterns ו-A Knight of the Seven Kingdoms.",
+    "ticker": "הארי פוטר כובש את פסגת הסטרימינג של HBO",
+    "primary": "https://collider.com/hbo-harry-potter-streaming-success-december-2026/",
+    "check": "לאמת את נתוני הצפייה הרשמיים לכשיפורסמו על ידי HBO."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Collider",
+     "url": "https://collider.com/hbo-harry-potter-streaming-success-december-2026/",
+     "title": "HBO’s ‘Harry Potter’ Debuts to Very Magical Streaming Numbers",
+     "published": "2026-12-28T00:45+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "In his time at Collider, he has covered everything from Marvel to the Oscars, and Marvel at the Oscars. He also writes obsessively about the box office, charting the many hits and misses that are released weekly, and how their commercial performance shapes public perception. He has also helped drive diversity by writing stories about the multiple Indian film industries, with a goal of introducing audiences to a whole new world of cinema. The year's biggest television event lived up to the hype; Harry Potter is the number-one show on HBO Max both domestically and worldwide. While official viewership figures have yet to be released , the show is poised to break records for HBO during a year in which the platform has released the very successful Lanterns and A Knight of the Seven Kingdoms . HBO is firmly in its franchise era and has indicated that it has a 10-year plan for the Harry Potter show. Interestingly, the new show is the second major Hollywood title in about as many months that has proven one thing: general audiences aren't bothered by controversies surrounding certain prominent creatives , especially when they've had a major influence on the culture. Harry Potter author J.K. Rowling 's involvement with the new show has been controversial, but folks still tuned in on Christmas Day to watch the first two episodes. Rowling, whose views on trans rights and feminism have been divisive, to say the least, serves as an executive producer on the new Harry Potter show, while Francesca Gardiner and Mark Mylod handle the primary creative duties . The series arrives only a few weeks after Ebenezer , starring Johnny Depp . The Christmas-themed horror film grossed $150 million worldwide against a reported budget of less than $40 million, marking Depp's comeback​​​​​​​ after nearly a decade away from the mainstream​​​​​​​ . Interestingly, Depp's last major Hollywood movie was a Wizarding World adventure written by Rowling. The new Harry Potter series arrives 15 years after t"
+    }
+   ],
+   "embeds": [],
+   "note": "מעקב (איתמר, 28.12): לא אושר כרגע; הדיווח על מקום ראשון ב-HBO Max כנראה יאומת. להציע שוב כשיש נתוני צפייה רשמיים או מקור שמצהיר מאיפה הנתון",
+   "opened": "excerpt"
+  },
+  {
+   "cluster": "rowling-parody-reply",
+   "found": "2026-12-28T11:40+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "רולינג מגיבה בהרחבה ומביעה עמדה על הסערה סביב חשבון הפרודיה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "rowling-parody-reply",
+    "title": "ג'יי קיי רולינג הגיבה בחריפות למבקריה ברשת",
+    "sum": "הסופרת ג'יי קיי רולינג יצאה נגד מבקרים שלא זיהו כי ציוץ שהגיבה לו היה פארודיה. רולינג טענה כי חוסר ההבנה מעיד על היעדר חשיבה ביקורתית בקרב מתנגדיה. הדיון ברשתות החברתיות התעורר בעקבות עליית שני הפרקים הראשונים של הסדרה החדשה ב-HBO.",
+    "ticker": "רולינג מגיבה למבקרים שלא זיהו פארודיה ברשת",
+    "primary": "https://www.thepinknews.com/2026/12/28/jk-rowling-if-only-response-critics/",
+    "check": "לוודא את נוסח הציוצים המקוריים של רולינג והחשבון הפארודי."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/28/jk-rowling-if-only-response-critics/",
+     "title": "JK Rowling mocks critics of her ‘if only’ reply: ‘Speaks very highly of your intelligence’",
+     "published": "2026-12-28T06:26+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "JK Rowling has hit back at people who criticised her reply (Getty Images) JK Rowling has mocked the people who criticised her “if only” reply to a parody trans account, accusing them of an “absence of critical thinking”. On Christmas Day, an account called Dr Dame Katy Denise, which has a trans flag in its name, joked that it had “litcherally died twice” watching HBO’s Harry Potter. Rowling replied: “If only.” Some people read that as wishing death on trans people. Others pointed out that the account is a parody that makes fun of trans activism. On Saturday (26 December), Rowling responded with sarcasm. “The fact that none of you can spot that the dame is a parody – ‘litcherally dying of Harry Potter’ – speaks very highly of your intelligence and totally refutes the idea that your movement runs on hyperbole, hysteria and an absence of critical thinking,” she wrote. For some, the parody was never the point. “Personally don’t think it matters if it’s an inside joke – that somehow makes it kinda worse that she is intentionally and outwardly saying things like this,” one person wrote on X, the Daily Mail reports . The first two episodes of the new series arrived on HBO Max on Christmas Day. Rowling, who is an executive producer, said her family gave it four 10 out of 10s and one 12 out of 10."
+    },
+    {
+     "name": "The Express Tribune",
+     "url": "https://tribune.com.pk/story/2647832/jk-rowling-shuts-down-paapa-essiedu-critics-with-fierce-defence-of-new-snape",
+     "title": "J.K. Rowling shuts down Paapa Essiedu critics with fierce defence of new Snape",
+     "published": "2026-12-28T12:11+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "The actor has also opened up about the creative choices behind his darker interpretation of the Hogwarts professor Paapa Essiedu has received a major vote of confidence from Harry Potter creator J.K. Rowling, who has publicly defended his casting as Severus Snape in HBO's new television adaptation. The actor faced criticism from some viewers who questioned whether he could follow in the footsteps of Alan Rickman, who famously portrayed the Hogwarts professor throughout the original eight-film franchise. However, Rowling has made it clear that she believes Essiedu understands the character. Responding to a social media user who questioned whether the actor could convincingly portray Snape, Rowling praised his performance and highlighted his introduction in the series. \"If you stick with it, you'll see how perfectly he embodies Snape,\" she wrote. She also praised the way he makes his entrance, describing his arrival and presence as completely true to the character. he has a baby face and isn't menacing in the slightest, although living up to alan rickman is probably just impossible Rowling also pushed back against suggestions that other actors could have been equally suitable for the part. In a sarcastic response, she reminded critics that she had spent 17 years creating the Harry Potter world and Severus Snape himself. Essiedu has previously discussed his approach to playing the complicated professor. Speaking to Variety in October, he explained that the character's appearance was carefully considered, particularly because his clothing communicates something about his personality and the impression he wants to create. The actor also acknowledged the backlash surrounding his casting, including racially motivated criticism. He said the production team had been supportive and that he understood the range of reactions accompanying such a high-profile role. Essiedu now has the challenge of establishing his own interpretation of one of the franchise's most recognisable cha"
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "X",
+     "url": "https://x.com/danieltalbot__/status/2136586730333458669",
+     "text": "he has a baby face and isn't menacing in the slightest, although living up to alan rickman is probably just impossible — Disclosure (@danieltalbot__) December 25, 2026",
+     "account": "@danieltalbot__",
+     "name": "Disclosure"
+    }
+   ],
+   "updated": "2026-12-28T12:22+00:00"
+  },
+  {
+   "cluster": "madam-hooch-casting",
+   "found": "2026-12-28T11:40+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "חשיפת השחקנית שתגלם את מאדאם הוץ'.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "madam-hooch-casting",
+    "title": "לואיז ברילי תגלם את המורה קוץ בצד סדרת הארי פוטר של HBO",
+    "sum": "אתר Nacionale דיווח כי השחקנית לואיז ברילי, המוכרת מתפקידה כמולי הופר בסדרה שרלוק, תגלם את דמותה של המורה קוץ בסדרת הטלוויזיה החדשה של HBO על עולם הקסמים. הליהוק מעניק למעריצי הסדרה הצצה ראשונה לפניה של מורת הקווידיץ' שתלמד את הארי פוטר את רזי התעופה על מטאטא בספר הראשון. הידיעה מתפרסמת במסגרת ההכנות והליהוקים לקראת עליית הסדרה המבוססת על ספריו של הארי פוטר.",
+    "ticker": "לפי דיווח, לואיז ברילי משרלוק תגלם את מורת הקווידיץ' בסדרה החדשה",
+    "primary": "https://www.nacionale.com/en/articles/who-plays-madam-hooch-hbo-harry-potter-louise-brealey-sherlock-molly-hooper",
+    "check": "לאמת את הדיווח מול הודעה רשמית מטעם HBO או הסוכנות של השחקנית לפני פרסום סופי."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Nacionale",
+     "url": "https://www.nacionale.com/en/articles/who-plays-madam-hooch-hbo-harry-potter-louise-brealey-sherlock-molly-hooper",
+     "title": "Who plays Madam Hooch in HBO's Harry Potter? Louise Brealey, Molly Hooper in Sherlock",
+     "published": "2026-12-28T11:32+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": ""
+    }
+   ],
+   "embeds": []
+  },
+  {
    "cluster": "sirine-saba-interview",
    "found": "2026-12-28T11:40+00:00",
    "status": "new",
@@ -8328,169 +7830,283 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "hbo-book-differences",
+   "found": "2026-12-28T12:22+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 1
+   },
+   "why": "פירוט שינויים ספציפיים מהספרים והסרטים (עוגת יום הולדת וסמל רייבנקלו).",
+   "spoiler": false,
+   "draft": {
+    "cluster": "hbo-book-differences",
+    "title": "הסדרה החדשה של HBO חושפת את ההבדלים מהסרטים ומהספרים",
+    "sum": "שני הפרקים הראשונים של עיבוד הטלוויזיה החדש שעלה ב-25 בדצמבר מציגים כמה שינויים בולטים לעומת סרטי הקולנוע וחזרו להקפיד על פרטים מתוך ספריה של ג'יי קיי רולינג. בין השינויים הבולטים אפשר למצוא את עוגת יום הולדת של הארי, שהפעם מעוטרת בכתיב נכון לפי הספר בניגוד לשגיאת הכתיב בסרט, ואת סמל בית סלית'רין או רייבנקלו שחזר להיות נשר עם צבעי כחול וברונזה. כמו כן, הסדרה מציגה פנים חדשות לדמויות המוכרות כמו הארי פוטר, הרמיוני גריינג'ר ורון וויזלי בגילומו של השחקן אלסטיר סט.",
+    "ticker": "הפרקים הראשונים של HBO מציגים עוגה מדויקת לספר וסמל נשר לרייבנקלו",
+    "primary": "https://menafn.com/1112171875/Harry-Potter-HBO-Series-Key-Differences-From-The-Original-Films-And-Books",
+    "check": "לוודא את רשימת השחקנים המלאה ואת כל ההבדלים שצוינו בפרקים הראשונים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Mena FN",
+     "url": "https://menafn.com/1112171875/Harry-Potter-HBO-Series-Key-Differences-From-The-Original-Films-And-Books",
+     "title": "'Harry Potter' HBO Series: Key Differences From The Original Films And Books",
+     "published": "2026-12-28T11:40+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "HBO's new adaptation premiered on December 25, with its first two episodes giving viewers a closer look at how the series compares with both the original films and JK Rowling's books. One of the most noticeable differences is Harry's birthday cake. In the original film, Hagrid presents him with a pink cake featuring the misspelled message \"Happee Birthdae Harry\". However, the new series features a chocolate cake with the correctly spelled message \"Happy Birthday Harry\", following the description in the original book. Another detail fans have pointed out is Ravenclaw's emblem. Despite the house's name, its symbol in the books is actually an eagle, not a raven. While the original films used a raven, the HBO adaptation has returned to the eagle, alongside Ravenclaw's original blue and bronze colours. The casting has also attracted attention, with Dominic McLaughlin taking over from Daniel Radcliffe as Harry Potter, Arabella Stanton replacing Emma Watson as Hermione Granger, and Alastair Stout succeeding Rupert Grint as Ron Weasley. Other casting choices have sparked discussions among fans, particularly Paapa Essiedu as Severus Snape, a character previously portrayed by Alan Rickman. However, not every familiar face has disappeared. Warwick Davis returns as Professor Flitwick, reprising his role from the original films. The new series also includes scenes that were left out of the 2001 film, including Harry's first meeting with Draco Malfoy at Madam Malkin's robe shop. Viewers are also given a closer look at Vernon Dursley's daily life and Harry's experiences at Privet Drive before arriving at Hogwarts. Although Hogwarts remains recognisable, the school has undergone several changes, with redesigned interiors, classrooms and house emblems. The series also introduces a different version of the Sorting Hat, with an appearance closer to its description in the books. However, not every addition comes directly from Rowling's novels. The adaptation expands certain moments, in"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "quidditch-f1-design",
+   "found": "2026-12-28T12:22+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "הבמאי מארק מיילוד חושף שסצנות הקווידיץ' עוצבו בהשראת מרוצי פורמולה 1 משנת 1991.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "quidditch-f1-design",
+    "title": "הבמאי מארק מילוד עיצב את משחקי הקווידיץ' בהשראת מרוצי הפורמולה 1",
+    "sum": "הבמאי ומפיק בפועל של סדרת הפנטזיה מארק מילוד חשף כיצד תכנן את סצנות הקווידיץ' של עונת 1991 על ידי הסתכלות על שידורי ספורט מהתקופה. בביקור סט בולטימור הסביר מילוד כיצד צוות ההפקה שאל את עצמו אילו ספורטים היו מהירים במיוחד בשנת 1991 והחליט לבסס את הצילום והתנועה על מרוצי פורמולה 1. המטרה הייתה להעניק למשחק הקווידיץ' תחושת מציאות ודינמיות כאילו מדובר בשידור חי של אירוע ספורט אמיתי.",
+    "ticker": "השראה ממוטורספורט: כך צולמו משחקי הקווידיץ' בסדרה החדשה של HBO",
+    "primary": "https://www.motorsport.com/culture/news/hbos-harry-potter-series-modelled-its-quidditch-on-early-1990s-formula-1/10885275/",
+    "check": "לוודא את הציטוט המדויק של הבמאי מארק מילוד מתוך הראיון עם The Hollywood Reporter."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Motorsport.com",
+     "url": "https://www.motorsport.com/culture/news/hbos-harry-potter-series-modelled-its-quidditch-on-early-1990s-formula-1/10885275/",
+     "title": "HBO’s \"Harry Potter\" series modelled its Quidditch on early-1990s Formula 1",
+     "published": "2026-12-28T12:11+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Photo by: Rainer Schlegelmilch / Getty Images Motorsport culture beyond the track. Driver lifestyle, fashion, travel, design and the stories that make racing more than a sport. Formula 1 has found its way into a rather unlikely place: the Quidditch pitch at Hogwarts. Mark Mylod, who directs HBO’s new adaptation of Harry Potter and the Philosopher’s Stone and is an executive producer on it, says the wizarding sport was designed around the way a grand prix looked on television at the start of the 1990s. Harry’s first year at Hogwarts is set in 1991, so that year was exactly where the research began. Speaking during a set visit at Warner Bros Studios Leavesden, Mylod explained the thinking to The Hollywood Reporter . “We started talking about this idea of, how do we do Quidditch? And then started talking about: It’s 1991. What sports were really fast in 1991? Formula 1 racing, and then if we were an outside broadcast unit with cameras, how would we cover Quidditch? “So this idea of creating a real verisimilitude to the sport and covering it as if it were a real sport, a real match in progress, led us into this very visceral, incredibly energised approach, which extended into the playing and the whole structure of one episode around the tribalism and an inter-house rivalry. [It] is so passionate and wonderful and messy and muddy.” That episode follows Harry into his first game as Gryffindor’s Seeker. Mylod, whose previous work includes Succession and Game of Thrones , described it to Radio Times as the part of the first season he is proudest of. “I know it seems like I’m obsessed with Quidditch, which I kind of am, but we have an episode in the first season which follows Harry’s journey into his first Quidditch game, which I’m so proud of what we’ve all achieved in that episode. I think it’s so immersive. “And in this case, we examine the tribalism of school sports and inter-house rivalries with such ebullience and such fun, and I think our whole visual treatment of Qui"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "junior-cast-reactions",
+   "found": "2026-12-28T12:22+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "סרטון מאחורי הקלעים שבו השחקנים הצעירים משחזרים את רגע קבלת התפקיד והמדידה הראשונה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "junior-cast-reactions",
+    "title": "השחקנים הצעירים של HBO חושפים את הרגע שבו גילו שקיבלו את התפקידים",
+    "sum": "שירות הסטרימינג פרסם סרטון מאחורי הקלעים שבו השחקנים הצעירים דומיניק מקלאפלין, ערבלה סטנטון ואלסטיר סטון משחזרים את הרגע שבו נודע לו שלוהקו לתפקידים הראשיים של הארי, הרמיוני ורון. השחקנים סיפרו על ההתרגשות הגדולה והתגובות הראשונות שלהם ושל משפחותיהם לר식מה, וכן על הפעם הראשונה שבה מדדו את התלבושות, האיפור והמשקפיים על הסט. חברי הצוות המפיק ציינו כיצד טיפחו את החברות בין השלושה במטרה לחזק את הכימיה ביניהם על המסך.",
+    "ticker": "הצצה מאחורי הקלעים: השחקנים הצעירים נזכרים ברגע הליהוק",
+    "primary": "https://www.newsbreak.com/broadwayworld-417742930/5094115385871-hbo-shares-junior-cast-casting-reactions-for-harry-potter-series",
+    "check": "לוודא את שמות השחקנים הצעירים ואת שמות הפלטפורמות שפרסמו את הסרטון."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://www.newsbreak.com/broadwayworld-417742930/5094115385871-hbo-shares-junior-cast-casting-reactions-for-harry-potter-series",
+     "title": "HBO Shares Junior Cast Casting Reactions for HARRY POTTER Series",
+     "published": "2026-12-27T23:08+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "סינדיקציה",
+     "excerpt": "BroadwayWorld is the largest theatre site on the Internet covering Broadway, the West End and beyond to 100 US cities, 45 countries and in 20 languages worldwide. HBO Max has released a new behind-the-scenes clip for HBO's HARRY POTTER AND THE PHILOSOPHER'S STONE, in which Dominic McLaughlin, Arabella Stanton and Alastair Stout recall learning they were cast as Harry Potter, Hermione Granger and Ron Weasley. McLaughlin plays Harry, Stanton plays Hermione and Stout plays Ron. One of the young actors said of being told they had been cast as Hermione, \"You really honestly cannot describe it.\" Another said they were with their dad when they got the news and \"I just didn't know what to do.\" The clip also covers their first time in costume, hair and makeup. One actor said that on the first day of filming, \"I'm Ron Weasley.\" Another said seeing themselves with glasses for the first time left them speechless. The young cast also talk about building the friendship between the central trio. One of them said it is easier to act as close friends if you are close friends with them. A member of the production team said everyone had it in the forefront of their mind from the start that the show needed to be fun for the junior cast, and that this sense of fun translates onto the screen. The eight-episode first season adapts the first book in J.K. Rowling 's series. It opened with a two-episode premiere on Christmas morning on HBO and HBO Max, with the remaining six episodes airing Sundays at 8 p.m. ET through February 7. John Lithgow plays Dumbledore, Paapa Essiedu is Snape, Janet McTeer is McGonagall and Nick Frost is Hagrid, as noted in earlier BroadwayWorld coverage of the series . HBO Max has released WE ARE, a short brand montage that strings together dialogue from several franchises on the platform, set to a sweeping musical score. The spot opens with a voice saying, \"I think I could be quite happy in a place like this,\" then moves through camera flashes, a call of \"Trauma tw"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "lucius-malfoy-casting",
+   "found": "2026-12-28T12:22+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 1
+   },
+   "why": "ג'וני פלין חושף את תגובתו החיובית של ג'ייסון אייזקס על ליהוקו ללוקיוס מאלפ.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "lucius-malfoy-casting",
+    "title": "ג'ייסון אייזקס מפרגן לג'וני פלין שנבחר לגלם את ליושיוס מאלפו",
+    "sum": "השחקן ג'וני פלין סיפר בראיון כיצד השחקן ג'ייסון אייזקס, שגילם את ליושיוס מאלפוי בסרטים המקוריים, הגיב בחיוב ובחמימות על כך שפלין לוקח על עצמו את הדמות בסדרת הטלוויזיה של HBO. השניים, שעבדו בעבר יחד בדרמה משנת 2021, שוחחו על כך שהסדרה מציעה עולם עצמאי ודרכים חדשות לספר את הסיפור לדור צעיר. פלין ציין שהמראה והסגנון שלו בתור אביו של דרקו מאלפוי יהיו שונים לחלוטין מהגרסה הקולנועית המוכרת.",
+    "ticker": "ברכת הדרך: ג'ייסון אייזקס מפרגן לליהוק של ליושיוס מאלפוי בסדרה",
+    "primary": "https://www.turkiyetoday.com/culture/how-movie-lucius-malfoy-jason-isaacs-reacts-to-hbos-adaptation-3235418",
+    "check": "לוודא את פרטי הראיון של ג'וני פלין למגזין People ואת ההתייחסות של אייזקס."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Türkiye Today",
+     "url": "https://www.turkiyetoday.com/culture/how-movie-lucius-malfoy-jason-isaacs-reacts-to-hbos-adaptation-3235418",
+     "title": "Lucius Malfoy gets a new face in ‘Harry Potter,’ but what does Jason Isaacs make of it?",
+     "published": "2026-12-28T10:38+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "J ason Isaacs was \"very sweet\" about Johnny Flynn taking on the role of Lucius Malfoy in HBO's \"Harry Potter\" series, Flynn told People . Isaacs originated the role of the Malfoy family patriarch in the film franchise, which ran from 2001 to 2011. He first appeared in 2002's \"Harry Potter and the Chamber of Secrets.\" The actors had previously worked together on the 2021 war drama \"Operation Mincemeat.\" \"It's so nice to have that kind of approval from him,\" Flynn said. \"And there's obviously not a sense of taking over or anything like that. This is its own world, its own thing.\" Flynn called the films \"obviously brilliant\" and said his children loved them. He added that a new generation is discovering the stories, giving the series \"a chance to tell them in a new way for today's world.\" Flynn said his portrayal of Lucius, Draco Malfoy's arrogant and manipulative father, is \"very different\" from the film version. \"I'm a different person, firstly, and the look is very different. The style of storytelling is different,\" he said. Isaacs had predicted a change in appearance. Speaking to Entertainment Weekly in 2025, he said Flynn's version might \"be more charming.\" \"I doubt that he'll look like me, because that was the look I came up with and he's far too original to want to copy anything,\" Isaacs said. Isaacs also welcomed the casting in a June 2025 video , calling Flynn \"a brilliant actor.\" The first two episodes of the inaugural season, \"Harry Potter and the Philosopher's Stone,\" premiered on HBO Max on Dec. 25. The remaining episodes of the eight-episode season will be released weekly through February. Lox Pratt plays Draco, while Dominic McLaughlin, Alastair Stout and Arabella Stanton star as Harry Potter, Ron Weasley and Hermione Granger. Flynn also praised Pratt in an earlier interview with The Hollywood Reporter . \"He's a really, really cool guy and he's got a lot going on, and he's super nice, he's really good, and he's grounded,\" Flynn had said."
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "kit-harington-rowling",
+   "found": "2026-12-28T12:22+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "קיט הארינגטון מגיב לראשונה בפומבי וקורא לניואנס בנוגע למחלוקת סביב רולינג.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "kit-harington-rowling",
+    "title": "קיט הארינגטון דורש ניואנסים בדיון על ג'יי קיי רולינג",
+    "sum": "השחקן קיט הארינגטון התייחס לדיון סביב מעורבותה של ג'יי קיי רולינג בסדרת החדשה של HBO. הארינגטון, שלוהק לגלם את גילדורוי לוקהרט בעונה השנייה במקום ניקולס הולט, קרא לגישה זהירה ומורכבת בנושא. אמירותיו מגיעות על רקע הביקורת הציבורית והתנגדות לפעילותה של הסופרת, המכהנת כמפיקה בפועל בסדרה, בנוגע לזכויות טרנסג'נדרים. עונתה הראשונה של הסדרה החלה להיות משודרת ביום חג המולד ומתמקדת במשפחתו של הארי פוטר וביומו הראשון בהוגוורטס.",
+    "ticker": "קיט הארינגטון קורא לניואנסים בדיון על רולינג לקראת כניסתו כגילדורוי לוקהרט בעונה השנייה",
+    "primary": "https://thetab.com/filmshrine/2026/12/28/harry-potter-star-kit-harington-called-coward-for-dodging-jk-rowling-question/",
+    "check": "לאמת את הניסוחים המדויקים של קיט הארינגטון בנוגע לג'יי קיי רולינג ואת הודעת הליהוק הרשמית לעונה השנייה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Tab",
+     "url": "https://thetab.com/filmshrine/2026/12/28/harry-potter-star-kit-harington-called-coward-for-dodging-jk-rowling-question/",
+     "title": "Harry Potter star Kit Harington called a ‘coward’ for dodging JK Rowling question",
+     "published": "2026-12-28T11:19+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Kit Harington has called for “nuance” when it comes to the debate surrounding JK Rowling and her involvement in the new Harry Potter series. And it’s safe to say that his comments haven’t gone down well – especially after he refused to elaborate on one question. Season 1 of HBO’s adaptation dropped its first two episodes on Christmas Day, revisiting the wizarding world as it shows Harry Potter’s (Dominic McLaughlin) family struggles and his first day at Hogwarts. But it’s no secret that the show has come under fire over the franchise’s creator – who serves as executive producer on the series – for her views on trans rights. Rowling has long denied being transphobic but continues to provide financial support for legal battles against trans-inclusive rights and policies. It’s one of the reasons the Game of Thrones star Kit Harington faced a heavy backlash when it was first revealed he’d been cast as Gilderoy Lockhart for season 2. Kit Harington has been cast as Gilderoy Lockhart in Season 2 of HBO’s ‘HARRY POTTER’ series, replacing Nicholas Hoult. ( https://t.co/SpIr1Jl1lm ) pic.twitter.com/zeX1mnApF3 — Film Updates (@FilmUpdates) August 24, 2026 Now, the actor has addressed the controversy, telling the Independent over the weekend, “I’d always known that I’d wanted to be in it and I approve of them making the show, otherwise I wouldn’t have taken the role. “I think it’s a subject a lot of people have a lot of very strong feelings about and it requires, I think, a lot of compassion, but also nuance. And I don’t think those are two traits we’ve learnt to practise very well recently.” When it came to his own opinions on the matter, Harington stopped short of elaborating, adding, “It’s not something I really want to get into here. I don’t think you and I could get into the level of nuance we need to in this sort of interview format, but I’m obviously not ignorant of it all, and I have my own feelings, but I see them as my own feelings.” It’s a sentiment that echoes previ"
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "X",
+     "url": "https://x.com/FilmUpdates/status/2091928010895065592",
+     "text": "Kit Harington has been cast as Gilderoy Lockhart in Season 2 of HBO’s ‘HARRY POTTER’ series, replacing Nicholas Hoult. ( https://t.co/SpIr1Jl1lm ) pic.twitter.com/zeX1mnApF3 — Film Updates (@FilmUpdates) August 24, 2026",
+     "account": "@FilmUpdates",
+     "name": "Film Updates"
+    }
+   ]
+  },
+  {
+   "cluster": "emma-watson-degree",
+   "found": "2026-12-28T12:22+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "אמה ווטסון מקבלת תואר שני מאוקספורד בדיוק במקביל לשידור הבכורה של HBO.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "emma-watson-degree",
+    "title": "אמה ווטסון סיימה תואר שני באוניברסיטת אוקספורד",
+    "sum": "אמה ווטסון הודיעה בחשבון האינסטגרם שלה כי סיימה רשמית תואר שני בכתיבה יוצרת מאוניברסיטת אוקספורד. ההודעה פורסמה ביום חמישי, יום לפני ששני הפרקים הראשונים של סדרת האתחול של HBO עלו לשידור. השחקנית ציינה כי הלימודים היו הגשמת חלום עבורה והודתה לכל מי שתמך בה במהלך הדרך. בעבר סיימה ווטסון תואר בספרות אנגלית מאוניברסיטת בראון בשנת 2014.",
+    "ticker": "אמה ווטסון חושפת תואר שני באוקספורד יום לפני עליית הסדרה של HBO",
+    "primary": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
+    "check": "לוודא את הפרטים מתוך פוסט האינסטגרם של אמה ווטסון ואת תאריך השקת הסדרה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Variety",
+     "url": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
+     "title": "Emma Watson Earns a Masters Degree as 'Harry Potter' Series Premieres",
+     "published": "2026-12-27T18:40+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null,
+     "tier": "א",
+     "excerpt": "Emma Watson is adding another degree to her resume. The “ Harry Potter” actress shared that she’d earned her Master’s in Creative Writing from Oxford University on Thursday, the day before the first two episodes of HBO’s rebooted series premiered . Watson made the announcement on Instagram, sharing a photo from a shoot for The Shift with the caption: “This picture was taken the day I graduated. 🎉🥳🎈 Today I found out I have officially completed my Master’s in Creative Writing from Oxford University. Getting to come home, do this Master’s and just be a student was a dream for me. Thank you to @theshiftison and everyone who made it possible, especially the students and teachers who so kindly and thoughtfully let me go about my business like everyone else. I appreciate you.” Related Stories Zendaya Sent Denis Villeneuve an Episode of ‘Euphoria’ Before Auditioning for 'Dune': ‘I Know I Did Disney Before, But I Can Do Other Things!’ Watson also noted she’d launched a Substack for her poems, where she’ll be “making a little home for words.” Previously, the star earned a degree in English Literature from Brown University in 2014. Watson has largely stepped out of the spotlight in recent years, last appearing onscreen as Meg March in Greta Gerwig’s “Little Women” nearly eight years ago. And it doesn’t seem her sabbatical will end anytime soon — speaking with The Shift, she said that she’s found “hope” in “being a student again.” “As an actor, somebody else generally has to give you the opportunity to practice your art,” she said, explaining she wanted to know she could make something “even if nobody wanted me for a part” and “wake up in the morning and be an artist simply because I had decided to be one.” Watson has spoken about her break from the industry before; in 2025, she told the Hollywood Authentic that she is “maybe the happiest and healthiest I’ve ever been” as her Hollywood hiatus reached the seven-year mark, because “having the weight of a public persona” was burd"
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "אינסטגרם",
+     "url": "https://www.instagram.com/p/DhWJ7ljjb3G",
+     "text": "View this post on Instagram"
+    }
+   ]
+  },
+  {
+   "cluster": "emma-watson-fake-news",
+   "found": "2026-12-28T12:22+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "בדיקת עובדות שמוכיחה שצילומי המסך המייחסים לאמה ווטסון ביקורת על ליהוק הרמיוני הם מזויפים לחלוטין.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "emma-watson-fake-news",
+    "title": "בדיקת עובדות: אמה ווטסון לא ביקרה את ליהוק הרמיוני",
+    "sum": "בדיקת עובדות שפורסמה ב-26 בדצמבר 2026 קבעה כי צילומי המסך המופצים ברשת הם מזויפים לחלוטין. לפי הפוסטים הכוזבים, שחולקו ברשת X מחשבון @Cravingchaoss, אמה ווטסון שיתפה ומחקה במהירות סטורי המבקר את בחירתה של ערבלה סטנט לתפקיד הרמיוני גריינג'ר בגרסת HBO. מומחים ובדיקות אישרו כי אין כל ראיה מאומתת לכך שווטסון הביעה התנגדות לליהוק או למדיניות הגיוון של ההפקה.",
+    "ticker": "לפי דיווח ב-Howl.Link: צילומי המסך המיוחסים לאמה ווטסון ונוגעים לליהוק הרמיוני הם מזויפים",
+    "primary": "https://t.co/nY0Ky7yQ2l",
+    "check": "לוודא את ממצאי בדיקת העובדות ואת היעדר התגובה הרשמית מטעם אמה ווטסון בנושא."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Howl.Link",
+     "url": "https://t.co/nY0Ky7yQ2l",
+     "title": "Emma Watson Did Not Oppose Hermione Casting; Fake Photos",
+     "published": "2026-12-27T12:52+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "A pair of social media screenshots has convinced some Harry Potter viewers that Emma Watson spoke out against Arabella Stanton’s casting as Hermione Granger in HBO’s new Harry Potter series. The claim is false. A fact check published on December 26, 2026 , found the screenshots are fabricated, and there is no verified evidence that Watson criticized the casting or HBO’s diversity choices. Arabella Stanton has confirmed she has not heard from Watson, but that detail is not proof of disapproval. EMMA WATSON has allegedly sparked a massive firestorm after briefly sharing-and quickly deleting -a story criticizing the casting in HBO's 'HARRY POTTER' series on premiere day: \"Diversity shouldn't be the cause to destroy legacy and lore and then call it book-accurate. It's… pic.twitter.com/6GFBq4ZjNk Posts on X began circulating on December 25, 2026 , the same day HBO’s Harry Potter and the Philosopher’s Stone premiered. One post claimed Watson briefly shared and deleted an Instagram Story that criticized the new cast. The post attributed this line to Watson: “Diversity shouldn’t be the cause to destroy legacy and lore and then call it book-accurate. It’s never too late to recast.” Another screenshot claimed Watson had expressed regret over the new Hermione casting. The alleged quote said she “never expected Hermione Granger to be portrayed like this” and that she regretted “seeing this casting choice.” Both statements were presented as Watson’s reaction to Arabella Stanton , the 12-year-old actor playing Hermione in the new HBO series. The posts gained attention because Arabella Stanton had already said she had not heard from Emma Watson . That interview detail gave the fabricated screenshots a believable hook. The claim spread quickly among viewers who were already discussing the new cast, the show’s changes from the films, and Watson’s public distance from the Harry Potter franchise. We found no evidence that Watson made the statements. Reports say the screenshots are fab"
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "X",
+     "url": "https://x.com/Cravingchaoss/status/2136562625261564188",
+     "text": "EMMA WATSON has allegedly sparked a massive firestorm after briefly sharing-and quickly deleting -a story criticizing the casting in HBO's 'HARRY POTTER' series on premiere day: \"Diversity shouldn't be the cause to destroy legacy and lore and then call it book-accurate. It's… pic.twitter.com/6GFBq4ZjNk — Craving Chaos (@Cravingchaoss) December 25, 2026",
+     "account": "@Cravingchaoss",
+     "name": "Craving Chaos"
+    }
+   ]
   }
  ],
  "dropped": [
-  {
-   "title": "A New Era Of Magic: J.K. Rowling Praises HBO’s ‘Harry Potter’ Cast Following The Shows Premiere",
-   "source": "NewsBreak: Local News & Alerts",
-   "why": "דברי רולינג על צפיית המשפחה בסדרה והציונים שהעניקו — כבר פורסם."
-  },
-  {
-   "title": "HBO's Harry Potter And The Philosopher's Stone: Meet The New Cast And Know Their Audition Stories",
-   "source": "Outlook India",
-   "why": "כתבת פרופיל על הליהוק והאודישנים שכבר כוסתה במקורות קודמים."
-  },
-  {
-   "title": "Harry Potter: Here's What The OG Cast Daniel Radcliffe, Emma Watson, Rupert Grint Are Doing Now",
-   "source": "Outlook India",
-   "why": "מעקב אחרי כוכבי הסרטים המקוריים (רדקליף, ווטסון, גרינט) שאינו קשור לסדרת HBO."
-  },
-  {
-   "title": "Who Plays Sirius Black in HBO’s Harry Potter? No One Yet",
-   "source": "Digital Boom",
-   "why": "עדכון לפיו עדיין לא לוהק שחקן לדמותו של סיריוס בלק לעונות הבאות."
-  },
-  {
-   "title": "He's got this under control. #HarryPotterHBO",
-   "source": "HBO (יוטיוב)",
-   "why": "סרטון אווירה שגרתי של HBO ללא מידע חדש או תוכן ממשי."
-  },
-  {
-   "title": "Harry isn’t short of a comeback. #HarryPotterHBO",
-   "source": "Harry Potter (יוטיוב)",
-   "why": "סרטון אווירה שגרתי של HBO ללא מידע חדש או תוכן ממשי."
-  },
-  {
-   "title": "Harry Potter & The Sorcerer's Stone (2001) | Movie Review & Book Comparison",
-   "source": "Barstool Sports",
-   "why": "סיקור ישן והשוואה שכבר דווחו ונדונו בהרחבה באתר."
-  },
-  {
-   "title": "HBO’s ‘Harry Potter’ Series Receives Mixed Early Reviews After Christmas Day Premiere",
-   "source": "IMDb",
-   "why": "אין תוכן חדש מעבר למה שכבר דווח על הביקורות."
-  },
-  {
-   "title": "Look out, Hogwarts. Here comes Hermione. #HarryPotterHBO",
-   "source": "@harrypotter (אינסטגרם)",
-   "why": "פוסט תמונת אווירה שגרתי של HBO בלי מידע חדש."
-  },
-  {
-   "title": "A world we could happily get lost in. #HarryPotterHBO",
-   "source": "@harrypotter (אינסטגרם)",
-   "why": "פוסט אווירה רשתי בלי חדשות."
-  },
-  {
-   "title": "Behind a vault door, a legacy in gold.",
-   "source": "@harrypotter (אינסטגרם)",
-   "why": "תזכורת שידור שגרתית שכבר פורסמה."
-  },
-  {
-   "title": "HBO’s ‘Harry Potter’ Is The Adaptation Book Fans Have Been Waiting For",
-   "source": "Forbes",
-   "why": "כותרת דעה שכבר טופלה בהרחבה בדיווחי הביקורות."
-  },
-  {
-   "title": "'Harry Potter and the Philosopher’s Stone' debut sees success",
-   "source": "The Jerusalem Post",
-   "why": "ביקורת חיובית נוספת על הבכורה ללא מידע חדש."
-  },
-  {
-   "title": "Harry Potter Season 2's Kit Harington Reacts To J.K. Rowling’s Controversies",
-   "source": "ScreenRant",
-   "why": "סיכום נוסף של דברי קיט הרינגטון שכבר דווחו."
-  },
-  {
-   "title": "Harry Potter on HBO draws 2.7 million UK viewers on its first day",
-   "source": "Around Prague",
-   "why": "נתוני צפייה בבריטניין שכבר מופיעים ברשימת הממתינים."
-  },
-  {
-   "title": "Harry Potter on HBO Max: 2.7 million UK viewers on Christmas Day, and a first for streaming",
-   "source": "Around Prague",
-   "why": "כפולת דיווח על נתוני הצפייה."
-  },
-  {
-   "title": "Harry Potter HBO series is bringing back the little details that made the books special",
-   "source": "The Statesman",
-   "why": "פרטים קטנים שכבר צוינו ונדונו בידיעות קודמות."
-  },
-  {
-   "title": "HBO's new Harry Potter television adaptation is taking viewers beyond",
-   "source": "News of Bahrain",
-   "why": "כתבת קידום כללית ללא תוכן ממשי."
-  },
-  {
-   "title": "Bel Powley on Aunt Petunia in HBO's Harry Potter series",
-   "source": "KarloBag.eu",
-   "why": "אייטם ריק ללא תוכן חדש על בל פאולי."
-  },
-  {
-   "title": "How does the Harry Potter season 1 premiere deviate from the books?",
-   "source": "primetimer.com",
-   "why": "כתבה ריקה על חריגות מהספרים."
-  },
-  {
-   "title": "Voldemort actor reveals himself after his identity was kept a secret",
-   "source": "Daily Mail",
-   "why": "כותרת כפולה על חשיפת שחקן וולדמורט שכבר דווחה."
-  },
-  {
-   "title": "HBO Officially Confirms Release Date for ‘Harry Potter’ Episode 3",
-   "source": "Collider",
-   "why": "כותרת נוספת על מועד שידור פרק 3 ללא מידע חדש."
-  },
-  {
-   "title": "How many episodes are in the first season of HBO's Harry Potter? Eight, with the finale February 7",
-   "source": "Nacionale",
-   "why": "מידע טכני שכבר פורסם על מספר הפרקים."
-  },
-  {
-   "title": "Naysayers be damned, HBO's 'Harry Potter' still works its magic",
-   "source": "Chicago Star Media",
-   "why": "טור דעה חיובי נוסף ללא חדשות."
-  },
-  {
-   "title": "Who Plays Hagrid In HBO’s ‘Harry Potter’? Inside Nick Frost’s Giant Transformation",
-   "source": "Forbes",
-   "why": "כותרת ריקה או תוכן שכבר דווח על ניק פרוסט והאגריד."
-  },
-  {
-   "title": "How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in ‘Harry Potter’ Series",
-   "source": "The Hollywood Reporter",
-   "why": "הנושא כבר טופל בדסק ודווח בהרחבה, אין כאן עובדה חדשה לגמרי."
-  },
-  {
-   "title": "From cupboard door to vault door. #HarryPotterHBO",
-   "source": "Harry Potter (יוטיוב)",
-   "why": "פרסום שגרה של HBO מסוג סרטוני אווירה/גרפיקה בלי מידע חדש."
-  },
-  {
-   "title": "'Harry Potter and the Philosophers Stone': Episode-by-Episode Re-cap and Review",
-   "source": "Film Focus Online",
-   "why": "סיקור כללי וביקורת שכבר טופלו בהרחבה בדסק."
-  },
-  {
-   "title": "HBO’s Harry Potter earns 81% on Rotten Tomatoes from 26 reviews",
-   "source": "Inven Global",
-   "why": "עדכון ציונים שכבר דווח עליהם בהרחבה."
-  },
-  {
-   "title": "A Tale of Two Cities: Kit Harington's BBC Drama Arrives to Mixed Reviews",
-   "source": "Around Prague",
-   "why": "לא קשור לסדרה של HBO או לעולם הארי פוטר."
-  },
-  {
-   "title": "HBO's new Harry Potter series is splitting critics over whether the expanded adaptation adds anything new",
-   "source": "Enstarz",
-   "why": "סיכום ויכוח מבקרים שכבר דווח עליו."
-  },
-  {
-   "title": "The series holds an 81 percent critic score on Rotten Tomatoes, with audience score at 66 percent",
-   "source": "www.daily-sun.com",
-   "why": "נתוני רוטן טומייטוס שכבר עודכנו."
-  },
   {
    "title": "'Harry Potter' Series: A Welcome Return or a Familiar Repeat? Audiences Give It 82%, Critics 78%",
    "source": "씨네플레이",
@@ -8630,8 +8246,168 @@
    "title": "Who plays Gilderoy Lockhart in HBO's Harry Potter? Kit Harington, who has now spoken on Rowling",
    "source": "Nacionale",
    "why": "אזכור נוסף שכבר טופל."
+  },
+  {
+   "title": "Harry Potter and the Philosopher’s Stone review: HBO’s magical new series justifies a return to Hogwarts",
+   "source": "Firstpost",
+   "why": "ביקורות כלליות שכבר דווחו בהרחבה באתר."
+  },
+  {
+   "title": "Is HBO's New 'Harry Potter' Series Worth Watching?",
+   "source": "GQ",
+   "why": "כתבת דעה וניתוח שסובבים סביב אותן ביקורות שכבר פורסמו."
+  },
+  {
+   "title": "\"Harry Potter\" Series Becomes HBO's Most Successful UK Launch Since \"Game of Thrones\"",
+   "source": "Mezha",
+   "why": "כבר דווח בהרחבה שהסדרה היא ההשקה המוצלחת ביותר של HBO בבריטניה."
+  },
+  {
+   "title": "Harry Potter Sets an HBO Record",
+   "source": "Root-Nation.com",
+   "why": "נתוני צפייה שכבר דווחו."
+  },
+  {
+   "title": "How long are HBO's Harry Potter episodes? About an hour each, and episode 3 runs 54 minutes",
+   "source": "Nacionale",
+   "why": "אורכי הפרקים כבר פורסמו ונדונו בהרחבה."
+  },
+  {
+   "title": "Johnny Flynn recalls Jason Isaacs' response to his role in HBO's Harry potter series",
+   "source": "Cinema Express",
+   "why": "חזרה על דבריו של ג'וני פלין לגבי ג'ייסון אייזקס שכבר טופלו."
+  },
+  {
+   "title": "HBO’s Harry Potter opens with 128 minutes. What did the extra time buy?",
+   "source": "K-EnterTech Hub",
+   "why": "סקירת הבדלים שכבר סוקרה ודווחה באתר."
+  },
+  {
+   "title": "Why ‘Harry Potter’ TV Series’ Professor McGonagall Looks So Familiar",
+   "source": "Forbes",
+   "why": "כתבת רקע שכבר מוכרת על השחקנית שמגלמת את מקגונגל."
+  },
+  {
+   "title": "Who played Gilderoy Lockhart in the Harry Potter movies? Kenneth Branagh, before Kit Harington",
+   "source": "Nacionale",
+   "why": "כתבת השוואה ישנה/טריוויה בלי מידע חדש."
+  },
+  {
+   "title": "Harry Potter Reboot Cast Recalls Finding Out They Were Joining the Wizarding World",
+   "source": "ComingSoon.net",
+   "why": "חזרה על תגובות הילדים בפרימיירה שכבר דווחו."
+  },
+  {
+   "title": "Who is the new Harry Potter? Dominic McLaughlin is living his dream",
+   "source": "The Times",
+   "why": "ראיון פרופיל שכבר טופל תחת דיווחים דומים."
+  },
+  {
+   "title": "JK Rowling says Paapa Essiedu was cast on talent, dismisses criticism over Snape’s skin colour",
+   "source": "Cinema Express",
+   "why": "תגובת רולינג על סנייפ שכבר דווחה וטופלה בהרחבה."
+  },
+  {
+   "title": "'Harry Potter' star Emma Watson receives Master’s degree from Oxford",
+   "source": "Gulf News",
+   "why": "עוד דיווח על התואר של אמה ווטסון שכבר צוין."
+  },
+  {
+   "title": "Why Ginny Weasley Is Being Recast in HBO's Harry Potter Season 2",
+   "source": "Tbreak UAE",
+   "why": "החלפת השחקנית של ג'יני וויזלי לעונה 2 כבר פורסמה ודווחה."
+  },
+  {
+   "title": "Harry Potter returns, but J.K. Rowling remains controversial.",
+   "source": "Vietnam.vn",
+   "why": "סיכום כללי על הבכורה והמחלוקת סביב רולינג שנטחן עד דק."
+  },
+  {
+   "title": "JK Rowling Defends Paapa's Casting As 'Snape' In Harry Potter, 'Only Gave 17 Years..What Do I Know'",
+   "source": "BollywoodShaadis",
+   "why": "עוד כותרת על התגובה של רולינג לגבי סנייפ שכבר טופלה."
+  },
+  {
+   "title": "JK Rowling reacts to HBO's Harry Potter series, defends Paapa Essiedu's casting as Snape: 'This time we did it right'",
+   "source": "DNA India",
+   "why": "חזרה על הציוץ של רולינג והגנתה על אסיידו שכבר פורסמו."
+  },
+  {
+   "title": "Harry Potter Cast Pursues New Careers as HBO Plans Reboot",
+   "source": "cwibc.co.id",
+   "why": "מעקב שגרתי אחרי השחקנים המקוריים שלא קשור ישירות לסדרה החדשה."
+  },
+  {
+   "title": "JK Rowling Faces Backlash Over Original Harry Potter Cast",
+   "source": "cwibc.co.id",
+   "why": "הביקורת הציבורית על האמירה של רולינג כבר דווחה בהרחבה."
+  },
+  {
+   "title": "Ashley Bagley Reveals His Voldemort Role in HBO Harry Potter Series",
+   "source": "cwibc.co.id",
+   "why": "זהות השחקן שמאחורי וולדמורט כבר נחשפה וטופלה בדסק."
+  },
+  {
+   "title": "HBO Releases Harry Potter Series With Eight Episode First Season",
+   "source": "Peradaban.id",
+   "why": "פרטים טכניים על מבנה העונה שכבר ידועים."
+  },
+  {
+   "title": "J. K. Rowling backs Paapa Essiedu as Harry Potter’s Snape",
+   "source": "KarloBag.eu",
+   "why": "עוד אייטם על גיבוי רולינג לאסיידו שכבר דווח."
+  },
+  {
+   "title": "| Kyabram Free Press",
+   "source": "Kyabram Free Press",
+   "why": "ציטוט מדויק של רולינג על המלנין של סנייפ שכבר טופל."
+  },
+  {
+   "title": "Ashley Bagley reveals his Voldemort role in HBO's Harry Potter series as the mystery casting continues",
+   "source": "KarloBag.eu",
+   "why": "חשיפת וולדמורט כבר פורסמה וטופלה."
+  },
+  {
+   "title": "Avengers: Doomsday's Second Weekend Drop Revealed — Here's What It Means For The MCU Movie's Box Office",
+   "source": "ComicBookMovie.com",
+   "why": "לא קשור להארי פוטר (מארוול)."
+  },
+  {
+   "title": "Avengers: Doomsday Teaser Reveals A First Official Look At [Spoiler] And [Spoiler]",
+   "source": "ComicBookMovie.com",
+   "why": "לא קשור להארי פוטר (מארוול)."
+  },
+  {
+   "title": "\"The amount of melanin in Snape’s skin is irrelevant”: J.K. Rowling reveals what matters most about Paapa Essiedu amid Harry Potter backlash",
+   "source": "Soap Central",
+   "why": "חזרה על תגובת רולינג בנוגע לסנייפ."
+  },
+  {
+   "title": "J.K. Rowling Defends New Snape Amid Casting Backlash",
+   "source": "Morning Honey",
+   "why": "עוד אזכור של הגנת רולינג על ליהוק סנייפ."
+  },
+  {
+   "title": "JK Rowling takes public swipe at original Harry Potter films amid praise for new series",
+   "source": "The Sun",
+   "why": "ההתבטאות של רולינג על הסרטים המקוריים כבר דווחה וטופלה."
+  },
+  {
+   "title": "JK Rowling praises HBO’s ‘Harry Potter’ reboot: Where and when to watch in India",
+   "source": "The Week",
+   "why": "עוד סיכום של שבחי רולינג לסדרה ותגובתה על סנייפ."
+  },
+  {
+   "title": "Kit Harington responds to JK Rowling trans question: ‘I have my own feelings’",
+   "source": "PinkNews",
+   "why": "תגובת קיט הארינגטון על רולינג שכבר סוקרה."
+  },
+  {
+   "title": "‘Right this time’: JK Rowling ‘s swipe at Harry Potter films",
+   "source": "The Nightly",
+   "why": "חזרה על האמירה של רולינג 'עשינו את זה נכון הפעם'."
   }
  ],
- "updated": "2026-12-28T11:40+00:00",
+ "updated": "2026-12-28T12:22+00:00",
  "raw": []
 }
