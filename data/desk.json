@@ -7154,7 +7154,7 @@
   {
    "cluster": "rowling-parody-reply",
    "found": "2026-12-28T11:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7232,12 +7232,15 @@
      "text": "View this post on Instagram"
     }
    ],
-   "updated": "2026-12-28T14:40+00:00"
+   "updated": "2026-12-28T14:40+00:00",
+   "opened": "excerpt",
+   "note": "הפרשה והתגובה המאוחרת של רולינג כבר באתר (27.12)",
+   "same_as": "חשבון פרודיה צחק על הארי פוטר, והתשובה של רולינג עוררה ביקורת"
   },
   {
    "cluster": "madam-hooch-casting",
    "found": "2026-12-28T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7268,12 +7271,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "https://www.nacionale.com/en/articles/who-plays-madam-hooch-hbo-harry-potter-louise-brealey-sherlock-molly-hooper",
+   "note": "נבדק בחיפוש, אין מקור מספיק; ליהוק ישן"
   },
   {
    "cluster": "sirine-saba-interview",
    "found": "2026-12-28T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7304,12 +7309,14 @@
      "excerpt": "Long before Sirine Saba discovered the magic of Hogwarts, there was another fictional world she frequently escaped into. Growing up in Beirut during the early years of the Lebanese Civil War, the actor spent much of her time indoors watching VHS tapes of classic musicals. “I think The Sound of Music was really formative for me, viewing the film again and again, acting it out and dreaming of being Julie Andrews (something I wish for even today!)” she recalls. At the age of eight, Saba moved to Cyprus, where she spent her formative years. Her fascination with performing would see her sitting on the floors of local bookshops, devouring whatever literature she could find on theatre. When she was 15, she told someone on the school bus that she wanted to attend London’s Royal Academy of Dramatic Art (Rada). The boy laughed. A few years later, she did precisely that. “I graduated without an agent. Absolutely nobody would take me on. Six months later, I had the privilege of being asked to audition at the Royal Shakespeare Company,” the 52-year-old actor explains. It was an opportunity that changed the course of her career. “Initially, people didn’t really know what to do with me. When I arrived in the UK at the age of 18, I had quite a strong transatlantic accent. At the time, Rada rightfully ironed it out for me in order to enhance my chances of getting a job in the country,” Saba recalls. Her appearance did not necessarily conform to the industry’s stereotypical perception of an Arab woman. Classical theatre, however, afforded her greater freedom. Playing an Iraqi woman in Hassan Abdulrazzak’s Baghdad Wedding in 2007 marked a turning point in her recognition as a performing artist.. Shakespeare remains a great love of hers. Among her favourite roles are Katherina Minola in The Taming of the Shrew and Paulina in The Winter’s Tale . For Saba, the thrill lies in expressing universal human experiences through the poetry of a writer who lived 500 years ago. For someone who has"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "ראיון אישי, אין מידע חדש על הסדרה"
   },
   {
    "cluster": "hbo-book-differences",
    "found": "2026-12-28T12:22+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7363,12 +7370,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-28T14:40+00:00"
+   "updated": "2026-12-28T14:40+00:00",
+   "opened": "excerpt",
+   "note": "רשימת הבדלים כללית משני מקורות משניים; אין עובדה בדרגה א/ב"
   },
   {
    "cluster": "quidditch-f1-design",
    "found": "2026-12-28T12:22+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7399,12 +7408,14 @@
      "excerpt": "Photo by: Rainer Schlegelmilch / Getty Images Motorsport culture beyond the track. Driver lifestyle, fashion, travel, design and the stories that make racing more than a sport. Formula 1 has found its way into a rather unlikely place: the Quidditch pitch at Hogwarts. Mark Mylod, who directs HBO’s new adaptation of Harry Potter and the Philosopher’s Stone and is an executive producer on it, says the wizarding sport was designed around the way a grand prix looked on television at the start of the 1990s. Harry’s first year at Hogwarts is set in 1991, so that year was exactly where the research began. Speaking during a set visit at Warner Bros Studios Leavesden, Mylod explained the thinking to The Hollywood Reporter . “We started talking about this idea of, how do we do Quidditch? And then started talking about: It’s 1991. What sports were really fast in 1991? Formula 1 racing, and then if we were an outside broadcast unit with cameras, how would we cover Quidditch? “So this idea of creating a real verisimilitude to the sport and covering it as if it were a real sport, a real match in progress, led us into this very visceral, incredibly energised approach, which extended into the playing and the whole structure of one episode around the tribalism and an inter-house rivalry. [It] is so passionate and wonderful and messy and muddy.” That episode follows Harry into his first game as Gryffindor’s Seeker. Mylod, whose previous work includes Succession and Game of Thrones , described it to Radio Times as the part of the first season he is proudest of. “I know it seems like I’m obsessed with Quidditch, which I kind of am, but we have an episode in the first season which follows Harry’s journey into his first Quidditch game, which I’m so proud of what we’ve all achieved in that episode. I think it’s so immersive. “And in this case, we examine the tribalism of school sports and inter-house rivalries with such ebullience and such fun, and I think our whole visual treatment of Qui"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "נבדק בחיפוש, אין מקור מספיק (הראיון המקורי ב-THR לא נמצא; רק Motorsport.com, דרגה ג)"
   },
   {
    "cluster": "junior-cast-reactions",
    "found": "2026-12-28T12:22+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7453,12 +7464,14 @@
      "text": "View this post on Instagram"
     }
    ],
-   "updated": "2026-12-28T14:40+00:00"
+   "updated": "2026-12-28T14:40+00:00",
+   "opened": "excerpt",
+   "note": "קליפ שיווקי של HBO ללא מידע חדש מהותי"
   },
   {
    "cluster": "lucius-malfoy-casting",
    "found": "2026-12-28T12:22+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7501,7 +7514,9 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-28T14:40+00:00"
+   "updated": "2026-12-28T14:40+00:00",
+   "opened": "excerpt",
+   "note": "פלין ל-People: אייזקס היה \"מתוק\"; אייזקס כבר ברך ב-2025, אין חדש ממשי"
   },
   {
    "cluster": "kit-harington-rowling",
@@ -7552,7 +7567,7 @@
   {
    "cluster": "emma-watson-degree",
    "found": "2026-12-28T12:22+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7589,12 +7604,14 @@
      "url": "https://www.instagram.com/p/DhWJ7ljjb3G",
      "text": "View this post on Instagram"
     }
-   ]
+   ],
+   "opened": "excerpt",
+   "note": "לא קשור לסדרה"
   },
   {
    "cluster": "emma-watson-fake-news",
    "found": "2026-12-28T12:22+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7633,12 +7650,14 @@
      "account": "@Cravingchaoss",
      "name": "Craving Chaos"
     }
-   ]
+   ],
+   "opened": "excerpt",
+   "note": "הפרכת שמועה בלי מקור מהימן"
   },
   {
    "cluster": "hagrid-stunt-double",
    "found": "2026-12-28T14:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7669,7 +7688,10 @@
      "excerpt": "Actor and comedian Nick Frost stars as Hagrid in the new Harry Potter TV show on HBO. The first two episodes of Season 1, titled Harry Potter and the Philosopher’s Stone , debuted on Christmas Day, and many viewers spent the weekend revisiting the world created by author J.K. Rowling . One detail fans might be wondering about: is Nick Frost as tall as Hagrid? If you’re a fan of the books, you’ll know that Hagrid is a half-giant, and towers over the students at Hogwarts. Nick Frost ‘s height on IMDb is listed at 5’ 7½”. Hagrid is widely considered by fans to be around 11′ 6″ tall in the books. For Harry Potter filming, Nick used a stunt double for some scenes. A man named Tony Wallyn stood in for Hagrid at points, and he’s 7′ 2″. Nick told Variety , “We have a big double named Tony Wallyn, who’s amazing. We spent a lot of time with a movement coach. We just walked around a lot, tried to look like each other and found a walk that suited us both, how we hold our hands. They gave him this incredible animatronic head that they built. Tony does a lot of stuff from behind with the children. Any time we do stuff in camera and muck about with the perspective, it’s me on a deck a lot of the time and the kids stand on the floor. That works when you see the back of my head and the corner of my shoulder and then the children down and far below. That’s always nice, because I get to act with them and give them a little bit more.” He added, “Sometimes I sit in a little voiceover booth just off the set with a microphone and monitor, and Big Tony has a speaker in his tummy and I give the lines via that method. That works great too. It’s quite complicated mathematically when I have a set that fits me, but it doesn’t fit the children, and then Big Tony has a set which fits the children but doesn’t fit me. So often we’re looking at one another, scratching our chin, saying, ‘Is this cut the right size? What works? I’m not sure.’ But we’re getting better now in Season 2.” Posted To: Harry"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "כפיל של פרוסט כבר באתר (ראיון Variety, 26.12)",
+   "same_as": "רמקול בבטן וגובה 2.26 מטר: כך מצלמים את האגריד בסדרת הארי פוטר"
   },
   {
    "cluster": "hedwig-theme-return",
@@ -7712,7 +7734,7 @@
   {
    "cluster": "molly-weasley-casting",
    "found": "2026-12-28T14:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7743,12 +7765,14 @@
      "excerpt": "HBO's \"Harry Potter\" is crammed with talented stars to pad out the new take on the Wizarding World, and if Molly Weasley looks familiar, it's because the actor recently had audiences gripped in one of the best Hulu TV shows of 2026 . Molly Weasley is played by Katherine Parkinson, who also plays writer Lizzie Vereker on Hulu's raunchy 1980s-set series \"Rivals.\" Much of her story involves her budding secret romance with the wealthy Freddie Jones (Danny Dyer), despite both of them being married to other people. It's the type of salacious affair that is rife in Rutshire County, but they're arguably one of the most compelling couples in the series because they genuinely care deeply for each other. \"Rivals\" Season 2 keeps the flame burning between them, but their family lives make things difficult for the star-crossed lovers. Of course, Parkinson's role as the Weasley matriarch in HBO's \"Harry Potter\" is very different compared to \"Rivals.\" However, the caring instinct she shows toward characters like Taggie O'Hara (Bella Maclean) in the Hulu series, mixed with the star's varied range, proves she's more than capable of handling the Wizarding World. It's a tough act to follow Julie Walters from the movies, but Parkinson is a worthy successor. Some audiences might know Katherine Parkinson better for starring in an iconic British sitcom from the 2000s: \"The IT Crowd.\" In it, she played office manager Jen Barber, who's in charge of leading the hapless IT department of Reynholm Industries. The zany nature of the trio frequently leads to bizarre adventures and even features the likes of Noel Fielding, \"Avengers\" star Benedict Wong, and Matt Berry. Unfortunately, the U.S. remake of \"The IT Crowd\" landed on the list of TV shows canceled very quickly , with NBC not picking it up after the pilot. Still, in 2014 Parkinson won the BAFTA TV Award for best female performance in a comedy role for the original show, and Jen Barber remains one of her defining roles — until now. Parkinson"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "הליהוק הוכרז ב-2025 (harrypotter.com); לא חדש"
   },
   {
    "cluster": "episode-release-schedule",
    "found": "2026-12-28T14:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7801,7 +7825,9 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "מועדי הפרקים כבר ב-EVENTS"
   },
   {
    "cluster": "lily-james-first-look",
@@ -7883,7 +7909,7 @@
   {
    "cluster": "celebrity-reactions",
    "found": "2026-12-28T14:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7914,7 +7940,9 @@
      "excerpt": "I’m an innately nosey and chronically online celebrity and pop culture journalist, with my specialist areas including deep-diving lyrics and calling out Terrible Men™. She went on: \"I love this song so much, I love when Nora referenced it in my favorite movie, and I miss my mom so much too! It wasn’t a sad Christmas at all, it was full of friends and family from afar (Honolulu and Boston) and reminded me how lucky I am in all the important ways. But my mom loved making things special for the holidays and I know she’d have loved this one, and seeing her grandkids. It’s all so poignant and wonderful, and fleeting too. I hope you are having a poignant and wonderful Christmas! Love from Los Angeles. ❤️🎄❤️.\""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "רכילות, לא חדשות"
   },
   {
    "cluster": "radcliffe-mclaughlin-meeting",
@@ -7957,7 +7985,7 @@
   {
    "cluster": "draco-age-gap",
    "found": "2026-12-28T14:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7988,7 +8016,9 @@
      "excerpt": "The Draco Malfoy actor is already noticeably taller than his co-stars HBO's new Harry Potter adaptation may soon run into difficulties when it comes to its ageing child stars. The first episodes of the highly anticipated reboot dropped on Christmas Day, with subsequent episodes set to air weekly every Monday until 8 February, 2027. Fans of the wizarding franchise appear to be won over by the more book-accurate format, while critics have given mixed to positive reviews, with the series currently sitting at 78 percent on Rotten Tomatoes. But with at least a year's wait between The Philosopher's Stone and season two's The Chamber of Secrets , fans have already pointed out that the differing ages between the show's child stars could prove to be a problem in a few years' time. In one Reddit thread discussing the topic , viewers pointed out that Draco Malfoy actor Lox Pratt is several years older than his fellow co-stars – a difference which is likely to become more noticeable as filming progresses. Noting that although Pratt is able to capture Draco's 'snideness' and 'arrogance' in the first episodes, the Redditor noted that at 15 years of age, the actor is one to four years older than the rest of the actors whom is character is in the same school year as. \"He is literally a whole head taller than every other kid in his year. I don't remember anything in the books about him being taller or anything though,\" they wrote. \"So choosing to cast someone 3 years older than the character, especially when all the other actors seem to be about 11, seems like an odd choice.\" For comparison, the Boy Who Lived is played by Dominic McLaughlin , who was born in July 2012, making him 14 years old at the time of writing, while Hermione and Ron actors Arabella Stanton and Alastair Stout, are both reported to be around 12. Meanwhile, Neville Longbottom actor Rory Wilmot appears to be the youngest of the group, at 11 years old. The difference in height between the pair was evident at the wo"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "דיון ברדיט, אין עובדה חדשה"
   }
  ],
  "dropped": [
