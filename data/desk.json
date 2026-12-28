@@ -8488,44 +8488,6 @@
    "same_as": "פודקאסט רשמי שבועי ילווה את הסדרה, פרק אחרי כל פרק"
   },
   {
-   "cluster": "hbo-streaming-numbers",
-   "found": "2026-12-28T03:15+00:00",
-   "status": "new",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "דיווח על כך שהסדרה מקום ראשון ב-HBO Max ותוכנית העשור של הפלטפורמה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "hbo-streaming-numbers",
-    "title": "הסדרה החדשה של הארי פוטר מובילה את נתוני הצפייה של HBO",
-    "sum": "לפי דיווח ב-Collider, סדרת הארי פוטר של HBO הפכה לסדרה המובילה בשירות הסטרימינג HBO Max בארצות הברית ובעולם. נתוני צפייה רשמיים טרם פורסמו, אך הפקת הענק מסתמנת כשבירת שיאים עבור הפלטפורמה השנה. הצלחת הסדרה משתלבת בתוכנית העשור של הרשת לזיכיון ומעידה כי הקהל הרחב אינו נרתע ממחלוקות סביב יוצרים בולטים. ההצלחה מגיעה לצד סדרות בולטות נוספות כמו Lanterns ו-A Knight of the Seven Kingdoms.",
-    "ticker": "הארי פוטר כובש את פסגת הסטרימינג של HBO",
-    "primary": "https://collider.com/hbo-harry-potter-streaming-success-december-2026/",
-    "check": "לאמת את נתוני הצפייה הרשמיים לכשיפורסמו על ידי HBO."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Collider",
-     "url": "https://collider.com/hbo-harry-potter-streaming-success-december-2026/",
-     "title": "HBO’s ‘Harry Potter’ Debuts to Very Magical Streaming Numbers",
-     "published": "2026-12-28T00:45+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "In his time at Collider, he has covered everything from Marvel to the Oscars, and Marvel at the Oscars. He also writes obsessively about the box office, charting the many hits and misses that are released weekly, and how their commercial performance shapes public perception. He has also helped drive diversity by writing stories about the multiple Indian film industries, with a goal of introducing audiences to a whole new world of cinema. The year's biggest television event lived up to the hype; Harry Potter is the number-one show on HBO Max both domestically and worldwide. While official viewership figures have yet to be released , the show is poised to break records for HBO during a year in which the platform has released the very successful Lanterns and A Knight of the Seven Kingdoms . HBO is firmly in its franchise era and has indicated that it has a 10-year plan for the Harry Potter show. Interestingly, the new show is the second major Hollywood title in about as many months that has proven one thing: general audiences aren't bothered by controversies surrounding certain prominent creatives , especially when they've had a major influence on the culture. Harry Potter author J.K. Rowling 's involvement with the new show has been controversial, but folks still tuned in on Christmas Day to watch the first two episodes. Rowling, whose views on trans rights and feminism have been divisive, to say the least, serves as an executive producer on the new Harry Potter show, while Francesca Gardiner and Mark Mylod handle the primary creative duties . The series arrives only a few weeks after Ebenezer , starring Johnny Depp . The Christmas-themed horror film grossed $150 million worldwide against a reported budget of less than $40 million, marking Depp's comeback​​​​​​​ after nearly a decade away from the mainstream​​​​​​​ . Interestingly, Depp's last major Hollywood movie was a Wizarding World adventure written by Rowling. The new Harry Potter series arrives 15 years after t"
-    }
-   ],
-   "embeds": [],
-   "note": "מעקב (איתמר, 28.12): לא אושר כרגע; הדיווח על מקום ראשון ב-HBO Max כנראה יאומת. להציע שוב כשיש נתוני צפייה רשמיים או מקור שמצהיר מאיפה הנתון",
-   "opened": "excerpt"
-  },
-  {
    "cluster": "hellofresh-campaign",
    "found": "2026-12-28T03:15+00:00",
    "status": "skipped",
@@ -8562,19 +8524,47 @@
    "embeds": [],
    "note": "קמפיין שיווק, לא חדשות על הסדרה",
    "opened": "excerpt"
+  },
+  {
+   "cluster": "hbo-streaming-numbers",
+   "found": "2026-12-28T03:15+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "דיווח על כך שהסדרה מקום ראשון ב-HBO Max ותוכנית העשור של הפלטפורמה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "hbo-streaming-numbers",
+    "title": "הסדרה החדשה של הארי פוטר מובילה את נתוני הצפייה של HBO",
+    "sum": "לפי דיווח ב-Collider, סדרת הארי פוטר של HBO הפכה לסדרה המובילה בשירות הסטרימינג HBO Max בארצות הברית ובעולם. נתוני צפייה רשמיים טרם פורסמו, אך הפקת הענק מסתמנת כשבירת שיאים עבור הפלטפורמה השנה. הצלחת הסדרה משתלבת בתוכנית העשור של הרשת לזיכיון ומעידה כי הקהל הרחב אינו נרתע ממחלוקות סביב יוצרים בולטים. ההצלחה מגיעה לצד סדרות בולטות נוספות כמו Lanterns ו-A Knight of the Seven Kingdoms.",
+    "ticker": "הארי פוטר כובש את פסגת הסטרימינג של HBO",
+    "primary": "https://collider.com/hbo-harry-potter-streaming-success-december-2026/",
+    "check": "לאמת את נתוני הצפייה הרשמיים לכשיפורסמו על ידי HBO."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Collider",
+     "url": "https://collider.com/hbo-harry-potter-streaming-success-december-2026/",
+     "title": "HBO’s ‘Harry Potter’ Debuts to Very Magical Streaming Numbers",
+     "published": "2026-12-28T00:45+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "In his time at Collider, he has covered everything from Marvel to the Oscars, and Marvel at the Oscars. He also writes obsessively about the box office, charting the many hits and misses that are released weekly, and how their commercial performance shapes public perception. He has also helped drive diversity by writing stories about the multiple Indian film industries, with a goal of introducing audiences to a whole new world of cinema. The year's biggest television event lived up to the hype; Harry Potter is the number-one show on HBO Max both domestically and worldwide. While official viewership figures have yet to be released , the show is poised to break records for HBO during a year in which the platform has released the very successful Lanterns and A Knight of the Seven Kingdoms . HBO is firmly in its franchise era and has indicated that it has a 10-year plan for the Harry Potter show. Interestingly, the new show is the second major Hollywood title in about as many months that has proven one thing: general audiences aren't bothered by controversies surrounding certain prominent creatives , especially when they've had a major influence on the culture. Harry Potter author J.K. Rowling 's involvement with the new show has been controversial, but folks still tuned in on Christmas Day to watch the first two episodes. Rowling, whose views on trans rights and feminism have been divisive, to say the least, serves as an executive producer on the new Harry Potter show, while Francesca Gardiner and Mark Mylod handle the primary creative duties . The series arrives only a few weeks after Ebenezer , starring Johnny Depp . The Christmas-themed horror film grossed $150 million worldwide against a reported budget of less than $40 million, marking Depp's comeback​​​​​​​ after nearly a decade away from the mainstream​​​​​​​ . Interestingly, Depp's last major Hollywood movie was a Wizarding World adventure written by Rowling. The new Harry Potter series arrives 15 years after t"
+    }
+   ],
+   "embeds": [],
+   "note": "מעקב (איתמר, 28.12): לא אושר כרגע; הדיווח על מקום ראשון ב-HBO Max כנראה יאומת. להציע שוב כשיש נתוני צפייה רשמיים או מקור שמצהיר מאיפה הנתון",
+   "opened": "excerpt"
   }
  ],
  "dropped": [
-  {
-   "title": "HBO’s Harry Potter series brings Rowling’s magical world to life with lavish sets and promising young cast",
-   "source": "Malay Mail",
-   "why": "סקירת ביקורת כללית שכבר מופיעה במערכת תחת גרסאות דומות."
-  },
-  {
-   "title": "Can you ruin the wonder of “Harry Potter”?",
-   "source": "The Economist",
-   "why": "כתבת דעה כללית ללא מידע חדש."
-  },
   {
    "title": "מחבר הספרים \"הארי פוטר\" לבדו \"מקיף\" קהל שלא אוהב את סנייפ החדש.",
    "source": "Vietnam.vn",
@@ -8864,8 +8854,18 @@
    "title": "Who Plays Hagrid In HBO’s ‘Harry Potter’? Inside Nick Frost’s Giant Transformation",
    "source": "Forbes",
    "why": "כותרת ריקה או תוכן שכבר דווח על ניק פרוסט והאגריד."
+  },
+  {
+   "title": "How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in ‘Harry Potter’ Series",
+   "source": "The Hollywood Reporter",
+   "why": "הנושא כבר טופל בדסק ודווח בהרחבה, אין כאן עובדה חדשה לגמרי."
+  },
+  {
+   "title": "From cupboard door to vault door. #HarryPotterHBO",
+   "source": "Harry Potter (יוטיוב)",
+   "why": "פרסום שגרה של HBO מסוג סרטוני אווירה/גרפיקה בלי מידע חדש."
   }
  ],
- "updated": "2026-12-28T03:15+00:00",
+ "updated": "2026-12-28T08:41+00:00",
  "raw": []
 }
