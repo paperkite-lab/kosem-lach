@@ -7506,7 +7506,7 @@
   {
    "cluster": "kit-harington-rowling",
    "found": "2026-12-28T12:22+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7545,7 +7545,9 @@
      "account": "@FilmUpdates",
      "name": "Film Updates"
     }
-   ]
+   ],
+   "opened": "excerpt",
+   "note": "אותו ריאיון ב-Independent שאיתמר כבר החליט לא לפרסם (kit-harington-lockhart); נוספו רק תגובות גולשים, מקור דרגה ג"
   },
   {
    "cluster": "emma-watson-degree",
@@ -7703,7 +7705,9 @@
      "excerpt": "It's probably fairly safe to assume that, of the various members of the cast of the original eight Harry Potter movies, very few would have anticipated having their own piece of music written for them by John Williams . Quite how the likes of Daniel Radcliffe , Rupert Grint , and Emma Watson felt about the fact that the most recognizable piece of music to come out of the entire franchise was named after an owl is anybody's guess. A quarter of a century later, however, Hedwig has managed to hang on to something that an awful lot of her former colleagues have had to give up. Those of you who settled down on Christmas Day to watch the opening two episodes of HBO's Harry Potter and the Philosopher's Stone may well have recognized a familiar piece of music accompanying Lord Voldemort on his trip to Godric's Hollow. Despite the arrival of Hans Zimmer as the new composer for the series, “Hedwig's Theme” has made the journey from the big screen to the small one , and, as it turns out, the man responsible for replacing Williams had a great deal to do with it. Speaking in a new interview following the premiere of the series, director and executive producer Mark Mylod was asked how the decision had been made to incorporate some of Williams' original score into the new adaptation. “The incredible generosity from Hans, really. It didn’t even need to come from me.” Mylod went on to explain that Zimmer had suggested a musical passing of the baton, with Williams' composition gradually giving way to one of the new themes written for the series during the opening sequence. Perhaps the most remarkable thing about Williams' contribution to the Harry Potter franchise is that he'd already come up with the piece of music most closely associated with the movies before he'd actually seen a single frame of one. According to the London Symphony Orchestra, Williams originally composed “Hedwig's Theme” for a promotional short for Chris Columbus 's Harry Potter and the Sorcerer's Stone . Althoug"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ממתין לאישור (נשלח 28.12, 16:52): רק העובדה החדשה, שהרעיון היה של צימר",
+   "opened": "https://www.yahoo.com/entertainment/tv/articles/harry-potter-director-mark-mylod-101500214.html"
   },
   {
    "cluster": "molly-weasley-casting",
@@ -7802,7 +7806,7 @@
   {
    "cluster": "lily-james-first-look",
    "found": "2026-12-28T14:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7833,12 +7837,15 @@
      "excerpt": "Harry Potter season 1 is promising even more magic. The Harry Potter franchise is one of the most successful media empires in history. Spanning seven original fantasy novels, eight blockbuster adaptations, award-winning stage plays, theme parks, and more, there appears to be no end in sight for the Wizarding World. HBO, known for some iconic fantasy adaptations, is bringing Harry Potter to life for an entirely new generation with a brand-new list of actors and a more faithful interpretation of the novels. A new trailer has been released by HBO teasing what awaits in Harry Potter season 1 after the two-episode premiere on December 25. The clips showcasing what audiences can expect from HBO's adaptation of Harry Potter and the Philosopher's Stone also include a first official look at Harry Potter's parents, Lily and James Potter. Harry Potter season 1 , episode 3 arrives January 3 at 8 PM ET on HBO Max. Following the third episode, each new episode will be released weekly. The scene which shows Lily and James Potter seemingly adapts the moment when an ancient mirror named Mirror of Erised, which acts as a magical looking glass showing the viewer's deepest, most desperate heart's desire rather than their actual reflection. In the novel, Albus Dumbledore warns Harry Potter that the mirror offers neither truth nor knowledge, and can have people go bad obsessing over dreams that aren't possible to become real. It's a pivotal moment, with the mirror later becoming a key part of the novel's climax. Harry Potter's parents, Lily and James Potter, are Gryffindor alumni, Order of the Phoenix members, and sadly were both killed by Lord Voldemort at the age of 21 in 1981 at Godric's Hollow. During the entire franchise, Harry Potter is plagued by the murder of his parents and the longing for family, which eventually leads to finding and forging his own family through connections, bonds, and friendships. HBO's adaptation of Harry Potter has debuted and is already impressing both cr"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "https://screenrant.com/harry-potter-season-1-trailer-lily-and-james-potter-first-look/",
+   "same_as": "ומה עכשיו? HBO פרסמה טריילר לפרקים הבאים של הארי פוטר",
+   "note": "לפי תוכן הכתבה זה הטריילר לפרקים הבאים מ-25.12, שכבר באתר; זיהוי הסצנה הוא השערה של הכותבת"
   },
   {
    "cluster": "hogwarts-legacy-2-tie-in",
    "found": "2026-12-28T14:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7869,7 +7876,9 @@
      "excerpt": "The Harry Potter franchise is experiencing a massive resurgence in popularity following the debut of HBO's highly anticipated television reboot, introducing an entirely new generation of fans to the Wizarding World while giving longtime fans a fresh take on the beloved books. It's an exciting time for Harry Potter fans across virtually every medium, especially when it comes to the future of the franchise in gaming. Following the massive yet unsurprising success of the first Hogwarts Legacy , players have been patiently waiting for more concrete details about its officially confirmed sequel. While the original game took place roughly a century before Harry Potter's adventures at Hogwarts, its successor could have much closer ties to the events and characters depicted in HBO's new series . Warner Bros. has actually already pointed out that the creative teams behind both projects are working together, setting the stage for a much more interconnected Harry Potter universe when Hogwarts Legacy 2 releases. In a report from Polygon , it seems that the teams behind the next Hogwarts Legacy game and the HBO Harry Potter reboot are working closely to tie the stories and plot lines together in meaningful ways, a development that's sure to be exciting for gamers who have renewed excitement after the recent episodes were released over the holidays. The news was first revealed back in 2024 (via Variety ), with Warner Bros. saying the teams were coordinating \"big-picture storytelling elements\" between the game and the series. Exactly how those connections will actually take shape is unclear, and they'll have to bridge a major time gap as well, considering Hogwarts Legacy' s original story arc and setting. However, there's nothing stopping the developers from exploring the origins of important magical artifacts, introducing ancestors of prominent characters, or establishing historical events that will have ramifications in the HBO series. The reboot's expanded approach to adapting "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "מיחזור: התיאום בין הצוותים פורסם ב-Variety כבר ב-2024, ואין הודעה חדשה"
   },
   {
    "cluster": "celebrity-reactions",
@@ -7941,7 +7950,9 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ממתין לאישור (נשלח 28.12, 16:52): לפי PEOPLE",
+   "opened": "https://www.aol.co.uk/articles/dominic-mclaughlin-met-daniel-radcliffe-123000000.html"
   },
   {
    "cluster": "draco-age-gap",
