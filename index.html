@@ -386,9 +386,17 @@ html[data-theme="dark"] {
   /* the castle from the series (a trailer frame, HBO): one night picture, brighter at the top than the old daylight scene */
   html main > section.scene { background: #0c2036; }
   .scene__img--series { display: block; width: auto; aspect-ratio: auto; inset: -14px; }
-  .scene__img--series .ly { object-position: 100% 0; }
+  .scene__img--series .ly { object-position: 30% 0; }
   .scene__bottom { background: linear-gradient(to top, rgba(var(--c-fade), var(--c-fade-a)) 0%, rgba(var(--c-fade), .8) 30%, rgba(var(--c-fade), .5) 52%, rgba(var(--c-fade), 0) 74%); }
   .scene__credit { position: absolute; left: 14px; bottom: 8px; z-index: 3; font-size: 11px; line-height: 1.4; color: rgba(246, 241, 230, .72); }
+  /* computer: castle on the left, headline on the right over sky and slope that were added to the frame */
+  @media (min-width: 761px) and (min-aspect-ratio: 5/4) {
+    .scene__bottom { inset: 0; display: flex; align-items: flex-end; padding-top: 0;
+      background: linear-gradient(to top, rgba(8, 18, 32, .9) 0, rgba(8, 18, 32, .45) 22%, rgba(8, 18, 32, 0) 42%), linear-gradient(to left, rgba(8, 18, 32, .6) 0, rgba(8, 18, 32, .4) 32%, rgba(8, 18, 32, 0) 54%); }
+    .scene__copy { flex: 0 1 min(36rem, 46%); }
+    .scene__cta { margin-inline-end: 20px; }
+    .scene .scene__start { margin-inline-start: 0; }
+  }
   .scene__row { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
   .scene .cd b { color: #f8f3e8; }
   .scene .cd b.sec { color: #f4c873; }
@@ -502,6 +510,7 @@ html[data-theme="dark"] {
     .scene__row { flex-direction: column; align-items: stretch; gap: 14px; }
     .scene__bottom { padding-top: 24vh; }
     .scene__img--series .ly { object-position: 62% 0; }
+    .scene__credit-x { display: none; }
     .scene .cd b { font-size: 30px; }
     .scene .cd span { margin-top: 4px; }
     html .scene .scene__copy h1 { font-size: clamp(27px, 7.4vw, 33px); line-height: 1.12; }
@@ -562,10 +571,10 @@ html[data-theme="dark"] {
     <div class="scene__stage" aria-hidden="true">
       <picture class="scene__img scene__img--series">
         <source media="(max-width: 760px)" srcset="img/hero/hbo_castle_phone.webp">
-        <img class="ly ly--castle" src="img/hero/hbo_castle_2640.webp" srcset="img/hero/hbo_castle_1600.webp 1600w, img/hero/hbo_castle_2640.webp 2640w" sizes="max(100vw, 176vh)" alt="" fetchpriority="high">
+        <img class="ly ly--castle" src="img/hero/hbo_castle_wide_3074.webp" srcset="img/hero/hbo_castle_wide_1600.webp 1600w, img/hero/hbo_castle_wide_3074.webp 3074w" sizes="max(100vw, 195vh)" alt="" fetchpriority="high">
       </picture>
     </div>
-    <span class="scene__credit">הטירה: מתוך הטריילר, HBO</span>
+    <span class="scene__credit">הטירה: מתוך הטריילר, HBO<span class="scene__credit-x">. הרקע מימין הושלם</span></span>
     <p class="scene__hint" id="dragHint" hidden>אפשר לגרור את האצבע על התמונה</p>
     <div class="scene__bottom">
       <div class="wrap scene__row">
