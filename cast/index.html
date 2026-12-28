@@ -5,8 +5,8 @@
 <base href="../">
 <style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>מי משחק בסדרת הארי פוטר של HBO? כל הליהוקים | קוסם לך?</title>
-<meta name="description" content="מי מגלם את הארי, הרמיוני, רון, דמבלדור, סנייפ והאגריד בסדרת הארי פוטר של HBO, ואיך כל ליהוק התקבל.">
+<title>מי זה מי בהארי פוטר של HBO? הדמויות והשחקנים | קוסם לך?</title>
+<meta name="description" content="שמונה דמויות מסדרת הארי פוטר של HBO, לפי הסדר שהארי פוגש אותן בספר, ומי משחק כל אחת. בלי ספוילרים למה שקורה בפרקים.">
 <meta name="theme-color" content="#edf0f3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
 <script>try{var t=localStorage.getItem("hp-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
@@ -15,8 +15,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="he_IL">
 <meta property="og:site_name" content="קוסם לך?">
-<meta property="og:title" content="מי משחק בסדרת הארי פוטר של HBO? כל הליהוקים | קוסם לך?">
-<meta property="og:description" content="מי מגלם את הארי, הרמיוני, רון, דמבלדור, סנייפ והאגריד בסדרת הארי פוטר של HBO, ואיך כל ליהוק התקבל.">
+<meta property="og:title" content="מי זה מי בהארי פוטר של HBO? הדמויות והשחקנים | קוסם לך?">
+<meta property="og:description" content="שמונה דמויות מסדרת הארי פוטר של HBO, לפי הסדר שהארי פוגש אותן בספר, ומי משחק כל אחת. בלי ספוילרים למה שקורה בפרקים.">
 <meta property="og:url" content="https://paperkite-lab.github.io/kosem-lach/cast/">
 <link rel="canonical" href="https://paperkite-lab.github.io/kosem-lach/cast/">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"קוסם לך?","url":"https://paperkite-lab.github.io/kosem-lach/","inLanguage":"he","description":"אתר מעריצים בעברית שמרכז את הביקורות והתגובות לסדרת הארי פוטר של HBO.","publisher":{"@type":"Organization","name":"paperkite.lab","url":"https://github.com/paperkite-lab"}},{"@type":"TVSeries","name":"הארי פוטר","alternateName":["Harry Potter","Harry Potter and the Philosopher's Stone (HBO)"],"startDate":"2026-12-25","numberOfEpisodes":8,"productionCompany":{"@type":"Organization","name":"HBO"},"inLanguage":"en"}]}</script>
@@ -188,6 +188,54 @@ html[data-theme="dark"] {
   .cast .role { font-size: var(--t-small); color: var(--muted); }
   .cast .who { display: block; font: var(--display-weight) var(--t-card)/1.2 var(--font-display); margin: var(--s-1) 0 var(--s-2); }
   .cast p { margin: 0; font-size: var(--t-small); color: var(--muted); }
+  /* who is who: ten cards in the order Harry meets them in the book. Eight faces turn over (name in front, the story behind),
+     the sixth card is the boat and the tenth sends the page to a friend. 5 x 2 on a computer, 2 x 5 on a phone. */
+  @font-face { font-family: "Gveret Levin Names"; font-display: swap; src: url("assets/fonts/gveret-levin-hebrew.woff2") format("woff2"); }
+  .who-lead { max-width: 40rem; margin: 0 0 var(--s-6); font-size: clamp(17px, 1.4vw, 20px); line-height: 1.6; }
+  .deck { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(12px, 1.7vw, 24px); }
+  .deck li { aspect-ratio: 5 / 7; perspective: 1100px; }
+  .kf { display: block; position: relative; width: 100%; height: 100%; margin: 0; padding: 0; border: 0; background: none; font: inherit; text-align: right; color: #f8f3e8; text-decoration: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .kf:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; border-radius: 8px; }
+  .kf__in { position: absolute; inset: 0; display: block; transform-style: preserve-3d; -webkit-transform-style: preserve-3d; transition: transform .6s cubic-bezier(.3, .1, .2, 1); }
+  .kf[aria-expanded="true"] .kf__in { transform: rotateY(180deg); }
+  .kf__f, .kf__b { position: absolute; inset: 0; display: flex; flex-direction: column; overflow: hidden; border: 5px solid #f3ead8; border-radius: 8px; box-shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 18px -8px rgba(0,0,0,.45); backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+  .kf__f { justify-content: flex-end; background: #14110f; }
+  .kf__f img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .kf__n { position: relative; padding: 48px 12px 10px; font: 400 clamp(30px, 2.9vw, 42px)/1 "Gveret Levin Names", "Gveret Levin", cursive; background: linear-gradient(transparent, rgba(8,7,6,.86) 70%); }
+  .kf__t { position: absolute; top: 8px; left: 8px; width: 28px; height: 28px; padding: 5px; border-radius: 50%; background: rgba(8,7,6,.55); }
+  .kf__b { transform: rotateY(180deg); padding: 14px 14px 12px; background: #5a1a24; }
+  .kf__b b { font: 400 clamp(26px, 2.2vw, 32px)/1 "Gveret Levin Names", "Gveret Levin", cursive; margin-bottom: 9px; color: #f0c56b; }
+  .kf__b span { font-size: 16px; line-height: 1.42; }
+  .kf__b small { margin-top: auto; padding-top: 6px; font-size: 13px; line-height: 1.3; color: #ecd9c4; }
+  .kf--boat { cursor: default; }
+  .kf--boat .kf__f { background: #0b1420 url(img/cast/boats.webp) center / cover; }
+  .kf--boat .kf__p { padding: 34px 12px 17%; font-size: 15px; line-height: 1.42; text-shadow: 0 1px 6px #060a10; background: linear-gradient(transparent, rgba(6,10,16,.8) 34%, rgba(6,10,16,.8) 72%, transparent); }
+  .kf--send .kf__f { justify-content: space-between; padding: 14px; background: #1f3a34; }
+  .kf--send b { font: 400 clamp(27px, 2.4vw, 35px)/1.05 "Gveret Levin Names", "Gveret Levin", cursive; }
+  .kf--send span span { font-size: 15px; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+  .deck-peek .kf__in { animation: peek 1.1s .5s ease-in-out; }
+  @keyframes peek { 0%, 100% { transform: none; } 45% { transform: rotateY(38deg); } }
+  @media (max-width: 1099px) { .deck { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 540px; } }
+  @media (max-width: 760px) {
+    .deck { gap: 12px; }
+    .kf__b span { font-size: 15px; }
+    .kf__n { font-size: 34px; }
+  }
+  @media (max-width: 374px) { .deck li { aspect-ratio: 5 / 8; } .kf--send b { font-size: 24px; } .kf__b { padding: 10px; } .kf__b span, .kf--boat .kf__p { font-size: 13.5px; line-height: 1.36; } .kf__b b { font-size: 24px; margin-bottom: 6px; } }
+  @media (prefers-reduced-motion: reduce) { .kf__in { transition: none; } .deck-peek .kf__in { animation: none; } }
+  .who-credit { margin: var(--s-5) 0 0; font-size: 13px; color: var(--muted); }
+  @media (max-width: 760px) {
+    #cgrid, #cgrid2 { gap: 0; border-bottom: 1px solid var(--line); }
+    #cgrid > div, #cgrid2 > div { padding: 0; }
+    #cast-v summary { position: relative; list-style: none; cursor: pointer; padding: 11px 0 11px 36px; -webkit-tap-highlight-color: transparent; }
+    #cast-v summary::-webkit-details-marker { display: none; }
+    #cast-v summary .who { margin: 1px 0 0; }
+    #cast-v summary::after { content: ""; position: absolute; left: 8px; top: 50%; width: 9px; height: 9px; margin-top: -8px; border: solid var(--muted); border-width: 0 2px 2px 0; transform: rotate(45deg); }
+    #cast-v details[open] summary::after { margin-top: -3px; transform: rotate(225deg); }
+    #cast-v summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    #cast-v details p { padding: 0 0 16px; font-size: 16px; line-height: 1.5; }
+  }
+  .cast-h3 { font: var(--display-weight) var(--t-h3)/1.2 var(--font-display); margin: clamp(48px, 6vw, 80px) 0 var(--s-5); }
 
   .srcs { columns: 2 280px; column-gap: var(--s-7); list-style: none; margin: 0; padding: 0; }
   .srcs li { break-inside: avoid; padding: var(--s-2) 0; border-bottom: 1px solid var(--line); }
@@ -546,7 +594,7 @@ html[data-theme="dark"] {
       <div class="nav__item"><a class="nav__link" data-v="start" href="#start">מתחילים כאן</a></div>
       <div class="nav__item"><a class="nav__link" data-v="reviews" href="#reviews">ביקורות</a></div>
       <div class="nav__item"><a class="nav__link" href="articles/">דרך דלת הסתרים</a></div>
-      <div class="nav__item"><a class="nav__link" data-v="cast" href="#cast">ליהוקים</a></div>
+      <div class="nav__item"><a class="nav__link" data-v="cast" href="#cast">דמויות</a></div>
       <div class="nav__item"><a class="nav__link" data-v="timeline" href="#timeline">ציר זמן ומקורות</a></div>
       <div class="nav__item ep-link" hidden><a class="nav__link" data-v="episodes" href="#episodes">פרקים</a></div>
     </nav>
@@ -558,7 +606,7 @@ html[data-theme="dark"] {
   </div>
 </header>
 <nav class="tabs-strip" aria-label="עמודים">
-  <a data-v="home" href="#home">ראשי</a><a data-v="start" href="#start">מתחילים כאן</a><a data-v="reviews" href="#reviews">ביקורות</a><a href="articles/">דרך דלת הסתרים</a><a data-v="cast" href="#cast">ליהוקים</a><a data-v="timeline" href="#timeline">ציר זמן ומקורות</a><a class="ep-link" data-v="episodes" href="#episodes" hidden>פרקים</a><a href="https://help.hbomax.com/Answer/Detail/000002823" target="_blank" rel="noopener">HBO Max ↗</a>
+  <a data-v="home" href="#home">ראשי</a><a data-v="start" href="#start">מתחילים כאן</a><a data-v="reviews" href="#reviews">ביקורות</a><a href="articles/">דרך דלת הסתרים</a><a data-v="cast" href="#cast">דמויות</a><a data-v="timeline" href="#timeline">ציר זמן ומקורות</a><a class="ep-link" data-v="episodes" href="#episodes" hidden>פרקים</a><a href="https://help.hbomax.com/Answer/Detail/000002823" target="_blank" rel="noopener">HBO Max ↗</a>
 </nav>
 <div class="owl" id="owl" role="region" aria-label="דואר ינשופים: העדכונים האחרונים">
   <span class="owl__tag" aria-hidden="true">דואר ינשופים</span>
@@ -718,7 +766,7 @@ html[data-theme="dark"] {
           <div><span class="role">מנהל בית הספר</span><span class="who">אלבוס דמבלדור</span><p>הקוסם המוערך ביותר בעולם הקוסמים, מבוגר, חכם ומעט תמהוני. יודע על הארי יותר ממה שהוא מספר. בסדרה: ג'ון לית'גו.</p></div>
           <div><span class="role">המורה לשיקויים</span><span class="who">סוורוס סנייפ</span><p>מורה קר ומאיים, שמתייחס להארי בעוינות כבר מהשיעור הראשון. הליהוק שלו הוא השנוי ביותר במחלוקת בסדרה. בסדרה: פאפא אסיידו.</p></div>
         </div>
-        <p class="muted-p start-more">עוד דמויות שתפגשו הרבה: האגריד, שומר הקרקעות טוב הלב (ניק פרוסט); מקגונגל, סגנית המנהל (ג'נט מקטיר); ודראקו מאלפוי, תלמיד יהיר שהופך ליריב של הארי (לוקס פראט). הרשימה המלאה בעמוד <a class="link" href="#cast">הליהוקים</a>.</p>
+        <p class="muted-p start-more">עוד דמויות שתפגשו הרבה: האגריד, שומר הקרקעות טוב הלב (ניק פרוסט); מקגונגל, סגנית המנהל (ג'נט מקטיר); ודראקו מאלפוי, תלמיד יהיר שהופך ליריב של הארי (לוקס פראט). הרשימה המלאה בעמוד <a class="link" href="#cast">הדמויות</a>.</p>
       </div>
 
       <div class="start-block">
@@ -781,8 +829,25 @@ html[data-theme="dark"] {
   <!-- ===== view: cast ===== -->
   <section class="section fit first" data-view="cast" id="cast-v" aria-labelledby="cast-h" hidden>
     <div class="wrap">
-      <div class="section-head"><h2 id="cast-h">הליהוקים. <span class="muted">מי מגלם את מי, ואיך הבחירה התקבלה.</span></h2></div>
+      <div class="section-head"><h2 id="cast-h">מי זה מי?</h2></div>
+      <p class="who-lead">הלכתם לאיבוד בין השמות? הנה שמונה דמויות, לפי הסדר שהארי פוגש אותן בספר. לחצו על קלף כדי להפוך אותו.</p>
+      <ol class="deck" id="deck">
+        <li><button class="kf" type="button" aria-expanded="false" aria-label="האגריד"><span class="kf__in"><span class="kf__f"><img src="img/cast/hagrid.webp" width="560" height="700" alt=""><svg class="kf__t" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 3v4.5h-4.5"/></svg><span class="kf__n">האגריד</span></span><span class="kf__b"><b>האגריד</b><span>ענק, שעיר, והכי טוב לב שיש. הוא זה שמספר להארי שהוא קוסם.</span><small>בסדרה: ניק פרוסט</small></span></span></button></li>
+        <li><button class="kf" type="button" aria-expanded="false" aria-label="קווירל"><span class="kf__in"><span class="kf__f"><img src="img/cast/quirrell.webp" width="560" height="700" alt=""><svg class="kf__t" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 3v4.5h-4.5"/></svg><span class="kf__n">קווירל</span></span><span class="kf__b"><b>קווירל</b><span>המורה להתגוננות מפני כוחות האופל. מפחד מהתלמידים, וגם ממה שהוא מלמד.</span><small>בסדרה: לוק ת'אלון</small></span></span></button></li>
+        <li><button class="kf" type="button" aria-expanded="false" aria-label="מאלפוי"><span class="kf__in"><span class="kf__f"><img src="img/cast/malfoy.webp" width="560" height="700" alt=""><svg class="kf__t" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 3v4.5h-4.5"/></svg><span class="kf__n">מאלפוי</span></span><span class="kf__b"><b>מאלפוי</b><span>דראקו, הילד החיוור מחנות הבגדים. לא מפסיק להשוויץ, ונפרד מהארי בלי להגיד את שמו.</span><small>בסדרה: לוקס פראט</small></span></span></button></li>
+        <li><button class="kf" type="button" aria-expanded="false" aria-label="רון"><span class="kf__in"><span class="kf__f"><img src="img/cast/ron.webp" width="560" height="700" alt=""><svg class="kf__t" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 3v4.5h-4.5"/></svg><span class="kf__n">רון</span></span><span class="kf__b"><b>רון</b><span>הארי פוגש אותו ברכבת. חמישה אחים ואחות, וכל דבר שיש לו כבר היה של מישהו מהם.</span><small>בסדרה: אליסטר סטאוט</small></span></span></button></li>
+        <li><button class="kf" type="button" aria-expanded="false" aria-label="הרמיוני"><span class="kf__in"><span class="kf__f"><img src="img/cast/hermione.webp" width="560" height="700" alt=""><svg class="kf__t" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 3v4.5h-4.5"/></svg><span class="kf__n">הרמיוני</span></span><span class="kf__b"><b>הרמיוני</b><span>הספיקה ללמוד בעל פה את כל ספרי הלימוד. לפני היום הראשון.</span><small>בסדרה: אראבלה סטנטון</small></span></span></button></li>
+        <li><div class="kf kf--boat"><span class="kf__f"><span class="kf__p">ואז עולים על הסירות. ארבעה בסירה, לילה, אגם שחור, ופתאום רואים את הטירה.</span></span></div></li>
+        <li><button class="kf" type="button" aria-expanded="false" aria-label="מקגונגל"><span class="kf__in"><span class="kf__f"><img src="img/cast/mcgonagall.webp" width="560" height="700" alt=""><svg class="kf__t" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 3v4.5h-4.5"/></svg><span class="kf__n">מקגונגל</span></span><span class="kf__b"><b>מקגונגל</b><span>סגנית המנהל, מחכה בכניסה לטירה. איתה לא מתחכמים.</span><small>בסדרה: ג'נט מקטיר</small></span></span></button></li>
+        <li><button class="kf" type="button" aria-expanded="false" aria-label="דמבלדור"><span class="kf__in"><span class="kf__f"><img src="img/cast/dumbledore.webp" width="560" height="700" alt=""><svg class="kf__t" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 3v4.5h-4.5"/></svg><span class="kf__n">דמבלדור</span></span><span class="kf__b"><b>דמבלדור</b><span>המנהל. יודע הכול, מספר חצי.</span><small>בסדרה: ג'ון לית'גו</small></span></span></button></li>
+        <li><button class="kf" type="button" aria-expanded="false" aria-label="סנייפ"><span class="kf__in"><span class="kf__f"><img src="img/cast/snape.webp" width="560" height="700" alt=""><svg class="kf__t" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 3v4.5h-4.5"/></svg><span class="kf__n">סנייפ</span></span><span class="kf__b"><b>סנייפ</b><span>המורה לשיקויים. הארי עוד לא פתח את הפה, וסנייפ כבר לא סובל אותו.</span><small>בסדרה: פאפא אסיידו</small></span></span></button></li>
+        <li><a class="kf kf--send" href="https://wa.me/?text=%D7%9E%D7%AA%D7%91%D7%9C%D7%91%D7%9C%D7%99%D7%9D%20%D7%91%D7%A9%D7%9E%D7%95%D7%AA%20%D7%91%D7%94%D7%90%D7%A8%D7%99%20%D7%A4%D7%95%D7%98%D7%A8%20%D7%94%D7%97%D7%93%D7%A9%3F%20%D7%94%D7%A0%D7%94%20%D7%9E%D7%99%20%D7%96%D7%94%20%D7%9E%D7%99%3A%20https%3A%2F%2Fpaperkite-lab.github.io%2Fkosem-lach%2Fcast%2F%3Fs%3Dsend" target="_blank" rel="noopener"><span class="kf__f"><b>מכירים מישהו שמתבלבל בשמות?</b><span>שלחו לו בוואטסאפ</span></span></a></li>
+      </ol>
+      <p class="who-credit">התמונות: מתוך הטריילרים, HBO</p>
+      <h3 class="cast-h3">השחקנים, ומה אמרו עליהם</h3>
       <div class="cast" id="cgrid"></div>
+      <h3 class="cast-h3">מצטרפים בעונה 2</h3>
+      <div class="cast" id="cgrid2"></div>
     </div>
   </section>
 
@@ -811,7 +876,7 @@ html[data-theme="dark"] {
           <a class="nav__logo brandmark" href="#home" aria-label="קוסם לך? לדף הבית"><span class="bm__t">קוסם לך?</span><svg class="bm__u" viewBox="0 0 120 12" preserveAspectRatio="none" aria-hidden="true"><path pathLength="100" d="M118 2.5C88 10 42 11.5 2 7.5"/></svg><svg class="bm__s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg><svg class="bm__s bm__s--2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg><svg class="bm__s bm__s--3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg><svg class="bm__s bm__s--4" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg></a>
           <p class="footer__lede">אתר מעריצים לא רשמי, שאינו קשור ל-HBO, לוורנר ברדרס או לג'יי קיי רולינג. כל הזכויות על הסדרה שמורות לבעליהן.</p>
         </div>
-        <div class="span-4 footer__col"><h3>עמודים</h3><ul><li><a href="#home">ראשי</a></li><li><a href="#start">מתחילים כאן</a></li><li><a href="#reviews">ביקורות</a></li><li><a href="articles/">דרך דלת הסתרים</a></li><li><a href="#cast">ליהוקים</a></li><li><a href="#timeline">ציר זמן ומקורות</a></li></ul></div>
+        <div class="span-4 footer__col"><h3>עמודים</h3><ul><li><a href="#home">ראשי</a></li><li><a href="#start">מתחילים כאן</a></li><li><a href="#reviews">ביקורות</a></li><li><a href="articles/">דרך דלת הסתרים</a></li><li><a href="#cast">דמויות</a></li><li><a href="#timeline">ציר זמן ומקורות</a></li></ul></div>
       </div>
       <div class="footer__legal">
         <span>האתר מתעדכן כמה פעמים ביום עד סוף העונה</span>
@@ -942,7 +1007,7 @@ const GLOSS = {
  "סמטת דיאגון":"רחוב הקניות הנסתר של הקוסמים בלונדון.",
  "רציף 9¾":"רציף נסתר בתחנת קינגס קרוס בלונדון, שממנו יוצאת הרכבת להוגוורטס.",
  "וולדמורט":"הקוסם האפל שהרג את הוריו של הארי, והאויב הגדול של הסיפור.",
- "טום רידל":"השם המקורי של וולדמורט, לפני שהפך לקוסם האפל.",
+ "טום רידל":"דמות מהספר השני.",
  "דמבלדור":"מנהל הוגוורטס.",
  "מקגונגל":"סגנית המנהל בהוגוורטס, המורה לשינויי צורה וראש בית גריפינדור.",
  "סנייפ":"המורה לשיקויים בהוגוורטס, שמתייחס להארי בעוינות כבר מהשיעור הראשון.",
@@ -960,7 +1025,7 @@ const GLOSS = {
  "סניץ'":"כדור זהב קטן ומעופף במשחק הקווידיץ'. מי שתופס אותו מסיים את המשחק.",
  "שרביט הבכור":"שרביט אגדי ורב עוצמה שנמצא בידי דמבלדור.",
  "ארתור וויזלי":"אביו של רון, עובד במשרד הקסמים שמוקסם מחפצים של אנשים רגילים.",
- "מירטל המייבבת":"רוח רפאים של תלמידה שגרה בשירותי הבנות בהוגוורטס.",
+ "מירטל המייללת":"רוח רפאים של תלמידה שגרה בשירותי הבנות בהוגוורטס.",
  "קולין קריבי":"תלמיד צעיר שמעריץ את הארי ומצלם אותו בלי הפסקה.",
  "הקונדסאים":"חבורת החברים של ג'יימס פוטר, אביו של הארי, בימי לימודיהם בהוגוורטס.",
  "ראלף פיינס":"השחקן שגילם את וולדמורט בסרטים.",
@@ -1486,17 +1551,20 @@ const CAST = [
  ["רון","אליסטר סטאוט","כמעט בלי מחלוקת. הרגע שלו ברכבת הוא מהאהובים בטיזר."],
  ["דמבלדור","ג'ון לית'גו","היו ספקות, וגם מכתב פתוח שקרא לו לעזוב. אחרי שני הפרקים הראשונים המבקרים חלוקים: ב-ynet שיבחו אותו, ובאתר Looper כתבו שהוא לא מתאים לתפקיד."],
  ["סנייפ","פאפא אסיידו","הליהוק השנוי ביותר במחלוקת: איומים, גיבוי מג'ייסון אייזקס (לוציוס מאלפוי בסרטים), והשוואות בלי סוף לאלן ריקמן, סנייפ של הסרטים."],
- ["האגריד","ניק פרוסט","מהליהוקים האהובים מההתחלה, אבל היו שכתבו שהוא \"לא מספיק האגרידי\"."],
+ ["האגריד","ניק פרוסט","מהליהוקים האהובים מההתחלה. אחרי שני הפרקים הראשונים הדעות עליו חלוקות."],
  ["מקגונגל","ג'נט מקטיר","מעריצים כתבו שיהיה קשה להחליף את מגי סמית', מקגונגל של הסרטים, אבל עליה עצמה כמעט אין ביקורת. היא סיפרה לאתר Digital Spy שפיסת בד מחולצה של סמית' שולבה בשתיים מהתלבושות שלה."],
- ["פיבס","פיטר סרפינוביץ'","השובב של הטירה, דמות מהספר שהסרטים השמיטו. לכן הוא הפך לכוכב הטריילר האחרון."],
- ["דראקו ולוציוס","לוקס פראט וג'וני פלין","פראט סיפר שכבר בעונה הראשונה יראו את דראקו בבית שלו. בספרים הבית של משפחת מאלפוי לא מופיע עד הספר האחרון."],
+ ["פיבס","פיטר סרפינוביץ'","השובב של הטירה, דמות מהספר שהסרטים השמיטו. לכן הוא הפך לכוכב הטריילר של דצמבר."],
+ ["דראקו ולוציוס","לוקס פראט וג'וני פלין","פראט סיפר שכבר בעונה הראשונה יראו את דראקו בבית שלו. בספר הראשון זה לא קורה."],
+ ["וורנון ופטוניה דרסלי","דניאל ריגבי ובל פאולי","הדוד והדודה של הארי. המבקרים שיבחו את שניהם, אבל היו מי שלא אהבו את הזמן שהסדרה מקדישה להם."],
  ["ג'יימס ולילי","ג'ספר טלבוט והאנה צ'ין","צעירים יותר מבסרטים, כמו בספר. רבים רואים בזה רמז לרקע מורחב."],
  ["פליטוויק","וורוויק דייוויס","השחקן היחיד מסגל המורים בסרטים שחוזר לסדרה."],
  ["לוקהארט (עונה 2)","קיט הרינגטון","מחליף את ניקולס הולט, שעזב כעבור שבועיים."],
- ["ג'יני","גרייסי קוקרן / בוני היל","קוקרן עוזבת אחרי העונה הראשונה, ובעונה 2 תחליף אותה בוני היל, שליהוקה הוכרז בספטמבר."],
- ["דובי (עונה 2)","לני ראש","הוכרז בספטמבר, יחד עם בוני היל ובילי באראט."],
- ["ארתור וויזלי, מירטל המייבבת וקולין קריבי (עונה 2)","רייף ספול, מולי יואיט-ריצ'רדס וג'ספר אמברוז","הוכרזו ב-15.9. ספול מוכר מהקומדיה Trying ומהסרט \"ההימור הגדול\"."],
- ["וולדמורט","טרם הוכרז","לפי מארק מיילוד, באוקטובר עוד לא פנו לאף שחקן לתפקיד הבוגר. בילי באראט יגלם בעונה 2 את טום רידל, וולדמורט בצעירותו. השמועות על סינתיה אריבו ועל דניאל רדקליף לא אושרו. בטריילר האחרון רואים רק את ידו."]
+ ["ג'יני (עונה 2)","בוני היל","מחליפה את גרייסי קוקרן, שעוזבת אחרי העונה הראשונה."],
+ ["דובי (עונה 2)","לני ראש","הוכרז בספטמבר, יחד עם בוני היל."],
+ ["ארתור וויזלי (עונה 2)","רייף ספול","אבא של רון. ספול מוכר מהקומדיה Trying ומהסרט \"ההימור הגדול\"."],
+ ["מירטל המייללת (עונה 2)","מולי יואיט-ריצ'רדס","הוכרזה ב-15.9, יחד עם רייף ספול."],
+ ["קולין קריבי (עונה 2)","ג'ספר אמברוז","הוכרז ב-15.9, יחד עם רייף ספול."],
+ ["וולדמורט","טרם הוכרז","לפי הבמאי מארק מיילוד, באוקטובר עוד לא פנו לאף שחקן. השמועות על סינתיה אריבו ועל דניאל רדקליף לא אושרו."]
 ];
 const TIMELINE = [
  ["אפריל 2023","HBO מכריזה על הסדרה. פעילים קוראים להחרים אותה, ורולינג מגיבה בלעג."],
@@ -1511,7 +1579,7 @@ const TIMELINE = [
  ["אוגוסט 2026","ניקולס הולט מלוהק לתפקיד לוקהארט ועוזב, וקיט הרינגטון מחליף אותו."],
  ["2.9.2026","הטריילר המלא הראשון."],
  ["4.9.2026","ליהוקי עונה 2: בילי באראט (טום רידל), לני ראש (דובי) ובוני היל (ג'יני)."],
- ["15.9.2026","עוד ליהוקים לעונה 2: רייף ספול (ארתור וויזלי), מולי יואיט-ריצ'רדס (מירטל המייבבת) וג'ספר אמברוז (קולין קריבי)."],
+ ["15.9.2026","עוד ליהוקים לעונה 2: רייף ספול (ארתור וויזלי), מולי יואיט-ריצ'רדס (מירטל המייללת) וג'ספר אמברוז (קולין קריבי)."],
  ["9.11.2026","מתחילים לצאת פוסטרי הדמויות \"השנה הראשונה מתחילה\"."],
  ["14.11.2026","הקליפ הראשון: סעודת פתיחת השנה. נשמעת בו לראשונה המוזיקה של הנס צימר."],
  ["1.12.2026","HBO Max פותחת את \"25 ימים של הוגוורטס\", ספירה לאחור עם הפתעה יומית עד הבכורה."],
@@ -1890,8 +1958,22 @@ drawEps();
 let chW=0;const reChart=()=>{const w=$("chart").clientWidth;if(w&&Math.abs(w-chW)>4){chW=w;drawChart()}};
 addEventListener("resize",reChart);addEventListener("hashchange",()=>setTimeout(reChart,0));setTimeout(reChart,0);
 
+/* who is who: a card turns over on a click, Enter or Space; a screen reader hears the back as the button's name */
+{const K=[...document.querySelectorAll("#deck button.kf")];
+ K.forEach(k=>{const n=k.getAttribute("aria-label"),B=[...k.querySelectorAll(".kf__b span,.kf__b small")].map(e=>e.textContent).join(" ");
+  k.addEventListener("click",()=>{const o=k.getAttribute("aria-expanded")!=="true";k.setAttribute("aria-expanded",o);k.setAttribute("aria-label",o?n+". "+B:n);K[0].classList.remove("deck-peek")})});
+ /* the first card tilts once when it comes into view, to show that the cards turn */
+ if("IntersectionObserver" in window){const io=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){K[0].classList.add("deck-peek");io.disconnect()}},{threshold:.6});io.observe(K[0])}}
 /* cast, timeline, sources */
-$("cgrid").innerHTML=CAST.map(([r,w,p])=>`<div><span class="role">${esc(r)}</span><span class="who">${esc(w)}</span><p>${esc(p)}</p></div>`).join("");
+const castPhone=matchMedia("(max-width: 760px)");
+/* a computer shows every text; on a phone a row shows only the role and the actor, and a tap opens the text */
+const castCard=c=>{const[r,w,p]=c,h=`<span class="role">${esc(r.replace(" (עונה 2)",""))}</span><span class="who">${esc(w)}</span>`;
+ return `<div data-n="${CAST.indexOf(c)}">${castPhone.matches?`<details><summary>${h}</summary><p>${esc(p)}</p></details>`:`${h}<p>${esc(p)}</p>`}</div>`};
+/* a role that ends with "(עונה 2)" goes to the season 2 list */
+const drawCast=()=>{const s2=c=>c[0].includes("(עונה 2)");
+ $("cgrid").innerHTML=CAST.filter(c=>!s2(c)).map(castCard).join("");
+ $("cgrid2").innerHTML=CAST.filter(s2).map(castCard).join("")};
+drawCast();castPhone.addEventListener("change",drawCast);
 const tlSoon=d=>{const m=/^(\d{1,2})\.(\d{1,2})\.(\d{4})$/.exec(d);if(!m)return false;const ymd=new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Jerusalem"}).format(new Date());const t=`${m[3]}-${m[2].padStart(2,"0")}-${m[1].padStart(2,"0")}`;return t>ymd};
 $("tl").innerHTML=[...TIMELINE].reverse().map(([d,p])=>`<li${tlSoon(d)?' class="is-soon"':''}><span class="rows__value">${esc(d)}${tlSoon(d)?'<span class="soon-tag">בקרוב</span>':''}</span><span class="rows__name" style="font-weight:400">${esc(p)}</span></li>`).join("");
 if($("ups"))$("ups").innerHTML=UPDATES.map(([d,p])=>`<li><span class="rows__value">${esc(d)}</span><span class="rows__name" style="font-weight:400">${esc(p)}</span></li>`).join("");
@@ -1969,14 +2051,14 @@ show(location.hash.slice(1)||document.documentElement.dataset.view0||"home",fals
  const snip=(it,T)=>{for(const f of [it.sum,it.pro,it.con]){const n=nz(f),i=Math.min(...T.map(w=>n.indexOf(w)).filter(x=>x>=0));if(i===Infinity)continue;
    let a=Math.max(0,i-45);if(a)a=f.indexOf(" ",a)+1;let b=Math.min(f.length,a+125);if(b<f.length)b=f.lastIndexOf(" ",b);return (a?"… ":"")+f.slice(a,b)+(b<f.length?" …":"")}return ""};
  const jump=(v,el)=>{D.close();if((location.hash.slice(1)||document.documentElement.dataset.view0||"home")!==v)location.hash=v;
-  setTimeout(()=>{if(!el)return;const d=el.closest("details");if(d)d.open=true;el.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
+  setTimeout(()=>{if(!el)return;const d=el.closest("details")||(el.closest("#cast-v")&&el.querySelector("details"));if(d)d.open=true;el.scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
    el.classList.remove("hit-flash");void el.offsetWidth;el.classList.add("hit-flash");el.tabIndex=-1;el.focus({preventScroll:true})},90)};
  const startEls=[...document.querySelectorAll("#start-v .cast > div, #start-v .terms > div, #start-v .faq > div")].map(el=>{const h=el.querySelector(".who, dt, h4").textContent,p=el.querySelector("p, dd").textContent;return {el,h,p}});
  let acts=[],open={};
  const find=T=>{const G=[],add=(k,rows)=>{if(rows.length)G.push([k,rows])};
   const score=(h,T)=>hasAll(nz(h),T)?0:1;
   add("ידיעות וביקורות",ITEMS.filter(i=>!(i.ep&&i.ep>watched)&&hasAll(nz([i.t,i.sum,i.pro,i.con,i.tp].join(" ")),T)).map((i,n)=>({i,n,s:score(i.t,T)})).sort((a,b)=>a.s-b.s||a.n-b.n).map(({i})=>({h:i.t,p:snip(i,T),m:[i.d,i.tp].filter(Boolean).join(" · "),go:()=>{D.close();openItem(i.t)}})));
-  const C=[...$("cgrid").children];
+  const C=CAST.map((c,n)=>document.querySelector(`#cast-v [data-n="${n}"]`));
   add("ליהוקים",CAST.map((c,n)=>({c,n,s:score(c[0]+" "+c[1],T)})).filter(({c})=>hasAll(nz(c.join(" ")),T)).sort((a,b)=>a.s-b.s||a.n-b.n).map(({c,n})=>({h:c[1]+" בתפקיד "+c[0],p:c[2],go:()=>jump("cast",C[n])})));
   const st=startEls.map(x=>({...x,s:score(x.h,T)})).filter(x=>hasAll(nz(x.h+" "+x.p),T)).sort((a,b)=>a.s-b.s);
   add("מתחילים כאן",st.map(x=>({h:x.h,p:x.p,go:()=>jump("start",x.el)})));
