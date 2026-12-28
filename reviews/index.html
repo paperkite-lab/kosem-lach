@@ -384,6 +384,12 @@ html[data-theme="dark"] {
   .scene__lead { color: rgba(251, 247, 238, .88); font-size: clamp(15px, 1.25vw, 18px); line-height: 1.55; max-width: 34rem; margin: 12px 0 20px; }
   .scene__bottom { position: absolute; inset: auto 0 0 0; z-index: 2; padding: 34vh 0 clamp(22px, 4.5vh, 44px);
     background: linear-gradient(to top, rgba(var(--c-fade), var(--c-fade-a)) 0%, rgba(var(--c-fade), .84) 22%, rgba(var(--c-fade), .58) 48%, rgba(var(--c-fade), .2) 76%, rgba(var(--c-fade), 0) 100%); color: #f6f1e6; }
+  /* the castle from the series (a trailer frame, HBO): one night picture, brighter at the top than the old daylight scene */
+  html main > section.scene { background: #0c2036; }
+  .scene__img--series { display: block; width: auto; aspect-ratio: auto; inset: -14px; }
+  .scene__img--series .ly { object-position: 100% 0; }
+  .scene__bottom { background: linear-gradient(to top, rgba(var(--c-fade), var(--c-fade-a)) 0%, rgba(var(--c-fade), .8) 30%, rgba(var(--c-fade), .5) 52%, rgba(var(--c-fade), 0) 74%); }
+  .scene__credit { position: absolute; left: 14px; bottom: 8px; z-index: 3; font-size: 11px; line-height: 1.4; color: rgba(246, 241, 230, .72); }
   .scene__row { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
   .scene .cd b { color: #f8f3e8; }
   .scene .cd b.sec { color: #f4c873; }
@@ -496,6 +502,7 @@ html[data-theme="dark"] {
     .scene__img { --fx: .43; --fy: .7; --iw: max(114cqw, calc(108cqh * var(--ar))); }
     .scene__row { flex-direction: column; align-items: stretch; gap: 14px; }
     .scene__bottom { padding-top: 24vh; }
+    .scene__img--series .ly { object-position: 62% 0; }
     .scene .cd b { font-size: 30px; }
     .scene .cd span { margin-top: 4px; }
     html .scene .scene__copy h1 { font-size: clamp(27px, 7.4vw, 33px); line-height: 1.12; }
@@ -554,27 +561,12 @@ html[data-theme="dark"] {
   <!-- ===== view: home ===== -->
   <section class="scene" data-view="home" aria-labelledby="hero-h" id="scene">
     <div class="scene__stage" aria-hidden="true">
-      <div class="scene__img">
-        <img class="ly ly--sky" src="img/hero/L_sky_2016.webp" srcset="img/hero/L_sky_1200.webp 1200w, img/hero/L_sky_2016.webp 2016w" sizes="(max-width: 700px) 1300px, 100vw" alt="" fetchpriority="high">
-        <div class="cdls cdls--far">
-          <span class="cdl" style="--x:36%;--y:12%;--w:1.72%;--d:-1.2s;--t:7s"><img src="img/hero/c1.webp" alt=""><img class="fl" src="img/hero/f1.webp" alt="" style="--o:28%"></span>
-          <span class="cdl" style="--x:47.5%;--y:5%;--w:1.45%;--d:-3.4s;--t:8.5s"><img src="img/hero/c0.webp" alt=""><img class="fl" src="img/hero/f0.webp" alt="" style="--o:23.6%"></span>
-          <span class="cdl" style="--x:53%;--y:17%;--w:1.85%;--d:-5.1s;--t:6.4s"><img src="img/hero/c2.webp" alt=""><img class="fl" src="img/hero/f2.webp" alt="" style="--o:20.8%"></span>
-          <span class="cdl" style="--x:42%;--y:24%;--w:1.32%;--d:-2.2s;--t:9s"><img src="img/hero/c1.webp" alt=""><img class="fl" src="img/hero/f1.webp" alt="" style="--o:28%"></span>
-          <span class="cdl" style="--x:20%;--y:14%;--w:1.58%;--d:-4.4s;--t:7.6s"><img src="img/hero/c0.webp" alt=""><img class="fl" src="img/hero/f0.webp" alt="" style="--o:23.6%"></span>
-          <span class="cdl" style="--x:68%;--y:9%;--w:1.65%;--d:-0.6s;--t:8s"><img src="img/hero/c2.webp" alt=""><img class="fl" src="img/hero/f2.webp" alt="" style="--o:20.8%"></span>
-          <span class="cdl" style="--x:81%;--y:21%;--w:1.45%;--d:-6s;--t:6.9s"><img src="img/hero/c1.webp" alt=""><img class="fl" src="img/hero/f1.webp" alt="" style="--o:28%"></span>
-          <span class="cdl" style="--x:9%;--y:30%;--w:1.32%;--d:-2.9s;--t:8.8s"><img src="img/hero/c2.webp" alt=""><img class="fl" src="img/hero/f2.webp" alt="" style="--o:20.8%"></span>
-        </div>
-        <img class="ly ly--castle" src="img/hero/L_castle_2016.webp" srcset="img/hero/L_castle_1200.webp 1200w, img/hero/L_castle_2016.webp 2016w" sizes="(max-width: 700px) 1300px, 100vw" alt="">
-        <img class="ly ly--front" src="img/hero/L_front_2016.webp" srcset="img/hero/L_front_1200.webp 1200w, img/hero/L_front_2016.webp 2016w" sizes="(max-width: 700px) 1300px, 100vw" alt="">
-        <div class="cdls cdls--near">
-          <span class="cdl" style="--x:30.5%;--y:33%;--w:2.90%;--d:-1.8s;--t:7.2s"><img src="img/hero/c0.webp" alt=""><img class="fl" src="img/hero/f0.webp" alt="" style="--o:23.6%"></span>
-          <span class="cdl" style="--x:58%;--y:27%;--w:3.30%;--d:-4s;--t:8.2s"><img src="img/hero/c2.webp" alt=""><img class="fl" src="img/hero/f2.webp" alt="" style="--o:20.8%"></span>
-        </div>
-      </div>
+      <picture class="scene__img scene__img--series">
+        <source media="(max-width: 760px)" srcset="img/hero/hbo_castle_phone.webp">
+        <img class="ly ly--castle" src="img/hero/hbo_castle_2640.webp" srcset="img/hero/hbo_castle_1600.webp 1600w, img/hero/hbo_castle_2640.webp 2640w" sizes="max(100vw, 176vh)" alt="" fetchpriority="high">
+      </picture>
     </div>
-    <button class="scene__motion" id="motionBtn" type="button" aria-label="להפעיל תנועה: הטו את הטלפון" title="להפעיל תנועה: הטו את הטלפון" hidden>להפעיל תנועה: הטו את הטלפון</button>
+    <span class="scene__credit">הטירה: מתוך הטריילר, HBO</span>
     <p class="scene__hint" id="dragHint" hidden>אפשר לגרור את האצבע על התמונה</p>
     <div class="scene__bottom">
       <div class="wrap scene__row">
@@ -814,7 +806,7 @@ html[data-theme="dark"] {
       </div>
       <div class="footer__legal">
         <span>האתר מתעדכן כמה פעמים ביום עד סוף העונה</span>
-        <span class="credits">צילום: Jules Marvin Eguilos, דרך Unsplash</span>
+        <span class="credits">הטירה בראש העמוד: מתוך הטריילר, HBO. תמונת השיתוף: Jules Marvin Eguilos, דרך Unsplash</span>
         <a class="pk" href="https://github.com/paperkite-lab" target="_blank" rel="noopener">נבנה ב-<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="28" cy="36" r="24" fill="#1a1d23"/><g transform="rotate(32 38 22)"><path d="M38 0 L51 17 L38 38 Z" fill="#f4c873"/><path d="M38 0 L25 17 L38 38 Z" fill="#e2a53c"/></g><path d="M27 39 Q19 46 23 51 T11 60" fill="none" stroke="#f4c873" stroke-width="1.4" stroke-linecap="round"/></svg><bdi>paperkite.lab</bdi></a>
       </div>
     </div>
