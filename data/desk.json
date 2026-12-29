@@ -6741,7 +6741,7 @@
   {
    "cluster": "hbo-budget-two-billion",
    "found": "2026-12-29T13:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6795,12 +6795,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-29T14:41+00:00"
+   "updated": "2026-12-29T14:41+00:00",
+   "opened": "excerpt",
+   "note": "נבדק בחיפוש: סכום שני המיליארד מופיע רק באתרי דרגה ג, בלי מקור; אין מקור מספיק"
   },
   {
    "cluster": "hermione-easter-egg",
    "found": "2026-12-29T13:55+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6831,7 +6833,10 @@
      "excerpt": "Blink and you’ll miss the sneaky little clue hiding on a bookshelf in Hermione’s living room. Published: Dec 29, 2026, 11:31 am Updated: Dec 29, 2026, 11:31 am HBO’s Harry Potter reboot premiered on Christmas Day, and its very first episode featured a clever Easter egg about Hermione Granger (Arabella Stanton). Just two episodes in, the TV series has already proved to be more faithful to the books than the movie adaptations, including scenes that never made it to the big screen. With several Easter eggs hidden throughout the series, fans may have missed one subtle background detail about Hermione. The premiere episode of the Harry Potter reboot expands on Hermione’s family life after Professor McGonagall (Janet McTeer) visits the Grangers’ home to personally deliver Hogwarts’ invitation to their daughter – a scene not featured in the original movie. According to director and executive producer Mark Mylod, this scene also features a major Easter egg that is easy to miss. “If you look carefully, there's a little bookshelf in the back, and there's a couple of dental molds in the back there,\" he told Entertainment Weekly . \"Which I think is just a delightful nod to their profession. That's just casually in the back of the shot.\" While Hermione reveals her parents’ profession in both the books and the films, the timing and context of how she shares this information differ. In the books, she first reveals that her parents are dentists when she is already a first-year student at Hogwarts. This happens while she is researching Nicolas Flamel with Harry (Dominic McLaughlin) and Ron (Alastair Stout). Ron even asks if they know who Flamel is, prompting Hermione to remind him that her parents are Muggles. In the movies, she only mentions her parents’ profession in the sixth installment , Harry Potter and the Half-Blood Prince , when Professor Horace Slughorn (Jim Broadbent) asks what her Muggle parents do for a living during his intimate dinner party. \"Well, both my parents are"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "hermione-parents-names",
+   "opened": "excerpt",
+   "note": "אותו ציטוט של מיילוד, אוחד לידיעה שממתינה לאישור"
   },
   {
    "cluster": "hogwarts-legacy-connection",
@@ -7095,12 +7100,14 @@
      "excerpt": "The new series also gives us more insight into Hermione's upbringing HBO's reboot of the Harry Potter franchise is making good on its promise of being 'book plus' as we finally have names for Hermione's parents. While Hermione's parents aren't referred to as anything more than 'Mr and Mrs Granger' in JK Rowling's original books , or Wendell and Monica Wilkins if you count the fake identities given to them in the Deathly Hallows , the new TV series has finally given them a name. Played by John Hopkins and Emily Bruni (who you may recognise as Gail from Peep Show ), Hermione's parents are dentists residing in Chipping Norton by the name of Tim and Sarah Granger. The couple's jobs are actually referenced in episode one, with executive producer Mark Mylod telling Entertainment Weekly that dental moulds were placed on their shelves as a nod to fans. \"When McGonagall visits the Grangers to deliver Hermione’s invitation, if you look carefully, there’s a little bookshelf in the back, and there’s a couple of dental moulds in the back there,\" he explained. \"Which I think is just a delightful nod to their profession. That’s just casually in the back of the shot.\" READ MORE: HOW THE ORIGINAL HARRY POTTER CAST COMPARE TO THE HBO SERIES The names and profession of Hermione's parents aren't the only background we get on the Granger family either, as the scene which takes place at their home also hints at her future Patronus. When Hermione is sitting writing at her desk, viewers can see various posters adorning her bedroom walls, including ones she'd made of feminist historical figures such as Florence Nightingale and Marie Curie. There are also several cute photos and drawings of otters, a detail which feels a little random at first – until you remember that Hermione's Patronus is later revealed to be an otter in Harry Potter and the Order of the Phoenix . Extra details about Hermione's home life aren't the only easter eggs we get in the first two episodes , as Mylod added to Ente"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ממתין לאישור (נשלח 29.12, 16:50): ציטוט מיילוד מ-EW (דרך Yahoo); השמות טים ושרה לפי LADbible, ומופיעים גם ב-TVmaze",
+   "opened": "https://www.yahoo.com/entertainment/tv/articles/harry-potter-director-reveals-favorite-143000422.html"
   },
   {
    "cluster": "voldemort-casting",
    "found": "2026-12-29T14:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7131,12 +7138,15 @@
      "excerpt": "A hero is only truly great when he has a villain worthy of him. And although what I was most curious about before HBO’s Harry Potter series premiered was how the new cast of children would deal with the shadow of the films’ protagonists, there is one actor who, I confess, seems particularly difficult to replace. And he only really entered the story at the end of the fourth film: Ralph Fiennes. I adore Ralph Fiennes. He is one of those actors who fascinate me precisely because of their ability to move from a character as romantic as the one in The English Patient to the horror of Schindler’s List , from the comedy of The Grand Budapest Hotel to the extraordinary restraint of Conclave . But even knowing it was Ralph beneath that Voldemort costume, with that disfigured face and that voice, I was afraid of him. And that, to me, is the greatest compliment one can pay the actor in the role. HBO has already found its Harry in the delightful Dominic McLaughlin and, judging by the first two episodes, has made a spectacular choice. But it still has to decide who will play the adult version of his greatest adversary. Before speculating about who might succeed Ralph Fiennes — something I confess I’ve been doing since the series was announced — it is worth remembering who Voldemort is and what, exactly, his problem with Harry Potter is. Because Voldemort is responsible for turning a boy he didn’t even know into his greatest adversary. Warning: spoilers for all seven Harry Potter books and the films. Voldemort was born Tom Marvolo Riddle, the son of Merope Gaunt, a witch descended from Salazar Slytherin, and Tom Riddle, a Muggle. His mother died shortly after giving birth and Tom grew up in an orphanage. There is a particularly cruel irony in a half-blood building a movement that advocates the supremacy of pure-blood wizards. The ideologues of supposed blood purity need not be consistent with their own ideology. For Tom, rejecting his paternal origins and inventing a new identity"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "וולדמורט הבוגר: עוד לא נבחר שחקן",
+   "opened": "excerpt",
+   "note": "טור דעה של בלוג; העובדה שלא נבחר שחקן כבר באתר"
   },
   {
    "cluster": "fat-lady-casting",
    "found": "2026-12-29T14:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7167,7 +7177,9 @@
      "excerpt": "Gryffindor students will have a familiar face guarding their common room in HBO's ‘Harry Potter’ series . The Fat Lady, the portrait that asks students for a password before allowing them into Gryffindor Tower, is played by Laura Smyth. The actress, known for her work in ‘ Baby Reindeer ’, is among the latest additions to the show's growing cast. The casting announcement also revealed the actors taking on some of Hogwarts' most recognizable ghost characters. David Threlfall voices the Sorting Hat, while Leo Bill, Andrew Brooke, and Daniel Fearn play Nearly Headless Nick, the Bloody Baron, and the Fat Friar, respectively. Laura Smyth is a British actress and comedian who appeared in Netflix 's ‘Baby Reindeer’. She is now stepping into the ‘ Harry Potter’ universe as one of the castle's memorable portrait characters. The Fat Lady may not be a Hogwarts teacher or a member of the Order of the Phoenix, but she has an important job. Her portrait guards the entrance to Gryffindor Tower and only allows students inside when they provide the correct password. She also has quite a personality. The Fat Lady is known for getting annoyed when students disturb her sleep or return to the common room late at night. She enjoys spending time with her portrait friend Violet, and the two are particularly fond of wine. The character appears throughout the original book series, with one of her most memorable moments coming in ‘Harry Potter and the Prisoner of Azkaban’. After Sirius Black attacks her portrait, the Fat Lady flees from her usual spot, leaving Hogwarts without its regular Gryffindor guardian. Sir Cadogan temporarily takes over before she eventually returns. Her portrait also provides some lighter moments throughout Harry's years at Hogwarts, particularly when she refuses to let students enter because they have forgotten the password. The series has already assembled a talented cast. Dominic McLaughlin plays Harry Potter, while Arabella Stanton stars as Hermione Granger, and A"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "לא חדש: הליהוקים הוכרזו ב-30.10.2026 (Deadline, TheWrap)"
   }
  ],
  "dropped": [
