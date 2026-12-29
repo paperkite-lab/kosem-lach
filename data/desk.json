@@ -289,7 +289,7 @@
    ],
    "embeds": [],
    "note": "אותה סצנה",
-   "same_as": "phone-box-scene"
+   "same_as": "הבמאי של הארי פוטר מסביר למה הוסיף לפרק הראשון סצנה שאין בספר"
   },
   {
    "cluster": "rumors-debunked",
@@ -6990,7 +6990,7 @@
   {
    "cluster": "quirrell-turban-absence",
    "found": "2026-12-29T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7021,7 +7021,9 @@
      "excerpt": "It’s missing when he meets Harry in Diagon Alley The first two episodes of the Harry Potter HBO series arrived on Christmas Day, and after watching them, many are wondering why Professor Quirrell isn’t wearing his turban when we first meet him in Diagon Alley. HBO has remade the first Harry Potter novel, The Philosopher’s Stone, in a controversial eight-part series that’s supposed to be far more book-accurate than the movies were, with new scenes that have never been seen before. One of these more book-accurate details is the absence of Quirinus Quirrell’s famous purple turban. Remember, you don’t have to watch the series, but if you did, here’s exactly why Quirrell isn’t wearing his turban at the start. In the HBO series, Harry visits Diagon Alley with Hagrid to buy supplies for the start of term at Hogwarts, and bumps into a few familiar faces who will later become huge parts of his story. He briefly chats to Draco Malfoy, and bumps into his Defence Against the Dark Arts teacher, Quirinus Quirrell, who isn’t wearing a turban because he doesn’t have one in the books at that point. In the novels by JK Rowling, Quirrell has no turban when he shakes Harry’s hand in Chapter 5. It isn’t mentioned in the book until the Welcome Feast at Hogwarts. Quirrell wears the turban to hide Voldemort, who has attached himself to the back of his head after he failed to steal the Philosopher’s Stone from Gringotts. In the timeline of the book, and the HBO series, this happens after he meets Harry in Diagon Alley. So, he doesn’t need to wear the turban at that point. However, in the film, we don’t meet Quirrell until Harry gets to Hogwarts, by which time he’s already had the altercation with the Dark Lord, so we never see him without the purple turban. The exact book wording when Harry first meets Quirrell says: “A pale young man made his way forward, very nervously. One of his eyes was twitching. ‘Professor Quirrell!’ said Hagrid. ‘Harry, Professor Quirrell will be one of your teacher"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "הסבר של כותב לפי הספר, לא של היוצרים (גם SlashFilm בלי ציטוט מההפקה); ספוילר להמשך"
   },
   {
    "cluster": "israel-honors-noya-dan",
@@ -7057,7 +7059,8 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ממתין לאישור (נשלח 29.12, 13:51): אומת ב-ynet, טיימס אוף ישראל וג'ואיש כרוניקל"
   },
   {
    "cluster": "paul-whitehouse-filch",
@@ -7098,7 +7101,7 @@
   {
    "cluster": "patil-sisters-casting",
    "found": "2026-12-29T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7129,12 +7132,14 @@
      "excerpt": "“Harry Potter and the Philosopher’s Stone,” the HBO television adaptation of J.K. Rowling’s Harry Potter books, premiered on Christmas Day. Like the original, it features characters of Indian sisters Parvati Patil and Padma Patil. The characters are portrayed by Italian actress Alessia Leoni and British actress Anjula Murali. The casting prompted discussions among some Indian viewers, particularly about the representation of Indian characters and whether actresses of Indian origin should portray the Patil sisters, as they did in the original Harry Potter films. The original films featured Shefali Chawdhury and Afshan Azad as Parvati and Padma. Both actresses had South Asian heritage. Meet Alessia Leoni, who plays Parvati Patil Italian actress Alessia Leoni is represented by the UK children’s talent agency Urban Angels, according to a report by Fandom Wire . Read: Netflix raises prices again: What subscribers need to know ( March 27, 20 26) In a June 2025 report, TIME stated that Leoni “has no previous acting credits and reportedly answered a casting call last fall.” A Harry Potter fan page states the Italian actress answered a casting call in late 2024 and got cast in the series in June 2025. Meet Anjula Murali, who plays Padma Patil The British actress portrays Padma Patil, Parvati’s twin sister. She is represented by the London-based talent agency Williamson & Holmes. Who are Parvati and Padma Patil in Harry Potter? Parvati and Padma Patil are identical twin sisters who belong to different Hogwarts houses. Parvati is sorted into Gryffindor, while Padma joins Ravenclaw. However, both sisters are depicted as Gryffindors in the original films. Why the Patil sisters matter to South Asian representation The Patil sisters remain significant characters in discussions about Indian representation in the Harry Potter franchise. Their casting in the HBO adaptation has renewed conversations about South Asian representation in the wizarding world. Who played the Patil sisters "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "ליהוק מיוני 2025 ודיון ישן; מקור ג בלבד, נבדק בחיפוש ואין עובדה חדשה בכלי א/ב"
   },
   {
    "cluster": "bonnie-hill-ginny-weasley",
    "found": "2026-12-29T11:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7165,7 +7170,9 @@
      "excerpt": "As we know there is a new face preparing to enter the magical corridors of Hogwarts, and she is taking on a character whose importance will grow considerably as the Harry Potter story unfolds. British actress Bonnie Hill has been cast as Ginny Weasley in the second season of HBO’s Harry Potter television adaptation, replacing Gracie Cochrane, who will portray the character in the first season. While taking over an established character in a globally loved franchise is never easy, Hill has an interesting opportunity ahead of her. Ginny is not simply Ron Weasley’s younger sister. Her journey eventually becomes closely connected to Harry Potter’s, making her one of the significant characters in the larger story. Bonnie Hill is a young actress from Northern England who has already begun building her screen and theatre experience. Although she may be a relatively unfamiliar name to many Harry Potter fans, she has appeared in several productions. Her screen credits include Netflix’s 2024 film The Six Triple Eight and the BBC series Film Club (2025), in which she played a younger version of Aimee Lou Wood’s character, Evie. She also appeared in the 2026 CBBC production Girl Troop versus Aliens, where she played a character named Ginny. Interestingly, her casting as Ginny Weasley means she will be returning to a character with the same name, although in an entirely different fictional universe. Hill also has a background in theatre, with appearances in productions including Les Misérables and White Christmas. This experience gives her an opportunity to bring both screen and stage skills to her new role. There is another interesting coincidence surrounding Hill’s casting. The original Harry Potter film franchise introduced audiences to Ginny Weasley through actress Bonnie Wright, who portrayed the character across all eight films. Now, another Bonnie is preparing to take on the role. However, Hill will have a different journey from Wright. The television adaptation has the o"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "ג'יני לוהקה מחדש לעונה 2",
+   "note": "ההחלפה והשמות כבר באתר"
   }
  ],
  "dropped": [
