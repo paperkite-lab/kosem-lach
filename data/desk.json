@@ -7504,7 +7504,7 @@
   {
    "cluster": "hbo-streaming-numbers",
    "found": "2026-12-28T03:15+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7619,14 +7619,14 @@
      "text": ""
     }
    ],
-   "note": "מעקב (איתמר, 28.12): לא אושר כרגע; הדיווח על מקום ראשון ב-HBO Max כנראה יאומת. להציע שוב כשיש נתוני צפייה רשמיים או מקור שמצהיר מאיפה הנתון",
-   "opened": "excerpt",
+   "note": "ממתין לאישור (נשלח 29.12, 06:00): נתון רשמי של HBO אומת באתר Skydance וב-Independent",
+   "opened": "https://www.skydance.com/news/hbos-harry-potter-breaks-records-debuts-to-468-million-global-viewers",
    "updated": "2026-12-28T22:56+00:00"
   },
   {
    "cluster": "rt-audience-score-jump",
    "found": "2026-12-28T22:56+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -7657,12 +7657,14 @@
      "excerpt": "HBO ‘s Harry Potter and the Philosopher’s Stone has shaken out some of the Christmas Day coal in its stocking. The show’s early Rotten Tomatoes and Metacritic scores from audiences started surprisingly low for the first two episodes that streamed on HBO Max. The show’s RT score was just 48 percent on its first day, sparking headlines speculating that fans were rejecting the show. Its Metacritic score was similarly low, with only a 5.2 out of 10. But now that thousands more user ratings of have been added over the weekend, the show’s RT audience score has risen to 82 percent positive, raising the possibility that the early scores were influenced by review bombing. The new score actually matches the audience score of the franchise’s 2001 debut film, Chris Columbus’ Harry Potter and the Sorcerer’s Stone . That’s a bit of a surprise given how much heated rhetoric has surrounded HBO’s version, with debate ranging from topics such as author J.K. Rowling’s views on transgender issues to the necessity of another adaptation to whether the show somehow impinges upon the legacy of the films. Related Stories TV 'Harry Potter' Star Kit Harington Says \"People Have Very Strong Feelings\" About J.K. Rowling Controversy: \"Requires Compassion and Nuance\" TV How Jason Isaacs Reacted to Johnny Flynn Taking Over Lucius Malfoy in 'Harry Potter' Series Metacritic’s score also rose, though not nearly as much, up to 6.5. IMDb uses a weighted scoring system designed to curb ratings manipulation and has been consistent since the show debuted — 8.1 out of 10. As for critic reviews, Philosopher’s Stone currently has a 75 percent positive score across a relatively small number of reviews (28) — likely due to the fact that no screeners were provided in advance to critics and the show debuted on a holiday. One critic made headlines for an essay in USA Today saying they refused to review the show due to Rowling’s views. Many other critics condemned Rowling in their notices while otherwise attempting"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ממתין לאישור (נשלח 29.12, 06:00)",
+   "opened": "excerpt"
   },
   {
    "cluster": "kit-harington-lockhart",
    "found": "2026-12-28T22:56+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -7708,12 +7710,14 @@
      "account": "@TomZohar",
      "name": "Tom Zohar"
     }
-   ]
+   ],
+   "note": "ממתין לאישור (נשלח 29.12, 06:00)",
+   "opened": "excerpt"
   },
   {
    "cluster": "paapa-essiedu-snape",
    "found": "2026-12-28T22:56+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -7744,12 +7748,15 @@
      "excerpt": "As “Harry Potter and the Philsopher’s Stone” rolls out on HBO, star Paapa Essiedu reflected on stepping into the formidable shoes of the late Alan Rickman as Professor Severus Snape. The 36-year-old “I May Destroy You” breakout said in an interview with Isabelle Huppert published Monday that he doesn’t see his job as “having to live up to” the actor’s iconic film interpretation, but that Rickman is spiritually guiding him through his new take on the material. “The vibrations are coming from beyond,” Essiedu said in the Interview article . “I can only hope he’s holding my hand a little as we share this journey.” Huppert shared in their conversation that she shared a years long friendship with Rickman — “he was my best friend in London” — and that he “really took care of me and had me meet many people.” “That’s the feeling everyone has,” Essiedu said. “I’m actually reading his diaries right now [‘Madly, Deeply: The Diaries of Alan Rickman’]. It’s not an autobiography. It’s like his wife published his diary and you’re meeting the person. It’s probably even more intimate than meeting the person because you’re hearing his private thoughts. For me, he’s a legend. Alan Rickman was the Sheriff of Nottingham in ‘Robin Hood: Prince of Thieves,’ and also the villain from ‘Die Hard.’” The actor continued: “He was this very unspecific film star. Then you enter into this world and you hear about iconic performances, particularly in the theater. He’s integral to my understanding of British acting, so obviously there’s a part of it where these are big shoes to fill, but to be honest, I don’t really see it like that. I don’t really see it as having to live up to him, because what he did was so wonderful and continues to exist, and I really hope it continues to be celebrated and cherished. What I’m doing is going to be something different, something new, something that is mine.” Essiedu was announced to star in HBO’s “Harry Potter” television adaptation in 2025, a move that was met w"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "אסיידו קורא את היומנים של אלן ריקמן",
+   "note": "אותה עובדה כבר באתר (14.12)",
+   "opened": "excerpt"
   },
   {
    "cluster": "uk-schedule-january",
    "found": "2026-12-28T22:56+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -7780,12 +7787,15 @@
      "excerpt": "If you’re wondering when to set the alarm for episode three of Harry Potter and the Philosopher’s Stone , the Christmas Day release time was a one-off. In January, new episodes arrive on HBO Max UK at 1am on Mondays . Fridays belong to The Pitt . For the first time, UK viewers can follow a new season of Noah Wyle ’s medical drama as it airs in the US. January also brings two new documentary series, the return of Real Time with Bill Maher and the thriller Let God Sort It Out . Dominic McLaughlin , Arabella Stanton and Alastair Stout play Harry, Hermione and Ron in HBO’s adaptation of the first book. Four of the eight episodes arrive in January, with the final two following on February 1 and 8. Our full episode guide covers the entire first season. Release date: January 4, 2027 (Episode 3 at 1am GMT, then weekly on Mondays) The Pitt is a realistic examination of the challenges facing healthcare workers in today’s America as seen through the lens of the frontline heroes working in a modern-day hospital in Pittsburgh. Release date: January 8, 2027 (15 episodes, weekly on Fridays) The US dates can be misleading for UK viewers. HBO’s Sunday slot for Harry Potter falls on Monday morning here. Likewise, The Pitt starts on January 8 in the UK , a day later on the calendar than its US premiere. These UK listings reflect the dates announced so far and are subject to change."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "וולדמורט הבוגר: עוד לא נבחר שחקן",
+   "note": "לוח השידורים כבר ב-EVENTS; מקור ג בלבד",
+   "opened": "excerpt"
   },
   {
    "cluster": "voldemort-casting-ashley-bagley",
    "found": "2026-12-28T22:56+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -7822,12 +7832,15 @@
      "url": "https://www.instagram.com/p/DhYAJb3G4Vj",
      "text": ""
     }
-   ]
+   ],
+   "same_as": "השחקן אשלי באגלי על התפקיד שלו בפרק הראשון של הארי פוטר: \"פרויקט חלום\"",
+   "note": "באגלי והאיפור כבר באתר (26.12); \"עוד לא נבחר שחקן\" מכוסה",
+   "opened": "excerpt"
   },
   {
    "cluster": "sorting-hat-redesign",
    "found": "2026-12-28T22:56+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -7880,12 +7893,14 @@
      "account": "@AdnaanJnr",
      "name": "Adnaan"
     }
-   ]
+   ],
+   "note": "מקור ג, בעיקר ציוצים של גולשים; לא חדשות",
+   "opened": "excerpt"
   },
   {
    "cluster": "chocolate-frog-dumbledore-card",
    "found": "2026-12-28T22:56+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -7916,7 +7931,9 @@
      "excerpt": "Warning! Spoilers ahead for HBO's Harry Potter double-episode premiere! The Harry Potter franchise was unleashed upon the world when the first book, The Philosopher's Stone , was first published in June 1997. Buried in the pages of that novel was a throwaway moment that, against all odds, made the cut for the live-action movie that premiered in 2001. HBO's new small-screen remake just made sure to include it again, but this time, it actually lands with a weight that was once impossible. The occurrence takes place in the second of two episodes, \"The Sorting Hat,\" which rounded off HBO's Harry Potter two-part premiere. When Harry (Dominic McLaughlin) has his first experience of a Chocolate Frog, the trading card that comes with it features an image and brief biography of Albus Dumbledore (John Lithgow). It's a book-accurate moment that was well adapted for the original movie. However, the scene in the HBO series has a fortunate advantage over its two predecessors. Originally played by Colin Farrell in the first movie, the Fantastic Beasts franchise would then go on to bring in Johnny Depp and then Mads Mikkelsen to play Gellert Grindelwald as the trilogy's overarching villain. The films, made as prequels to the Harry Potter movies , were largely adapted from JK Rowling's 2001 in-universe publication called Fantastic Beasts and Where To Find Them . However, Grindelwald himself was first mentioned in 1997, in the first Harry Potter book, The Philosopher's Stone . His defeat at the hands of Dumbledore in the 1940s is little more than a footnote in the Hogwarts headmaster's long list of successes on the Chocolate Frog card that Harry reads on the train to his first year at the iconic school."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מקור ג, רגע מהספר בלי מידע חדש לצופה",
+   "opened": "excerpt"
   }
  ],
  "dropped": [
