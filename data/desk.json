@@ -1,81 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "peter-pettigrew-cameo",
-   "found": "2026-12-26T20:25+00:00",
-   "status": "used",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "הבמאי מארק מיילוד מאשר רשמית קמיאו נסתר של פיטר פטיגרו בסצנה הראשונה.",
-   "spoiler": true,
-   "draft": {
-    "cluster": "peter-pettigrew-cameo",
-    "title": "הבמאי מאשר: פיטר פטיגרו מופיע בסצנה הראשונה בסדרת HBO",
-    "sum": "הבמאי מארק מילוד אישר כי פיטר פטיגרו מופיע בהופעת אורח בסצנת הפתיחה של סדרת הארי פוטר ב-HBO. הסצנה מתרחשת בגודריק'ס האollow, כאשר וולדמורט, בגילומו של אשלי בגלי, מנסה לפגוע במשפחת פוטר. עבור המעריצים מדובר ברגע משמעותי, שכן הוא כולל רמזים רבים לעתיד הסדרה. העונה הראשונה של הסדרה כבר זכתה להצלחה והחלה את דרכה בציון מרשים של 83 אחוזים באתר Rotten Tomatoes.",
-    "ticker": "הבמאי מארק מילוד מאשר: פיטר פטיגרו מתחבא בסצנת הפתיחה של הארי פוטר ב-HBO",
-    "primary": "https://www.ladbible.com/entertainment/tv/harry-potter-hbo-peter-pettigrew-easter-egg-708720-20261226",
-    "check": "לוודא מה בדיוק אמר הבמאי על ההשלכות של הופעת האורח ולוודא את האיות של שמות היוצרים והשחקנים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "LADbible",
-     "url": "https://www.ladbible.com/entertainment/tv/harry-potter-hbo-peter-pettigrew-easter-egg-708720-20261226",
-     "title": "Harry Potter's first episode contains Peter Pettigrew cameo you probably missed",
-     "published": "2026-12-26T11:15+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "Director Mark Mylod has confirmed the easter egg is genuine too and it has huge repercussions for the series The Harry Potter HBO show has kicked off to a hugely successful start, with the first season debuting to an impressive 83% on Rotten Tomatoes and viewers flocking to HBO to watch the first two episodes of the series. Even the most ardent of Harry Potter fans will have missed several major easter eggs in the first couple episodes though, including the inclusion of Peter Pettigrew in the very first scene of the series. The scene itself is just a couple minutes long but is full of huge references to the wider series as it involves Voldemort rocking up to Godric’s Hollow and trying to kill the Potter family. Beyond the obvious, showing Voldemort for the first time played by actor Ashley Bagley , fans have noticed details such as the mobile above Harry’s cot displaying a stag in his room, an animal that would go on to become his patronus in later years. The most obvious and important easter egg in the scene though is a blink-and-you’ll-miss-it cameo from Peter Pettigrew, the friend of the Potters turned literal rat. In the later flashback that shows Hagrid arriving at the house a rat runs across the scene, with director Mark Mylod has confirmed was the villainous Pettigrew. For those who haven’t read the books, watched the films, or simply forgot, Peter Pettigrew was one of the ‘Marauders’, a group made up of the James Potter, Sirius Black, Remus Lupin, and Peter Pettigrew. All four can turn into animals, Lupin is a werewolf and the other three learned ‘animagus’ to turn into animals and keep him company. James turned into a stag, Sirius a dog, and Peter a rat. Unsurprisingly, the rat turned on the others and gave up James and Lily Potter’s location to Voldemort, leading to their deaths. J.K. Rowling then later confirmed that Pettigrew returned to Godric’s Hollow to retrieve Voldemort’s wand, explaining his appearance. Him appearing at Godric’s Hollow is a pretty "
-    }
-   ],
-   "embeds": [],
-   "note": "פורסם כפריט עם לחצן ספוילרים, אומת בריאיון ב-TIME"
-  },
-  {
-   "cluster": "kids-recasting-rumor",
-   "found": "2026-12-26T20:25+00:00",
-   "status": "skipped",
-   "level": "דואר",
-   "scores": {
-    "new": 0,
-    "important": 1,
-    "interesting": 0
-   },
-   "why": "אין תוכניות להחלפת הילדים — ידיעה קטנה בלי חדשות של ממש.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "kids-recasting-rumor",
-    "title": "אין תוכניות להחלפת הילדים: HBO מגיבה לשמועות על גיל השחקנים",
-    "sum": "חברת HBO טרם הודיעה על תוכניות להחלפת השחקנים הצעירים בסדרת הארי פוטר ככל שיגדלו בין עונות הסדרה. השמועות התעוררו סביב השאלה כיצד תתמודד ההפקה עם פערי הגילים של הילדים לאורך צילומי העונות הבאות. נכון לעכשיו, לא פורסמו פרטים רשמיים מצד ההפקה בנושא זה.",
-    "ticker": "האם שחקני הילדים יוחלפו כשיגדלו? HBO טרם פרסמה תוכניות רשמיות",
-    "primary": "",
-    "check": "לבדוק האם יצאו הודעות רשמיות נוספות מטעם HBO בנוגע לליהוק הילדים לעונות הבאות."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Nacionale",
-     "url": "https://www.nacionale.com/en/articles/will-hbo-harry-potter-kids-be-recast-as-they-grow-up-ages-season-gaps",
-     "title": "Will HBO recast the Harry Potter kids as they grow up? No plans announced",
-     "published": "2026-12-26T15:40+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [],
-   "note": "אין הודעה חדשה של HBO",
-   "opened": "https://www.nacionale.com/en/articles/will-hbo-harry-potter-kids-be-recast-as-they-grow-up-ages-season-gaps"
-  },
-  {
    "cluster": "lucius-malfoy-casting",
    "found": "2026-12-26T20:25+00:00",
    "status": "dup",
@@ -6488,10 +6413,21 @@
      "stats": null,
      "tier": "ג",
      "excerpt": "HBO's Harry Potter reboot fixes the films, adds new heartbreak, and surprises even a rule-lover. Published: Dec 29, 2026, 1:35 pm Updated: Dec 29, 2026, 1:35 pm HBO has only released two episodes of Harry Potter so far, but the reboot has already proven to be a much more faithful adaptation of J.K. Rowling’s books than the original films. The series appears to be staying true to its promise of faithfully adapting the book series , including additional scenes and details taken directly from the books that never made it to the big screen. But it also includes some new additions that help improve the series’ storytelling. From Voldemort’s first appearance to Hermione Granger’s (Arabella Stanton) Sorting Hat ceremony and more, here are five book scenes that HBO’s Harry Potter reboot made even better. HBO’s Harry Potter reboot opens with Voldemort, whose actor remains a big mystery , attacking Godric’s Hollow when Harry is still a baby. This sets the emotional tone for the series, establishing the much darker events that started Harry’s story. The scene not only shows how evil Voldemort can be but also reveals Harry’s incredible ability to survive the attack and ultimately defeat the villain. While this differs from the book, which begins with the Dursleys at Privet Drive, the new opening establishes Voldemort as the terrifying villain everyone fears. The Harry Potter movies tend to soften Harry’s behavior, portraying him as more polite, passive, and reserved. But in the books, he is more sarcastic and quietly rebellious as he tries to survive under the Dursleys’ strict rules. The HBO reboot stays closer to the novels this time and makes it even better, featuring Harry’s cheeky and sharp-tongued attitude while living with his aunt and her family. In fact, it is refreshing to see him openly goading Dudley despite knowing that he could get scolded by Aunt Petunia for making fun of her son. The Harry Potter reboot emphasizes how lonely Harry feels and how badly he wants to "
+    },
+    {
+     "name": "Epicstream",
+     "url": "https://epicstream.com/article/harry-potter-season-1-episode-1-all-differences-from-the-book",
+     "title": "Harry Potter Series Episode 1: All Book Differences",
+     "published": "2026-12-29T14:28+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "The changes made from the book in the first episode. Published: Dec 29, 2026, 2:28 pm Updated: Dec 29, 2026, 2:28 pm The TV series adaptation of Harry Potter is an opportunity for the new version to explore more scenes from the book that were not expanded in the original films. However, it still made some inevitable changes from the source material for the TV version to stand on its own and offer a different interpretation of the now-timeless J.K. Rowling story. Here are the differences that were made from the book in the first episode of Harry Potter . Opening the first episode with Voldemort killing James and Lily Potter is a significant change, given that the books and movies notably introduced this later in the story. Long-time fans might be confused about this decision when they watch it. However, this also communicates to the audience what the inciting incident of the story is, and it adds layers to the story arc that they are exploring in this version, especially regarding Harry's origins. The first episode of Harry Potter was an opportunity for fans and audiences to spend more time with the Dursleys and dislike them further to give an idea and a feeling for why they are the antagonists to Harry's earlier life before he joined Hogwarts. With this slight change to the exploration of the Dursleys, it gave us an insight on why Harry is longing for a different life and was eager to enroll in Hogwarts when he found out his wizardly origins and parental history that would make him a special student. If you've read the book or watched the original movies, you'll know that Harry has been longing for his parents, although neither versions do expand the idea as they quickly described it rather than giving us a bigger picture on why he misses them. However, in the TV series adaptation, they managed to include a few scenes that showed how much Harry has been missing his parents and gave us an innocent look at what he is emotionally going through in terms of his parental "
     }
    ],
    "embeds": [],
-   "updated": "2026-12-29T13:55+00:00"
+   "updated": "2026-12-29T14:41+00:00"
   },
   {
    "cluster": "making-magic-ep2",
@@ -6778,6 +6714,17 @@
      "stats": null,
      "tier": "ג",
      "excerpt": "Out of the many controversies surrounding HBO’s Harry Potter series, one that has emerged this week has an official explanation – even if it does look terrible when taken out of context. The first two episodes of Harry Potter and the Philosopher’s Stone dropped on HBO Max on Christmas Day. Much like the first book and movie, they follow Harry (Dominic McLaughlin) as he discovers he’s a wizard and heads off to Hogwarts for the first time. With JK Rowling serving as executive producer and set to make millions as the rights holder , the show ran into controversy long before it had even been released. While Rowling has long denied being transphobic, she provides financial support for legal battles against trans-inclusive rights and policies. It’s why Kit Harington – who’s been cast as Gilderoy Lockhart for season 2 – faced a heavy backlash this week when choosing not to comment on his personal opinions relating to the issue. But this week, an altogether different moment went viral. It’s a scene that takes place in episode 1, when Harry joins the Dursleys on a trip to the zoo. As he’s sat in the stands, he looks around and notices parents with their children. they made harry potter racist pic.twitter.com/mgtykjfO1f — maivey in yr shadow (@copeittogether) December 26, 2026 He makes a face every time he sees them. But one thing people online have noticed is that most of the parents and children appear to be Black or PoC. One post in particular straight up claims, “They made Harry Potter racist,” alongside a clip of the scene. And it’s been viewed more than 17 million times and received nearly 50,000 likes. Here’s the thing: anyone who watched the episode or knows the story will be able to recognise that this is Harry simply wishing he had parents of his own. He’s looking longingly at the mums and dads. But the clip has been viewed by some out of context, and it doesn’t look great. However, if there was any doubt, the official Harry Potter website has confirmed what Harry w"
+    },
+    {
+     "name": "LADbible",
+     "url": "https://www.ladbible.com/entertainment/tv/hbo-harry-potter-scene-filmed-production-tv-series-254735-20261229",
+     "title": "Entire HBO Harry Potter scene had to be re-filmed because of age of actor Dominic McLaughlin",
+     "published": "2026-12-29T14:31+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "Dominic McLaughlin, the actor playing Harry in the new series, looked noticeably different when production reshot some scenes An entire scene from the new HBO Harry Potter series at the London Zoo had to be completely re-filmed due to an age issue with a primary cast member. Production teams had to go back and re-shoot some scenes from the series because the actor playing Harry, Dominic McLaughlin, had grown taller than expected between shoots. The scene was originally filmed at London Zoo, but when the crew returned to shoot some extra shots, they realised that the actor had grown so much that he looked different and there would be a continuity issue. The actor, who is aged 14, plays lead Harry Potter who is actually supposed to be around 11 when the story begins. The first record-breaking season covers The Philosopher's Stone , and the plan is to follow the books across multiple seasons. READ MORE: How the Harry Potter film cast compares to the HBO series Fans had already questioned whether the young cast will grow up too quickly for the series, particularly because HBO has said it doesn't plan to release a new season every year. \"Zero shade to the kids but do the Harry Potter showrunners know they have 30 minutes to film this franchise before he becomes a full grown adult?\" one user posted on X. Another meanwhile suggested: \"I have this feeling it’s going to be close to the pace of stranger things and they’re going to expect audiences not to notice the kids jump a few years each film.\" Reacting to a clip of McLaughlin in a red carpet interview, another user noticed: \"He already looks entirely different from anything from the trailers.\" All of the children have already been contracted for 'multiple years'. HBO plans to create seven seasons of the story, adapting one book per season across a roughly ten-year long run. But in this case, the scene from the first episode had already been shot at London Zoo. But when returning for some quick re-takes, they realised McL"
     }
    ],
    "embeds": [
@@ -6788,7 +6735,8 @@
      "account": "@copeittogether",
      "name": "maivey in yr shadow"
     }
-   ]
+   ],
+   "updated": "2026-12-29T14:41+00:00"
   },
   {
    "cluster": "hbo-budget-two-billion",
@@ -6822,9 +6770,32 @@
      "stats": null,
      "tier": "ג",
      "excerpt": "HBO's \"Harry Potter\" reboot, reportedly set to cost $2 billion, is dividing viewers. The first season debuted on Christmas Day with restored book details, new scenes and a firmly 1990s setting. Some people are enjoying it, while others find the series a \"joyless slog.\" HBO's television reboot of \"Harry Potter,\" reportedly set to cost $2 billion, is splitting viewers after its first season debuted on Christmas Day. Some people are enjoying the show, while others find it a \"joyless slog.\" The response matters for a franchise whose fans still flock to theme parks and studio tours. The price is huge. A reported $2 billion budget would make the series one of the most expensive shows ever created. That figure covers the sprawling reboot, not just its opening run. The first season, titled \"Harry Potter and the Philosopher's Stone,\" cost about $200 million. In the wizard currency, that is roughly 41 million Galleons. The sum would be enough to pay Dobby's salary as a free elf for nearly 800,000 years. Related analysis: Indore Lawyers Protest ACP, Police Over Alleged Manhandling HBO says the show's real charm lies in its faithful adaptation of author J.K. Rowling's novels. Television's slower pace gives the series time to explore parts of the story. Some of that material was cut from the blockbuster films starring Daniel Radcliffe. The series does more than restore old material. It also adds scenes, gives characters more room and leans heavily into a 1990s setting. The first two HBO episodes follow Harry's miserable life with the Dursleys, his preparation for Hogwarts and his first night at the school. They cover the first 100 or so pages of the book. Reading those pages would also take about two hours. Further reading: Jo Hee-de Impeachment Hearing Opens at Constitutional Court The extra room lets the show reinstate details from the novel. Dumbledore's passion for tenpin bowling returns. Hagrid's clumsy maneuvering on the London Underground, the British capital's subway net"
+    },
+    {
+     "name": "Fox News",
+     "url": "https://www.foxnews.com/outkick-culture/harry-potter-show-pulls-46-8-million-viewers-campaign-undermine-jk-rowling-adaptation-fails",
+     "title": "New 'Harry Potter' show pulls 46.8 million viewers as campaign to undermine J.K. Rowling adaptation fails",
+     "published": "2026-12-29T13:53+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "‘The Big Weekend Show’ co-hosts discuss backlash against HBO Max’s ‘Harry Potter’ series over author J.K. Rowling’s views and a Universal Orlando Resort advertisement seemingly urging fans to let go. \"Harry Potter\" fans showed up in massive numbers for the first two episodes of the series on HBO. HBO released the first two episodes on Christmas of its saga based on the books written by J.K. Rowling. Eight films were also previously made. While many \"Potter\" fans are very happy with the product, there was also a very strange, bitter and simply weird movement to ruin the show before a single episode aired. STAY \"FEARLESS\" ON THE GO! TAKE TOMI LAHREN WITH YOU. DOWNLOAD THE TLIF PODCAST NOW! That included a bizarre op-ed published in the New York Times that attempted to draw parallels to Bill Cosby, R. Kelly and Harvey Weinstein . Yes, that is a very real thing that looks like something you'd expect to see on a satire site. Dominic McLaughlin as Harry Potter. (Photograph by Aidan Monaghan/HBO) I was fairly confident the efforts and movements to ruin \"Harry Potter\" prior to its release were going to fail. Why? Because true fans weren't going to care at all what the woke mob had to say. TRANSGENDER ACTIVISTS TARGET HBO 'HARRY POTTER' SERIES PREMIERE OVER JK ROWLING'S VIEWS People who don't like Rowling can scream into the void all they want, but I've never been convinced it would make a difference. Dominic McLaughlin as Harry Potter in \"Harry Potter and the Philosopher's Stone.\" ((Credit: Aidan Monaghan/HBO)) HBO announced on Monday that the premiere episode of the highly-anticipated series \"drew a record 46.8 million cross-platform viewers worldwide in its first three days of availability, decisively surpassing the network's previous premiere record.\" That number shattered the previous record of 28.8 million for \" House of the Dragon \" and more than doubled the three spot with \"The Last of Us\" scoring 21.6 million viewers. The second episode of \"Harry Potter\" clocked in "
+    },
+    {
+     "name": "National Post",
+     "url": "https://nationalpost.com/opinion/jk-rowlings-detractors-stoop-to-new-lows-with-release-of-hbo-series/",
+     "title": "Geoff Russ: J.K. Rowling’s detractors stoop to new lows with release of HBO series",
+     "published": "2026-12-28T20:20+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "J.K. Rowling is supposedly a controversial figure, and her seven Harry Potter novels are apparently a tainted saga, as are the eight film adaptations that dominated cinemas from 2001 to 2011. Following the release of the final film, Rowling’s views on gender identity became nearly as explosive as her work was beloved, or so many would have us believe. However, there was always an inauthenticity to Rowling’s army of critics. Their comparisons of Rowling to her own fictional villain Voldemort smacked of poorly staged special pleading. Some have gone so far as to mention Rowling’s name in the same breath as sexual predator Harvey Weinstein . There are even guides on how to “ ethically ” watch and read Harry Potter. You could almost smell the desire of the anti-Rowlingites to see HBO’s new television adaptation of Harry Potter fail. To their chagrin, and to the surprise of no normal person, the first two episodes have broken streaming records . The Harry Potter books are timeless classics of English literature that can still inspire superb adaptations. They are the most influential books to come out of Britain since The Lord of the Rings . The magic is all there in the new series, as is the compelling and wonderfully accessible storytelling. HBO has made the most of the privilege of producing the second great screen adaptation of the books. It is another reminder that, in the war between Rowling and her enemies, she will always come out on top. The numbers speak for themselves. More than 600-million copies of Rowling’s books have been sold worldwide. In Britain alone, 2.7-million people tuned in on Christmas Day to watch the first episode of the HBO series, making it the first streaming-only production to reach the top 10 that day. The unqualified, enthusiastic enjoyment of Harry Potter is a perfectly normal impulse, and the attempts by Rowling’s vocal critics to make fans feel guilty have failed miserably. Thwarted by such unwavering devotion, and robbed of the delusio"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "updated": "2026-12-29T14:41+00:00"
   },
   {
    "cluster": "hermione-easter-egg",
@@ -7054,20 +7025,15 @@
    },
    "why": "ביקורת ברשת על עיצוב משפחת דרסלי החדשה בסדרה.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "dursleys-portrayal-backlash",
-    "level": "ידיעה",
-    "sources": [
-     {
-      "source": "LADbible",
-      "link": "https://www.ladbible.com/entertainment/tv/harry-potter-hbo-series-dursley-family-criticism-237519-20261229",
-      "title": "Harry Potter fans point out major problem with new HBO series that makes it so 'flat and dull'",
-      "text": "HBO's reboot of the wizarding franchise has a more realistic take on some of its characters – and not all fans agree with the choice It's been four days since HBO premiered its reboot of the Harry Potter series, and the show's take on the Dursley family has already divided viewers. Bel Powley and Daniel Rigby play Harry's cruel aunt and uncle, taking over the roles from film actors Fiona Shaw and Richard Griffiths, while Amos Kitson has been cast as their son, Dudley (previously played by Harry Melling). Powley and Rigby's take on Petunia and Vernon is completely different to the more theatrical depiction we get from Shaw and Griffiths, a decision which not everyone can agree over. In one review of the first two episodes, which received 46.8 million streams around the world after its Christmas Day premiere, culture critic Liza Libes described the portrayal as ' flat and empty' on X , writing: \"The show’s creators willfully ignore the Dickensian tradition that undergirds the original books.\" Using Vernon and Petunia as the prime example, Libes continues: \"In the book, they’re obnoxious nearly beyond belief... [Whereas] the creators of the new Harry Potter series seem determined to p",
-      "embeds": []
-     }
-    ]
+    "title": "ביקורת מעורבת: גישת HBO לדרדסלים מעוררת דיון בקרב הצופים",
+    "sum": "ארבעה חודשים אחרי עליית סדרת האיתחול של HBO, הגישה החדשה למשפחת דרדסל מעוררת חילוקי דעות בין הצופים. בל פאוולי ודניאל ריגבי מגלמים את פטוניה וורנון בקו שונה מהעיבוד הקולנועי, מה שהוביל לביקורת פומבית מצד מבקרת התרבות ליזה ליבס ברשת X. לדבריה, הדמויות מרגישות שטוחות ואינן משקפות את המסורת המקורית של הספרים.",
+    "ticker": "העיבוד המחודש של HBO לדרדסלים מפצל את דעות הצופים והמבקרים ברשת.",
+    "primary": "https://www.ladbible.com/entertainment/tv/harry-potter-hbo-series-dursley-family-criticism-237519-20261229",
+    "check": "לאמת את מספר הצפיות הגלובליות המדויק ואת הנוסח המלא של הביקורת ברשת X."
    },
+   "_material": null,
    "sources": [
     {
      "name": "LADbible",
@@ -7079,9 +7045,21 @@
      "stats": null,
      "tier": "ב",
      "excerpt": "HBO's reboot of the wizarding franchise has a more realistic take on some of its characters – and not all fans agree with the choice It's been four days since HBO premiered its reboot of the Harry Potter series, and the show's take on the Dursley family has already divided viewers. Bel Powley and Daniel Rigby play Harry's cruel aunt and uncle, taking over the roles from film actors Fiona Shaw and Richard Griffiths, while Amos Kitson has been cast as their son, Dudley (previously played by Harry Melling). Powley and Rigby's take on Petunia and Vernon is completely different to the more theatrical depiction we get from Shaw and Griffiths, a decision which not everyone can agree over. In one review of the first two episodes, which received 46.8 million streams around the world after its Christmas Day premiere, culture critic Liza Libes described the portrayal as ' flat and empty' on X , writing: \"The show’s creators willfully ignore the Dickensian tradition that undergirds the original books.\" Using Vernon and Petunia as the prime example, Libes continues: \"In the book, they’re obnoxious nearly beyond belief... [Whereas] the creators of the new Harry Potter series seem determined to prove that the Dursleys could have been an actual family living in the ’90s—and as a result, we’re presented with much less theatrical versions of the Dursleys.\" She isn't the only person to have commented on the difference, as viewers on social media noted how the HBO Dursleys don't match up to the character descriptions in the book. \"Vernon is a big, beefy man. Where’s big? Where’s beefy? Petunia was bony. Dudley’s lackeys look more like Dudley than Dudley, wrote one Redditor, bemoaning the omission of the iconic 'no post on Sundays' line, while one comment on Facebook bluntly stated: \"Vernon's not fat enough, Petunia's not thin enough, and Dudley looks, acts, and dresses like Mel C of the Spice Girls.\" However, it's worth noting that the critics aren't in the majority on this one, with t"
+    },
+    {
+     "name": "The Mirror",
+     "url": "https://www.mirror.co.uk/tv/tv-news/hbo-harry-potter-fans-just-38019315",
+     "title": "HBO Harry Potter fans are just realising why Aunt Petunia star looks so familiar",
+     "published": "2026-12-29T10:33+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Daniel Rigby and Bel Powley as Vernon and Petunia, Harry Potter's Uncle and Aunt (Image: Aidan Monaghan/HBO) Harry Potter viewers have just uncovered why the new Aunt Petunia looks so familiar. J.K. Rowling's famous story has been revamped for a new generation in HBO's brand-new series , Harry Potter and the Philosopher's Stone. Based on the first book in the beloved series, this eight-part season features a fresh cast stepping into the wizarding world. Dominic McLaughlin stars as Harry, with Alastair Stout as Ron Weasley and Arabella Stanton as Hermione Granger. Meanwhile, Daniel Rigby and Bel Powley play Vernon and Petunia, Harry's Uncle and Aunt. Series one premiered on Christmas Day with two episodes, and the third is scheduled to air next Monday, January 4. Fans are already hooked on the latest version of the young wizard's story , but many were left distracted after recognising Aunt Petunia as Daisy from CBBC teen drama M.I. High. Bel Powley rose to fame as Daisy (far right) in CBBC teen drama M.I. High (Image: BBC) The family drama aired from 2007 to 2014 and followed teenage schoolchildren working as undercover agents for MI9. Powley played young spy Daisy and appeared in the first two seasons of the seven-series drama. Fans gathered online to share their reactions after spotting the CBBC actress, with one posting: \"Am I the only one who screamed realising she's Daisy from M.I. High or...??? No? Just me? Bel Powley, you're an amazing Petunia.\" Someone else said: \"Can't believe Aunt Petunia in the Harry Potter series used to be Daisy in M.I. High,\" while another fan shared: \"I knew she looked familiar, and couldn't believe she was one of the girls in M.I. High! It was a kids spy TV show on CBBC in the UK, and I absolutely loved it when I was young.\" Other M.I. High fans were stunned to see Daisy all grown up, with one saying: \"When it was announced she was playing Petunia, it made me feel so old. Growing up I was just a bit younger than the golden trio. Now I"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "updated": "2026-12-29T14:41+00:00"
   },
   {
    "cluster": "hermione-parents-names",
@@ -7095,20 +7073,15 @@
    },
    "why": "רשת ביטחון: תוספת או שינוי לעומת הספר. חשיפת שמות הורים של הרמיוני כבר פורסמה באתר.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "hermione-parents-names",
-    "level": "כותרת",
-    "sources": [
-     {
-      "source": "LADbible",
-      "link": "https://www.ladbible.com/entertainment/tv/harry-potter-hbo-hermione-parents-names-revealed-585593-20261229",
-      "title": "Hidden detail in Harry Potter HBO series unveils previously unknown detail about Hermione's parents",
-      "text": "The new series also gives us more insight into Hermione's upbringing HBO's reboot of the Harry Potter franchise is making good on its promise of being 'book plus' as we finally have names for Hermione's parents. While Hermione's parents aren't referred to as anything more than 'Mr and Mrs Granger' in JK Rowling's original books , or Wendell and Monica Wilkins if you count the fake identities given to them in the Deathly Hallows , the new TV series has finally given them a name. Played by John Hopkins and Emily Bruni (who you may recognise as Gail from Peep Show ), Hermione's parents are dentists residing in Chipping Norton by the name of Tim and Sarah Granger. The couple's jobs are actually referenced in episode one, with executive producer Mark Mylod telling Entertainment Weekly that dental moulds were placed on their shelves as a nod to fans. \"When McGonagall visits the Grangers to deliver Hermione’s invitation, if you look carefully, there’s a little bookshelf in the back, and there’s a couple of dental moulds in the back there,\" he explained. \"Which I think is just a delightful nod to their profession. That’s just casually in the back of the shot.\" READ MORE: HOW THE ORIGINAL H",
-      "embeds": []
-     }
-    ]
+    "title": "סדרה חדשה של HBO חושפת את השמות הפרטיים של הוריה של הרמיוני",
+    "sum": "הסדרה החדשה של HBO חושפת לראשונה את שמותיהם הפרטיים של הוריה של הרמיוני גריינג'ר כטים ושרה, אותם מגלמים השחקנים ג'ון הופקינס ואמילי ברוני. בספרים המקוריים של ג'יי קיי רולינג הם צוינו רק כמר וגברת גריינג'ר, ולפי דבריו של המפיק הפעיל מארק מילוד, בסדרה שולבו רמזים מקצועיים כמו תבניות שיניים על המדפים בביתם. עבור המעריצים מדובר בתוספת מעניינת המרחיבה את הרקע של הדמויות מהספר הראשון.",
+    "ticker": "הוריו של הרמיוני מקבלים שמות פרטיים ורמזים מקצועיים בסדרת האיתחול של HBO.",
+    "primary": "https://www.ladbible.com/entertainment/tv/harry-potter-hbo-series-dursley-family-criticism-237519-20261229",
+    "check": "לוודא את השמות המלאים של השחקנים ואת פרטי המיקום המדויקים שציין המפיק."
    },
+   "_material": null,
    "sources": [
     {
      "name": "LADbible",
@@ -7123,174 +7096,81 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "voldemort-casting",
+   "found": "2026-12-29T14:41+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "התלבטות על דמותו של וולדמורט הבוגר בהמשך הסדרה והשוואה לרלף פיינס.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "voldemort-casting",
+    "title": "חיפוש פתוח: HBO טרם החליטה מי יגלם את וולדמורט הבוגר",
+    "sum": "הסדרה החדשה של HBO כבר חשפה את ליהוקו של דומיניק מקלוהן בתור הארי פוטר, אך טרם קבעה מי יגלם את וולדמורט הבוגר. הבחירה מגיעה לאחר גילום זכור של רייף פיינס בסרטים המקוריים, אשר הופיע לראשונה בסוף הסרט הרביעי. השאלה מי יירש את התפקיד נותרה פתוחה בזמן שהצופים ממשיכים לעקוב אחרי שני הפרקים הראשונים של הסדרה.",
+    "ticker": "מי יחליף את רייף פיינס? HBO טרם הכריזה על הליהוק לוולדמורט הבוגר.",
+    "primary": "https://miscelana.com/2026/12/29/harry-potter-who-is-voldemort-and-who-will-play-him/",
+    "check": "לבדוק אם פורסמה הודעה רשמית מטעם HBO לגבי ליהוק האנטגוניסט הבוגר."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "MiscelAna",
+     "url": "https://miscelana.com/2026/12/29/harry-potter-who-is-voldemort-and-who-will-play-him/",
+     "title": "Harry Potter: Who Is Voldemort and Who Will Play Him?",
+     "published": "2026-12-29T14:05+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "A hero is only truly great when he has a villain worthy of him. And although what I was most curious about before HBO’s Harry Potter series premiered was how the new cast of children would deal with the shadow of the films’ protagonists, there is one actor who, I confess, seems particularly difficult to replace. And he only really entered the story at the end of the fourth film: Ralph Fiennes. I adore Ralph Fiennes. He is one of those actors who fascinate me precisely because of their ability to move from a character as romantic as the one in The English Patient to the horror of Schindler’s List , from the comedy of The Grand Budapest Hotel to the extraordinary restraint of Conclave . But even knowing it was Ralph beneath that Voldemort costume, with that disfigured face and that voice, I was afraid of him. And that, to me, is the greatest compliment one can pay the actor in the role. HBO has already found its Harry in the delightful Dominic McLaughlin and, judging by the first two episodes, has made a spectacular choice. But it still has to decide who will play the adult version of his greatest adversary. Before speculating about who might succeed Ralph Fiennes — something I confess I’ve been doing since the series was announced — it is worth remembering who Voldemort is and what, exactly, his problem with Harry Potter is. Because Voldemort is responsible for turning a boy he didn’t even know into his greatest adversary. Warning: spoilers for all seven Harry Potter books and the films. Voldemort was born Tom Marvolo Riddle, the son of Merope Gaunt, a witch descended from Salazar Slytherin, and Tom Riddle, a Muggle. His mother died shortly after giving birth and Tom grew up in an orphanage. There is a particularly cruel irony in a half-blood building a movement that advocates the supremacy of pure-blood wizards. The ideologues of supposed blood purity need not be consistent with their own ideology. For Tom, rejecting his paternal origins and inventing a new identity"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "fat-lady-casting",
+   "found": "2026-12-29T14:41+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "ליהוק חדש ונחשף לצוות השחקנים של הוגוורטס הכולל את דמות הגברת השמנה ורוחות נוספות.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "fat-lady-casting",
+    "title": "לורה סמית' תגלם את האימון השמנה בסדרה של HBO",
+    "sum": "לפי דיווח ב-MEAWW, השחקנית והקומיקאית לורה סמית' תגלם את דמותה של האישה השמנה ששומרת על מגדל סלית'רין בסדרה של HBO. הידיעה חשפה גם שדיוויד תרפול ידבב את מצנפת המיון, בזמן שליאו ביל, אנדרו ברוק ודניאל פيرן יגלמו את ניק כמעט-ראש-הקשל, הברון המדמם והנזיר השמן. הליהוק חשוב למעריצים משום שהדמות שומרת על הכניסה למגדל ודורשת ממוגלגים ותלמידים סיסמה. סמית' מוכרת מתפקידה בסדרה \"אייל קטן\" של נטפליקס.",
+    "ticker": "לורה סמית' תגלם את האימון השמנה ודיוויד תרפול ידבב את מצנפת המיון",
+    "primary": "https://meaww.com/who-plays-the-fat-lady-in-harry-potter-laura-smyth-season-1-hbo-cast-gryffindor-tower-password-baby-reindeer-dominic-mclaughlin-arabella-stanton",
+    "check": "לאמת את חלוקת תפקידי הרוחות ושמות השחקנים בעברית מול הודעה רשמית של HBO"
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "MEAWW",
+     "url": "https://meaww.com/who-plays-the-fat-lady-in-harry-potter-laura-smyth-season-1-hbo-cast-gryffindor-tower-password-baby-reindeer-dominic-mclaughlin-arabella-stanton",
+     "title": "Who plays the Fat Lady in HBO’s ‘Harry Potter’? Meet the ‘Baby Reindeer’ actress behind the portrait",
+     "published": "2026-12-29T02:21+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Gryffindor students will have a familiar face guarding their common room in HBO's ‘Harry Potter’ series . The Fat Lady, the portrait that asks students for a password before allowing them into Gryffindor Tower, is played by Laura Smyth. The actress, known for her work in ‘ Baby Reindeer ’, is among the latest additions to the show's growing cast. The casting announcement also revealed the actors taking on some of Hogwarts' most recognizable ghost characters. David Threlfall voices the Sorting Hat, while Leo Bill, Andrew Brooke, and Daniel Fearn play Nearly Headless Nick, the Bloody Baron, and the Fat Friar, respectively. Laura Smyth is a British actress and comedian who appeared in Netflix 's ‘Baby Reindeer’. She is now stepping into the ‘ Harry Potter’ universe as one of the castle's memorable portrait characters. The Fat Lady may not be a Hogwarts teacher or a member of the Order of the Phoenix, but she has an important job. Her portrait guards the entrance to Gryffindor Tower and only allows students inside when they provide the correct password. She also has quite a personality. The Fat Lady is known for getting annoyed when students disturb her sleep or return to the common room late at night. She enjoys spending time with her portrait friend Violet, and the two are particularly fond of wine. The character appears throughout the original book series, with one of her most memorable moments coming in ‘Harry Potter and the Prisoner of Azkaban’. After Sirius Black attacks her portrait, the Fat Lady flees from her usual spot, leaving Hogwarts without its regular Gryffindor guardian. Sir Cadogan temporarily takes over before she eventually returns. Her portrait also provides some lighter moments throughout Harry's years at Hogwarts, particularly when she refuses to let students enter because they have forgotten the password. The series has already assembled a talented cast. Dominic McLaughlin plays Harry Potter, while Arabella Stanton stars as Hermione Granger, and A"
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "Sunrise on the Reaping Ending Explained: Movie vs. Book",
-   "source": "Digital Boom",
-   "why": "עוסק במשחקי הרעב ולא בסדרת הארי פוטר של HBO."
-  },
-  {
-   "title": "HBO’s Harry Potter reveals deeper emotions behind Aunt Petunia",
-   "source": "Daily Times",
-   "why": "ההסבר של פרנצ'סקה גרדינר על סצנת התספורת והרקע של דודה פטוניה כבר מופיע באתר."
-  },
-  {
-   "title": "'They're so young!': New Harry Potter trailer gives fans a first glimpse of the boy wizard's parents",
-   "source": "Daily Mail",
-   "why": "הטריילר המציג את ההורים של הארי כבר דווח ומופיע ברשימת הכותרות באתר."
-  },
-  {
-   "title": "HBO's 'Harry Potter' Season 1 complete 8-episode schedule",
-   "source": "Dot Esports",
-   "why": "לוח השידורים המלא של עונה 1 כבר פורסם ואין כאן מידע חדש."
-  },
-  {
-   "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
-   "source": "BBC",
-   "why": "נתוני הצפייה הרשמיים כבר מככבים בכל אתרי החדשות ומופיעים באתר."
-  },
-  {
-   "title": "Who Plays Harry Potter in the HBO Series? Dominic McLaughlin",
-   "source": "Digital Boom",
-   "why": "פרטים על השחקן דומיניק מקלוקלין ופרויקטים קודמים כבר דווחו בהרחבה."
-  },
-  {
-   "title": "Who Plays Hermione in HBO’s Harry Potter? Arabella Stanton",
-   "source": "Digital Boom",
-   "why": "פרטים על ערבלה סטנטון ותפקידה כהרמיוני כבר כוסו באתר."
-  },
-  {
-   "title": "New HBO Harry Potter series smashes record with 46.8 million viewers in three days",
-   "source": "NewsBreak: Local News & Alerts",
-   "why": "עוד ידיעה ממוחזרת על נתוני הצפייה של 46.8 מיליון."
-  },
-  {
-   "title": "New Harry Potter series sets HBO premiere record with 46.8 million viewers in three days",
-   "source": "mediasat.info",
-   "why": "סיכום נוסף של נתוני הבכורה שפורסמו כבר בהרחבה."
-  },
-  {
-   "title": "New Harry Potter series sets massive HBO viewership record",
-   "source": "UkrMedia News",
-   "why": "דיווח חוזר על שיא הצפיות של HBO."
-  },
-  {
-   "title": "Who Plays Ron in HBO’s Harry Potter? Meet Alastair Stout",
-   "source": "Digital Boom",
-   "why": "המכתב של רופרט גרינט לאליסטר סטאוט וההשוואות כבר מופיעים באתר."
-  },
-  {
-   "title": "HBO's Harry Potter TV Debut Draws 46.8M Viewers",
-   "source": "Briefs Finance",
-   "why": "ציטוטים של קייסי בלויס ונתוני הבכורה שכבר דווחו."
-  },
-  {
-   "title": "Harry Potter TV viewers mourn actor's confirmed recasting despite 'super impressive' performance",
-   "source": "GAMINGbible",
-   "why": "העובדה שדמות כלשהי תוחלף בעונה 2 כבר דווחה בהקשרים שונים באתר."
-  },
-  {
-   "title": "'Harry Potter' TV Series Shatters 'House of the Dragon' HBO Viewership Record",
-   "source": "Complex",
-   "why": "עוד כתבה על שבירת השיא של בית הדרקון."
-  },
-  {
-   "title": "Harry Potter Series Premiere Shatters HBO Viewership Records",
-   "source": "Showbiz Junkies",
-   "why": "נתוני רייטינג וציון ברוטן טומייטוס שכבר קיימים באתר."
-  },
-  {
-   "title": "Harry Potter Scores Biggest HBO Premiere Ever With 46.8 Million Viewers",
-   "source": "Cosmic Book News",
-   "why": "ציוצים ונתונים על שיא הצפיות שכבר פורסמו."
-  },
-  {
-   "title": "Series Premiere of HBO’s ‘Harry Potter and the Philosopher’s Stone’ Shatters Records",
-   "source": "Media Play News",
-   "why": "ידיעת כותרת ריקה על שיאי הבכורה."
-  },
-  {
-   "title": "Harry Potter tops House Of The Dragon with record-breaking HBO series debut",
-   "source": "London Evening Standard",
-   "why": "סיכום נתוני הצפייה הגלובליים שכבר דווחו."
-  },
-  {
-   "title": "Harry Potter TV series viewing figures break record as fans 'already hooked'",
-   "source": "Daily Express",
-   "why": "התייחסות כללית לנתוני הצפייה מבלי לחדש דבר."
-  },
-  {
-   "title": "HBO’s ‘Harry Potter’ Pulls In 46.8 Million Viewers in Just Three Days",
-   "source": "Yahoo",
-   "why": "ציטוטים נוספים של קייסי בלויס על נתוני הבכורה."
-  },
-  {
-   "title": "You’re Breaking Records, Harry",
-   "source": "Vulture",
-   "why": "סקירת נתוני הצפייה והשיאים שנקבעו בסוף השבוע."
-  },
-  {
-   "title": "Kit Harington in HBO’s Harry Potter: Who He Plays and When",
-   "source": "Digital Boom",
-   "why": "פרטים על ליהוקו של קיט הרינגטון ללוקהארט בעונה 2 כבר מופיעים באתר."
-  },
-  {
-   "title": "‘Harry Potter’ Gets Congratulations From Skydance Co-CEO David Ellison",
-   "source": "Deadline",
-   "why": "ברכות של מנכ\"ל סקיידאנס על נתוני הצפייה שכבר דווחו."
-  },
-  {
-   "title": "The Harry Potter series controversy explained: from JK Rowling backlash to cast threats",
-   "source": "AOL.co.uk",
-   "why": "סקירה כללית של המחלוקות סביב הסדרה שאינה מחדשת דבר."
-  },
-  {
-   "title": "Harry Potter's mystery Voldemort actor finally revealed – but there's a twist",
-   "source": "The Mirror",
-   "why": "זהותו של אשלי באגלי כוולדמורט בפרק הראשון כבר פורסמה ומופיעה באתר."
-  },
-  {
-   "title": "Paapa Essiedu Dropped a Major Update About ‘Harry Potter’ Season 2’s Filming Status",
-   "source": "ELLE",
-   "why": "עדכונים על סטטוס ההפקה של עונה 2 והחידוש כבר ידועים ופורסמו."
-  },
-  {
-   "title": "Harry Potter HBO Series Is 'Already Better Than the Movies', Says One Fan on Reddit After Two Episodes",
-   "source": "International Business Times UK",
-   "why": "תגובות מעריצים ברדיט על ההשוואה לסרטים כבר סוקרו בהרחבה."
-  },
-  {
-   "title": "7 ‘Harry Potter’ Remake Actors Who Are Already as Good as the Original Cast in Just 2 Episodes",
-   "source": "MovieWeb",
-   "why": "השוואות בין השחקנים החדשים למקור לאחר שני פרקים כבר פורסמו."
-  },
-  {
-   "title": "Kit Harington joins Harry Potter series as Gilderoy Lockhart: Why his casting is generating buzz",
-   "source": "The Statesman",
-   "why": "צירופו של קיט הרינגטון לגלם את לוקהארט כבר דווח במספר כתובות."
-  },
-  {
-   "title": "Harry Potter’s New Lucius Malfoy Casting Gets Verdict From Original Movie Star",
-   "source": "ScreenRant",
-   "why": "תגובתו של ג'ייסון אייזקס על הליהוק של ג'וני פלין ללוציוס מאלפוי כבר מופיעה באתר."
-  },
-  {
-   "title": "Harry Potter fans push back as J.K. Rowling's ‘This time, we did it right' remark about HBO remake sparks online debate: ‘What an insult to the memory of Alan Rickman'",
-   "source": "Yahoo Lifestyle Canada",
-   "why": "האמירה של רולינג 'הפעם עשינו את זה נכון' והביקורת עליה כבר דווחו בהרחבה."
-  },
-  {
-   "title": "Harry Potter Breaks Records With 46.8 Million Viewers In Three Days",
-   "source": "TellyMix",
-   "why": "סיכום נוסף של נתוני הצפייה ועליות הצפיות בסרטים המקוריים."
-  },
-  {
-   "title": "J.K. Rowling has defended Paapa Essiedu’s casting as Professor Severus Snape in HBO’s new Harry Potter series following criticism from some fans over the character’s appearance. The author praised the 36-year-old actor’s perfor...",
-   "source": "NewsBreak: Local News & Alerts",
-   "why": "ההגנה של רולינג על הליהוק של פאפה אסידו לסנייפ כבר דווחה באתר."
-  },
   {
    "title": "Harry Potter and the Philosopher's Stone episode 1 recap: The lightning bolt scar",
    "source": "Show Snob",
@@ -7425,8 +7305,173 @@
    "title": "Harry Potter fans say 'superb' child stars of HBO reboot",
    "source": "Daily Mail",
    "why": "שבחים כלליים לשחקנים הצעירים שכבר צוינו בכתובים."
+  },
+  {
+   "title": "'Harry Potter' returns to Hogwarts, rewrites HBO ratings history",
+   "source": "Türkiye Today",
+   "why": "נתוני צפייה רשמיים של 46.8 מיליון שכבר דווחו בהרחבה באתר."
+  },
+  {
+   "title": "Harry Potter’s HBO viewing figures revealed after Christmas debut",
+   "source": "The Independent",
+   "why": "כתבה ריקה שלא טעונה במידע חדש."
+  },
+  {
+   "title": "New Harry Potter series weaves record ratings magic for HBO",
+   "source": "CTV News",
+   "why": "כותרת בלבד ללא טקסט או נתונים חדשים."
+  },
+  {
+   "title": "Kit Harington addresses JK Rowling controversy ahead of HBO Harry Potter appearance",
+   "source": "UNILAD",
+   "why": "התייחסות של קיט הארינגטון למחלוקת רולינג שכבר דווחה בדסק."
+  },
+  {
+   "title": "‘Harry Potter’ HBO Series Hits Record 46M Viewers in Three Days",
+   "source": "Brandsynario",
+   "why": "נתוני צפייה רשמיים חוזרים שכבר פורסמו בהרחבה."
+  },
+  {
+   "title": "Harington addresses Rowling backlash over HBO 'Harry Potter' casting",
+   "source": "NewsBytes",
+   "why": "דיווח חוזר על תגובת קיט הארינגטון."
+  },
+  {
+   "title": "Harry Potter And The Philosopher's Stone Audience Score Revealed As Kit Harington Talks J.K. Rowling Backlash",
+   "source": "ComicBookMovie.com",
+   "why": "מידע שכבר קיים בדסק בנוגע לציוני הקהל ותגובות הארינגטון."
+  },
+  {
+   "title": "HBO's 'Harry Potter' Series Uses Hedwig's Theme to Connect Old and New Music",
+   "source": "AOL.com",
+   "why": "ראיון הבמאי על שילוב נעימת הדוויג והמוזיקה החדשה של הנס צימר כבר מופיע באתר."
+  },
+  {
+   "title": "Harry Potter Breaks HBO's Premiere Record With 46.8 Million Viewers Worldwide",
+   "source": "ComicBookMovie.com",
+   "why": "שיא הבכורה של HBO כבר דווח."
+  },
+  {
+   "title": "\"Harry Potter and the Sorcerer's Stone\" Draws 2.7 Million Viewers on Opening Day",
+   "source": "SBS 뉴스",
+   "why": "נתוני צפייה בחו״ל שאינם רלוונטיים ישירות לסיקור המרכזי."
+  },
+  {
+   "title": "Harry Potter And The Philosopher's Stone's Audience Score Revealed; Kit Harington On J.K. Rowling Controversy",
+   "source": "SFFGazette.com",
+   "why": "דיווח כפול על ציוני הקהל ותגובת הארינגטון."
+  },
+  {
+   "title": "Some Called HBO’s Harry Potter “Unnecessary.” Then 46.8 Million People Watched",
+   "source": "Fortress of Solitude",
+   "why": "נתוני צפייה של HBO שכבר דווחו בהרחבה."
+  },
+  {
+   "title": "Harry Potter star Kit Harington breaks silence on JK Rowling trans row",
+   "source": "London Evening Standard",
+   "why": "ראיון נוסף של קיט הארינגטון שכבר טופל בדסק."
+  },
+  {
+   "title": "Kit Harington weighs in on JK Rowling controversy ahead of new Harry Potter role",
+   "source": "The Independent",
+   "why": "עוד מאמר על עמדתו של קיט הארינגטון ולמה נבחר לתפקיד."
+  },
+  {
+   "title": "JK Rowling takes swipe at original Harry Potter films while celebrating new series",
+   "source": "The Independent",
+   "why": "ההתעסקות באמירה של רולינג על הסרטים המקוריים כבר טופלה בדסק."
+  },
+  {
+   "title": "Who is Dominic McLaughlin? Harry Potter actor wowing audiences in new HBO series",
+   "source": "London Evening Standard",
+   "why": "סיכום חדשותי כללי שכבר דווח ברובו."
+  },
+  {
+   "title": "Kit Harington's past comments about Harry Potter resurface as he dodges J.K. Rowling questions",
+   "source": "The Tab",
+   "why": "חזרה על תגובות קיט הארינגטון ודעתו על הנושא."
+  },
+  {
+   "title": "Harry Potter filming locations revealed: Here’s where the new HBO series was filmed",
+   "source": "The Sun",
+   "why": "אתרי הצילום של הסדרה כבר פורטו ופורסמו באתר."
+  },
+  {
+   "title": "Kit Harington on J.K. Rowling: Harry Potter series’ new Gilderoy Lockhart says the trans debate needs nuance",
+   "source": "Flicker Magazine",
+   "why": "עוד כתבה על הראיון של קיט הארינגטון."
+  },
+  {
+   "title": "J.K. Rowling's Net Worth in 2026: How Much Has 'Harry Potter' Earned Her?",
+   "source": "Tempo.co English",
+   "why": "כתבה על ההון של ג'יי קאי רולינג ללא קשר ישיר לעלילת הסדרה או לעולם הקוסמים."
+  },
+  {
+   "title": "Clint Eastwood and J.K. Rowling: How and when to tap out on pop culture legends who disappoint",
+   "source": "Substack",
+   "why": "מאמר דעה כללי על תרבות פופולרית שאינו ידיעה חדשותית."
+  },
+  {
+   "title": "J.K. Rowling Faces Backlash After 'Harry Potter' Reboot Comments: \"This Time, We Did It Right\"",
+   "source": "MovieWeb",
+   "why": "תגובת הקהל והביקורת על דבריה של רולינג על הסרטים כבר טופלו."
+  },
+  {
+   "title": "New \"Harry Potter\" Breaks HBO Viewership Record: 46.8 Million Viewers in Three Days",
+   "source": "Mezha",
+   "why": "נתוני צפייה שכבר דווחו במלואם."
+  },
+  {
+   "title": "Kit Harington backs Harry Potter reboot and calls for nuance on Rowling controversy",
+   "source": "dukagjini.com",
+   "why": "ראיון נוסף של קיט הארינגטון."
+  },
+  {
+   "title": "Kit Harington Responds to J.K. Rowling Controversy Ahead of Harry Potter Role",
+   "source": "Comic Book Resources",
+   "why": "דיווח נוסף על הצטרפותו של הארינגטון והראיון שנתן."
+  },
+  {
+   "title": "Harry Potter Is HBO's Biggest Series Premiere Ever",
+   "source": "Socialite Life",
+   "why": "נתוני הבכורה של HBO שכבר פורסמו בהרחבה."
+  },
+  {
+   "title": "Harry Potter becomes HBO’s biggest premiere at 46.8 mn views; more than twice of HOTD",
+   "source": "The Indian Express",
+   "why": "נתוני צפייה בהודו המבוססים על נתוני HBO הכלליים."
+  },
+  {
+   "title": "J.K. Rowling’s latest tweetstorm stirs up even more ‘Harry Potter’ controversy (Video)",
+   "source": "Page Six",
+   "why": "וידאו ודיון על הציוצים של רולינג שכבר טופלו בדסק."
+  },
+  {
+   "title": "David Ellison hails record-breaking ‘Harry Potter’ series premiere, praises J K Rowling’s imagination",
+   "source": "ANI News",
+   "why": "תגובת מנכ״ל Skydance על ההצלחה."
+  },
+  {
+   "title": "David Ellison praises 'enduring magic' of Harry Potter as reboot breaks HBO viewing record, Entertainment News",
+   "source": "AsiaOne.com",
+   "why": "דבריו של דייוויד אליסון על ההצלחה ונתוני הצפייה."
+  },
+  {
+   "title": "J.K. Rowling Loves the Change HBO Made to Snape’s First ‘Harry Potter’ Scene",
+   "source": "AOL.co.uk",
+   "why": "תגובת רולינג לשינוי בסצנה של סנייפ (איחור לארוחה) שכבר פורסמה."
+  },
+  {
+   "title": "A record 4.68 crore viewers watched HBO’s new ‘Harry Potter’ series",
+   "source": "ThePrint",
+   "why": "נתוני צפייה חוזרים."
+  },
+  {
+   "title": "\"Harry Potter\" Reboot Debuts to 46.8 Million Viewers, Smashing HBO's Record and Driving Historic HBO Max Sign-Ups",
+   "source": "玩具人 TOY PEOPLE",
+   "why": "דיווח נוסף על שיא הצפייה של הסדרה."
   }
  ],
- "updated": "2026-12-29T13:55+00:00",
+ "updated": "2026-12-29T14:41+00:00",
  "raw": []
 }
