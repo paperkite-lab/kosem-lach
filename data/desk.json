@@ -4969,7 +4969,7 @@
   {
    "cluster": "kit-harington-lockhart",
    "found": "2026-12-28T22:56+00:00",
-   "status": "used",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5016,7 +5016,7 @@
      "name": "Tom Zohar"
     }
    ],
-   "note": "ממתין לאישור (נשלח 29.12, 06:00)",
+   "note": "לא אושר על ידי איתמר (29.12); לא לפרסם",
    "opened": "excerpt"
   },
   {
