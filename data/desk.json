@@ -6095,7 +6095,7 @@
   {
    "cluster": "tv-review-premiere",
    "found": "2026-12-29T04:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6132,7 +6132,9 @@
      "url": "https://www.youtube-nocookie.com/embed/eJwbyHAHJjk",
      "text": ""
     }
-   ]
+   ],
+   "opened": "excerpt",
+   "note": "ביקורת מעריץ בדרגה ג, אין חדש"
   },
   {
    "cluster": "ep2-recap",
@@ -6209,7 +6211,7 @@
   {
    "cluster": "year-in-review",
    "found": "2026-12-29T04:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6240,12 +6242,14 @@
      "excerpt": "The entertainment industry is closing 2026 with renewed evidence that audiences will turn out for major events, whether in a cinema, at a concert or through a television premiere. The North American box office has exceeded $10 billion for the first time since 2019, a Michael Jackson biographical film has crossed $1 billion worldwide, and the new Harry Potter adaptation has delivered a record opening audience for HBO. The individual achievements do not tell identical stories. Ticket sales, live concert gross and television viewing figures measure different aspects of the audience's relationship with entertainment. Considered together, however, they illustrate the importance of events that give people a particular reason to make time for a production. With three days remaining in the calendar year, these are five developments that offer an especially useful perspective on the industry heading into 2027. The domestic box office reached its $10 billion milestone before Christmas, and the holiday weekend helped move the estimated annual total above $10.4 billion, according to the Associated Press. Avengers: Doomsday has been a prominent part of that late-year result. The Marvel movie brought in an estimated $118 million in its second North American weekend, while a variety of newly released and continuing films provided alternatives for people looking to see something different. The recovery should not be described as a complete return to the economics of 2019. Ticket prices, the scale of individual releases and the performance of local theaters can all affect the overall picture. Nevertheless, the higher domestic gross demonstrates that the theatrical format retains considerable commercial value. For 2027, the test is whether a wider range of movies can attract enough audiences to support that momentum beyond periods dominated by the biggest franchise releases. Michael, the film starring Jaafar Jackson as Michael Jackson, crossed the billion-dollar worldwide mark in Jul"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "סיכום שנה כללי"
   },
   {
    "cluster": "rotten-tomatoes-reviews",
    "found": "2026-12-29T04:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6287,12 +6291,14 @@
      "url": "https://www.youtube-nocookie.com/embed/Bm9qmBtg-PA",
      "text": ""
     }
-   ]
+   ],
+   "opened": "excerpt",
+   "note": "לקט ציטוטים מביקורות; הביקורות והציון כבר נאספים באתר"
   },
   {
    "cluster": "usa-today-boycott",
    "found": "2026-12-29T04:55+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6323,12 +6329,14 @@
      "excerpt": "At USA Today , we get an example of the common inability of many entertainment writers to avoid political commentary in their work. This one is of particular note, as Kelly Lawler has declared she will not do her job and review HBO’s new Harry Potter and the Philosopher’s Stone series. This does not stop her from delivering her political commentary, however. Instead of covering the series, Lawler delivered a 1,500-word screed about what a bad person author and Harry Potter creator J.K. Rowling is, and why this justifies her inability to do her job. As you may have guessed, this all concerns trans issues, which Lawler describes as Rowling’s “anti-trans views.” You can also infer that the non-reviewer gets things about the author incorrect in her lecture. As USA Today gives a subheader that tells us that “ Rowling uses her ‘Harry Potter’ money to fund activism targeting trans people,” you get the sense of imbalanced thinking on the matter. To celebrate the show and the “Potter” phenomenon is to bolster the author’s active work to fund legislation and law suits(sic) that harm transgender people in the U.K. and all over the world. To watch “Harry Potter” is to admit that nostalgia is more important than real people’s lives. This is the typical approach of the trans activists. What Rowling supports is integrity for women’s issues. She has routinely stated she harbors no animosity for transgender individuals, but maintains there is a distinction for female activities and realms where biological males should not be included. Lawler adheres to the accepted activist stance that Rowling is attacking trans people by disagreeing with their agenda of inclusion into female realms. The absentee critic cites GLAAD opposing the author and then states Rowling’s social media displays “ hate oozing from nearly every post she makes .” Lawler justifies her boycott of the new series because she cannot support something that is hurting others. The series is doing no such thing, of course, "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "מבקרת טלוויזיה אמריקאית לא תצפה בסדרה בגלל רולינג, ובעלת טור ענתה לה: \"תיהנו\"",
+   "note": "אותה עובדה כבר באתר"
   },
   {
    "cluster": "viewership-records",
    "found": "2026-12-29T04:55+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6491,12 +6499,14 @@
      "account": "@davidellison",
      "name": "David Ellison"
     }
-   ]
+   ],
+   "same_as": "HBO הודיעה: 46.8 מיליון צופים בעולם בשלושת הימים הראשונים של הארי פוטר, שיא לבכורה של סדרה בחברה",
+   "note": "אותה עובדה כבר באתר"
   },
   {
    "cluster": "cast-comparison",
    "found": "2026-12-29T04:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6527,12 +6537,14 @@
      "excerpt": "HBO’s Harry Potter and the Philosopher’s Stone is finally giving fans of the franchise what they want: several book-accurate depictions of their favorite characters, come to life. In the new series, young star Dominic McLaughlin takes center stage as the titular wizard. His resemblance to Daniel Radcliffe is striking, but he’s not the only cast member who’s getting rave reviews for embodying his movie counterpart. Twenty-five years after the original film, here’s how each member of the Harry Potter and the Philosopher’s Stone cast stacks up against the cast of Harry Potter and the Sorcerer’s Stone . Dominic McLaughlin stars as Harry Potter, also known as The Boy Who Lived, in the new HBO series. While he bears a striking resemblance to Daniel Radcliffe, who initially starred as the titular character in the movie series, McLaughlin had extra work to do to perfect Potter’s accent in the series. “I did a few dialect sessions,” the Scottish actor shared in an interview with Rotten Tomatoes . “It seemed to come fairly naturally, especially over the year of filming it, it got easier and felt more normal to do.” Alistair Stout steps into Ron Weasley’s shoes in the television adaptation, and he already has Rupert Grint’s blessing. Ahead of filming, Stout revealed that Grint reached out to wish him good luck. “[He] sent me an email as I started just to say ‘You’re Ron Weasley, just enjoy that fact and have loads of fun doing it,’” Stout shared in an interview with Entertainment Tonight . Arabella Stanton will offer a new take on Hermione Granger in the series, but she’ll always hold Emma Watson’s version of the character in high regard. “I’ve always looked up to her, and she’s been such an icon to me as I grew up because I was a big Harry Potte r fan,” she said in an Entertainment Tonight interview. “I read all the books and watched all the films, so I hope we can have a chat in the future.” Before Harry enters the Wizarding World, he’s stuck with his muggle relatives, who g"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "השוואת תמונות, אין חדש"
   },
   {
    "cluster": "book-improvements",
    "found": "2026-12-29T04:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6575,12 +6587,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-29T08:40+00:00"
+   "updated": "2026-12-29T08:40+00:00",
+   "opened": "excerpt",
+   "note": "מאמר דעה של ScreenRant ורשימת הבדלים; אין עובדה חדשה מהיוצרים"
   },
   {
    "cluster": "fans-reaction",
    "found": "2026-12-29T04:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6611,7 +6625,9 @@
      "excerpt": "‘The Big Weekend Show’ co-hosts discuss backlash against HBO Max’s ‘Harry Potter’ series over author J.K. Rowling’s views and a Universal Orlando Resort advertisement seemingly urging fans to let go. It appears the vast majority of \"Harry Potter\" fans are very happy with the new TV series . HBO released the first two episodes of its \"Harry Potter\" series on Christmas, and fans were able to finally dig in after years of hype. There was a lot of debate going into the season one premiere (every season is expected to cover a single book) about if the show would meet expectations. Some discussions were hyper-focused on if the series was even necessary to begin with. NEW 'HARRY POTTER' SHOW POSTER GOES VIRAL AS FANS REACT TO UPCOMING SERIES BASED ON JK ROWLING'S BOOKS Well, fans are finally weighing in after getting two episodes to digest. Dominic McLaughlin as Harry Potter in \"Harry Potter and the Philosopher's Stone.\" ((Credit: Aidan Monaghan/HBO)) First off, I watched both of the two episodes that are out, and as a huge \"Harry Potter\" fan, I thoroughly enjoyed it. HBO'S 'HARRY POTTER' SERIES DIRECTOR SHARES PLANS FOR TRIWIZARD TOURNAMENT AND SEASON TWO TIMELINE It feels way more in-depth than the movies. The actor who plays Harry – Dominic McLaughlin – is also outstanding in the lead role. There's also a creative decision to make Harry a bit tougher, which I find to be a positive. Is it perfect? No. Is it definitely off to a hot start? Without a doubt. Dominic McLaughlin as Harry Potter in \"Harry Potter and the Philosopher's Stone.\" (Photograph by Aidan Monaghan/HBO) There are also plenty of reactions floating around on social media with fans offering plenty of opinions on HBO's \"Harry Potter\" saga . Author J.K. Rowling , who wrote the series, also offered plenty of praise of her own on X. Also, without spoiling anything, I can say the opening of the series is an absolute gem that fans of the book will love. It sets the absolute perfect tone for everything that follows"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "לקט תגובות גולשים, מקור ג"
   },
   {
    "cluster": "opening-scene-release",
@@ -6700,7 +6716,7 @@
   {
    "cluster": "magical-details",
    "found": "2026-12-29T04:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6731,7 +6747,9 @@
      "excerpt": "DOMINIC McLaughlin takes on the iconic role of Harry Potter, introducing the beloved young wizard to another generation. There is a certain kind of excitement that only a Harry Potter fan can understand. It is the feeling of seeing something you have imagined for years finally come to life — the little details you remember from the pages, the moments you replayed in your head and the world that became part of your own childhood. HBO’s new Harry Potter series understands that. From the very first episode, fans were quick to spot the details that felt like they were lifted straight from the books: the cat reading a map, owls flying in daylight, Dumbledore offering Professor McGonagall a sherbet lemon, Harry’s hair magically growing back overnight, the hotel stay before the journey to the hut and even the early glimpse of The Burrow with its chickens. These are reminders of why the wizarding world felt so special in the first place. THE ordinary world of the Dursleys offers a glimpse of the life Harry leaves behind before discovering his place in the wizarding world. The pressure surrounding this series is undeniable. The books and movies are deeply embedded in the memories of millions of fans who grew up waiting for the next adventure of Harry, Ron and Hermione. Every scene of the new series comes with expectations, comparisons and the question of whether a new adaptation can capture the same sense of wonder we have grown to love. But perhaps the biggest opportunity of a television series is that it does not have to simply repeat what fans already know. With more time to explore the story, HBO’s adaptation can finally give other characters more room to shine. Seeing Hogwarts beyond Harry’s eyes — especially through Hermione and Ron’s perspectives — opens the possibility of discovering familiar moments in a completely different way. THE Malfoy family brings another familiar presence back into the magical world. As a fan who first fell in love with the books, there is s"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "טור דעה, אין חדש"
   },
   {
    "cluster": "book-loyalty",
@@ -6803,12 +6821,13 @@
      "excerpt": "Having seen Dominic McLaughlin and Alastair Stout on Jimmy Fallon's couch, I'm convinced HBO sent their little brothers to play Harry and Ron in the first episode of Harry Potter. And we're only one Christmas into a ten-year project. HBO plans to adapt all seven Harry Potter books. It's renewed the series through season two, Chamber of Secrets , which was already filming when season one premiered. Whether we'll be done at seven seasons is another question. Variety asked HBO chief Casey Bloys how much screen time each book gets. \"It really depends on what the producers feel the book needs. I'm leaving that wide open too. If they think it's six episodes, if they think it's 10 episodes, if they want to split something in two and we think it makes sense, we're open to all of it. It's really, what is the best way to tell the story?\" Warner Bros. got eight movies out of those seven books. At least the two halves of Deathly Hallows came out eight months apart. Imagine ending a season on Voldemort robbing Dumbledore's grave and having until the summer after next to think about it. Over the summer, McLaughlin went back to London Zoo for a few extra shots of Harry's trip to the reptile house in episode one. In the months since he'd filmed the scene, he'd grown enough that the new shots wouldn't match. According to Variety , the crew had to redo the whole scene. The original movies had a wonderfully specific contingency plan for their own little actors. Warner Bros. kept a dentist on standby to make a replacement whenever a child lost a baby tooth midway through filming. I'd love to know what the equivalent procedure is for two inches of shin. As for Harry and Ron looking ready for Prisoner of Azkaban on the publicity tour, the cameras met the boys in July 2025. We met them on Christmas Day 2026. There's nearly a year and a half of growing up right there. Don't miss: 'The most magical TV imaginable' or a 'pointless cash grab'? First reactions to HBO's Harry Potter HBO can't de"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ממתין לאישור (נשלח 29.12, 10:59): ציטוט בלויס אומת ב-Variety (15.12)"
   },
   {
    "cluster": "draco-malfoy-praise",
    "found": "2026-12-29T04:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6851,7 +6870,9 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-29T08:40+00:00"
+   "updated": "2026-12-29T08:40+00:00",
+   "opened": "excerpt",
+   "note": "לקט ציוצים, מקור ג"
   },
   {
    "cluster": "making-magic-ep2",
@@ -6928,7 +6949,7 @@
   {
    "cluster": "dumbledore-casting-lithgow",
    "found": "2026-12-29T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6959,12 +6980,14 @@
      "excerpt": "The HBO series Harry Potter and the Philosopher’s Stone marks the fifth time that an actor has appeared onscreen in the role of the wise but manipulative wizarding professor Albus Dumbledore. Who stepped into his robes after Richard Harris and Michael Gambon in the original film series, Jude Law in the Fantastic Beasts film series, and Reign actor Toby Regbo in flashbacks during both film series? Here’s what you need to know about stage and screen actor John Lithgow. One of the most interesting things about this casting is that Lithgow is an American actor. That was somewhat of a taboo back in the 2000s. The Harry Potter playground was strictly for European talent, with exceptions made for Verne Troyer and director Christopher Columbus’s daughter Eleanor. The Fantastic Beasts movies were partially set on American shores, which changed some things. But even the HBO series is pretty strictly British...with one bearded exception. If you were watching network television between 1996 and 2001, you most likely know Lithgow best as the main character on 3rd Rock from the Sun . The comedy series was about a group of aliens who landed on Earth (the titular third rock, or planet, from the sun) and posed as an ordinary American family to observe human life and report back to their superiors. It ran for six seasons on NBC. Lithgow won three Primetime Emmy Awards for 3rd Rock from the Sun, and was additionally nominated on three separate occasions. He would go on to win a few more times, notably for playing the Trinity Killer on Dexter and Winston Churchill on The Crown . (Both 3rd Rock and Dexter also earned him Golden Globe Awards.) Some of his other television credits over the years include How I Met Your Mother, the tragically short-lived sitcom Trial & Error , and HBO’s Perry Mason . Lithgow is the voice of the villainous Lord Farquaad in Shrek . Recently, you saw him in prestigious films like Killers of the Flower Moon, Conclave, and Interstellar . Before all that, he was "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "כתבת פרופיל על ליהוק ידוע, אין חדש"
   },
   {
    "cluster": "griphook-actor",
    "found": "2026-12-29T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6995,7 +7018,9 @@
      "excerpt": "HBO's \"Harry Potter\" TV series delivers a new vision of the Wizarding World designed for new audiences, while exploring details that didn't make it into the films. During the first two episodes, Harry Potter (Dominic McLaughlin) takes a trip to Gringotts Bank in Diagon Alley with Rubeus Hagrid (Nick Frost). It's here he meets Griphook, one of the goblins working in the bank who takes the duo down into the vaults. If he looks familiar, that's because he's played by Leigh Gill, who is no stranger to working on major franchises. The star most notably played Gary Puddles in the 2019 \"Joker\" movie starring Joaquin Phoenix and its sequel, \"Joker: Folie à Deux.\" Gill's character is a clown with dwarfism who works for the same company as Arthur Fleck (Joaquin Phoenix) before his transformation into the iconic villain. The pair are friends, and Fleck's shown to be one of the only people who treats Gill nicely. He even spares him when he starts his killing spree, but the horror of Fleck's actions traumatizes Puddles, which becomes a key plot point in the 2024 sequel. Additionally, Gill joined \"Game of Thrones\" in Season 6 as Bonobo, one of the performers in the theater troupe working for Izembaro (Richard E. Grant). He plays a parody of Tyrion Lannister (Peter Dinklage) for audiences as part of the group's performances. Gill also played the gladiator Satyrus in the Starz series \"Spartacus: House of Ashur,\" where he led a team of fighters working for Ashur (Nick E. Tarabay). HBO's \"Harry Potter\" intends to adapt each book in the future, and if it's successful enough to get to the later stories in the series, then Leigh Gill's role as Griphook will become more important. He's one of the people Harry, Ron, and Hermione rescue from Malfoy Manor in the seventh book, \"Harry Potter and the Deathly Hallows,\" along with Garrick Ollivander. They convince Griphook to help them break into Bellatrix Lestrange's vault in Gringotts Bank to retrieve one of Voldemort's Horcruxes: Helga Huffle"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "רקע על שחקן משנה, לא חשוב מספיק"
   },
   {
    "cluster": "original-movies-boost",
@@ -7037,12 +7062,13 @@
      "url": "https://www.youtube.com/embed/DgVW9W2AfUk",
      "text": ""
     }
-   ]
+   ],
+   "note": "ממתין לאישור (נשלח 29.12, 10:59): נתון 110% אומת בהודעת Skydance"
   },
   {
    "cluster": "streaming-charts-no1",
    "found": "2026-12-29T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7073,7 +7099,9 @@
      "excerpt": "Breaking news to your phone. US mobile only. No password required. The two-episode premiere topped the streaming platform's charts in the U.S. and internationally. Get all the top news & discounts for TV & beyond. No password required. The first two episodes of HBO's new HARRY POTTER series have reached No. 1 on HBO Max streaming, both in the United States and around the world. The ranking came despite mixed reviews from \"Potterheads\" online. The premiere was a \"supersized Christmas gift\" for fans of the books, with the first two episodes of the new series arriving on Christmas morning. It was \"not a huge surprise\" that the show hit the top spot. A sneak peek at the rest of the season has also aired, including a Hogwarts Christmas scene and a race with the call \" On Your Marks , set, go!\" HARRY POTTER AND THE PHILOSOPHER'S STONE adapts the first book in J.K. Rowling 's series. Dominic McLaughlin plays Harry, Arabella Stanton is Hermione Granger and Alastair Stout is Ron Weasley. John Lithgow plays Dumbledore, Paapa Essiedu is Snape, Janet McTeer is McGonagall and Nick Frost is Hagrid. Francesca Gardiner is showrunner, and Mark Mylod directs. The first season runs eight episodes, with the remaining six airing Sundays at 8 p.m. ET through February 7 on HBO and HBO Max. HBO has also renewed the series for a second season based on Chamber of Secrets. Earlier coverage looked at the opening scene from the series . Get the biggest stories sent straight to your phone. Text me breaking news - biggest stories on your phone"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "מקום ראשון בתוך HBO Max; נתוני הצפייה הרשמיים כבר באתר"
   },
   {
    "cluster": "hagrid-dumbledore-beards",
@@ -7109,12 +7137,13 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ממתין לאישור (נשלח 29.12, 10:59): אומת בכתבת People (דרך AOL)"
   },
   {
    "cluster": "hbo-rowling-stance",
    "found": "2026-12-29T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7145,7 +7174,9 @@
      "excerpt": "The internet is buzzing with opinions about the new Harry Potter series. But when its creator praises it, you need to listen. Here are the top reasons I believe this retelling gets it right."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "טור דעה, מקור ג"
   },
   {
    "cluster": "streaming-competition",
@@ -7186,7 +7217,7 @@
   {
    "cluster": "china-release-postponed",
    "found": "2026-12-29T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -7217,7 +7248,9 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "https://www.khan.co.kr/en/article/202612291347017/",
+   "note": "נבדק בחיפוש, אין מקור מספיק: רק כלים בדרגה ג. הסדרה לא עלתה ב-Tencent Video, אבל אין הודעה רשמית על דחייה והסיבה היא השערה. אם יופיע מקור א/ב, זו ידיעה"
   }
  ],
  "dropped": [
