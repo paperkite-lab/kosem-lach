@@ -6790,7 +6790,7 @@
   {
    "cluster": "hbo-seasons-length",
    "found": "2026-12-29T04:55+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6822,7 +6822,7 @@
     }
    ],
    "embeds": [],
-   "note": "ממתין לאישור (נשלח 29.12, 10:59): ציטוט בלויס אומת ב-Variety (15.12)"
+   "note": "אושר ופורסם 29.12"
   },
   {
    "cluster": "draco-malfoy-praise",
@@ -7025,7 +7025,7 @@
   {
    "cluster": "original-movies-boost",
    "found": "2026-12-29T08:40+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7063,7 +7063,7 @@
      "text": ""
     }
    ],
-   "note": "ממתין לאישור (נשלח 29.12, 10:59): נתון 110% אומת בהודעת Skydance"
+   "note": "אושר ופורסם 29.12"
   },
   {
    "cluster": "streaming-charts-no1",
@@ -7106,7 +7106,7 @@
   {
    "cluster": "hagrid-dumbledore-beards",
    "found": "2026-12-29T08:40+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7138,7 +7138,7 @@
     }
    ],
    "embeds": [],
-   "note": "ממתין לאישור (נשלח 29.12, 10:59): אומת בכתבת People (דרך AOL)"
+   "note": "אושר ופורסם 29.12"
   },
   {
    "cluster": "hbo-rowling-stance",
