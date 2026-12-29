@@ -6217,7 +6217,7 @@
   {
    "cluster": "ep2-recap",
    "found": "2026-12-29T04:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6248,12 +6248,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "סיכום פרק ממקור דרגה ג, ספוילרים, בלי חדש"
   },
   {
    "cluster": "ep1-recap",
    "found": "2026-12-29T04:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6284,12 +6286,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "סיכום פרק ממקור דרגה ג, ספוילרים, בלי חדש"
   },
   {
    "cluster": "opening-scene-release",
    "found": "2026-12-29T04:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6332,12 +6336,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-29T08:40+00:00"
+   "updated": "2026-12-29T08:40+00:00",
+   "opened": "excerpt",
+   "note": "סצנת הפתיחה פורסמה ב-HBO Max ב-27.12; התקציר רק חוזר על פרטי הליהוק הידועים"
   },
   {
    "cluster": "snape-fan-art",
    "found": "2026-12-29T04:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6368,12 +6374,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "איור מעריץ, מקור דרגה ג; לא חדשות"
   },
   {
    "cluster": "book-loyalty",
    "found": "2026-12-29T04:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6427,12 +6435,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-29T14:41+00:00"
+   "updated": "2026-12-29T14:41+00:00",
+   "opened": "excerpt",
+   "note": "לקט דעות על נאמנות לספר; אין עובדה חדשה"
   },
   {
    "cluster": "making-magic-ep2",
    "found": "2026-12-29T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6463,12 +6473,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "https://www.youtube.com/watch?v=zAdULpiSl4U",
+   "note": "סרטון מאחורי הקלעים שיווקי של ערוץ הסדרה, בלי מידע חדש לצופה"
   },
   {
    "cluster": "making-magic-ep1",
    "found": "2026-12-29T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6499,12 +6511,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "https://www.youtube.com/watch?v=iIKMPm8ZytY",
+   "note": "סרטון מאחורי הקלעים שיווקי של ערוץ הסדרה, בלי מידע חדש לצופה"
   },
   {
    "cluster": "streaming-competition",
    "found": "2026-12-29T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6535,7 +6549,9 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "נתוני הצפייה של HBO כבר באתר; ההשוואה לנטפליקס ממקור דרגה ג"
   },
   {
    "cluster": "israel-honors-noya-dan",
@@ -6577,7 +6593,7 @@
   {
    "cluster": "paul-whitehouse-filch",
    "found": "2026-12-29T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6608,12 +6624,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "https://press.wbd.com/us/media-release/hbo-0/hbo-original-harry-potter-series-casts-john-lithgow-janet-mcteer-paapa-essiedu-nick",
+   "note": "ליהוק ישן: הוכרז רשמית ב-WBD ב-2025; לא חדש"
   },
   {
    "cluster": "cast-ages-gap",
    "found": "2026-12-29T13:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6644,12 +6662,14 @@
      "excerpt": "After the first two episodes of the HBO Harry Potter series dropped on Christmas Day, here’s a rundown of the ages of the cast compared to the characters they play, because people have already spotted huge issues with Harry Potter and Draco Malfoy. The Times has confirmed that Dominic McLaughlin is actually 14 in real life, while his character Harry Potter is just 11. He turned 11 on 31st July, shortly before starting his first year at Hogwarts. People are very concerned he will age too quickly in the series. Alistair Stout’s age hasn’t been confirmed, but he is believed to be 12. His character Ron Weasley is 11, and turns 12 in March 1992, towards the end of the first Hogwarts school year. HBO’s Hermione Granger actress, Arabella Stanton, is also 12 years old. The character she plays is 11 too, so there’s not much of an age difference. People are predicting another huge age issue when it comes to Draco Malfoy. His actor, Lox Pratt, is already 15 in real life, while his character is only 11 in the first book. Neville Longbottom is 11 in the first Harry Potter book too, while his actor Rory Wilmot is also 11. He’s the only actor whose age is spot on. Johnny Flynn, who plays Draco’s father, Lucius Malfoy, is 43 years old. His character is only 36 or 37 in The Philosopher’s Stone, so that’s quite a big jump. Paapa Essiedu is 36 years old in real life, while Severus Snape is 31. People keep wrongly thinking he looks too young, probably because Alan Rickman looked a bit older, but it’s actually a good book match. Professor Minerva McGonagall is 55 or 56 years old in Harry Potter and the Philosopher’s Stone, while her HBO actress Janet McTeer is 65. 54-year-old Nick Frost plays the iconic role of Hagrid in the HBO series. In the Harry Potter books, he’s supposed to be around 62 or 63. For more like this, like The Tab on Facebook . Featured image credit: David Fisher/Shutterstock and HBO We want to raise awareness of how sexual assault impacts university students Comments "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "הגיל מצוטט מ-The Times דרך The Tab (דרגה ג); המקור המקורי לא נמצא בחיפוש; אין חדש חשוב"
   },
   {
    "cluster": "hagrid-easter-egg-removed",
    "found": "2026-12-29T13:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6680,12 +6700,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "טענת מעריצים ממקור דרגה ג, בלי עובדה מההפקה"
   },
   {
    "cluster": "zoo-scene-explanation",
    "found": "2026-12-29T13:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6736,7 +6758,9 @@
      "name": "maivey in yr shadow"
     }
    ],
-   "updated": "2026-12-29T14:41+00:00"
+   "updated": "2026-12-29T14:41+00:00",
+   "opened": "excerpt",
+   "note": "הצילום-מחדש בגלל גובה השחקן מדווח רק בכלי ב/ג בלי מקור מקורי או אישור HBO; נדון כבר ב-24.12; לא פורסם"
   },
   {
    "cluster": "hbo-budget-two-billion",
@@ -6841,7 +6865,7 @@
   {
    "cluster": "hogwarts-legacy-connection",
    "found": "2026-12-29T13:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6872,12 +6896,14 @@
      "excerpt": "It's probably just as well for Harry Potter that he was born when he was. Had the Boy Who Lived arrived at Hogwarts School of Witchcraft and Wizardry a century earlier, he'd have been greeted in the Great Hall by Sirius Black's great-great-grandfather, who would promptly have informed him that Quidditch had been canceled for the remainder of the school year. And, given how much trouble Harry managed to get himself into during the seven years he was supposed to be attending classes, it's fairly difficult to imagine Simon Pegg 's Professor Phineas Nigellus Black being quite as accommodating as Albus Dumbledore. Those of you who've spent a considerable amount of time exploring the Scottish Highlands in Hogwarts Legacy will already be well acquainted with one of the least popular headmasters in the history of the school. With Dominic McLaughlin having finally made his way through the doors of the very same castle on Christmas Day, however, there's another reason for fans of the enormously successful video game to be paying particularly close attention to HBO 's Harry Potter series. Back in November 2024, long before HBO had even found its new Harry, Ron, and Hermione, then-president of Warner Bros. Interactive Entertainment David Haddad revealed to Variety that the team working on Hogwarts Legacy 2 had been coordinating some of the bigger elements of the game's story with those being developed for the television adaptation of J.K. Rowling 's seven novels. Quite how the two stories will intersect remains a mystery, as does the small matter of which century players will find themselves in this time around. Unfortunately, the one thing Warner Bros. hasn't been particularly forthcoming about is when the next batch of acceptance letters will be going out. The company did, however, namecheck the sequel during its second-quarter earnings call back in August, describing it as the biggest individual title in its upcoming gaming pipeline. It's fairly easy to see why. In December "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "ניתוח של כותב Collider על קשר לעולם המשחק, לא הודעה מההפקה; לא חדשות"
   },
   {
    "cluster": "laila-barwick-casting",
    "found": "2026-12-29T13:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6908,12 +6934,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "https://www.harrypotter.com/features/every-actor-confirmed-for-hbo-original-series-harry-potter",
+   "note": "ליהוק ישן (פנסי פרקינסון, מרץ 2026); לא חדש"
   },
   {
    "cluster": "nick-frost-hagrid-line",
    "found": "2026-12-29T13:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6944,12 +6972,14 @@
      "excerpt": "Nick Frost has explained why he changed up one of Hagrid’s most iconic lines in Harry Potter history, as HBO’s new adaptation continues to make tweaks to the original films. Even “You’re a wizard, Harry” wasn’t safe from a revamp. Frost has taken over the role of Hogwarts gamekeeper Rubeus Hagrid in HBO’s new Harry Potter series, following the late Robbie Coltrane, who played the character in the original films. It’s a pretty massive pair of shoes to fill, especially when the original films are still so loved that another adaptation wasn’t exactly top of everyone’s Christmas wish list. And now, one of Hagrid’s most recognisable moments is getting a slight makeover. In the 2001 film Harry Potter and the Philosopher’s Stone, Hagrid famously tells Harry: “You’re a wizard, Harry.” It’s arguably one of the most recognisable lines in the entire franchise, so naturally, the reboot couldn’t just leave it alone. The new series has actually reverted to the wording in JK Rowling’s original books, meaning Hagrid now says: “Harry, you’re a wizard.” Speaking to Variety , Frost acknowledged that audiences have a lot of affection for Coltrane’s portrayal, and that stepping into the role means inevitably being compared to him. “I’m aware that people love what Robbie did, and what Robbie did was Hagrid from J.K. Rowling’s book,” he said. “I want to honor what Robbie did because it was lovely, funny and brilliant. But I also get a chance to be other things.” However, Frost was keen to avoid simply copying Coltrane’s performance, particularly when it came to delivering a line that pretty much everyone already knows by heart. “I specifically didn’t want to just keep doing it, and I think Mark [Mylod, the director] realized that you get to a point where it just becomes the sounds of words coming out of your mouth,” Frost explained. He also revealed that he experimented with several different deliveries of the line rather than settling on one straight away. “So honestly, I think we probab"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "https://au.variety.com/2026/tv/news/nick-frost-harry-potter-hagrid-body-double-youre-a-wizard-44033/",
+   "note": "ראיון Variety מ-26.12 (כבר באתר בשורת הכפיל); פרוסט לא אומר ששינה את המשפט, רק שלא רצה לחזור על אותו ביצוע"
   },
   {
    "cluster": "bellatrix-casting-speculation",
    "found": "2026-12-29T13:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6980,12 +7010,14 @@
      "excerpt": "When HBO's \"Harry Potter\" series came out on Christmas Day, no one had been announced for the role of Bellatrix Lestrange, leaving what may be one of the franchise's most famous villain roles up for grabs. Olivia Cooke, an HBO star from \" House of the Dragon ,\" has the credentials for the part. HBO has not announced that Cooke will be taking on this role. In a September article by ScreenRant, Bellatrix was one of the major characters left without an actor. Most of the main cast has already been announced. The series started with two episodes and stars Dominic McLaughlin as Harry, Arabella Stanton as Hermione and Alastair Stout as Ron. The adult cast includes John Lithgow as Albus Dumbledore, Paapa Essiedu as Severus Snape, Janet McTeer as Minerva McGonagall, and Nick Frost as Rubeus Hagrid. The first season ends on February 7th, and the second season is currently being filmed. Since the show is moving forward and the role is still open, here are five reasons why Cooke should get the part: One thing that makes Cooke perfect for this role is her looks. Pictures of Cooke with long, dark, wavy hair and bangs look very similar to Helena Bonham Carter's portrayal of Bellatrix, known for her crazy curls, dark clothing, and intense stare. The description of Bellatrix in the books matches up, too. The Harry Potter Lexicon says that she had long black hair and dark, heavily lidded eyes. It isn't just looks that get you a part like this. Since 2022, Cooke has been playing Alicent Hightower in \"House of the Dragon\", the spinoff of \"Game of Thrones\". So, she is already familiar with the fantasy genre. This isn't the first time HBO has brought an actor from \"Game of Thrones\" to \"Harry Potter\". Kit Harington, who played Jon Snow in \"GoT,\" will be playing Gilderoy Lockhart in season 2. Not only does Cooke have experience in the fantasy genre, but she has also played some dark characters before. Bellatrix is one of Lord Voldemort's most loyal followers and is known for torturing Fra"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "ניחוש של כתב על ליהוק; HBO לא הודיעה כלום"
   },
   {
    "cluster": "child-stars-salaries",
    "found": "2026-12-29T13:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7016,12 +7048,14 @@
      "excerpt": "The ambitious 10-year book adaptation comes with a very handsome salary The stars of HBO's new Harry Potter adaptation are on track to be 'multi-millionaires' by the age of 18 – thanks to the massive payday attached to playing the Golden Trio. Christmas Day saw the first two episodes of the long-awaited TV reboot finally hit our screens, with the first episode drawing in 46.8 million global viewers since its release, while episode two saw 43.1 million streams around the world. Starring in a franchise so popular will certainly change the lives of lead actors Dominic McLaughlin , Arabella Stanton and Alastair Stout completely, with the next decade of the three young actors' lives revolving around Warner Bro's Studio Leavesden, which even has a temporary on-site school. The youngsters will also be paid handsomely for their work, with a previous report from The Sun revealing that McLaughlin, Stanton and Stout were paid around half a million for their work on The Philosopher's Stone . \"This is a whopping payday for three kids who haven’t even hit their teenage years yet — and it’s just the beginning,\" an insider told the outlet. \"They’re being paid £500,000 for the first series. If they keep this up, they’re on track to be multi-millionaires before they turn 18.\" Working out at roughly £62,000 for each of season one's eight episodes, the source continued: \"It’s a lot of money for young kids to be handed overnight, but they’re about to become three of the most famous children in the world. \"Similarly to when Daniel, Emma and Rupert were cast, their lives are going to change forever.\" READ MORE: How the Harry Potter film cast compares to the HBO series In comparison, Daniel Radcliffe is said to have earned $1 million (£781,000) for playing the Boy Who Lived in the film adaptation of The Philosopher's Stone, while both Emma Watson and Rupert Grint earned under the $1 million figure, according to a report from ScreenRant . This figure increased as the franchise went on, with"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "הערכות שכר בלי מקור מקורי; לא חדשות מאומתות"
   },
   {
    "cluster": "dursleys-portrayal-backlash",
    "found": "2026-12-29T13:55+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -7064,7 +7098,9 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-29T14:41+00:00"
+   "updated": "2026-12-29T14:41+00:00",
+   "opened": "excerpt",
+   "note": "לקט דעות ברשת על הדרסלים; אין עובדה חדשה"
   },
   {
    "cluster": "hermione-parents-names",
