@@ -1,518 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "episode-2-review",
-   "found": "2026-12-26T20:25+00:00",
-   "status": "used",
-   "level": "ידיעה",
-   "scores": {
-    "new": 0,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "ניתוח פרק 2 מול הספר שכבר דווח ברובו.",
-   "spoiler": true,
-   "draft": {
-    "cluster": "episode-2-review",
-    "title": "גרינגוטס המעודכן והסצנות החדשות בפרק השני של HBO",
-    "sum": "הפרק השני של סדרת הארי פוטר ב-HBO מציג את מצנפת המצנפת ומעביר את הארי, שגולם על ידי דומיניק מקלאפלין, מלבנון לבנק ומשם לבית הספר פנימייה. לפי דיווח ב-Winter is Coming, בנק גרינגוטס מציג כעת תנאים והגבלות שנגריד, בגילומו של ניק פרוסט, מריץ במהירות כפולה, והגובלינים המופיעים בו מתאפיינים בגיוון. עוד צוין כי הנסיעה ברכבת התחתית בקרון הכספות קושרה לצלקת של דמבלדור בלונדון, ולאחר מכן הופיעה חבילה חومة קטנה בחדר ענק וריק.",
-    "ticker": "גרינגוטס המתחדש ודמויות חדשות: כך נראה הפרק השני של סדרת הארי פוטר.",
-    "primary": "https://winteriscoming.net/harry-potter-and-the-philosophers-stone-show-vs-book-episode-2",
-    "check": "לוודא את שמות השחקנים דומיניק מקלאפלין וניק פרוסט בהתאם לחומרים הרשמיים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Winter is Coming",
-     "url": "https://winteriscoming.net/harry-potter-and-the-philosophers-stone-show-vs-book-episode-2",
-     "title": "Harry Potter and the Philosopher's Stone show vs book: Episode 2",
-     "published": "2026-12-26T20:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Harry Potter and the Philosopher’s Stone has a second Christmas present for us. The Sorting Hat takes Harry (Dominic McLaughlin) from a bank to a boarding school, and it’s a better hour than the first: funnier, faster, and much surer about when to follow J.K. Rowling’s book and when to wander off the path. Our live recap covers what happens. We’re here to check its homework. In the book, Gringotts greets its customers with a menacing poem engraved on the doors. Here, the doors read out their terms and conditions, and Hagrid (Nick Frost) simply plays them at double speed, the way you’d race through a Spotify podcast or a YouTube video. Nobody has ever read the T&Cs, but at last someone has found the right button. The goblins have changed, too. The film versions were criticized for echoing antisemitic caricatures, but these goblins are diverse. The cart ride to the vaults passes the Tube, which isn’t in the book, but it gives Dumbledore’s London Underground scar a whole new meaning. Then comes one tiny brown package in a huge, empty room. That’s faithful, and it tells you the season’s story right from the off: something this small, guarded this hard, is going to be a big problem. The show stages the robbery itself. The book never goes there; Harry hears about it secondhand, from Ron and a newspaper cutting. It’s proof that an adaptation can be faithful, original, and surprising all at once. When Dumbledore (John Lithgow) turns up to investigate, a goblin positively fawns over him. We took it as a subtle smirk at Rowling’s post-publication revelation that Dumbledore is gay . That goblin’s gaydar is not off. Hagrid is the real comic relief. His “nice stiff glass of ... tea” isn’t in the book, though his need for a pick-me-up is, and he’s playing it as a long-suffering parent, which is exactly what lots of people watching will be. The robes that adjust themselves are a lovely effect, while the introduction to Draco Malfoy is even better. Harry and Draco (Lox Pratt) aren’"
-    }
-   ],
-   "embeds": [],
-   "note": "נרשם ב-reviews.json כביקורת מעריצים"
-  },
-  {
-   "cluster": "episode-1-review",
-   "found": "2026-12-26T20:25+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 0,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "ניתוח פרק 1 מול הספר שכבר דווח.",
-   "spoiler": true,
-   "draft": {
-    "cluster": "episode-1-review",
-    "title": "HBO פותחת את סדרת הארי פוטר בשילוב סצנות מהספר השביעי",
-    "sum": "סדרת הארי פוטר של HBO עלתה לשידור בבוקר חג המולד עם הפרק \"הילד שנשאר בחיים\". לפי דיווח ב-Winter is Coming, הפרק הראשון פותח בסצנה מתוך הספר השביעי שבה רואים את החלונות מהרחוב מוריקים, במקום להיות לכודים בראשו של וולדמורט. כמו כן, הסדרה מציגה את יום שלישי המשעמם של ורנון, שבו פטוניה, בגלומיה של בל פאולי, מדווחת שבייבי דאדלי אומר \"יותר\" ומתקרב לומר \"חזיר\", בעוד ורנון, בגילומו של דניאל ריגבי, נוהג ברכב יוקרתי מדי לסלית'רין.",
-    "ticker": "פתיחה מפתיעה לפרק הראשון: HBO משלבת סצנות מהספר השביעי ומציגה את משפחת דרסלי.",
-    "primary": "https://winteriscoming.net/harry-potter-and-the-philosophers-stone-show-vs-book-episode-1",
-    "check": "לוודא את שמות השחקנים בל פאולי ודניאל ריגבי ותפקידיהם בסדרה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Winter is Coming",
-     "url": "https://winteriscoming.net/harry-potter-and-the-philosophers-stone-show-vs-book-episode-1",
-     "title": "Harry Potter and the Philosopher's Stone show vs book: Episode 1",
-     "published": "2026-12-26T15:13+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "On Christmas morning, HBO left a baby on our doorstep with a letter and high expectations. The first episode of Harry Potter and the Philosopher’s Stone is called “The Boy Who Lived.” That title is taken from J.K. Rowling’s first chapter of the book of the same name, but the opening scene comes from the seventh book, proving that HBO isn't scared of mixing things up. On the page, we’re trapped inside Voldemort’s head; on screen, we’re left out in the street, watching the windows flash green like any other trick-or-treater. Then the episode spends an hour getting Harry (Dominic McLaughlin) from the cupboard under the stairs to the door to Diagon Alley. Our live recap has the play-by-play of the episode. Let's go through what’s changed from the book(s). The show depicts the opening section of the book, Vernon’s dull, gray, owl-infested Tuesday, which the 2001 film skips. Petunia (Bel Powley) reports that baby Dudley can say “more” and almost said “ham.” In the book, his new word is “shan’t,” but actually \"more ham\" says Dudley a whole lot more. Vernon (Daniel Rigby) has too nice a car. It’s very Slytherin, but way too classy for a man whose great passion is drills. The Dursleys aren’t gross enough across the board. In the movie, they were almost caricatures, but it worked spectacularly well, and this lot could stand to let themselves go. Bel Powley’s Petunia is interestingly sympathetic here, smiling slightly at Harry after her cold glare. Then later, she actually cries when talking about her sister. This makes more sense for a TV series than a movie series, since it has to live with her longer. Whether or not it will pay off here—to be confirmed. Dumbledore (John Lithgow) is metal. The book sends him down Privet Drive in a purple cloak and high-heeled boots; Lithgow wears more black than his film predecessors. Not bad. McGonagall (Janet McTeer) has broad shoulders the book never mentions but that the films also lean into, and she’ll need them to manage the class of 1"
-    }
-   ],
-   "embeds": [],
-   "note": "השוואה לספר; הפתיחה מהספר השביעי נוספה לפרק 1, השאר כבר בסיכום הפרק",
-   "opened": "excerpt"
-  },
-  {
-   "cluster": "snape-mysterious-vibe",
-   "found": "2026-12-26T20:25+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 0,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "ניתוח הדמות של סנייפ בפרקים הראשונים שכבר דובר.",
-   "spoiler": true,
-   "draft": {
-    "cluster": "snape-mysterious-vibe",
-    "title": "הופעתו הראשונה והמסתורית של סנייפ בפרקי הפתיחה של HBO",
-    "sum": "דמותו של פרופסור סנייפ מוצגת בסדרת הארי פוטר של HBO כמסתורית ונוקשה במיוחד כבר מהרגע הראשון באולם הגדול. לפי דיווח ב-ComicBook.com, כאשר הארי מביט לעבר שולחן המורים ונראה כי הוא חווה חזון לא נעים, החזון עצמו נותר סודי ואינו נחשף לצופים. מהלך זה מגביר את תחושת המסתורין סביב הדמות ומציב סימן שאלה גדול עבור צופים חדשים ומכורים כאחד.",
-    "ticker": "מבט מצמרר וחזון נסתר: כך נחשפת דמותו של סנייפ בסדרת הארי פוטר של HBO.",
-    "primary": "https://comicbook.com/tv-shows/feature/harry-potter-season-1-has-already-revealed-a-major-clue-about-its-biggest-mystery/",
-    "check": "לוודא את ניסוח תיאור החזון המסתורי של הארי בהתאם לכתבה המקורית."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "ComicBook.com",
-     "url": "https://comicbook.com/tv-shows/feature/harry-potter-season-1-has-already-revealed-a-major-clue-about-its-biggest-mystery/",
-     "title": "Harry Potter Season 1 Has Already Revealed a Major Clue About Its Biggest Mystery",
-     "published": "2026-12-26T18:51+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "As most fans will agree, Professor Snape is a complex character, but he’s also extremely suspicious (especially for new viewers). In the HBO series, he makes his first appearance in the Great Hall, and we immediately get a glimpse of the vibe he exudes. Snape is portrayed as stern, with an intense stare and almost sinister demeanor. So when Harry has a rather unpleasant vision as he looks toward the faculty table, it’d be easy to suspect Snape as the culprit. For those familiar with the plot from the books, it’s still a significant moment, but there’s also another layer to this scene. Both episodes so far have done a lot to establish a murky, mysterious atmosphere at Hogwarts. It’s fair to expect this moment to be integral to the plot, especially this early in the series. Going back into more detail, when Harry looks at Snape and has a vision, audiences are expecting to see what that vision is. But this time, Harry’s vision is kept secret. This stirs the mystery and keeps audiences on their toes, not sure just what to expect. It will be interesting to see how it all plays out—especially for fans who prefer the original Harry Potter movies . And everything starts coming into play during one of the most important scenes early in the Wizarding World’s lore . Can you guess what it is? The Sorting Feast is, in one sense, supposed to mark the beginning of Harry’s Hogwarts story, but it’s also where Snape is introduced (and this time played by Paapa Essiedu). Snape’s setup makes him appear to be a very sinister-looking person. This fits well given both the books’ lore and previous movie portrayals. And right from the get-go, Harry looks over at the staff table, sees Snape, and basically gets a feeling that this professor is going to be a problem for him. Harry may not know exactly why or how, but it’s seemingly fate at this point. This is certainly an intriguing idea: Harry is at Hogwarts, in an entirely new situation, and there’s already something very wrong with this pic"
-    }
-   ],
-   "embeds": [],
-   "note": "ניחוש של כותב, בלי מידע מההפקה",
-   "opened": "excerpt"
-  },
-  {
-   "cluster": "israel-reviews",
-   "found": "2026-12-26T20:25+00:00",
-   "status": "dup",
-   "level": "ידיעה",
-   "scores": {
-    "new": 0,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "הביקורת של ynet/Ynetnews על התקציב והקסם כבר דווחה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "israel-reviews",
-    "title": "ב-Ynetnews מבקרים את סדרת הארי פוטר של HBO: חסר בה הקסם",
-    "sum": "לפי דיווח וביקורת שפורסמו באתר Ynetnews, סדרת \"הארי פוטר\" של HBO מלווה בתקציב ענק של כ-200 מיליון דולר. בפרסום נטען כי להפקה יש למעשה הכול, מלבד הקסם הנדרש. הדיווח מעמיד במוקד את הפער בין ההשקעה הכספית הגבוהה לבין התוצאה המוצגת.",
-    "ticker": "לפי Ynetnews, לסדרת הארי פוטר של HBO תקציב של 200 מיליון דולר אך חסר בה הקסם",
-    "primary": "",
-    "check": "גוף הכתבה לא סופק בחומר; יש לקרוא את הטקסט המלא ב-Ynetnews ולאמת את מקור נתון התקציב (200 מיליון דולר) מול HBO."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Ynetnews",
-     "url": "https://www.ynetnews.com/culture/article/r18003h2bql",
-     "title": "HBO’s $200 million Harry Potter series has everything except the magic",
-     "published": "2026-12-26T04:06+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [],
-   "note": "הגרסה האנגלית של ביקורת ynet",
-   "same_as": "הביקורות בישראל על הארי פוטר: ב-ynet ובישראל היום מתקשים למצוא את הקסם"
-  },
-  {
-   "cluster": "rowling-family-reaction",
-   "found": "2026-12-26T20:25+00:00",
-   "status": "dup",
-   "level": "ידיעה",
-   "scores": {
-    "new": 0,
-    "important": 2,
-    "interesting": 1
-   },
-   "why": "תגובת המשפחה של רולינג (10/10) כבר דווחה באתר.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "rowling-family-reaction",
-    "title": "ג'יי קיי רולינג מתלהבת מהסדרה ומשבחת את השחקנים",
-    "sum": "ג'יי קיי רולינג צפתה בכל העונה הראשונה של סדרת הארי פוטר החדשה מבית HBO ושיתפה את רשמיה ברשת בעקבות עליית שני הפרקים הראשונים ביום חג המולד. הסופרת והמפיקה שיבחה את דומיניק מקלפלין הצעיר שמגלם את הארי וכינתה אותו בעל כישרון יוצא דופן. בנוסף, רולינג החמיאה לפאפה אסיידו בתפקיד סוורוס סנייפ וציינה כי אין צורך בחיקוי של אלן ריקמן המנוח אלא בפרשנות עצמאית ומעולה. לפי ציוץ של Variety, רולינג ציינה כי בני משפחתה העניקו לסדרה ציון מושלם של 10 מתוך 10.",
-    "ticker": "רולינג צפתה בעונה הראשונה של סדרת הארי פוטר ומשבחת את ליהוקם של מקלפלין ואסיידו",
-    "primary": "https://x.com/Variety/status/2136587465121022238",
-    "check": "לוודא את הציטוט המדויק של רולינג לגבי ציון המשפחה וההקשר של הפוסט המקורי בחשבונה"
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "POLITIS - To the point",
-     "url": "https://en.politis.com.cy/culture/1089453/new-harry-potter-series-breaks-from-the-books-in-its-very-first-scene",
-     "title": "New Harry Potter Series Breaks From the Books in Its Very First Scene",
-     "published": "2026-12-26T13:44+00:00",
-     "via": "גוגל חדשות",
-     "primary": true,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "J.K. Rowling has already seen the entire first season of the new Harry Potter series, and she is clearly impressed by its stars. The author, who is also an executive producer, shared her views while replying to viewers online. HBO released the first two episodes on Christmas Day. Even those who know the story well are in for a surprise, as the series does not begin in the same way as the books or the films. J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’ https://t.co/mpSlo1XRtS Rowling agreed with viewers who praised Dominic McLaughlin , the young actor who plays Harry Potter. She described him as \"out of this world\" and said he had remarkable talent. She also called Paapa Essiedu , who plays Severus Snape, \"phenomenal\". The role is closely associated with the late Alan Rickman, who played Snape in the films. Rowling, however, does not believe the new series needs an imitation. \"We don't need an Alan tribute act,\" she wrote. What the role required, she explained, was an outstanding interpretation that could stand alone, and Essiedu had delivered it. HBO’s Harry Potter is a beautiful but pointless cash grab – review https://t.co/2oQRmXTCC8 Both the books and the original films begin with the Dursley family. The series opens somewhere else entirely, and we will not reveal where . Director Mark Mylod told TheWrap that, purely in storytelling terms, the scene seemed \"a great way to kick off the show\". The plan is to return to it in later seasons. The first two episodes are titled \"The Boy Who Lived\" and \"The Sorting Hat\" . The third is expected on Sunday 3 January 2027 , with new episodes to follow every Sunday."
-    },
-    {
-     "name": "IMDb",
-     "url": "https://www.imdb.com/news/ni66168468/?ref_",
-     "title": "J.K. Rowling Issues Bold Reaction to New ‘Harry Potter’ Series",
-     "published": "2026-12-26T19:10+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [
-    {
-     "platform": "X",
-     "url": "https://x.com/Variety/status/2136587465121022238",
-     "text": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’ https://t.co/mpSlo1XRtS — Variety (@Variety) December 25, 2026",
-     "account": "@Variety",
-     "name": "Variety"
-    },
-    {
-     "platform": "X",
-     "url": "https://x.com/Independent/status/2136408128312729688",
-     "text": "HBO’s Harry Potter is a beautiful but pointless cash grab – review https://t.co/2oQRmXTCC8 — The Independent (@Independent) December 25, 2026",
-     "account": "@Independent",
-     "name": "The Independent"
-    }
-   ],
-   "note": "אותם פוסטים",
-   "same_as": "רולינג צפתה בהארי פוטר עם המשפחה: \"הפעם עשינו את זה נכון\""
-  },
-  {
-   "cluster": "snape-vs-rickman",
-   "found": "2026-12-26T20:25+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 0,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "ההשוואה בין סנייפ של אסיידו לריקמן כבר דווחה.",
-   "spoiler": true,
-   "draft": {
-    "cluster": "snape-vs-rickman",
-    "title": "סנייפ החדש: פאפה אסיידו מציג גישה שונה לחלוטין",
-    "sum": "פאפה אסיידו נכנס לדמותו של המורה לשיקויים סוורוס סנייפ בעיבוד החדש של HBO, תפקיד שזוהה בעבר עם אלן ריקמן המנוח. לפי טור דעה באתר AOL, אסיידו בחר שלא לחקות את הנוכחות המאיימת והשקטה של ריקמן אלא לבנות פרשנות אישית משלו לדמות המוכרת. ההבדלים בגישה מתבטאים כבר בסצנת המבט המפורסמת באולם הגדול, שעיצבה את המתח הראשוני בין הארי למורה לסלית'רין.",
-    "ticker": "פאפה אסיידו נכנס לתפקיד סוורוס סנייפ בסדרה החדשה עם פרשנות שונה מזו של אלן ריקמן",
-    "primary": "",
-    "check": "לבדוק כי מובהר שמדובר בניתוח דעה של הכותב ולא במידע הפקתי רשמי על גישת השחקן"
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "AOL.com",
-     "url": "https://www.aol.com/articles/harry-potters-snape-vs-alan-094710000.html",
-     "title": "Harry Potter's new Snape vs Alan Rickman's iconic portrayal: How Paapa Essiedu changes the character",
-     "published": "2026-12-26T10:26+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "סינדיקציה",
-     "excerpt": "As HBO's Harry Potter reimagines J.K. Rowling’s iconic Wizarding World, one of the most discussed aspects of the latest production is the decision to appoint Paapa Essiedu as potions master Severus Snape, taking on a part previously played by the late Alan Rickman. Rather than emulating Alan Rickman's iconic portrayal, Paapa Essiedu has developed his own take on the Hogwarts teacher and presented a very different character to those familiar with the original. Disclaimer: This article is based on the author's opinions. Readers' discretion is advised.** One of the most recognized ways that Snape is introduced in Harry Potter and the Philosopher’s Stone is when Harry looks up and sees Snape watching him from across the Great Hall at Hogwarts. Without moving or speaking, Alan Rickman establishes a sense of unease and portrays Snape as an enigmatic and potentially dangerous person, someone that Harry should avoid. Alan Rickman’s calm demeanour and penetrating stare contribute significantly to this effect and establish him as a potential culprit, sidelining Professor Quirrell's appearance on the scene, who was later revealed as a secret vessel for Lord Voldemort. By contrast, Essiedu presents a more animated and expressive Snape. Again, Snape dislikes Harry and is suspicious of him but Essiedu avoids replicating Rickman’s largely theatrical approach. Beneath Essiedu's more animated style, there appears to be greater emotional involvement, suggesting Essiedu's Snape recognizes Harry's mother, Lily, in him, the woman he once loved. As mentioned above, Alan Rickman’s portrayal emphasised a controlled and somewhat distant persona. His low, measured voice and limited body language contributed to a highly stylised portrayal of Snape. Indeed, he seldom raised his voice when reprimanding others and conveyed his power by his appearance alone. HBO's Harry Potter 's Snape provides a more youthful and emotionally open version. Paapa Essiedu conveys Snape’s sardonic and impatient natu"
-    }
-   ],
-   "embeds": [],
-   "note": "טור דעה בלי עובדה חדשה",
-   "opened": "excerpt"
-  },
-  {
-   "cluster": "episodes-1-2-faq",
-   "found": "2026-12-26T20:25+00:00",
-   "status": "dup",
-   "level": "כותרת",
-   "scores": {
-    "new": 0,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "רשת ביטחון: תוספת או שינוי לעומת הספר. תשובות לשאלות נפוצות על סצנות הפרקים הראשונים שכבר דווחו.",
-   "spoiler": true,
-   "draft": {
-    "cluster": "episodes-1-2-faq",
-    "title": "הפרטים הקטנים: הסצנה החדשה של הארי בתא הטלפון",
-    "sum": "שני הפרקים הראשונים בסדרה של HBO הציגו רגע חדש לחלוטין שאינו מופיע בספר הראשון או בסרט מ-2001. לפי דיווח באתר Totally The Bomb, הארי מוצא מטבע במהלך יום ההולדת של דאדלי בגן החיות, ובהמשך מתחמק מחדרו שמתחת למדרגות כדי להגיע לתא טלפון בגשם. בסצנה זו הוא מנסה להתקשר למשפחות בעלות שם המשפחה פוטר במדריך הטלפונים כדי לברר פרטים על הוריו.",
-    "ticker": "הסדרה מציגה סצנה שלא הופיעה בספר: הארי מחפש קרובי משפחה מתא טלפון ציבורי",
-    "primary": "",
-    "check": "לאמת את מהלך הסצנה כפי ששודרה בפרק הראשון ב-HBO כדי לוודא שאין אי-דיוקים בתיאור"
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Totally The Bomb",
-     "url": "https://totallythebomb.com/harry-potter-scenes-everyone-is-asking-about/",
-     "title": "The Harry Potter Scenes Everyone Is Asking About, Explained: The Phone Box, Vault 713, Quirrell’s Turban and Snape",
-     "published": "2026-12-26T04:53+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Spoilers ahead for episodes 1 and 2 of HBO’s Harry Potter and the Philosopher’s Stone . Two episodes in, the questions are not about the big stuff. The casting is settled, Hogwarts looks right, and everybody has made peace with the wands. No, the questions are about four small moments. A phone box. A vault. A missing turban. And a professor who shows up very, very late to dinner. So here they are, answered properly: what happens on screen, what the book actually says, and, in the places where this is the honest answer, what the show has not told us yet. If you want the full play-by-play first, here is my episode 1 recap and my episode 2 recap , and our running book-to-screen differences tracker is keeping score of every change. Short answer: because the show invented it. The scene is not in the book, and it is not in the 2001 film either. Here is what happens. At the zoo, in the middle of Dudley’s birthday, Harry spots a 10p piece on the ground. That night, after the Dursleys have locked him in his cupboard, he slips out, runs through the rain to a phone box, and works his way through the Potters in the phone book, asking strangers if they knew his parents. The names above his are already crossed off. He has clearly been doing this for a while, with whatever scraps of money he can find, and nobody he reaches knows anything. Fans who froze the frame caught one more detail: among the crossed-off entries there is a single one left uncrossed, “Potter Y, Croxton Road.” Whether the show ever pays that off, it has not said. The scene does grow out of a real book moment, though. In chapter 2 of Philosopher’s Stone , “The Vanishing Glass,” Harry is lying in his cupboard after the zoo trip daydreaming that some unknown relation might turn up one day and take him away. The book leaves that longing as a thought. Showrunner Francesca Gardiner has said she wanted Harry’s longing for family turned into something he actually does, and director Mark Mylod has tied the calls to the q"
-    }
-   ],
-   "embeds": [],
-   "note": "אותה סצנה",
-   "same_as": "הבמאי של הארי פוטר מסביר למה הוסיף לפרק הראשון סצנה שאין בספר"
-  },
-  {
-   "cluster": "rumors-debunked",
-   "found": "2026-12-26T20:25+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 0,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "שמועות על פרישת סנייפ שכבר הופרכו ודווחו.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "rumors-debunked",
-    "title": "עושים סדר בשמועות: פאפה אסיידו לא עוזב את הסדרה",
-    "sum": "גל שמועות שהופץ ברשתות החברתיות לאחר הבכורה טען כי השחקן פאפה אסיידו יעזוב את תפקידו כסוורוס סנייפ בתום העונה הראשונה. לפי בדיקה שפורסמה באתר Totally The Bomb, הטענה החלה מחשבון פארודיה ב-X בשם Craving Chaos ואין לה כל ביסוס רשמי מצד HBO, אולפני האחים וורנר או נציגי השחקן. בנוסף הובהר כי טרם לוהק שחקן לדמותו של וולדמורט וכי אין נתונים רשמיים לגבי שיאי צפייה.",
-    "ticker": "הדיווחים על עזיבתו של פאפה אסיידו הופרכו: מדובר בפוסט מחשבון פארודי ברשת",
-    "primary": "",
-    "check": "לוודא מול הודעות רשמיות של HBO שלא יצאה שום הודעה על שינויי ליהוק בעונות הבאות"
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Totally The Bomb",
-     "url": "https://totallythebomb.com/harry-potter-series-rumors-checked/",
-     "title": "Harry Potter Series Rumors, Checked: What’s True, What’s Made Up, and What Nobody Knows Yet",
-     "published": "2026-12-26T04:46+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Premiere week produced almost as many rumors as reviews, so here is the scorecard. The Snape exit story is false. The mystery new character has no evidence behind her at all. The “record-breaking” premiere has no numbers behind it yet. And nobody — nobody — has been cast as Voldemort. Five claims are doing the rounds right now. Each one gets its verdict up front, before the claim itself, because that is the order you deserve to read them in. Start with the verdict, because this one is not close: there is no Snape exit. No announcement, no trade report, no statement from HBO, Warner Bros. or Essiedu’s representatives. Nothing. Here is where it actually came from. On Christmas Eve, an X account called Craving Chaos posted that Essiedu had “reportedly confirmed” the first season would be his last, citing personal reasons and the weight of a decade-long schedule. The post pulled in more than 9,000 likes, and other accounts reposted it — some helpfully adding the word “confirmed,” which is a word doing a lot of unpaid work there. The account’s own bio describes it as a parody. It regularly publishes invented entertainment news written in breaking-news style, and this post offered no source, no interview and no statement, because there isn’t one. Gulf News published a fact-check on December 25 taking the claim apart, and Indiatimes flagged the parody bio the same day. Meanwhile, the actual Snape gave the actual answer a week earlier. At the London premiere on December 16, Essiedu talked about the production in the present tense: “We’re halfway through series two now.” Actors who have quit a show do not usually describe being halfway through filming its next season. One reason the fake landed: real cast changes do exist, and they blurred together. Kit Harington replaced Nicholas Hoult as Lockhart for season 2 after a scheduling conflict, and Bonnie Hill takes over Ginny from Gracie Cochrane. A major cast guide even headlined a “star exiting ahead of Season 2” — about those"
-    }
-   ],
-   "embeds": [],
-   "note": "הפרכה של שמועה מחשבון פרודיה; לא מפיצים אותה",
-   "opened": "excerpt"
-  },
-  {
-   "cluster": "godric-hollow-opening",
-   "found": "2026-12-26T20:25+00:00",
-   "status": "used",
-   "level": "כותרת",
-   "scores": {
-    "new": 0,
-    "important": 2,
-    "interesting": 1
-   },
-   "why": "רשת ביטחון: תוספת או שינוי לעומת הספר. פתיחת הסדרה מתוך הספר השביעי כבר דווחה.",
-   "spoiler": true,
-   "draft": {
-    "cluster": "godric-hollow-opening",
-    "title": "הסדרה של HBO נפתחת בסצנה מסוף סדרת הספרים",
-    "sum": "הפרק הראשון של סדרת הארי פוטר החדשה נפתח בליל כל הקדושים במכתש גודריק, בסצנה הלקוחה מהספר השביעי שבה וולדמורט צועד לעבר בית משפחת פוטר. הבמאי מארק מיילוד הסביר בראיון למגזין TIME כי הבחירה להקדים את האירוע הזה נועדה להציג את נקודת הפתיחה של הסיפור ולהוסיף מעט אפלה לאיזון הטון של העונה הראשונה. האתר הרשמי Wizarding World אישר כי הסצנה אכן מבוססת ישירות על החלק השביעי, מהלך שמדגיש את יתרון היוצרים שמכירים כעת את הסוף מראש.",
-    "ticker": "הסדרה נפתחת באירועי מכתש גודריק מהספר השביעי; הבמאי מיילוד הסביר את הבחירה",
-    "primary": "",
-    "check": "לוודא את הציטוט של מארק מיילוד מתוך הראיון המקורי ב-TIME ואישור אתר Wizarding World"
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Startefacts",
-     "url": "https://startefacts.com/news/hbo-harry-potter-vs-the-movie-every-change",
-     "title": "HBO's Harry Potter vs. the movie – every change, from deleted book scenes to stuff HBO made up",
-     "published": "2026-12-25T20:47+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "The first time I thought HBO had taken a whopping liberty with Harry Potter, we were barely a minute in. Turns out I was looking in the wrong book. By about 3,000 pages. HBO opens Harry Potter and the Philosopher's Stone on Halloween night in Godric's Hollow. A boy out trick-or-treating admires Voldemort's costume. The child, the fright he gets when he looks under the hood and the walk up the Potters' garden path are all in Deathly Hallows , chapter 17. Chris Columbus opened his 2001 movie on Privet Drive and saved the attack for a flashback. By the end of The Boy Who Lived and The Sorting Hat , HBO has spent about 100 minutes getting Harry through his first evening at Hogwarts. The theatrical cut took roughly 45. If you remember seeing one or two of these extra scenes on a perfectly legitimate Daniel Radcliffe DVD, you're right about that, too. The first chapter of the first book is largely about a man who sells drills having a rotten day at work. I've missed him. There's something so wonderfully petty about introducing the downfall of the most feared wizard in Britain as an inconvenience to Vernon Dursley. Ten years later, the cupboard has bare brick walls and drawings all over them. Movie Harry's first big public display of magic came at the zoo. By the time HBO gets there, Petunia already has a cover story ready for the neighbors. The phone book gets my vote for the best invention in either episode. A few scenes later hundreds of letters are trying to reach this kid, and we've just seen what he'd give for one person to call him back . Of the three families getting mail from Hogwarts, only one puts the letter through a blender. When TIME asked director Mark Mylod about J.K. Rowling's involvement, he explained what the crew meant by Books Plus. \"In the books and in the films, 95% of the story quite literally is told from Harry's point of view. You're always with Harry. Our Books Plus element is we can step away and have a scene that stays true to canon, but Harry "
-    },
-    {
-     "name": "Collider",
-     "url": "https://collider.com/harry-potter-hbo-series-deathly-hallows-opening-scene/",
-     "title": "HBO’s ‘Harry Potter’ Just Skipped Ahead 6 Books in Episode 1",
-     "published": "2026-12-25T15:16+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "One of the fairly substantial advantages that Francesca Gardiner and Mark Mylod have over Chris Columbus when it comes to adapting the adventures of Harry Potter for the screen is that they actually know how the story ends. After all, by the time Daniel Radcliffe had finished filming Harry Potter and the Sorcerer's Stone , J.K. Rowling hadn't even published Harry Potter and the Order of the Phoenix . As it happens, Gardiner and Mylod have wasted absolutely no time whatsoever in putting that additional knowledge to good use. Following the Christmas Day premiere of Harry Potter and the Philosopher's Stone on HBO Max , the official Wizarding World website has confirmed that the opening sequence of the very first episode of the series has been lifted directly from Harry Potter and the Deathly Hallows , the seventh and final installment in Rowling's bestselling series of novels. For those of you who spotted the Potter family cottage in Godric's Hollow in the final trailer for the series earlier this month, the significance of the date on which the scene takes place will hardly have come as a surprise. What you might have forgotten, however, is just how long it took Rowling to get around to telling us exactly what happened on Halloween night in 1981 from the perspective of the gentleman responsible for it all. In the 17th chapter of Deathly Hallows , entitled \"Bathilda's Secret,\" Harry finds himself reliving the murder of his parents through the eyes of Lord Voldemort , following a particularly unpleasant Christmas Eve visit to Godric's Hollow with Hermione Granger. And, as the official episode breakdown points out, HBO has gone to the trouble of recreating everything from the weather that evening to the creaking of the Potters' garden gate. Even the little boy who makes the extremely unfortunate mistake of complimenting Voldemort on his choice of Halloween costume has made the cut. Speaking about the decision to borrow from Deathly Hallows some six seasons ahead of sched"
-    },
-    {
-     "name": "UNILAD",
-     "url": "https://www.unilad.com/film-and-tv/news/harry-potter-adaptation-opening-fans-divided-141092-20261226",
-     "title": "Director of HBO Harry Potter series discusses opening scene with Voldemort that's left fans divided",
-     "published": "2026-12-26T13:51+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "The HBO adaptation premiered on Christmas Day The director of the new HBO Harry Potter adaptation has spoken about an opening scene on the show. Mark Mylod directed the HBO adaptation of the children's book series into a TV show, after it was previously adapted into a series of eight movies. The show premiered on Christmas Day, and the opening focussed on the antagonist of the series, rather than the titular hero, in a creative decision which has left some fans scratching their heads. Mylod has spoken about this decision in an interview with TIME , saying: \"Obviously the first book has a degree of innocence appropriate for their first year at Hogwarts . \"Specifically the opening scene [of the show], which is pulled forward from the seventh book, is the inciting incident of the story, the start of Harry’s journey. \"But it also enabled us to introduce some of that darkness to balance the tone across the first season.\" The director added that he had been hesitant to take on the job initially. \"When the opportunity came up, I was immediately framing a polite refusal because of how much the books mean to people across the world,\" he said. \"But it became irresistible as the ideas started fermenting.\" Mylod also spoke about the involvement of Harry Potter author JK Rowling with the show. \"She’s an executive producer,\" he said. \"She had to approve me and Francesca [Gardiner], the writer [and showrunner]. Then she receives all the scripts and gives any feedback.\" It comes after the director of the first two Harry Potter films Chris Columbus has said that he thinks that the legacy of Harry Potter has been 'tainted' by the controversy surrounding JK Rowling's views on transgender people, which she denies are transphobic. “Oh, God, yeah. Of course it bothers me,” Columbus told Variety in an interview which was published as he received a star on the Hollywood Walk of Fame. “We were in a very rarefied time when we did Harry Potter . It was all about love and embracing everyone.” "
-    }
-   ],
-   "embeds": [],
-   "note": "נוסף לפרק 1: הפתיחה לקוחה מהספר השביעי"
-  },
-  {
-   "cluster": "quirrell-voldemort-turban",
-   "found": "2026-12-26T20:25+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 0,
-    "important": 2,
-    "interesting": 1
-   },
-   "why": "ניתוח היעדר הטורبان של קווירל ווולדמורט כבר דווח.",
-   "spoiler": true,
-   "draft": {
-    "cluster": "quirrell-voldemort-turban",
-    "title": "קווירל מופיע בלי טורבן בפרק 2: וולדמורט טרם השתלט על ראשו בסדרת HBO",
-    "sum": "בפרק השני של סדרת הארי פוטר ב-HBO, פרופסור קווירל, אותו מגלם לוק תאלון, פוגש את הארי והאגריד בסמטת דיאגון כשהוא אינו חובש את הטורבן המוכר. לפי דיווח באתר Startefacts, קווירל כבר פועל עבור וולדמורט במפגש זה, אך ככל הנראה טרם חלק עמו את גופו ופניו של אדון האופל טרם הופיעו על עורפו. הסדרה מותירה פתוחה את שאלת מיקומו של וולדמורט בזמן שהארי עורך קניות, לאחר שקווירל מצא את שרידיו חסרי הגוף באלבניה בחיפוש אחר אבן החכמים וסם החיים. לפי רמזי הפרק ותאריכי הספר, וולדמורט התמקם על ראשו רק לאחר הפריצה לכספת 713 בגרינגוטס ב-31 ביולי ולפני סעודת פתיחת השנה בהוגוורטס ב-1 בספטמבר.",
-    "ticker": "קווירל נראה בלי טורבן בפרק 2: לפי דיווח, וולדמורט טרם התמקם על ראשו",
-    "primary": "",
-    "check": "לוודא האם היעדר הטורבן הוסבר רשמית על ידי יוצרי הסדרה או מבוסס על פרשנות Startefacts בלבד."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Startefacts",
-     "url": "https://startefacts.com/news/why-is-quirrell-not-wearing-a-turban-in-hbos-harry-potter",
-     "title": "Why is Quirrell not wearing a turban in HBO's Harry Potter – and where's Voldemort?",
-     "published": "2026-12-25T22:03+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "I spent a perfectly respectable chunk of the second episode of HBO's Harry Potter trying to get a good look at the back of a man's head. In my defense, the last time I met Professor Quirrell, there were two people in there. When Harry and Hagrid meet Professor Quirrell (Luke Thallon) in Diagon Alley, he's already working for Voldemort. He probably has no second face to hide yet. Going by the clues in HBO's second episode and the dates in the novel, Voldemort most likely took up residence on the back of Quirrell's head after the failed break-in at Gringotts on July 31 and before the Hogwarts feast on September 1 . Voldemort has been without a body since the night he tried to kill Harry. In the books, Quirrell found what was left of him in Albania. The attraction of the Philosopher's Stone, as far as Voldemort is concerned, is that it produces the Elixir of Life. Where exactly is Voldemort while Harry's shopping? HBO leaves that open. To see why a trip to the bank would change their living arrangements, you need one detail Quirrell lets slip at the end of the first book. Hagrid takes a grubby little package out of vault 713 on Harry's birthday. By the time Quirrell gets into the vault, the Stone is gone. In chapter 17, Quirrell tells Harry that Voldemort decided to keep a closer eye on him after that failure. By the time he unwraps the turban, Harry can see both eyes, the slits where a nose should be and a mouth that addresses him by name. Imagine doing such a lousy job on your first assignment that your boss decides to work out of the back of your skull. HBO shows us a hooded figure at the bank and sends Dumbledore in to question the goblins the next day. The series leaves the actual move-in offscreen. Which is where a tiny bit of business in the Leaky Cauldron comes in handy. Don't miss: That rat in HBO's Harry Potter premiere may solve a 26-year-old Goblet of Fire mystery The popular explanation that HBO simply put Quirrell in the clothes described in the book soun"
-    },
-    {
-     "name": "EkSukoon",
-     "url": "https://eksukoon.com/who-broke-into-gringotts-harry-potter-episode-2/",
-     "title": "Who Broke Into Gringotts in Harry Potter Episode 2? The Turban Clue Explained",
-     "published": "2026-12-25T15:18+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [],
-   "note": "ניחוש עלילתי של כותב, וספוילר להמשך",
-   "opened": "excerpt"
-  },
-  {
-   "cluster": "voldemort-actor-ashley-bagley",
-   "found": "2026-12-26T20:25+00:00",
-   "status": "used",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "שחקן וולדמורט הזמני (אשלי באגלי) מדבר לראשונה על הפרוטזות והליהוק בתפקיד.",
-   "spoiler": true,
-   "draft": {
-    "cluster": "voldemort-actor-ashley-bagley",
-    "title": "אשלי באגלי חשף: כך גילמתי את וולדמורט בפרק הבכורה של סדרת HBO",
-    "sum": "השחקן והדוגמן אשלי באגלי חשף בחשבון האינסטגרם שלו תמונות מאחורי הקלעים של תותבות מורכבות ששימשו אותו לגילום וולדמורט בפרק הראשון של סדרת HBO. לפי דיווח באתר LADbible, באגלי הופיע בסצנת הפתיחה במכתש גודריק שבה וולדמורט מגיע לרצוח את הפוטרים, כשהופעתו כללה בעיקר זרוע בעלת מראה משונה מתוך גלימה. אף שרשת HBO טרם הכריזה על ליהוק קבוע לתפקיד וסביר שבאגלי לא יגלם את הדמות בהמשך, חשיפתו מספקת למעריצים פרטים ראשונים על המראה של הנבל בהפקה. הסדרה, שבה מככבים גם דומיניק מקלפלין כהארי וניק פרוסט כהאגריד, רשמה פתיחה חיובית עם ציון של 83% באתר Rotten Tomatoes ודירוג של חמישה כוכבים בגרדיאן.",
-    "ticker": "אשלי באגלי שיתף באינסטגרם הצצה לתותבות שבאמצעותן גילם את וולדמורט בפרק 1",
-    "primary": "",
-    "check": "לאמת את הפוסט המקורי בחשבון האינסטגרם של אשלי באגלי ולבדוק האם HBO פרסמה ליהוק קבוע."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "LADbible",
-     "url": "https://www.ladbible.com/entertainment/tv/harry-potter-hbo-voldemort-actor-ashley-bagley-instagram-840608-20261226",
-     "title": "Voldemort actor Ashley Bagley from Harry Potter show’s first episode speaks out on casting",
-     "published": "2026-12-26T10:02+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "The actor shared a behind-the-scenes look for the complicated prosthetics he wore in the first episode The Harry Potter HBO show opens with one of the most iconic scenes from the books and films, Voldemort showing up at Godric’s Hollow to kill the Potters, however many fans will be wondering which actor played the villainous character considering HBO have yet to announce any casting. The Harry Potter show has debuted to near-unanimous glowing reviews, sitting at an 83% on Rotten Tomatoes with The Guardian having given the show a perfect five stars. In the opening few episodes we are given a lot of Dominic McLaughlin as Harry, Nick Frost as Hagrid , and even some John Lithgow and Janet McTeer as Dumbledore and McGonnogal, but just the briefest glimpses of Voldemort, played by Ashley Bagley in the first episode. Bagley is likely not the permanent casting for ‘ he-who-shall-not-be-named ’, but the actor has spoken out on Instagram about being given the role for the vital opening scene of the series. The actor and model shared a behind-the-scenes look at his transformation into Voldemort, which in the case of the first episode simply extended to a freaky looking arm as he was cloaked for the majority of shots. Bagley said: “I can say this with a whole heart, the team that put this project together are the best in the world. “Harry Potter was a dream project to work on and will continue to be one I’m so grateful to be a part of.” He also posted a shot of his name in the credits credited as ‘Dark Figure’ with the caption: “Today’s a good day.” Bagley is a relative unknown, having appeared in small unnamed roles in projects such as Netflix’s Ladies First and Elliot’s Story. The long-term future of the role has been hotly debated, however the series doesn’t need to fully cast someone into the role (beyond a younger Tom Riddle, already cast as Billy Barratt, and the back of Quirrell’s head) until season four of the show, which at the current rate will be at least five years "
-    }
-   ],
-   "embeds": [],
-   "note": "פורסם: השחקן אשלי באגלי על התפקיד שלו בפרק הראשון של הארי פוטר: \"פרויקט חלום\""
-  },
-  {
-   "cluster": "episodes-1-2-explained",
-   "found": "2026-12-26T20:25+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 0,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "רשת ביטחון: תוספת או שינוי לעומת הספר. הסברים על פרקי הבכורה שכבר כוסו.",
-   "spoiler": true,
-   "draft": {
-    "cluster": "episodes-1-2-explained",
-    "title": "ניתוח פרקים 1 ו-2 בסדרת HBO: הסצנות החדשות והרמז לפריצה לגרינגוטס",
-    "sum": "לפי דיווח באתר EkSukoon, פורסם הסבר לשני פרקי הבכורה של סדרת הארי פוטר ב-HBO. הדיווח עוסק בסצנות חדשות ששולבו בפרקים, ברמז הנוגע לפריצה לבנק גרינגוטס ובמשמעות סיום הפרק השני. עם זאת, המקור לא כלל בגוף הידיעה פרטים נוספים או ניתוח מפורט של הסצנות האמורות.",
-    "ticker": "דיווח ב-EkSukoon: ניתוח פרקים 1 ו-2 מתמקד ברמז מגרינגוטס ובסצנות החדשות",
-    "primary": "",
-    "check": "לאתר את הניתוח המלא של EkSukoon ולבדוק אילו סצנות חדשות ורמזים לגרינגוטס הוצגו בפועל."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "EkSukoon",
-     "url": "https://eksukoon.com/harry-potter-episode-1-2-explained-ending/",
-     "title": "Harry Potter Episode 1 and 2 Explained: New Scenes, the Gringotts Clue and That Ending",
-     "published": "2026-12-25T14:18+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [],
-   "note": "סיכום פרקים בלי ציטוט או מידע מההפקה",
-   "opened": "https://eksukoon.com/harry-potter-episode-1-2-explained-ending/"
-  },
-  {
    "cluster": "peter-pettigrew-cameo",
    "found": "2026-12-26T20:25+00:00",
    "status": "used",
@@ -6688,6 +6176,120 @@
    "note": "נבדק בחיפוש, אין מקור מספיק: רק כלים בדרגה ג. הסדרה לא עלתה ב-Tencent Video, אבל אין הודעה רשמית על דחייה והסיבה היא השערה. אם יופיע מקור א/ב, זו ידיעה"
   },
   {
+   "cluster": "quirrell-turban-absence",
+   "found": "2026-12-29T11:40+00:00",
+   "status": "skipped",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "הסבר רשמי ראשון או ניתוח מטעם יוצרי הסדרה לשינוי בולט מהספרים (היעדר הטורبان של קווירל).",
+   "spoiler": false,
+   "draft": {
+    "cluster": "quirrell-turban-absence",
+    "title": "היעדר הטורבן של קווירל בסדרה של HBO תואם לספר הראשון",
+    "sum": "שתי הפרקים הראשונים של סדרת הארי פוטר של HBO עלו לאוויר ביום חג המולד. צופים רבים שמו לב שפרופסור קווירנוס קווירל אינו חובש את הטורבן הסגול המפורסם שלו כש הארי פוטר פוגש אותו בסמטת דיאגון. המהלך הזה נובע מהנאמנות של הסדרה לספריה של ג'יי קיי רולינג, שכן בספר החמישי קווירל מופיע בלי טורבן כאשר הוא לוחץ את ידו של הארי. עבור המעריצים מדובר בהוכחה נוספת לכך שהעיבוד החדש מקפיד על הפרטים המקוריים של העלילה הרבה יותר מהסרטים.",
+    "ticker": "הסדרה החדשה של HBO מסבירה מדוע קווירל מופיע בלי הטורבן שלו בסמטת דיאגון",
+    "primary": "https://thetab.com/2026/12/29/why-quirrell-isnt-wearing-his-purple-turban-at-the-start-of-the-harry-potter-hbo-series",
+    "check": "לוודא שאין סתירות בין תיאור המפגש בסמטת דיאגון לבין הפרק הראשון בסדרה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Tab",
+     "url": "https://thetab.com/2026/12/29/why-quirrell-isnt-wearing-his-purple-turban-at-the-start-of-the-harry-potter-hbo-series",
+     "title": "Why Quirrell isn’t wearing his purple turban at the start of the Harry Potter HBO series",
+     "published": "2026-12-29T10:44+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "It’s missing when he meets Harry in Diagon Alley The first two episodes of the Harry Potter HBO series arrived on Christmas Day, and after watching them, many are wondering why Professor Quirrell isn’t wearing his turban when we first meet him in Diagon Alley. HBO has remade the first Harry Potter novel, The Philosopher’s Stone, in a controversial eight-part series that’s supposed to be far more book-accurate than the movies were, with new scenes that have never been seen before. One of these more book-accurate details is the absence of Quirinus Quirrell’s famous purple turban. Remember, you don’t have to watch the series, but if you did, here’s exactly why Quirrell isn’t wearing his turban at the start. In the HBO series, Harry visits Diagon Alley with Hagrid to buy supplies for the start of term at Hogwarts, and bumps into a few familiar faces who will later become huge parts of his story. He briefly chats to Draco Malfoy, and bumps into his Defence Against the Dark Arts teacher, Quirinus Quirrell, who isn’t wearing a turban because he doesn’t have one in the books at that point. In the novels by JK Rowling, Quirrell has no turban when he shakes Harry’s hand in Chapter 5. It isn’t mentioned in the book until the Welcome Feast at Hogwarts. Quirrell wears the turban to hide Voldemort, who has attached himself to the back of his head after he failed to steal the Philosopher’s Stone from Gringotts. In the timeline of the book, and the HBO series, this happens after he meets Harry in Diagon Alley. So, he doesn’t need to wear the turban at that point. However, in the film, we don’t meet Quirrell until Harry gets to Hogwarts, by which time he’s already had the altercation with the Dark Lord, so we never see him without the purple turban. The exact book wording when Harry first meets Quirrell says: “A pale young man made his way forward, very nervously. One of his eyes was twitching. ‘Professor Quirrell!’ said Hagrid. ‘Harry, Professor Quirrell will be one of your teacher"
+    }
+   ],
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "הסבר של כותב לפי הספר, לא של היוצרים (גם SlashFilm בלי ציטוט מההפקה); ספוילר להמשך"
+  },
+  {
+   "cluster": "patil-sisters-casting",
+   "found": "2026-12-29T11:40+00:00",
+   "status": "skipped",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "חשיפת ליהוק חדש ומפורט של האחיות פאוויל (פרוואטי ופדמה) על ידי שחקניות ממוצא אירופאי ובריטי, מעורר דיון ייצוג.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "patil-sisters-casting",
+    "title": "אלסיה לאוני ואנג'ולה מוראלי יגלמו את האחיות פאטיל ב-HBO",
+    "sum": "השחקנית האיטלקית אלסיה לאוני והשחקנית הבריטית אנג'ולה מוראלי נבחרו לגלם את פרבטי פאטיל ופדמה פאטיל בסדרת הארי פוטר של HBO. הליהוק עורר דיונים בקרב צופים הודים בנוגע לייצוג דמויות מדרום אסיה בעקבות הבחירה בשחקניות שלא ממוצא הודי. הסדרה עלתה לאוויר ביום חג המולד ומבוססת על ספריה של ג'.ק. רולינג.",
+    "ticker": "הליהוק של האחיות פאטיל בסדרה מעורר דיונים על ייצוג",
+    "primary": "https://americanbazaaronline.com/2026/12/28/who-are-alessia-leoni-and-anjula-murali-meet-the-patil-sisters-in-hbos-new-harry-potter-adaptation-495548/",
+    "check": "לוודא את פרטי סוכנויות הליהוק של השחקניות לפי הדיווחים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The American Bazaar",
+     "url": "https://americanbazaaronline.com/2026/12/28/who-are-alessia-leoni-and-anjula-murali-meet-the-patil-sisters-in-hbos-new-harry-potter-adaptation-495548/",
+     "title": "Who are Alessia Leoni and Anjula Murali? Meet the Patil Sisters in HBO’s new Harry Potter adaptation",
+     "published": "2026-12-28T21:33+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "“Harry Potter and the Philosopher’s Stone,” the HBO television adaptation of J.K. Rowling’s Harry Potter books, premiered on Christmas Day. Like the original, it features characters of Indian sisters Parvati Patil and Padma Patil. The characters are portrayed by Italian actress Alessia Leoni and British actress Anjula Murali. The casting prompted discussions among some Indian viewers, particularly about the representation of Indian characters and whether actresses of Indian origin should portray the Patil sisters, as they did in the original Harry Potter films. The original films featured Shefali Chawdhury and Afshan Azad as Parvati and Padma. Both actresses had South Asian heritage. Meet Alessia Leoni, who plays Parvati Patil Italian actress Alessia Leoni is represented by the UK children’s talent agency Urban Angels, according to a report by Fandom Wire . Read: Netflix raises prices again: What subscribers need to know ( March 27, 20 26) In a June 2025 report, TIME stated that Leoni “has no previous acting credits and reportedly answered a casting call last fall.” A Harry Potter fan page states the Italian actress answered a casting call in late 2024 and got cast in the series in June 2025. Meet Anjula Murali, who plays Padma Patil The British actress portrays Padma Patil, Parvati’s twin sister. She is represented by the London-based talent agency Williamson & Holmes. Who are Parvati and Padma Patil in Harry Potter? Parvati and Padma Patil are identical twin sisters who belong to different Hogwarts houses. Parvati is sorted into Gryffindor, while Padma joins Ravenclaw. However, both sisters are depicted as Gryffindors in the original films. Why the Patil sisters matter to South Asian representation The Patil sisters remain significant characters in discussions about Indian representation in the Harry Potter franchise. Their casting in the HBO adaptation has renewed conversations about South Asian representation in the wizarding world. Who played the Patil sisters "
+    }
+   ],
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "ליהוק מיוני 2025 ודיון ישן; מקור ג בלבד, נבדק בחיפוש ואין עובדה חדשה בכלי א/ב"
+  },
+  {
+   "cluster": "bonnie-hill-ginny-weasley",
+   "found": "2026-12-29T11:40+00:00",
+   "status": "dup",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 1
+   },
+   "why": "ליהוק רשמי חדש: השחקנית בוני היל תגלם את ג'יני וויזלי בעונה השנייה.",
+   "spoiler": true,
+   "draft": {
+    "cluster": "bonnie-hill-ginny-weasley",
+    "title": "בוני היל תיכנס לנעליה של ג'יני וויזלי בעונתה השנייה של HBO",
+    "sum": "השחקנית הבריטית בוני היל לוהקה לתפקיד ג'יני וויזלי לקראת העונה השנייה של סדרת הארי פוטר בהפקת HBO. היא תחליף את גרייסי קוקרן שתגלם את הדמות בעונה הראשונה. הדמות של ג'יני צפויה להתפתח באופן משמעותי ככל שעלילת הסדרה תתקדם.",
+    "ticker": "השחקנית בוני היל תגלם את ג'יני וויזלי בעונה השנייה",
+    "primary": "https://www.thestatesman.com/entertainment/who-is-bonnie-hill-meet-the-new-ginny-weasley-in-hbos-harry-potter-series-1503679798.html",
+    "check": "לאמת את חילופי השחקניות בין העונה הראשונה לשנייה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Statesman",
+     "url": "https://www.thestatesman.com/entertainment/who-is-bonnie-hill-meet-the-new-ginny-weasley-in-hbos-harry-potter-series-1503679798.html",
+     "title": "Who is Bonnie Hill? Meet the new Ginny Weasley in HBO’s Harry Potter series?",
+     "published": "2026-12-29T03:01+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "As we know there is a new face preparing to enter the magical corridors of Hogwarts, and she is taking on a character whose importance will grow considerably as the Harry Potter story unfolds. British actress Bonnie Hill has been cast as Ginny Weasley in the second season of HBO’s Harry Potter television adaptation, replacing Gracie Cochrane, who will portray the character in the first season. While taking over an established character in a globally loved franchise is never easy, Hill has an interesting opportunity ahead of her. Ginny is not simply Ron Weasley’s younger sister. Her journey eventually becomes closely connected to Harry Potter’s, making her one of the significant characters in the larger story. Bonnie Hill is a young actress from Northern England who has already begun building her screen and theatre experience. Although she may be a relatively unfamiliar name to many Harry Potter fans, she has appeared in several productions. Her screen credits include Netflix’s 2024 film The Six Triple Eight and the BBC series Film Club (2025), in which she played a younger version of Aimee Lou Wood’s character, Evie. She also appeared in the 2026 CBBC production Girl Troop versus Aliens, where she played a character named Ginny. Interestingly, her casting as Ginny Weasley means she will be returning to a character with the same name, although in an entirely different fictional universe. Hill also has a background in theatre, with appearances in productions including Les Misérables and White Christmas. This experience gives her an opportunity to bring both screen and stage skills to her new role. There is another interesting coincidence surrounding Hill’s casting. The original Harry Potter film franchise introduced audiences to Ginny Weasley through actress Bonnie Wright, who portrayed the character across all eight films. Now, another Bonnie is preparing to take on the role. However, Hill will have a different journey from Wright. The television adaptation has the o"
+    }
+   ],
+   "embeds": [],
+   "same_as": "ג'יני לוהקה מחדש לעונה 2",
+   "note": "ההחלפה והשמות כבר באתר"
+  },
+  {
    "cluster": "ep2-recap",
    "found": "2026-12-29T04:55+00:00",
    "status": "new",
@@ -6875,9 +6477,21 @@
      "stats": null,
      "tier": "ג",
      "excerpt": ""
+    },
+    {
+     "name": "Epicstream",
+     "url": "https://epicstream.com/article/6-book-scenes-hbos-harry-potter-reboot-made-even-better",
+     "title": "5 Book Scenes HBO’s Harry Potter Reboot Made Even Better",
+     "published": "2026-12-29T13:35+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "HBO's Harry Potter reboot fixes the films, adds new heartbreak, and surprises even a rule-lover. Published: Dec 29, 2026, 1:35 pm Updated: Dec 29, 2026, 1:35 pm HBO has only released two episodes of Harry Potter so far, but the reboot has already proven to be a much more faithful adaptation of J.K. Rowling’s books than the original films. The series appears to be staying true to its promise of faithfully adapting the book series , including additional scenes and details taken directly from the books that never made it to the big screen. But it also includes some new additions that help improve the series’ storytelling. From Voldemort’s first appearance to Hermione Granger’s (Arabella Stanton) Sorting Hat ceremony and more, here are five book scenes that HBO’s Harry Potter reboot made even better. HBO’s Harry Potter reboot opens with Voldemort, whose actor remains a big mystery , attacking Godric’s Hollow when Harry is still a baby. This sets the emotional tone for the series, establishing the much darker events that started Harry’s story. The scene not only shows how evil Voldemort can be but also reveals Harry’s incredible ability to survive the attack and ultimately defeat the villain. While this differs from the book, which begins with the Dursleys at Privet Drive, the new opening establishes Voldemort as the terrifying villain everyone fears. The Harry Potter movies tend to soften Harry’s behavior, portraying him as more polite, passive, and reserved. But in the books, he is more sarcastic and quietly rebellious as he tries to survive under the Dursleys’ strict rules. The HBO reboot stays closer to the novels this time and makes it even better, featuring Harry’s cheeky and sharp-tongued attitude while living with his aunt and her family. In fact, it is refreshing to see him openly goading Dudley despite knowing that he could get scolded by Aunt Petunia for making fun of her son. The Harry Potter reboot emphasizes how lonely Harry feels and how badly he wants to "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "updated": "2026-12-29T13:55+00:00"
   },
   {
    "cluster": "making-magic-ep2",
@@ -6988,44 +6602,6 @@
    "embeds": []
   },
   {
-   "cluster": "quirrell-turban-absence",
-   "found": "2026-12-29T11:40+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "הסבר רשמי ראשון או ניתוח מטעם יוצרי הסדרה לשינוי בולט מהספרים (היעדר הטורبان של קווירל).",
-   "spoiler": false,
-   "draft": {
-    "cluster": "quirrell-turban-absence",
-    "title": "היעדר הטורבן של קווירל בסדרה של HBO תואם לספר הראשון",
-    "sum": "שתי הפרקים הראשונים של סדרת הארי פוטר של HBO עלו לאוויר ביום חג המולד. צופים רבים שמו לב שפרופסור קווירנוס קווירל אינו חובש את הטורבן הסגול המפורסם שלו כש הארי פוטר פוגש אותו בסמטת דיאגון. המהלך הזה נובע מהנאמנות של הסדרה לספריה של ג'יי קיי רולינג, שכן בספר החמישי קווירל מופיע בלי טורבן כאשר הוא לוחץ את ידו של הארי. עבור המעריצים מדובר בהוכחה נוספת לכך שהעיבוד החדש מקפיד על הפרטים המקוריים של העלילה הרבה יותר מהסרטים.",
-    "ticker": "הסדרה החדשה של HBO מסבירה מדוע קווירל מופיע בלי הטורבן שלו בסמטת דיאגון",
-    "primary": "https://thetab.com/2026/12/29/why-quirrell-isnt-wearing-his-purple-turban-at-the-start-of-the-harry-potter-hbo-series",
-    "check": "לוודא שאין סתירות בין תיאור המפגש בסמטת דיאגון לבין הפרק הראשון בסדרה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Tab",
-     "url": "https://thetab.com/2026/12/29/why-quirrell-isnt-wearing-his-purple-turban-at-the-start-of-the-harry-potter-hbo-series",
-     "title": "Why Quirrell isn’t wearing his purple turban at the start of the Harry Potter HBO series",
-     "published": "2026-12-29T10:44+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "It’s missing when he meets Harry in Diagon Alley The first two episodes of the Harry Potter HBO series arrived on Christmas Day, and after watching them, many are wondering why Professor Quirrell isn’t wearing his turban when we first meet him in Diagon Alley. HBO has remade the first Harry Potter novel, The Philosopher’s Stone, in a controversial eight-part series that’s supposed to be far more book-accurate than the movies were, with new scenes that have never been seen before. One of these more book-accurate details is the absence of Quirinus Quirrell’s famous purple turban. Remember, you don’t have to watch the series, but if you did, here’s exactly why Quirrell isn’t wearing his turban at the start. In the HBO series, Harry visits Diagon Alley with Hagrid to buy supplies for the start of term at Hogwarts, and bumps into a few familiar faces who will later become huge parts of his story. He briefly chats to Draco Malfoy, and bumps into his Defence Against the Dark Arts teacher, Quirinus Quirrell, who isn’t wearing a turban because he doesn’t have one in the books at that point. In the novels by JK Rowling, Quirrell has no turban when he shakes Harry’s hand in Chapter 5. It isn’t mentioned in the book until the Welcome Feast at Hogwarts. Quirrell wears the turban to hide Voldemort, who has attached himself to the back of his head after he failed to steal the Philosopher’s Stone from Gringotts. In the timeline of the book, and the HBO series, this happens after he meets Harry in Diagon Alley. So, he doesn’t need to wear the turban at that point. However, in the film, we don’t meet Quirrell until Harry gets to Hogwarts, by which time he’s already had the altercation with the Dark Lord, so we never see him without the purple turban. The exact book wording when Harry first meets Quirrell says: “A pale young man made his way forward, very nervously. One of his eyes was twitching. ‘Professor Quirrell!’ said Hagrid. ‘Harry, Professor Quirrell will be one of your teacher"
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "הסבר של כותב לפי הספר, לא של היוצרים (גם SlashFilm בלי ציטוט מההפקה); ספוילר להמשך"
-  },
-  {
    "cluster": "israel-honors-noya-dan",
    "found": "2026-12-29T11:40+00:00",
    "status": "new",
@@ -7099,218 +6675,457 @@
    "embeds": []
   },
   {
-   "cluster": "patil-sisters-casting",
-   "found": "2026-12-29T11:40+00:00",
-   "status": "skipped",
-   "level": "כותרת",
+   "cluster": "cast-ages-gap",
+   "found": "2026-12-29T13:55+00:00",
+   "status": "new",
+   "level": "ידיעה",
    "scores": {
     "new": 1,
-    "important": 2,
-    "interesting": 2
+    "important": 1,
+    "interesting": 1
    },
-   "why": "חשיפת ליהוק חדש ומפורט של האחיות פאוויל (פרוואטי ופדמה) על ידי שחקניות ממוצא אירופאי ובריטי, מעורר דיון ייצוג.",
+   "why": "דיון חדש ברשת על פער הגילים בין השחקנים הצעירים לדמויות.",
    "spoiler": false,
    "draft": {
-    "cluster": "patil-sisters-casting",
-    "title": "אלסיה לאוני ואנג'ולה מוראלי יגלמו את האחיות פאטיל ב-HBO",
-    "sum": "השחקנית האיטלקית אלסיה לאוני והשחקנית הבריטית אנג'ולה מוראלי נבחרו לגלם את פרבטי פאטיל ופדמה פאטיל בסדרת הארי פוטר של HBO. הליהוק עורר דיונים בקרב צופים הודים בנוגע לייצוג דמויות מדרום אסיה בעקבות הבחירה בשחקניות שלא ממוצא הודי. הסדרה עלתה לאוויר ביום חג המולד ומבוססת על ספריה של ג'.ק. רולינג.",
-    "ticker": "הליהוק של האחיות פאטיל בסדרה מעורר דיונים על ייצוג",
-    "primary": "https://americanbazaaronline.com/2026/12/28/who-are-alessia-leoni-and-anjula-murali-meet-the-patil-sisters-in-hbos-new-harry-potter-adaptation-495548/",
-    "check": "לוודא את פרטי סוכנויות הליהוק של השחקניות לפי הדיווחים."
+    "cluster": "cast-ages-gap",
+    "title": "פערים בליהוק: מעריצים מודאגים מהגילאים של שחקני סדרת HBO",
+    "sum": "לאחר עליית שני הפרקים הראשונים של סדרת הארי פוטר ב-HBO ביום חג המולד, התעוררו חששות בקרב צופים בנוגע לפערים בין גילאי השחקנים לדמויות בספר הראשון. לפי אישור של The Times, השחקן שמגלם את הארי פוטר הוא בן 14 במציאות, בעוד שהדמות מתחילה את שנתה הראשונה בהוגוורטס בגיל 11. בנוסף, נטען כי השחקן המגדיר את דראקו מאלפוי הוא בן 15, בעוד השחקנים של רון וזלי והרמיוני גריינג'ר בגילאי 12. הנושא מעורר דיונים ברשת לגבי האפשרות שהשחקנים יתבגר בקצב מהיר מדי לאורך העונות.",
+    "ticker": "מעריצים חוששים מהפערים בין גילאי השחקנים לדמויות בסדרת הארי פוטר של HBO",
+    "primary": "https://thetab.com/2026/12/29/the-ages-of-the-harry-potter-hbo-cast-vs-their-characters-as-people-spot-glaring-gaps",
+    "check": "לוודא את הגילאים המדויקים של אלסטייר סאוט ושל שאר השחקנים לפי מקורות רשמיים נוספים."
    },
    "_material": null,
    "sources": [
     {
-     "name": "The American Bazaar",
-     "url": "https://americanbazaaronline.com/2026/12/28/who-are-alessia-leoni-and-anjula-murali-meet-the-patil-sisters-in-hbos-new-harry-potter-adaptation-495548/",
-     "title": "Who are Alessia Leoni and Anjula Murali? Meet the Patil Sisters in HBO’s new Harry Potter adaptation",
-     "published": "2026-12-28T21:33+00:00",
+     "name": "The Tab",
+     "url": "https://thetab.com/2026/12/29/the-ages-of-the-harry-potter-hbo-cast-vs-their-characters-as-people-spot-glaring-gaps",
+     "title": "The ages of the Harry Potter HBO cast vs their characters, as people spot glaring gaps",
+     "published": "2026-12-29T11:32+00:00",
      "via": "גוגל חדשות",
      "primary": false,
      "stats": null,
      "tier": "ג",
-     "excerpt": "“Harry Potter and the Philosopher’s Stone,” the HBO television adaptation of J.K. Rowling’s Harry Potter books, premiered on Christmas Day. Like the original, it features characters of Indian sisters Parvati Patil and Padma Patil. The characters are portrayed by Italian actress Alessia Leoni and British actress Anjula Murali. The casting prompted discussions among some Indian viewers, particularly about the representation of Indian characters and whether actresses of Indian origin should portray the Patil sisters, as they did in the original Harry Potter films. The original films featured Shefali Chawdhury and Afshan Azad as Parvati and Padma. Both actresses had South Asian heritage. Meet Alessia Leoni, who plays Parvati Patil Italian actress Alessia Leoni is represented by the UK children’s talent agency Urban Angels, according to a report by Fandom Wire . Read: Netflix raises prices again: What subscribers need to know ( March 27, 20 26) In a June 2025 report, TIME stated that Leoni “has no previous acting credits and reportedly answered a casting call last fall.” A Harry Potter fan page states the Italian actress answered a casting call in late 2024 and got cast in the series in June 2025. Meet Anjula Murali, who plays Padma Patil The British actress portrays Padma Patil, Parvati’s twin sister. She is represented by the London-based talent agency Williamson & Holmes. Who are Parvati and Padma Patil in Harry Potter? Parvati and Padma Patil are identical twin sisters who belong to different Hogwarts houses. Parvati is sorted into Gryffindor, while Padma joins Ravenclaw. However, both sisters are depicted as Gryffindors in the original films. Why the Patil sisters matter to South Asian representation The Patil sisters remain significant characters in discussions about Indian representation in the Harry Potter franchise. Their casting in the HBO adaptation has renewed conversations about South Asian representation in the wizarding world. Who played the Patil sisters "
+     "excerpt": "After the first two episodes of the HBO Harry Potter series dropped on Christmas Day, here’s a rundown of the ages of the cast compared to the characters they play, because people have already spotted huge issues with Harry Potter and Draco Malfoy. The Times has confirmed that Dominic McLaughlin is actually 14 in real life, while his character Harry Potter is just 11. He turned 11 on 31st July, shortly before starting his first year at Hogwarts. People are very concerned he will age too quickly in the series. Alistair Stout’s age hasn’t been confirmed, but he is believed to be 12. His character Ron Weasley is 11, and turns 12 in March 1992, towards the end of the first Hogwarts school year. HBO’s Hermione Granger actress, Arabella Stanton, is also 12 years old. The character she plays is 11 too, so there’s not much of an age difference. People are predicting another huge age issue when it comes to Draco Malfoy. His actor, Lox Pratt, is already 15 in real life, while his character is only 11 in the first book. Neville Longbottom is 11 in the first Harry Potter book too, while his actor Rory Wilmot is also 11. He’s the only actor whose age is spot on. Johnny Flynn, who plays Draco’s father, Lucius Malfoy, is 43 years old. His character is only 36 or 37 in The Philosopher’s Stone, so that’s quite a big jump. Paapa Essiedu is 36 years old in real life, while Severus Snape is 31. People keep wrongly thinking he looks too young, probably because Alan Rickman looked a bit older, but it’s actually a good book match. Professor Minerva McGonagall is 55 or 56 years old in Harry Potter and the Philosopher’s Stone, while her HBO actress Janet McTeer is 65. 54-year-old Nick Frost plays the iconic role of Hagrid in the HBO series. In the Harry Potter books, he’s supposed to be around 62 or 63. For more like this, like The Tab on Facebook . Featured image credit: David Fisher/Shutterstock and HBO We want to raise awareness of how sexual assault impacts university students Comments "
     }
    ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "ליהוק מיוני 2025 ודיון ישן; מקור ג בלבד, נבדק בחיפוש ואין עובדה חדשה בכלי א/ב"
+   "embeds": []
   },
   {
-   "cluster": "bonnie-hill-ginny-weasley",
-   "found": "2026-12-29T11:40+00:00",
-   "status": "dup",
+   "cluster": "hagrid-easter-egg-removed",
+   "found": "2026-12-29T13:55+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "דיווח על ביקורת מעריצים בנוגע לביטול אסטר-אג בסצנת האגריד.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "hagrid-easter-egg-removed",
+    "title": "מעריצים מופתעים: סדרת HBO השמיטה רמז נסתר מסצנת המפתח של האגריד",
+    "sum": "מעריצי סדרת הארי פוטר של HBO שמו לב כי רמז נסתר שהופיע במקור בסצנה המרכזית של האגריד הוסר בגרסה החדשה. השינוי עורר תדהמה ותהיות רבות בקרב הצופים ברשתות החברתיות. מדובר בפרט שצופי הסדרה המקורית ציפו לראות על המסך.",
+    "ticker": "הסרת רמז נסתר מסצנה מרכזית של האגריד בסדרת HBO מבלבלת את המעריצים",
+    "primary": "https://news.google.gg/rss/articles/CBMingFBVV95cUxPVHoyWTlwSldCUmw1M2R5cThPZ3FOSm5uMTdxbDdBTXUzZVB4a3RkYldwNTlRcktPMWpFQWxxLVBVVTc1MnRycklwdWt4bFVsLUdlQ0RqNzVoN3JLcnpKMFFXR0NXNWtaMHQ3UzN4MXRBVnU0VkFkRXlKV0ppSm05eDVTd0dvQ2pQcGhucGhLYnVNRmNyX3J5ZG1hZXVPdw?oc=5",
+    "check": "לאמת איזה רמז בדיוק הוסר מסצנת האגריד ומה הסיבה הרשמית לכך מטעם ההפקה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Sun",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHoyWTlwSldCUmw1M2R5cThPZ3FOSm5uMTdxbDdBTXUzZVB4a3RkYldwNTlRcktPMWpFQWxxLVBVVTc1MnRycklwdWt4bFVsLUdlQ0RqNzVoN3JLcnpKMFFXR0NXNWtaMHQ3UzN4MXRBVnU0VkFkRXlKV0ppSm05eDVTd0dvQ2pQcGhucGhLYnVNRmNyX3J5ZG1hZXVPdw?oc=5",
+     "title": "Harry Potter fans baffled as new HBO series ‘removes Easter egg’ from key Hagrid scene - did you notice?",
+     "published": "2026-12-29T13:30+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": ""
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "zoo-scene-explanation",
+   "found": "2026-12-29T13:55+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "הסבר רשמי לסצנת הגן חיות הויראלית שגרמה לדיון.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "zoo-scene-explanation",
+    "title": "סצנת הביקור בגן החיות של הארי פוטר ב-HBO עוררה סערה ברשת",
+    "sum": "קטע מתוך הפרק הראשון של סדרת הארי פוטר ב-HBO, שבו הארי מבקר בגן החיות עם דרסלים, הפך לוויראלי בסוף השבוע האחרונות ברשתות החברתיות. לפי דיווח ב-The Tab, הסצנה עוררה תגובות רבות ושאלות מצד צופים לאחר שהועלתה לפלטפורמת X על ידי המשתמש @copeittogether. HBO הציגה הסבר רשמי לאירוע, על רקע מחלוקות שונות שליוו את הפקת הסדרה סביב מעורבותה של היוצרת וליהוקים עתידיים.",
+    "ticker": "סצנת גן החיות מהפרק הראשון של סדרת HBO מעוררת שאלות ותגובות ברשת",
+    "primary": "https://thetab.com/filmshrine/2026/12/29/harry-potter-viral-zoo-scene-looks-suspicious-but-it-has-an-official-explanation-hbo/",
+    "check": "לאמת את הפרטים המדויקים של ההסבר הרשמי שמסרה ההפקה לגבי הסצנה בגן החיות."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Tab",
+     "url": "https://thetab.com/filmshrine/2026/12/29/harry-potter-viral-zoo-scene-looks-suspicious-but-it-has-an-official-explanation-hbo/",
+     "title": "Harry Potter’s viral zoo scene looks suspicious AF, but it has an official explanation",
+     "published": "2026-12-29T11:42+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Out of the many controversies surrounding HBO’s Harry Potter series, one that has emerged this week has an official explanation – even if it does look terrible when taken out of context. The first two episodes of Harry Potter and the Philosopher’s Stone dropped on HBO Max on Christmas Day. Much like the first book and movie, they follow Harry (Dominic McLaughlin) as he discovers he’s a wizard and heads off to Hogwarts for the first time. With JK Rowling serving as executive producer and set to make millions as the rights holder , the show ran into controversy long before it had even been released. While Rowling has long denied being transphobic, she provides financial support for legal battles against trans-inclusive rights and policies. It’s why Kit Harington – who’s been cast as Gilderoy Lockhart for season 2 – faced a heavy backlash this week when choosing not to comment on his personal opinions relating to the issue. But this week, an altogether different moment went viral. It’s a scene that takes place in episode 1, when Harry joins the Dursleys on a trip to the zoo. As he’s sat in the stands, he looks around and notices parents with their children. they made harry potter racist pic.twitter.com/mgtykjfO1f — maivey in yr shadow (@copeittogether) December 26, 2026 He makes a face every time he sees them. But one thing people online have noticed is that most of the parents and children appear to be Black or PoC. One post in particular straight up claims, “They made Harry Potter racist,” alongside a clip of the scene. And it’s been viewed more than 17 million times and received nearly 50,000 likes. Here’s the thing: anyone who watched the episode or knows the story will be able to recognise that this is Harry simply wishing he had parents of his own. He’s looking longingly at the mums and dads. But the clip has been viewed by some out of context, and it doesn’t look great. However, if there was any doubt, the official Harry Potter website has confirmed what Harry w"
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "X",
+     "url": "https://x.com/copeittogether/status/2136935978128515183",
+     "text": "they made harry potter racist pic.twitter.com/mgtykjfO1f — maivey in yr shadow (@copeittogether) December 26, 2026",
+     "account": "@copeittogether",
+     "name": "maivey in yr shadow"
+    }
+   ]
+  },
+  {
+   "cluster": "hbo-budget-two-billion",
+   "found": "2026-12-29T13:55+00:00",
+   "status": "new",
    "level": "כותרת",
    "scores": {
     "new": 1,
     "important": 2,
     "interesting": 1
    },
-   "why": "ליהוק רשמי חדש: השחקנית בוני היל תגלם את ג'יני וויזלי בעונה השנייה.",
-   "spoiler": true,
+   "why": "דיווח על תקציב הענק הכולל של הסדרה (2 מיליארד דולר) והתגובות.",
+   "spoiler": false,
    "draft": {
-    "cluster": "bonnie-hill-ginny-weasley",
-    "title": "בוני היל תיכנס לנעליה של ג'יני וויזלי בעונתה השנייה של HBO",
-    "sum": "השחקנית הבריטית בוני היל לוהקה לתפקיד ג'יני וויזלי לקראת העונה השנייה של סדרת הארי פוטר בהפקת HBO. היא תחליף את גרייסי קוקרן שתגלם את הדמות בעונה הראשונה. הדמות של ג'יני צפויה להתפתח באופן משמעותי ככל שעלילת הסדרה תתקדם.",
-    "ticker": "השחקנית בוני היל תגלם את ג'יני וויזלי בעונה השנייה",
-    "primary": "https://www.thestatesman.com/entertainment/who-is-bonnie-hill-meet-the-new-ginny-weasley-in-hbos-harry-potter-series-1503679798.html",
-    "check": "לאמת את חילופי השחקניות בין העונה הראשונה לשנייה."
+    "cluster": "hbo-budget-two-billion",
+    "title": "תקציב ענק של שני מיליארד דולר לסדרת הארי פוטר החדשה של HBO",
+    "sum": "העונה הראשונה של סדרת הארי פוטר מבית HBO עלתה לשידור ביום חג המולד והציגה פרטים חדשים מתוך הספרים לצד הגדרת זמן בניסוח של שנות הלב. לפי דיווח ב-JournalArta, הפרויקט כולו צפוי להגיע לתקציב כולל של כ-ני מיליארד דולר, מה שהופך את הסדרה לאחת היקרות ביותר שנוצרו אי פעם. בעוד שחלק מהצופים מביעים שביעות רצון מהעיבוד הנאמן לספריה של ג'יי קיי רולינג, אחרים חלוקים בדעתם על התוצאה הסופית.",
+    "ticker": "העונה הראשונה של הארי פוטר ב-HBO עלתה ביום חג המולד במסגרת תקציב ענק",
+    "primary": "https://journalarta.com/en/2026/12/29/harry-potter-reboot-splits-fans-hbo/",
+    "check": "לוודא האם סכום התקציב של שני מיליארד דולר אומת רשמית על ידי נציגי HBO."
    },
    "_material": null,
    "sources": [
     {
-     "name": "The Statesman",
-     "url": "https://www.thestatesman.com/entertainment/who-is-bonnie-hill-meet-the-new-ginny-weasley-in-hbos-harry-potter-series-1503679798.html",
-     "title": "Who is Bonnie Hill? Meet the new Ginny Weasley in HBO’s Harry Potter series?",
-     "published": "2026-12-29T03:01+00:00",
+     "name": "JournalArta",
+     "url": "https://journalarta.com/en/2026/12/29/harry-potter-reboot-splits-fans-hbo/",
+     "title": "Harry Potter Reboot Splits Fans as HBO Bets a Reported $2 Billion",
+     "published": "2026-12-29T12:03+00:00",
      "via": "גוגל חדשות",
      "primary": false,
      "stats": null,
      "tier": "ג",
-     "excerpt": "As we know there is a new face preparing to enter the magical corridors of Hogwarts, and she is taking on a character whose importance will grow considerably as the Harry Potter story unfolds. British actress Bonnie Hill has been cast as Ginny Weasley in the second season of HBO’s Harry Potter television adaptation, replacing Gracie Cochrane, who will portray the character in the first season. While taking over an established character in a globally loved franchise is never easy, Hill has an interesting opportunity ahead of her. Ginny is not simply Ron Weasley’s younger sister. Her journey eventually becomes closely connected to Harry Potter’s, making her one of the significant characters in the larger story. Bonnie Hill is a young actress from Northern England who has already begun building her screen and theatre experience. Although she may be a relatively unfamiliar name to many Harry Potter fans, she has appeared in several productions. Her screen credits include Netflix’s 2024 film The Six Triple Eight and the BBC series Film Club (2025), in which she played a younger version of Aimee Lou Wood’s character, Evie. She also appeared in the 2026 CBBC production Girl Troop versus Aliens, where she played a character named Ginny. Interestingly, her casting as Ginny Weasley means she will be returning to a character with the same name, although in an entirely different fictional universe. Hill also has a background in theatre, with appearances in productions including Les Misérables and White Christmas. This experience gives her an opportunity to bring both screen and stage skills to her new role. There is another interesting coincidence surrounding Hill’s casting. The original Harry Potter film franchise introduced audiences to Ginny Weasley through actress Bonnie Wright, who portrayed the character across all eight films. Now, another Bonnie is preparing to take on the role. However, Hill will have a different journey from Wright. The television adaptation has the o"
+     "excerpt": "HBO's \"Harry Potter\" reboot, reportedly set to cost $2 billion, is dividing viewers. The first season debuted on Christmas Day with restored book details, new scenes and a firmly 1990s setting. Some people are enjoying it, while others find the series a \"joyless slog.\" HBO's television reboot of \"Harry Potter,\" reportedly set to cost $2 billion, is splitting viewers after its first season debuted on Christmas Day. Some people are enjoying the show, while others find it a \"joyless slog.\" The response matters for a franchise whose fans still flock to theme parks and studio tours. The price is huge. A reported $2 billion budget would make the series one of the most expensive shows ever created. That figure covers the sprawling reboot, not just its opening run. The first season, titled \"Harry Potter and the Philosopher's Stone,\" cost about $200 million. In the wizard currency, that is roughly 41 million Galleons. The sum would be enough to pay Dobby's salary as a free elf for nearly 800,000 years. Related analysis: Indore Lawyers Protest ACP, Police Over Alleged Manhandling HBO says the show's real charm lies in its faithful adaptation of author J.K. Rowling's novels. Television's slower pace gives the series time to explore parts of the story. Some of that material was cut from the blockbuster films starring Daniel Radcliffe. The series does more than restore old material. It also adds scenes, gives characters more room and leans heavily into a 1990s setting. The first two HBO episodes follow Harry's miserable life with the Dursleys, his preparation for Hogwarts and his first night at the school. They cover the first 100 or so pages of the book. Reading those pages would also take about two hours. Further reading: Jo Hee-de Impeachment Hearing Opens at Constitutional Court The extra room lets the show reinstate details from the novel. Dumbledore's passion for tenpin bowling returns. Hagrid's clumsy maneuvering on the London Underground, the British capital's subway net"
     }
    ],
-   "embeds": [],
-   "same_as": "ג'יני לוהקה מחדש לעונה 2",
-   "note": "ההחלפה והשמות כבר באתר"
+   "embeds": []
+  },
+  {
+   "cluster": "hermione-easter-egg",
+   "found": "2026-12-29T13:55+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "פרט נסתר חדש על הרמיוני וביקור מקגונגל בבית משפחת גריינג'ר.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "hermione-easter-egg",
+    "title": "מרק מיילוד חשף פרט נסתר בסלון של הרמיוני בסדרה של HBO",
+    "sum": "במהלך פרק הבכורה של סדרת הארי פוטר של HBO שעלה ביום חג המולד, שולב רמז נסתר בסלון של משפחת גריינג'ר. הבמאי והמפיק בפועל מרק מיילוד חשף בראיון ל-Entertainment Weekly כי על מדף הספרים ברקע הונחו תבניות שיניים, כהתייחסות למקצוע ההורים. עבור המעריצים, מדובר בהצצה לביקור של פרופסור מקגונגל בבית משפחת גריינג'ר שלא הופיע בסרטים המקוריים.",
+    "ticker": "רמז נסתר בסלון של הרמיוני בפרק הבכורה של HBO",
+    "primary": "https://epicstream.com/article/hbos-harry-potter-reboot-hides-a-clever-hermione-easter-egg",
+    "check": "לוודא את הציטוט המדויק של מרק מיילוד ואת תפקידו המדויק בהפקה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Epicstream",
+     "url": "https://epicstream.com/article/hbos-harry-potter-reboot-hides-a-clever-hermione-easter-egg",
+     "title": "HBO’s Harry Potter Reboot Hides a Clever Hermione Easter Egg",
+     "published": "2026-12-29T11:31+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Blink and you’ll miss the sneaky little clue hiding on a bookshelf in Hermione’s living room. Published: Dec 29, 2026, 11:31 am Updated: Dec 29, 2026, 11:31 am HBO’s Harry Potter reboot premiered on Christmas Day, and its very first episode featured a clever Easter egg about Hermione Granger (Arabella Stanton). Just two episodes in, the TV series has already proved to be more faithful to the books than the movie adaptations, including scenes that never made it to the big screen. With several Easter eggs hidden throughout the series, fans may have missed one subtle background detail about Hermione. The premiere episode of the Harry Potter reboot expands on Hermione’s family life after Professor McGonagall (Janet McTeer) visits the Grangers’ home to personally deliver Hogwarts’ invitation to their daughter – a scene not featured in the original movie. According to director and executive producer Mark Mylod, this scene also features a major Easter egg that is easy to miss. “If you look carefully, there's a little bookshelf in the back, and there's a couple of dental molds in the back there,\" he told Entertainment Weekly . \"Which I think is just a delightful nod to their profession. That's just casually in the back of the shot.\" While Hermione reveals her parents’ profession in both the books and the films, the timing and context of how she shares this information differ. In the books, she first reveals that her parents are dentists when she is already a first-year student at Hogwarts. This happens while she is researching Nicolas Flamel with Harry (Dominic McLaughlin) and Ron (Alastair Stout). Ron even asks if they know who Flamel is, prompting Hermione to remind him that her parents are Muggles. In the movies, she only mentions her parents’ profession in the sixth installment , Harry Potter and the Half-Blood Prince , when Professor Horace Slughorn (Jim Broadbent) asks what her Muggle parents do for a living during his intimate dinner party. \"Well, both my parents are"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "hogwarts-legacy-connection",
+   "found": "2026-12-29T13:55+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "חיבור מעניין בין עולם המשחק Hogwarts Legacy לסדרת הטלוויזיה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "hogwarts-legacy-connection",
+    "title": "קשר ישיר: הזיקה בין הוגוורטס לגאסי לסדרת הארי פוטר החדשה של HBO",
+    "sum": "סדרת הארי פוטר של HBO מציגה חיבור מעניין לעולם של משחק המחשב הפופולרי \"הוגוורטס לגאסי\". השחקן דומיניק מקלפלין נכנס בשערי הטירה בדיוק כמו השחקנים במשחק, בעוד שדמויות היסטוריות כמו המנהל פיניאס ניג'ל בלאק מקשרות בין שתי היצירות. קשר זה מעניק למעריצי המשחק סיבה נוספת לעקוב מקרוב אחר העיבוד הטלוויזיוני החדש.",
+    "ticker": "הקשר המפתיע בין משחק המחשב הוגוורטס לגאסי לסדרת הרימייק של HBO",
+    "primary": "https://collider.com/harry-potter-hbo-hogwarts-legacy-2-story-connection/",
+    "check": "לוודא את פרטי הופעתו של דומיניק מקלפלין בהקשר של צילומי הסדרה בחג המולד."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Collider",
+     "url": "https://collider.com/harry-potter-hbo-hogwarts-legacy-2-story-connection/",
+     "title": "‘Hogwarts Legacy 2’ Has a Major Connection to HBO’s ‘Harry Potter’ Reboot",
+     "published": "2026-12-29T13:01+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "It's probably just as well for Harry Potter that he was born when he was. Had the Boy Who Lived arrived at Hogwarts School of Witchcraft and Wizardry a century earlier, he'd have been greeted in the Great Hall by Sirius Black's great-great-grandfather, who would promptly have informed him that Quidditch had been canceled for the remainder of the school year. And, given how much trouble Harry managed to get himself into during the seven years he was supposed to be attending classes, it's fairly difficult to imagine Simon Pegg 's Professor Phineas Nigellus Black being quite as accommodating as Albus Dumbledore. Those of you who've spent a considerable amount of time exploring the Scottish Highlands in Hogwarts Legacy will already be well acquainted with one of the least popular headmasters in the history of the school. With Dominic McLaughlin having finally made his way through the doors of the very same castle on Christmas Day, however, there's another reason for fans of the enormously successful video game to be paying particularly close attention to HBO 's Harry Potter series. Back in November 2024, long before HBO had even found its new Harry, Ron, and Hermione, then-president of Warner Bros. Interactive Entertainment David Haddad revealed to Variety that the team working on Hogwarts Legacy 2 had been coordinating some of the bigger elements of the game's story with those being developed for the television adaptation of J.K. Rowling 's seven novels. Quite how the two stories will intersect remains a mystery, as does the small matter of which century players will find themselves in this time around. Unfortunately, the one thing Warner Bros. hasn't been particularly forthcoming about is when the next batch of acceptance letters will be going out. The company did, however, namecheck the sequel during its second-quarter earnings call back in August, describing it as the biggest individual title in its upcoming gaming pipeline. It's fairly easy to see why. In December "
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "laila-barwick-casting",
+   "found": "2026-12-29T13:55+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "דיווח על שחקנית נוספת שמצטרפת לקאסט.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "laila-barwick-casting",
+    "title": "מתאילנד להוגוורטס: ליילה בארוויק מצטרפת לקאסט סדרת הארי פוטר",
+    "sum": "השחקנית ליילה בארוויק לוהקה לתפקיד בסדרת הארי פוטר החדשה של רשת HBO. הידיעה מסמנת מעבר מרתק עבור השחקנית מתאילנד היישר אל עולם הקסמים הטלוויזיוני. פרטים נוספים על דמותה טרם פורסמו באופן רשמי.",
+    "ticker": "ליילה בארוויק מצטרפת רשמית לצוות השחקנים בסדרת הארי פוטר של HBO",
+    "primary": "https://www.khaosodenglish.com/life/entertainment/2026/12/29/from-thailand-to-hogwarts-laila-barwick-joins-hbos-harry-potter-series/",
+    "check": "לאמת באיזו דמות מדובר ולוודא את אישור ההפקה הרשמי לליהוק."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Khaosod English",
+     "url": "https://www.khaosodenglish.com/life/entertainment/2026/12/29/from-thailand-to-hogwarts-laila-barwick-joins-hbos-harry-potter-series/",
+     "title": "From Thailand to Hogwarts: Laila Barwick joins HBO’s Harry Potter series",
+     "published": "2026-12-29T10:09+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": ""
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "nick-frost-hagrid-line",
+   "found": "2026-12-29T13:55+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ניק פרוסט מסביר למה שינה את השורה האיקונית של האגריד.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "nick-frost-hagrid-line",
+    "title": "ניק פרוסט הסביר את שינוי המשפט של האגריד בסדרה של HBO",
+    "sum": "השחקן ניק פרוסט סישר בראיון ל-Variety מדוע שינה את משפטו המוכר של האגריד בסדרת הארי פוטר החדשה של HBO. בניגוד לסרט משנת 2001, הגרסה החדשה חוזרת לניסוח המקורי מהספרים של ג'יי קיי רולינג. פרוסט נכנס לנעליו של רובי קולטריין המנוח ומגלם את שומר היערות של הוגוורטס בסדרה החדשה.",
+    "ticker": "ניק פרוסט מסביר את השינוי במשפט של האגריד בסדרת HBO",
+    "primary": "https://thetab.com/2026/12/29/nick-frost-explains-why-he-changed-hagrids-iconic-line-in-the-divisive-new-harry-potter-reboot",
+    "check": "לוודא את הציטוט וההקשר של דברי ניק פרוסט מול ראיון Variety."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Tab",
+     "url": "https://thetab.com/2026/12/29/nick-frost-explains-why-he-changed-hagrids-iconic-line-in-the-divisive-new-harry-potter-reboot",
+     "title": "Nick Frost explains why he changed Hagrid's iconic line in the divisive new Harry Potter reboot",
+     "published": "2026-12-29T12:50+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Nick Frost has explained why he changed up one of Hagrid’s most iconic lines in Harry Potter history, as HBO’s new adaptation continues to make tweaks to the original films. Even “You’re a wizard, Harry” wasn’t safe from a revamp. Frost has taken over the role of Hogwarts gamekeeper Rubeus Hagrid in HBO’s new Harry Potter series, following the late Robbie Coltrane, who played the character in the original films. It’s a pretty massive pair of shoes to fill, especially when the original films are still so loved that another adaptation wasn’t exactly top of everyone’s Christmas wish list. And now, one of Hagrid’s most recognisable moments is getting a slight makeover. In the 2001 film Harry Potter and the Philosopher’s Stone, Hagrid famously tells Harry: “You’re a wizard, Harry.” It’s arguably one of the most recognisable lines in the entire franchise, so naturally, the reboot couldn’t just leave it alone. The new series has actually reverted to the wording in JK Rowling’s original books, meaning Hagrid now says: “Harry, you’re a wizard.” Speaking to Variety , Frost acknowledged that audiences have a lot of affection for Coltrane’s portrayal, and that stepping into the role means inevitably being compared to him. “I’m aware that people love what Robbie did, and what Robbie did was Hagrid from J.K. Rowling’s book,” he said. “I want to honor what Robbie did because it was lovely, funny and brilliant. But I also get a chance to be other things.” However, Frost was keen to avoid simply copying Coltrane’s performance, particularly when it came to delivering a line that pretty much everyone already knows by heart. “I specifically didn’t want to just keep doing it, and I think Mark [Mylod, the director] realized that you get to a point where it just becomes the sounds of words coming out of your mouth,” Frost explained. He also revealed that he experimented with several different deliveries of the line rather than settling on one straight away. “So honestly, I think we probab"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "bellatrix-casting-speculation",
+   "found": "2026-12-29T13:55+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "הצעות מעריצים וכתבי בידור לליהוק בלטריקס לסטריינג' בעונה 2.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "bellatrix-casting-speculation",
+    "title": "בחינת מועמדות: למה אוליביה קוק מתאימה לגלם את בלטריקס לסטריינג' ב-HBO",
+    "sum": "לפי דיווח ב-Yahoo, תפקידה של בלטריקס לסטריינג' בסדרת הארי פוטר של HBO טרם אויש רשמית למרות שהעונה הראשונה מסתיימת בפברואר והעונה השנייה כבר צולמת. בדיווח מוצגות חמש סיבות לכך שכוכבת \"בית הדרקון\", אוליביה קוק, מתאימה לתפקיד בשל המראה והניסיון שלה. עם זאת, ברשת טרם אישרו את ליהוקה לתפקיד הנבל המרכזי.",
+    "ticker": "האם אוליביה קוק מבית הדרקון תגלם את בלטריקס לסטריינג' בסדרת הארי פוטר?",
+    "primary": "https://www.yahoo.com/entertainment/tv/articles/5-reasons-why-hbo-cast-162200981.html",
+    "check": "להבהיר לקוראים שמדובר בניתוח או השערה של האתר ולא בהודעה רשמית של HBO."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/5-reasons-why-hbo-cast-162200981.html",
+     "title": "5 Reasons Why HBO Should Cast Olivia Cooke as Bellatrix Lestrange in the Harry Potter Series",
+     "published": "2026-12-27T16:22+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "סינדיקציה",
+     "excerpt": "When HBO's \"Harry Potter\" series came out on Christmas Day, no one had been announced for the role of Bellatrix Lestrange, leaving what may be one of the franchise's most famous villain roles up for grabs. Olivia Cooke, an HBO star from \" House of the Dragon ,\" has the credentials for the part. HBO has not announced that Cooke will be taking on this role. In a September article by ScreenRant, Bellatrix was one of the major characters left without an actor. Most of the main cast has already been announced. The series started with two episodes and stars Dominic McLaughlin as Harry, Arabella Stanton as Hermione and Alastair Stout as Ron. The adult cast includes John Lithgow as Albus Dumbledore, Paapa Essiedu as Severus Snape, Janet McTeer as Minerva McGonagall, and Nick Frost as Rubeus Hagrid. The first season ends on February 7th, and the second season is currently being filmed. Since the show is moving forward and the role is still open, here are five reasons why Cooke should get the part: One thing that makes Cooke perfect for this role is her looks. Pictures of Cooke with long, dark, wavy hair and bangs look very similar to Helena Bonham Carter's portrayal of Bellatrix, known for her crazy curls, dark clothing, and intense stare. The description of Bellatrix in the books matches up, too. The Harry Potter Lexicon says that she had long black hair and dark, heavily lidded eyes. It isn't just looks that get you a part like this. Since 2022, Cooke has been playing Alicent Hightower in \"House of the Dragon\", the spinoff of \"Game of Thrones\". So, she is already familiar with the fantasy genre. This isn't the first time HBO has brought an actor from \"Game of Thrones\" to \"Harry Potter\". Kit Harington, who played Jon Snow in \"GoT,\" will be playing Gilderoy Lockhart in season 2. Not only does Cooke have experience in the fantasy genre, but she has also played some dark characters before. Bellatrix is one of Lord Voldemort's most loyal followers and is known for torturing Fra"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "child-stars-salaries",
+   "found": "2026-12-29T13:55+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "פרטים על השכר הגבוה של הכוכבים הצעירים והבטחת עתידם הכלכלי.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "child-stars-salaries",
+    "title": "משכורות ענק: כוכבי סדרת הארי פוטר הצעירים צפויים להיות מיליונרים",
+    "sum": "כוכבי סדרת הארי פוטר החדשה של HBO צפויים להפוך למיליונרים בגיל צעיר הודות לשכר גבוה במיוחד עבור השתתפותם בפרויקט. שני הפרקים הראשונים, שעלו בחג המולד, זכו לעשרות מיליוני צפיות ברחבי העולם ומשכו קהל עצום. השחקנים הצעירים דומיניק מקלפלין, ארבלה סטנטון ואלסטיר סטאוט מרוויחים כחצי מיליון ליש\"ט רק עבור העבודה על \"אבן החכמים\".",
+    "ticker": "שכר עתק לכוכבים הצעירים של סדרת הארי פוטר החדשה מבית HBO",
+    "primary": "https://www.ladbible.com/entertainment/tv/harry-potter-hbo-series-cast-salaries-484452-20261229",
+    "check": "לאמת את נתוני הצפיות הרשמיים שפרסמה הרשת ואת גובה השכר המדווח."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "LADbible",
+     "url": "https://www.ladbible.com/entertainment/tv/harry-potter-hbo-series-cast-salaries-484452-20261229",
+     "title": "New Harry Potter child stars will be set for life with staggering salaries from new HBO series",
+     "published": "2026-12-29T10:27+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "The ambitious 10-year book adaptation comes with a very handsome salary The stars of HBO's new Harry Potter adaptation are on track to be 'multi-millionaires' by the age of 18 – thanks to the massive payday attached to playing the Golden Trio. Christmas Day saw the first two episodes of the long-awaited TV reboot finally hit our screens, with the first episode drawing in 46.8 million global viewers since its release, while episode two saw 43.1 million streams around the world. Starring in a franchise so popular will certainly change the lives of lead actors Dominic McLaughlin , Arabella Stanton and Alastair Stout completely, with the next decade of the three young actors' lives revolving around Warner Bro's Studio Leavesden, which even has a temporary on-site school. The youngsters will also be paid handsomely for their work, with a previous report from The Sun revealing that McLaughlin, Stanton and Stout were paid around half a million for their work on The Philosopher's Stone . \"This is a whopping payday for three kids who haven’t even hit their teenage years yet — and it’s just the beginning,\" an insider told the outlet. \"They’re being paid £500,000 for the first series. If they keep this up, they’re on track to be multi-millionaires before they turn 18.\" Working out at roughly £62,000 for each of season one's eight episodes, the source continued: \"It’s a lot of money for young kids to be handed overnight, but they’re about to become three of the most famous children in the world. \"Similarly to when Daniel, Emma and Rupert were cast, their lives are going to change forever.\" READ MORE: How the Harry Potter film cast compares to the HBO series In comparison, Daniel Radcliffe is said to have earned $1 million (£781,000) for playing the Boy Who Lived in the film adaptation of The Philosopher's Stone, while both Emma Watson and Rupert Grint earned under the $1 million figure, according to a report from ScreenRant . This figure increased as the franchise went on, with"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "dursleys-portrayal-backlash",
+   "found": "2026-12-29T13:55+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ביקורת ברשת על עיצוב משפחת דרסלי החדשה בסדרה.",
+   "spoiler": false,
+   "draft": {},
+   "_material": {
+    "cluster": "dursleys-portrayal-backlash",
+    "level": "ידיעה",
+    "sources": [
+     {
+      "source": "LADbible",
+      "link": "https://www.ladbible.com/entertainment/tv/harry-potter-hbo-series-dursley-family-criticism-237519-20261229",
+      "title": "Harry Potter fans point out major problem with new HBO series that makes it so 'flat and dull'",
+      "text": "HBO's reboot of the wizarding franchise has a more realistic take on some of its characters – and not all fans agree with the choice It's been four days since HBO premiered its reboot of the Harry Potter series, and the show's take on the Dursley family has already divided viewers. Bel Powley and Daniel Rigby play Harry's cruel aunt and uncle, taking over the roles from film actors Fiona Shaw and Richard Griffiths, while Amos Kitson has been cast as their son, Dudley (previously played by Harry Melling). Powley and Rigby's take on Petunia and Vernon is completely different to the more theatrical depiction we get from Shaw and Griffiths, a decision which not everyone can agree over. In one review of the first two episodes, which received 46.8 million streams around the world after its Christmas Day premiere, culture critic Liza Libes described the portrayal as ' flat and empty' on X , writing: \"The show’s creators willfully ignore the Dickensian tradition that undergirds the original books.\" Using Vernon and Petunia as the prime example, Libes continues: \"In the book, they’re obnoxious nearly beyond belief... [Whereas] the creators of the new Harry Potter series seem determined to p",
+      "embeds": []
+     }
+    ]
+   },
+   "sources": [
+    {
+     "name": "LADbible",
+     "url": "https://www.ladbible.com/entertainment/tv/harry-potter-hbo-series-dursley-family-criticism-237519-20261229",
+     "title": "Harry Potter fans point out major problem with new HBO series that makes it so 'flat and dull'",
+     "published": "2026-12-29T12:03+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "HBO's reboot of the wizarding franchise has a more realistic take on some of its characters – and not all fans agree with the choice It's been four days since HBO premiered its reboot of the Harry Potter series, and the show's take on the Dursley family has already divided viewers. Bel Powley and Daniel Rigby play Harry's cruel aunt and uncle, taking over the roles from film actors Fiona Shaw and Richard Griffiths, while Amos Kitson has been cast as their son, Dudley (previously played by Harry Melling). Powley and Rigby's take on Petunia and Vernon is completely different to the more theatrical depiction we get from Shaw and Griffiths, a decision which not everyone can agree over. In one review of the first two episodes, which received 46.8 million streams around the world after its Christmas Day premiere, culture critic Liza Libes described the portrayal as ' flat and empty' on X , writing: \"The show’s creators willfully ignore the Dickensian tradition that undergirds the original books.\" Using Vernon and Petunia as the prime example, Libes continues: \"In the book, they’re obnoxious nearly beyond belief... [Whereas] the creators of the new Harry Potter series seem determined to prove that the Dursleys could have been an actual family living in the ’90s—and as a result, we’re presented with much less theatrical versions of the Dursleys.\" She isn't the only person to have commented on the difference, as viewers on social media noted how the HBO Dursleys don't match up to the character descriptions in the book. \"Vernon is a big, beefy man. Where’s big? Where’s beefy? Petunia was bony. Dudley’s lackeys look more like Dudley than Dudley, wrote one Redditor, bemoaning the omission of the iconic 'no post on Sundays' line, while one comment on Facebook bluntly stated: \"Vernon's not fat enough, Petunia's not thin enough, and Dudley looks, acts, and dresses like Mel C of the Spice Girls.\" However, it's worth noting that the critics aren't in the majority on this one, with t"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "hermione-parents-names",
+   "found": "2026-12-29T13:55+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 0,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "רשת ביטחון: תוספת או שינוי לעומת הספר. חשיפת שמות הורים של הרמיוני כבר פורסמה באתר.",
+   "spoiler": false,
+   "draft": {},
+   "_material": {
+    "cluster": "hermione-parents-names",
+    "level": "כותרת",
+    "sources": [
+     {
+      "source": "LADbible",
+      "link": "https://www.ladbible.com/entertainment/tv/harry-potter-hbo-hermione-parents-names-revealed-585593-20261229",
+      "title": "Hidden detail in Harry Potter HBO series unveils previously unknown detail about Hermione's parents",
+      "text": "The new series also gives us more insight into Hermione's upbringing HBO's reboot of the Harry Potter franchise is making good on its promise of being 'book plus' as we finally have names for Hermione's parents. While Hermione's parents aren't referred to as anything more than 'Mr and Mrs Granger' in JK Rowling's original books , or Wendell and Monica Wilkins if you count the fake identities given to them in the Deathly Hallows , the new TV series has finally given them a name. Played by John Hopkins and Emily Bruni (who you may recognise as Gail from Peep Show ), Hermione's parents are dentists residing in Chipping Norton by the name of Tim and Sarah Granger. The couple's jobs are actually referenced in episode one, with executive producer Mark Mylod telling Entertainment Weekly that dental moulds were placed on their shelves as a nod to fans. \"When McGonagall visits the Grangers to deliver Hermione’s invitation, if you look carefully, there’s a little bookshelf in the back, and there’s a couple of dental moulds in the back there,\" he explained. \"Which I think is just a delightful nod to their profession. That’s just casually in the back of the shot.\" READ MORE: HOW THE ORIGINAL H",
+      "embeds": []
+     }
+    ]
+   },
+   "sources": [
+    {
+     "name": "LADbible",
+     "url": "https://www.ladbible.com/entertainment/tv/harry-potter-hbo-hermione-parents-names-revealed-585593-20261229",
+     "title": "Hidden detail in Harry Potter HBO series unveils previously unknown detail about Hermione's parents",
+     "published": "2026-12-29T13:01+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "The new series also gives us more insight into Hermione's upbringing HBO's reboot of the Harry Potter franchise is making good on its promise of being 'book plus' as we finally have names for Hermione's parents. While Hermione's parents aren't referred to as anything more than 'Mr and Mrs Granger' in JK Rowling's original books , or Wendell and Monica Wilkins if you count the fake identities given to them in the Deathly Hallows , the new TV series has finally given them a name. Played by John Hopkins and Emily Bruni (who you may recognise as Gail from Peep Show ), Hermione's parents are dentists residing in Chipping Norton by the name of Tim and Sarah Granger. The couple's jobs are actually referenced in episode one, with executive producer Mark Mylod telling Entertainment Weekly that dental moulds were placed on their shelves as a nod to fans. \"When McGonagall visits the Grangers to deliver Hermione’s invitation, if you look carefully, there’s a little bookshelf in the back, and there’s a couple of dental moulds in the back there,\" he explained. \"Which I think is just a delightful nod to their profession. That’s just casually in the back of the shot.\" READ MORE: HOW THE ORIGINAL HARRY POTTER CAST COMPARE TO THE HBO SERIES The names and profession of Hermione's parents aren't the only background we get on the Granger family either, as the scene which takes place at their home also hints at her future Patronus. When Hermione is sitting writing at her desk, viewers can see various posters adorning her bedroom walls, including ones she'd made of feminist historical figures such as Florence Nightingale and Marie Curie. There are also several cute photos and drawings of otters, a detail which feels a little random at first – until you remember that Hermione's Patronus is later revealed to be an otter in Harry Potter and the Order of the Phoenix . Extra details about Hermione's home life aren't the only easter eggs we get in the first two episodes , as Mylod added to Ente"
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "‘Harry Potter’ Officially Becomes the Biggest HBO Series Premiere of All Time",
-   "source": "Collider",
-   "why": "נתוני הצפייה של 46.8 מיליון כבר פורסמו וטופלו בהרחבה."
-  },
-  {
-   "title": "‘Harry Potter’ TV Series Sets HBO Record With 47 Million Holiday Viewers",
-   "source": "Bloomberg.com",
-   "why": "חזרה על נתוני הצפייה שכבר קיימים באתר."
-  },
-  {
-   "title": "‘Harry Potter’ Series Premiere Breaks Records for HBO & HBO Max",
-   "source": "Extra",
-   "why": "כבר דווח בהרחבה על שיא הבכורה של HBO."
-  },
-  {
-   "title": "‘Harry Potter’ ratings dwarf ‘House of the Dragon’ as biggest HBO premiere ever",
-   "source": "Entertainment Weekly",
-   "why": "כבר קיים באתר."
-  },
-  {
-   "title": "Who Is Kit Harington Playing in HBO’s ‘Harry Potter’ TV Series?",
-   "source": "Hollywood Life",
-   "why": "כותרת ריקה/כבר דובר על תפקידו של קיט הארינגטון."
-  },
-  {
-   "title": "HBO's Harry Potter series draws 46.8M viewers in first three days (SKYD)",
-   "source": "Seeking Alpha",
-   "why": "כבר קיים באתר."
-  },
-  {
-   "title": "HBO’s ‘Harry Potter’ Series Just Dethroned ‘House of the Dragon’, and It Wasn’t Even Close",
-   "source": "IMDb",
-   "why": "כבר קיים באתר."
-  },
-  {
-   "title": "‘Harry Potter’ series premiere shatters HBO records with 46.8M viewers",
-   "source": "NewsNation",
-   "why": "כבר קיים באתר."
-  },
-  {
-   "title": "Forget House of the Dragon, HBO's Harry Potter Broke Records for the Biggest Series Premiere Ever",
-   "source": "Comic Book Resources",
-   "why": "כבר קיים באתר."
-  },
-  {
-   "title": "HBO's Harry Potter Series Draws 46.8 Million Viewers In Just Three Days",
-   "source": "NDTV Profit",
-   "why": "כבר קיים באתר."
-  },
-  {
-   "title": "New Harry Potter series draws 46.8 million viewers in HBO's biggest premiere ever",
-   "source": "Gulf News",
-   "why": "כבר קיים באתר."
-  },
-  {
-   "title": "New ‘Harry Potter’ Series Records Biggest Premiere in HBO History",
-   "source": "Open Magazine",
-   "why": "כבר קיים באתר."
-  },
-  {
-   "title": "‘Harry Potter’ Breaks HBO’s Series Premiere Record by 18 Million Viewers",
-   "source": "Hypebeast",
-   "why": "כבר קיים באתר."
-  },
-  {
-   "title": "The Harry Potter series set an all-time record for HBO — how many viewers watched the premiere",
-   "source": "Українські Національні Новини (УНН)",
-   "why": "כבר קיים באתר (כולל אזכור התקציב)."
-  },
-  {
-   "title": "SKYD Stock Draws Retail Bulls After HBO’s ‘Harry Potter’ Series Sets Streaming Premiere Record",
-   "source": "TradingView",
-   "why": "כבר קיים באתר."
-  },
-  {
-   "title": "David Ellison Praises 'Harry Potter's' Record-Breaking HBO Premiere",
-   "source": "Variety",
-   "why": "התגובה של דייוויד אליסון כבר דווחה."
-  },
-  {
-   "title": "Harry Potter Series Breaks HBO Viewership Record, Surpasses House of the Dragon",
-   "source": "IMDb",
-   "why": "כבר קיים באתר."
-  },
-  {
-   "title": "Kit Harington says discussing J.K. Rowling's anti-trans views requires 'compassion' and 'nuance'",
-   "source": "Los Angeles Times",
-   "why": "כבר קיים באתר בדיוק אותו ראיון של קיט הארינגטון."
-  },
-  {
-   "title": "Harry Potter TV Series Breaks HBO Viewership Records, Surpassing House Of The Dragon",
-   "source": "SlashFilm",
-   "why": "כבר קיים באתר."
-  },
-  {
-   "title": "HBO’s ‘Harry Potter’ Breaks Records, Debuts to 46.8 Million Global Viewers",
-   "source": "www.skydance.com",
-   "why": "הודעה לעיתונות רשמית שכבר דווחה במלואה."
-  },
-  {
-   "title": "'Game of Thrones' & 'Euphoria' Are Great, But HBO Max Already Has a New #1 Series After Just 2 Days",
-   "source": "MovieWeb",
-   "why": "כבר קיים באתר."
-  },
-  {
-   "title": "HBO’s ‘Harry Potter’ Premiere Draws Record 46.8 Million Viewers",
-   "source": "Barrett Media",
-   "why": "כבר קיים באתר."
-  },
-  {
-   "title": "The new “Harry Potter” series set a record for HBO and HBO Max, with 46.8 million viewers in its first three days",
-   "source": "Informat.ro",
-   "why": "כבר קיים באתר."
-  },
-  {
-   "title": "HBO's Harry Potter Reboot Smashes Streaming Record With 46.8 Million Viewers",
-   "source": "MovieWeb",
-   "why": "סיכום נתונים שכבר דווח."
-  },
-  {
-   "title": "HBO’s Harry Potter series draws record 46.8 million viewers",
-   "source": "The Business Times",
-   "why": "כבר קיים באתר (כולל תקציב של 200 מיליון)."
-  },
-  {
-   "title": "‘Harry Potter’ Breaks HBO Premiere Record With 46.8 Million Viewers Worldwide",
-   "source": "Popped News",
-   "why": "המספרים המדויקים של 46.8 מיליון צופים בבכורה כבר מופיעים באתר במגוון כותרות."
-  },
-  {
-   "title": "Harry Potter series draws 46.8 million viewers, a record premiere for HBO",
-   "source": "Around Prague",
-   "why": "דיווח נוסף על נתוני הצפייה שכבר דווחו ומופיעים באתר."
-  },
   {
    "title": "Sunrise on the Reaping Ending Explained: Movie vs. Book",
    "source": "Digital Boom",
@@ -7475,8 +7290,143 @@
    "title": "J.K. Rowling has defended Paapa Essiedu’s casting as Professor Severus Snape in HBO’s new Harry Potter series following criticism from some fans over the character’s appearance. The author praised the 36-year-old actor’s perfor...",
    "source": "NewsBreak: Local News & Alerts",
    "why": "ההגנה של רולינג על הליהוק של פאפה אסידו לסנייפ כבר דווחה באתר."
+  },
+  {
+   "title": "Harry Potter and the Philosopher's Stone episode 1 recap: The lightning bolt scar",
+   "source": "Show Snob",
+   "why": "כבר יש סיכום פרק 1 באתר."
+  },
+  {
+   "title": "Harry Potter shatters HBO streaming records as some critics question need for adaptation",
+   "source": "The Mirror US - News, Sports, Celebrities and Showbiz",
+   "why": "נתוני צפייה וביקורות שכבר דווחו בהרחבה באתר."
+  },
+  {
+   "title": "HBO's 'Harry Potter' series is breaking records. But is it worth watching?",
+   "source": "Yahoo",
+   "why": "ציון רוטן טומייטוס ונתוני הבכורה כבר מעודכנים באתר."
+  },
+  {
+   "title": "HBO’s \"Harry Potter\" Draws Record 46.8 Million Global Viewers in 3 Days",
+   "source": "Sada Elbalad English",
+   "why": "נתוני 46.8 מיליון צופים כבר מופיעים בכותרות הראשונות באתר."
+  },
+  {
+   "title": "Harry Potter HBO series debunks longstanding theory about dirt on Ron Weasley's nose in infamous train scene",
+   "source": "Tyla",
+   "why": "הפרט על האבק באף של רון כבר טופל ופורסם בדסק."
+  },
+  {
+   "title": "When do new ‘Harry Potter’ episodes drop: Full Season 1 release schedule",
+   "source": "Dot Esports",
+   "why": "לוח שידורים שכבר דווח וטופל."
+  },
+  {
+   "title": "‘Harry Potter’ TV premiere sets global ratings record for HBO Max",
+   "source": "WGAU Radio | Athens, GA",
+   "why": "נתוני הרייטינג של 46.8 מיליון צופים כבר מופיעים באתר."
+  },
+  {
+   "title": "Harry Potter series draws record 46.8M viewers in 3 days",
+   "source": "Anadolu Ajansı",
+   "why": "נתוני צפייה שכבר סוקרו בהרחבה באתר."
+  },
+  {
+   "title": "Next Harry Potter episode: When does the next episode of Harry Potter come out?",
+   "source": "Daily Express",
+   "why": "מועד שידור פרק 3 כבר ידוע ופורסם."
+  },
+  {
+   "title": "‘Harry Potter’ becomes biggest series premiere in HBO history with 46.8million viewers in three days",
+   "source": "NME",
+   "why": "שבירת שיאי צפייה בבכורה כבר מופיעה בכותרות הראשונות."
+  },
+  {
+   "title": "HBO’s ‘Harry Potter’ Star Reveals Surprising Season 2 Progress: “I’ve Almost Finished!”",
+   "source": "Collider",
+   "why": "בל פאולי כבר ציינה שצילמה את עונה 2, ידיעה קיימת."
+  },
+  {
+   "title": "Actual book decriptions of each Harry Potter character, and if the HBO series matches up",
+   "source": "The Tab",
+   "why": "השוואת מראה הדמויות לספרים כבר פורסמה."
+  },
+  {
+   "title": "HBO's Harry Potter series draws a record 46.8M viewers in three days",
+   "source": "Gagadget.com",
+   "why": "נתוני צפייה שכבר דווחו."
+  },
+  {
+   "title": "HBO's Harry Potter Debut Drew 46.8 Million Viewers During the Christmas Holiday",
+   "source": "Briefs Finance",
+   "why": "סיכום נתוני הבכורה והצפיות שכבר נמצא באתר."
+  },
+  {
+   "title": "Skydance Says Harry Potter Premiere Sets HBO Record With 46.8 Million Viewers: 49 outlets compared",
+   "source": "NewsCord",
+   "why": "סיכומי חדשות על נתוני הצפייה שכבר דווחו."
+  },
+  {
+   "title": "'Harry Potter' TV series breaks HBO's record audience",
+   "source": "Yahoo",
+   "why": "כותרת כללית על שבירת שיאי צפייה שכבר קיימת באתר."
+  },
+  {
+   "title": "HBO's 'Harry Potter' premiere sets record",
+   "source": "CNBC",
+   "why": "עוד דיווח על שיא הצפייה שכבר דווח."
+  },
+  {
+   "title": "Harry Potter Dethrones House of the Dragon With Record-Breaking HBO Premiere",
+   "source": "The TV Cave",
+   "why": "נתוני הבכורה וההשוואה לבית הדרקון כבר פורסמו."
+  },
+  {
+   "title": "HBO's Harry Potter Just Conjured Record-Setting Premiere Ratings, Despite Divisive Reactions",
+   "source": "ComicBook.com",
+   "why": "נתוני הצפייה והתגובות עליהם כבר מככבים באתר."
+  },
+  {
+   "title": "Harry Potter director shares update on Voldemort casting after brief appearance in first episode",
+   "source": "The Independent",
+   "why": "הבמאי כבר אישר שזהות שחקן וולדמורט טרם הוכרזה רשמית."
+  },
+  {
+   "title": "Warwick Davis isn’t the only original Harry Potter actor to return to the franchise",
+   "source": "The Tab",
+   "why": "תגובת ווריק דייוויס על חזרתו והמחלוקת כבר טופלה."
+  },
+  {
+   "title": "Harry Potter director addresses rumours about Voldemort casting",
+   "source": "The Independent",
+   "why": "עדכון כפול על שמועות ליהוק וולדמורט שכבר דווח."
+  },
+  {
+   "title": "‘Snape’s skin is irrelevant’: J.K. Rowling defends Paapa Essiedu Harry Potter casting",
+   "source": "The Star",
+   "why": "תגובת רולינג על ליהוק סניפ כבר מופיעה באתר."
+  },
+  {
+   "title": "Kit Harington Addresses Harry Potter Controversy and Casting News",
+   "source": "The Movie Blog",
+   "why": "תגובת קיט הארינגטון על רולינג כבר פורסמה בהרחבה."
+  },
+  {
+   "title": "HBO's Harry Potter star playing Ginny Weasley will be recast for season two due to 'unforeseen circumstances'",
+   "source": "UNILAD",
+   "why": "החלפת השחקנית של ג'יני וויזלי לעונה 2 כבר דווחה."
+  },
+  {
+   "title": "Warwick Davis defends Harry Potter return as fans argue other actors should have been given chance",
+   "source": "The Mirror US - News, Sports, Celebrities and Showbiz",
+   "why": "הגנתו של ווריק דייוויס על ליהוקו בסדרה כבר טופלה."
+  },
+  {
+   "title": "Harry Potter fans say 'superb' child stars of HBO reboot",
+   "source": "Daily Mail",
+   "why": "שבחים כלליים לשחקנים הצעירים שכבר צוינו בכתובים."
   }
  ],
- "updated": "2026-12-29T11:40+00:00",
+ "updated": "2026-12-29T13:55+00:00",
  "raw": []
 }
