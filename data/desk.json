@@ -1,356 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "hbosnewharrypottergoldentriorevealtheirfavouritemoviesandtheirchoicesarecomplete",
-   "found": "2026-12-27T13:56+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "השחקנים הראשיים חושפים את הסרטים האהובים עליהם מתוך הסדרה המקורית.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "hbosnewharrypottergoldentriorevealtheirfavouritemoviesandtheirchoicesarecomplete",
-    "title": "השלישייה החדשה של HBO חשפה את הסרטים האהובים עליהם בסדרה",
-    "sum": "כוכבי סדרת HBO החדשה — דומיניק מקלאפלין, אורבלה סטנטון ואלסטיר סטוט — חשפו ברשת X את הסרטים המועדפים עליהם מהזיכיון המקורי. הבחירות של השחקנים שונות לחלוטין זו מזו וכוללות בין היתר את חדר הסודות, האסיר מאזקאבן ומסדר עוף החול. העונה הראשונה של הסדרה כבר זכתה לציון מבקרים מעודד באתר Rotten Tomatoes.",
-    "ticker": "השחקנים הראשיים של HBO בוחרים את הסרטים האהובים עליהם",
-    "primary": "https://businessupturn.com/entertainment/hollywood/hollywood/hbos-new-harry-potter-golden-trio-reveal-their-favourite-movies-and-their-choices-are-completely-different/",
-    "check": "לוודא את שמות הסרטים שכל שחקן בחר בפוסט המקורי."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Business Upturn",
-     "url": "https://businessupturn.com/entertainment/hollywood/hollywood-celebrity/hbos-new-harry-potter-golden-trio-reveal-their-favourite-movies-and-their-choices-are-completely-different/",
-     "title": "HBO's new 'Harry Potter' Golden Trio reveal their favourite movies, and their choices are completely different",
-     "published": "2026-12-26T16:37+00:00",
-     "via": "גוגל חדשות",
-     "primary": true,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "The new Golden Trio of HBO’s Harry Potter series have revealed their favourite movies from the original franchise, and fans might be surprised by their choices. Dominic McLaughlin , who plays Harry Potter, Arabella Stanton , who portrays Hermione Granger , and Alastair Stout , who takes on the role of Ron Weasley , each picked a different instalment. McLaughlin named Harry Potter and the Chamber of Secrets and Harry Potter and the Goblet of Fire among his favourites. Stanton, meanwhile, is particularly excited about Harry Potter and the Prisoner of Azkaban , directed by Alfonso Cuarón . Stout chose Harry Potter and the Order of the Phoenix as his favourite. Their selections have sparked interest among fans, especially as the young actors prepare to take on more of the beloved wizarding world's stories. HBO has already renewed the series for a second season, which will adapt The Chamber of Secrets. Meanwhile, the first season, titled Harry Potter and the Philosopher's Stone , has made an encouraging start with critics. It currently holds an 83% critics' score on Rotten Tomatoes and has earned the platform's Certified Fresh distinction. With the new adaptation beginning its journey, fans are already getting a glimpse of how its young stars connect with the films that made the franchise iconic."
-    }
-   ],
-   "embeds": [
-    {
-     "platform": "X",
-     "url": "https://x.com/movieclips__1/status/2136857557167915482",
-     "text": "HBO’s new Golden Trio just revealed their favorite Harry Potter movies and each star picked a completely different era of the wizarding world. Dominic McLaughlin favors Chamber of Secrets (which he’s already filming for Season 2) and Goblet of Fire, Arabella Stanton can’t wait… pic.twitter.com/oXWlzqNVIz — Movie Clips (@movieclips__1) December 26, 2026",
-     "account": "@movieclips__1",
-     "name": "Movie Clips"
-    }
-   ],
-   "opened": "excerpt",
-   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
-  },
-  {
-   "cluster": "harrypotterisnotmagacoded",
-   "found": "2026-12-27T13:56+00:00",
-   "status": "skipped",
-   "level": "דואר",
-   "scores": {
-    "new": 1,
-    "important": 0,
-    "interesting": 1
-   },
-   "why": "מאמר דעה תרבותי-פוליטי על תפיסת הסדרה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "harrypotterisnotmagacoded",
-    "title": "מתקדמים משכתבים את הארי פוטר: ניתוח חדש ב-UnHerd",
-    "sum": "אתר UnHerd פרסם התייחסות לפיה גורמים פרוגרסיביים משכתבים את סדרת הארי פוטר במטרה לסגור חשבונות עם היוצרת ג'יי קיי רולינג. הכתבה דנה במורכבות שבין יצירה אמנותית לבין הביוגרפיה של יוצריה, ומזכירה דוגמאות היסטוריות נוספות. עבור המעריצים מדובר בדיון מוכר על האופן שבו ההקשר התרבותי משפיע על קבלת היצירה. הנושא עולה במסגרת השיח הציבורי הרחב סביב מורשת הספרים והפקת HBO הקרובה.",
-    "ticker": "UnHerd מדווח כיצד מתקדמים משכתבים את הארי פוטר כדי לסגור חשבונות עם רולינג",
-    "primary": "https://unherd.com/newsroom/harry-potter-is-not-maga-coded/",
-    "check": "לאמת שאין ספוילרים מעבר לספר הראשון ושאין שימוש במונחים לא מאושרים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "UnHerd",
-     "url": "https://unherd.com/newsroom/harry-potter-is-not-maga-coded/",
-     "title": "Harry Potter is not ‘MAGA-coded’",
-     "published": "2026-12-27T08:58+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "4. Progressives are rewriting Harry Potter to settle scores with its creator. Credit: HBO It’s the festive season, when everything from shop windows to scented candles and hot beverages gets the Nutcracker treatment. But what if I were to tell you that E.T.A. Hoffmann, the author of the original fairytale, wasn’t a terribly nice person? That he was a raging alcoholic, a married man who lusted after one of his 14-year-old music student and embedded his fantasies in his fiction? How’s your caramel nutcracker latte tasting now? Don’t worry — this is not another hand-wringing piece on whether one can like good art (or festive drinks) while hating the originator. With Hoffmann, as with so many others, the situation is complex. The harsh judgments he faced during his own lifetime were primarily responses to his supposedly “unhealthy” art, while his later rehabilitation was aided by the appearance of fictionalized versions of himself in others’ works. The relationship between biography, reception and art changes in accordance with shifting historical and cultural contexts. This might not be moral — we, like the artist, have our prejudices — but it keeps the art alive. J.K. Rowling’s Harry Potter books — plus the films, and now the HBO series — have been subject to some swift reinterpretations in recent times. This is in light of Rowling’s “hateful” views on trans issues — or, to put it more accurately, her compassionate views on women’s rights. The latest example comes from a Christmas Day article in the New York Times, which complains that “Harry Potter used to be magic. Now it’s toxic”. Apparently, with the new HBO series, many parents are “faced with a dilemma: Should they let their own kids, curious about Potter, watch it?” No one writes these pieces because they genuinely believe such parents are asking themselves “has ‘Harry Potter’ become irrevocably MAGA-coded?” It’s because they’d like to plant the idea in anxious parents’ heads. They know that no one in their rig"
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
-  },
-  {
-   "cluster": "מהאריפוטרועדקפלןהכינוישהפךלנשקנגדהציונותהדתית",
-   "found": "2026-12-27T13:56+00:00",
-   "status": "skipped",
-   "level": "דואר",
-   "scores": {
-    "new": 1,
-    "important": 0,
-    "interesting": 1
-   },
-   "why": "התייחסות אגבית למונח 'אוכל מוות' בהקשר פוליטי ישראלי.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "מהאריפוטרועדקפלןהכינוישהפךלנשקנגדהציונותהדתית",
-    "title": "מעולם הקוסמים לרחוב קפלן: המונח אוכלי מוות בשיח הישראלי",
-    "sum": "אתר \"כיפה\" פרסם סקירה על השימוש במונח \"אוכלי מוות\" מסדרת הארי פוטר בהקשר של הפגנות קפלן והשיח הפוליטי בישראל. בספרים, אוכלי המוות מוצגים החל מהספר הרביעי כמשרתיו הנאמנים של לורד וולדמורט המפיצים אידיאולוגיה גזענית. המונח חדר לשיח המקומי בעקבות התבטאויות של קצינת בריאות נפש מחטיבת אלכסנדרוני שכינתה קבוצות בציונות הדתית \"כת של אוכלי מוות\". עבור המעריצים מדובר בזכר לביטויים הבולטים ביותר מעולם הקוסמים שהגיעו לכותרות החדשותיות.",
-    "ticker": "כיפה סוקר את השימוש במונח אוכלי מוות מעולם הקוסמים בהפגנות קפלן",
-    "primary": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/%D7%93%D7%A2%D7%95%D7%AA/1239800-0/",
-    "check": "לוודא שהציטוט וההקשר מדויקים לפי המקור ושאין שיפוט ערכי."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "כיפה",
-     "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/%D7%93%D7%A2%D7%95%D7%AA/1239800-0/",
-     "title": "מהארי פוטר ועד קפלן: הכינוי שהפך לנשק נגד הציונות הדתית",
-     "published": "2026-12-27T09:13+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "אהבתם? עוד תכנים בלעדיים באפליקציה של כיפה. הורידו עכשיו שני אירועים גדולים קרו בסוף השבוע האחרון - הראשון היה הפגנת ימין נוספת שהתרחשה ברחוב קפלן פינת בגין בתל אביב, אליה לפי הדיווחים הגיעו הפעם יותר ממאה אלף איש, כשהאירוע החל שוב במחאה לגיטימית והתגלגל בסופו לקבוצה של קיצונים שנהגו באלימות; והשני היה עלייתה של הסדרה החדשה של \"הארי פוטר\" בשירות הסטרימינג HBO. נדמה ששני האירועים האלה התכנסו ביחד רק כדי שיהיה אפשר לצלול למושג מכוער שמלווה את מדינת ישראל בשנים האחרונות ומקורו בעולמו הקסום של הארי פוטר - \"אוכלי מוות\". אוכלי המוות מוצגים לראשונה בסדרת הספרים בספר הרביעי, כמשרתיו הנאמנים של לורד האופל וולדמורט. הם מבצעים מעשי זוועה, פועלים להפצת האידיאולוגיה הגזענית של אדונם ומייצגים את הצד האפל של עולם הקוסמים - בהתאם לגישתה השמרנית של המחברת ג'יי קיי רולינג, שאמנם הציגה מספר דמויות עגולות בסדרה, אך עשתה הבחנה ברורה בין מה שטוב למה שרע. ואוכלי המוות ואדונם המרושע הם בבירור בצד השלילי, ללא אפשרות לגאולה. בישראל, המונח פרץ לחיינו באוגוסט 2024, זאת בעקבות פרסומים ברשתות החברתיות של קצינת בריאות נפש (קב\"נית) מ חטיבת אלכסנדרוני , עדי אנגרט, שכינתה קבוצות בציונות הדתית \"כת של אוכלי מוות\". ההתבטאות של אנגרט עוררה סערה ציבורית, והיא אף הודחה משירות המילואים בעקבותיה, אך לצערנו הוא תפס בשיח הציבורי גם מעבר. מבקרים משמאל ומחנה המרכז משתמשים בו לעיתים כדי לתקוף גורמים בימין ובציונות הדתית, בטענה שהם מקדשים הקרבה ומוות בשדה הקרב על פני הצלת חיים או הגעה לעסקאות חטופים. הנקודה האירונית בסיפור היא שאותו מחנה, שמתיימר להיות \"ליברלי\", נוקט פה כאמור באותה הגישה השמרנית שאפיינה את רולינג עצמה - בכינוי \"אוכלי מוות\" גלום כל הרע בעיניהם של מתנגדי הכיפות הסרוגות, בלי להשאיר להם פתח לכפרה. מבחינתם, הציבור הסרוג הופך למקשה אחת: מי שמקדש את המוות, מעדיף הקרבה על פני הצלת חיים, ולעיתים אף נתפס כמשתמט או כאלים. אין מקום להבחין בין אדם לאדם, בין עמדה אחת לאחרת או בין אלפי אנשים שמשרתים במילואים לבין מי שבוחרים באלימות. בשעה שהם מכנים אנשים חובשי כיפה באותו הכינוי - שחזר לאופנה לאחרונה עם הפגנות הימין - הם מתעלמים מהתרומה האדירה של אותו הציבור ליישוב הארץ, לשירות המילואים ולהגנה על המדינה. אוכלי המ"
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
-  },
-  {
-   "cluster": "האריפוטרקסםלאיכוללהצילאתהכלכלה",
-   "found": "2026-12-27T13:56+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "ניתוח כלכלי-חברתי מעניין של עולם הקוסמים בהשראת האקונומיסט.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "האריפוטרקסםלאיכוללהצילאתהכלכלה",
-    "title": "ביקורות מעורבות וניתוח כלכלי לעיבוד הטלוויזיוני של HBO",
-    "sum": "אתר Vietnam.vn דיווח כי העיבוד הטלוויזיוני החדש של HBO לסדרת הארי פוטר ספג ביקורת על קצב איטי וחוסר יצירתיות. במקביל, ה\"אקונומיסט\" הציע נקודת מבט לפיה הסדרה משמשת אלגוריה למדיניות כלכלית לא יעילה ולארגון חברתי לקוי בעולם הקוסמים הבריטי. עבור המעריצים מדובר בהתייחסות נוספת לציפיות סביב חזרת הזיכיון למסך לעומת סרטי האחים וורנר הקודמים. הידיעה מתפרסמת עם עליית הסדרה לשירות הסטרימינג.",
-    "ticker": "דיווח ב-Vietnam.vn: העיבוד החדש של HBO סופג ביקורת על קצב איטי",
-    "primary": "https://www.vietnam.vn/he/harry-potter-phep-thuat-khong-cuu-duoc-kinh-te",
-    "check": "לוודא שאין ספוילרים מעבר לספר הראשון ושהנתונים הכלכליים תואמים למקור."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Vietnam.vn",
-     "url": "https://www.vietnam.vn/he/harry-potter-phep-thuat-khong-cuu-duoc-kinh-te",
-     "title": "הארי פוטר: קסם לא יכול להציל את הכלכלה.",
-     "published": "2026-12-27T00:32+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "סדרת הארי פוטר הייתה בעבר תופעת הוצאה לאור עולמית. עם זאת, העיבוד הטלוויזיוני החדש של הספרים ספג ביקורת על חוסר יצירתיות. כאשר הארי פוטר מנופף בשרביטו בסדרת הטלוויזיה החדשה לחג המולד של HBO, צופים רבים עשויים לתהות האם גרסה זו עומדת בציפיות של ג'יי קיי רולינג. כיצד מתנהגים שחקני הילדים? האם משחקי הקווידיץ' מרתקים מספיק? הסדרה מקבלת ביקורות מעורבות רבות. צילום: FT. מעבר לעולמו הקסום והצבעוני, הארי פוטר משקף גם היבטים מרתקים של הכלכלה , החיים החברתיים והארגון של קהילת הקוסמים הבריטית. בפרשנות לציון חזרתו של הארי פוטר למסך הגדול, הציע ה\"אקונומיסט\" נקודת מבט שונה: ניתן לראות את הסדרה גם כאלגוריה על מדיניות כלכלית לא יעילה. מנקודת מבט זו, האיום הגדול ביותר על קהילת הקוסמים הבריטית הגיע לא רק מוולדמורט ואוכלי המוות שלו, אלא גם מעצם האופן שבו החברה אורגנה ופעלה. עיבוד הטלוויזיה של HBO לסדרת רבי המכר של הארי פוטר ספג ביקורת על חוסר מושך, קצב איטי וממושך, מה שנותן את הרושם שהוא מתמקד יותר בניצול מסחרי מאשר בהחייאת הסיפור הקלאסי. ג'ון לית'גו הופך לאלבוס דמבלדור עם מראה מסנוור. צילום: FT. שמונת סרטי הארי פוטר שהופקו על ידי האחים וורנר בין השנים 2001 ו-2011 נותרו סדרת העיבודים הקולנועיים המכניסות ביותר, עם סך של 7.8 מיליארד דולר ברחבי העולם, כולל 440 מיליון ליש\"ט מבריטניה בלבד. מעריצים ברחבי העולם , שגדלו עם ספריה וסרטיה של ג'יי קיי רולינג, הפכו כיום למבוגרים המביאים את ילדיהם לאטרקציות רשמיות בנושא הארי פוטר, סיורים על סטים של סרטים וחנויות מזכרות. עם המשיכה המסחרית המתמשכת שלה, HBO מחזירה את סדרת הארי פוטר למסך הגדול. בגרסה החדשה מככבים דומיניק מקלפלין בתפקיד הארי פוטר, אראבלה סטנטון בתפקיד הרמיוני גריינג'ר, ואלסטר סטאוט בתפקיד רון וויזלי. למרות עיצוב התפאורה המורכב, התלבושות, האפקטים המיוחדים והמשחק, הסרט ספג ביקורת על היותו נאמן מדי לחומר המקור, חסר הפתעה ויצירתיות. רבים מהפרטים הנוספים על הדמויות לא באמת הציעו נקודות מבט חדשות, אלא בעיקר חזרו על דברים שהקהל כבר ידע. לדברי וויל לויד, הסדרה החדשה היא יותר ניסיון לנצל כל פרט בספרים כדי לרצות את המעריצים מאשר יצירה עם שאיפות אמנותיות משלה. קוראים נאמנים עשויים ליהנות מחזרתה של הוגוורטס, אך קהלים אחרים עשויים להטיל ספק בנחיצות "
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
-  },
-  {
-   "cluster": "הואעשה360הדמותשגיתיתפישרמאוהבתבה",
-   "found": "2026-12-27T13:56+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "זווית ישראלית: גיתית פישר ושיר ראובן פותחות פודקאסט חדש על הסדרה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "הואעשה360הדמותשגיתיתפישרמאוהבתבה",
-    "title": "גיתית פישר חושפת: הדמות שהייתי רוצה לטפל בה היא סנייפ",
-    "sum": "הקומיקאית גיתית פישר התראיינה בהשקת סדרת הארי פוטר של yes וסיפרה על החיבור העמוק שלה לעולם הקוסמים. לדבריה, היצירה מתאפיינת בעומק רגשי וקוהרנטיות המזכירים טקסטים מהתנ\"ך. בעקבות עליית הסדרה, פישר משיקה פודקאסט חדש על הספרים יחד עם שיר ראובן. כשנשאלה איזו דמות הייתה בוחרת להיות, השיבה שהייתה שמחה להיות הפסיכולוגית של סנייפ.",
-    "ticker": "גיתית פישר מדברת על אהבתה לעולם הקוסמים ומשיקה פודקאסט חדש",
-    "primary": "https://www.srugim.co.il/101020058-%D7%94%D7%95%D7%90-%D7%A2%D7%A9%D7%94-360-%D7%94%D7%9D%D7%93%D7%9E%D7%95%D7%AA-%D7%A9%D7%92%D7%99%D7%AA%D7%99%D7%AA-%D7%A4%D7%99%D7%A9%D7%ץ-%D7%9E%D7%90%D7%95%D7%94%D7%91%D7%AA-%D7%91%D7%94",
-    "check": "לוודא את שם הפודקאסט המלא אם צוין במקור נוסף ואת איות השמות."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "סרוגים",
-     "url": "https://www.srugim.co.il/101020058-%D7%94%D7%95%D7%90-%D7%A2%D7%A9%D7%94-360-%D7%94%D7%93%D7%9E%D7%95%D7%AA-%D7%A9%D7%92%D7%99%D7%AA%D7%99%D7%AA-%D7%A4%D7%99%D7%A9%D7%A8-%D7%9E%D7%90%D7%95%D7%94%D7%91%D7%AA-%D7%91%D7%94",
-     "title": "\"הוא עשה 360\": הדמות שגיתית פישר מאוהבת בה",
-     "published": "2026-12-27T09:06+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "גיתית פישר לא ניסתה להסתיר את ההתלהבות שלה לקראת עליית הסדרה החדשה \"הארי פוטר ואבן החכמים\" ב-HBO Max, ואפילו פתחה את הריאיון בהשקה של yes בעקיצה קלאסית למי שעדיין מתקשה להתמצא בעולם הקוסמים. כשנשאלה מה הביא אותה לאירוע, ענתה בחיוך: \"בחור אנונימי בשם הארי. הארי פוטר למי שמכיר\" — וכשעלתה התהייה מי בכלל לא מכיר, פסקה: \"רק אפסים. רק אפסים לא מכירים\". לדבריה, האהבה למותג כבר מזמן לא מסתכמת בצפייה מהצד. יחד עם חברתה הטובה והקומיקאית שיר ראובן, היא יוצאת לסיבוב נוסף סביב הספרים בפודקאסט משותף שנולד בעקבות הסדרה החדשה — אחרי שלראובן כבר היה פודקאסט שניתח את כל הסדרה. כשנשאלה מדוע \"הארי פוטר\" מצליח לייצר קונצנזוס רחב כל כך, תיארה פישר יצירה שמבוססת על עומק רגשי וקוהרנטיות: \"היא פשוט מאוד־מאוד־מאוד עמוקה, מנומקת... וטובה. זאת אומרת שהיא עובדת על הרגש ודוהרת עליו בצורה כמו שהיא עשתה בספרים\". בהמשך אף הסכימה להשוואה המפתיעה בין ספריה של ג'יי קיי רולינג לבין המקורות היהודיים — בזכות ריבוי השכבות והפרשנות האינסופית: \"זה מאוד תנ״ך. אפשר ורצוי נראה לי... יש שם משהו גם שהוא סיפור מיתולוגי, כמו הסיפורים שלנו בתנ״ך\". על השאלה איזו דמות הייתה בוחרת, בחרה פישר בזווית טיפולית במיוחד: \"אני הייתי רוצה להיות הפסיכולוגית של סנייפ. אני הייתי שמחה לשלוח אותו לטיפול ולטפל בו\". לצד זאת, היא ציינה שהיא אוהבת את התהליך כולו שסנייפ עובר — וכשעלתה הביקורת ברשת על השינויים מהספר ועל הבחירה בשחקן שחור לתפקיד, סיכמה ברוח קלילה: \"בסוף צריך לזכור שזה לא התנ״ך. מותר לשנות, מותר לעדכן, כדאי. זו אומנות, היא צריכה להיות חיה, ואני חושבת שאנחנו מהר מאוד נתרגל ונסלח על אי־הדיוק הזה מהספר\". הריאיון עם פישר נערך על רקע הקרנת בכורה חגיגית שערכה בסוף השבוע חברת yes במובילנד בתל אביב לסדרה החדשה \"הארי פוטר ואבן החכמים\" של HBO Max — במקביל להשקה העולמית. 25 שנים אחרי עליית הסרט הראשון לקולנוע, המותג עושה את המעבר למסך הקטן וזמין לצופי yes במסגרת שירות HBO Max. אל האירוע בתל אביב נהרו סלבס רבים ומעריצים מכל רחבי הארץ, שנכנסו לאווירת הוגוורטס בזכות תפאורה ורקעים בהשראת הסדרה. לצד עוגה ענקית בעיצוב הספר, נרשמה גם אטרקציה מיוחדת: המנטליסט ניר חיימוביץ' שקרא במחשבותיהם של חלק מהידוענים מתוך הספר."
-    }
-   ],
-   "embeds": [],
-   "note": "לא אושר על ידי איתמר, 27.12",
-   "opened": "https://www.srugim.co.il/101020058-%D7%94%D7%95%D7%90-%D7%A2%D7%A9%D7%94-360-%D7%94%D7%93%D7%9E%D7%95%D7%AA-%D7%A9%D7%92%D7%99%D7%AA%D7%99%D7%AA-%D7%A4%D7%99%D7%A9%D7%A8-%D7%9E%D7%90%D7%95%D7%94%D7%91%D7%AA-%D7%91%D7%94"
-  },
-  {
-   "cluster": "היאאהבתחייבראלמליחהפשוטעבווידוימפתיע",
-   "found": "2026-12-27T13:56+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "ראיון עם כוכב הרשת 'הפשוטע' על החשדנות והציפייה לקראת הסדרה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "היאאהבתחייבראלמליחהפשוטעבווידוימפתיע",
-    "title": "בר אלמליח (\"הפשוטע\"): חשדן לקראת סדרת הארי פוטר של HBO",
-    "sum": "בר אלמליח, המוכר כ\"הפשוטע\", סיפר בריאיון כי הוא חשדן לקראת עליית סדרת הטלוויזיה החדשה על הארי פוטר. אלמליח ציין כי גדל על קריאת הספרים וכי הסרטים המקוריים הם קלאסיקה עבורו, כשהוא מגדיר את אמה ווטסון כאהבת חייו. למרות הספקנות, הוא רואה פוטנציאל בהרחבת עלילות הספרים שלא קיבלו מספיק מקום במסך הגדול. הדמות הקרובה ביותר ללבו היא הרמיוני גריינג'ר, והוא טרם צפה בחומרי גלם מהסדרה מעבר לטיזר.",
-    "ticker": "בר אלמליח משתף בחשדנותו לקראת הסדרה החדשה וחושף את הדמות האהובה עליו",
-    "primary": "https://www.srugim.co.il/101020076-%D7%94%D7%99%D7%90-%D7%90%D7%94%D7%91%D7%AA-%D7%97%D7%99%D7%99-%D7%91%D7%A8-%D7%90%D7%9C%D7%9E%D7%9C%D7%99%D7%97-%D7%94%D7%A4%D7%A9%D7%95%D7%A6-%D7%91%D7%95%D7%95%D7%99%D7%93%D7%95%D7%99-%D7%9E%D7%A4%D7%AA%D7%99%D7%A2",
-    "check": "לוודא את הציטוטים המדויקים של אלמליח מתוך הריאיון בסרוגים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "סרוגים",
-     "url": "https://www.srugim.co.il/101020076-%D7%94%D7%99%D7%90-%D7%90%D7%94%D7%91%D7%AA-%D7%97%D7%99%D7%99-%D7%91%D7%A8-%D7%90%D7%9C%D7%9E%D7%9C%D7%99%D7%97-%D7%94%D7%A4%D7%A9%D7%95%D7%98%D7%A2-%D7%91%D7%95%D7%95%D7%99%D7%93%D7%95%D7%99",
-     "title": "\"היא אהבת חיי\": בר אלמליח (\"הפשוטע\") בווידוי מפתיע",
-     "published": "2026-12-27T10:56+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "בר אלמליח מ\" הפשוטע \" לא ממהר להצטרף לחגיגות האופוריה סביב העיבוד הטלוויזיוני החדש ל \"הארי פוטר\" , אבל כשמזמינים אותו לעולם הקוסמים הוא עושה חריג. בריאיון לאתר סרוגים הודה אלמליח כי בדרך כלל הוא לא מגיע לאירועים מהסוג הזה — אך הפעם התקשה לסרב. לדבריו, החיבור שלו למותג מגיע ממקום קלאסי ונגיש: \"אני מאוד בייסיק, אז אני קראתי הארי פוטר , דמדומים ומשחקי הרעב. כן, אני כאילו ממש גדלתי על זה — זה הספר שגרם לי לקרוא\". כשנשאל על ההבדל בין הסדרות, ציין כי מדובר ביצירות שונות מהותית, אך כאלה שהצליחו להשתלב עמוק בתרבות הפופ ולהוביל קוראים אל הספרים. למרות הנוסטלגיה, אלמליח שומר על איפוק לקראת הגרסה החדשה: \"אני בעיקר חשדן, אני כאילו מחכה לראות מה יהיה, אני לא יודע\". לדבריו, הסרטים המקוריים כבר הפכו לקלאסיקה שהוא צופה בהם בלופים — בין היתר בזכות אמה ווטסון, שאותה הגדיר \"אהבת חיי\" — אך הוא רואה פוטנציאל בהרחבה: \"יש הרבה מקום להרחיב, דברים שהיו בספרים ולא נכנסו או היו ממש בנגיעה, פה אפשר להתעמק אליהם\". כשנשאל איזו דמות הכי קרובה ללבו, סימן אלמליח בלי היסוס את הרמיוני גריינג'ר (\"אין, היא אהבה שלי\"), והוסיף כי מלבד הטיזר עדיין לא נחשף לפריים מהסדרה — כך שנותר לראות אם יצליחו להפיג את החשדנות שלו."
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "נבדק: אין עובדה חדשה או ספוילר/ניחוש, לא פורסם"
-  },
-  {
-   "cluster": "isaacs-blesses-flynn-lucius",
-   "found": "2026-12-27T14:40+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "ג'ייסון אייזקס נותן את ברכת הדרך لج'וני פלין בתפקיד לუციוס מאלפוי - חדש ומעניין מאוד.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "isaacs-blesses-flynn-lucius",
-    "title": "ג'ייסון אייזקס מברך את ג'וני פלין על תפקיד לוקיוס מאלפ",
-    "sum": "השחקן שגילם בעבר את לוקיוס מאלפ, ג'ייסון אייזקס, העניק את ברכתו לג'וני פלין שנבחר לגלם את הדמות בסדרת ההפקות החדשה של HBO. המהלך חשוב למעריצים שעוקבים אחרי חילופי השחקנים בין הסרטים המקוריים לגרסת הטלוויזיה. הפרטים פורסו באתר Nacionale.",
-    "ticker": "ג'ייסון אייזקס מוסר את ברכתו לג'וני פלין על גילום לוקיוס מאלפ בסדרה",
-    "primary": "https://www.nacionale.com/en/articles/what-did-jason-isaacs-say-about-johnny-flynn-lucius-malfoy-hbo-harry-potter",
-    "check": "לאמת האם מדובר בהודעה רשמית או בדיווח חדשותי נוסף."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Nacionale",
-     "url": "https://www.nacionale.com/en/articles/what-did-jason-isaacs-say-about-johnny-flynn-lucius-malfoy-hbo-harry-potter",
-     "title": "What did Jason Isaacs say about Johnny Flynn as Lucius Malfoy? The films' Lucius gave his blessing",
-     "published": "2026-12-25T20:40+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [],
-   "opened": "https://www.nacionale.com/en/articles/what-did-jason-isaacs-say-about-johnny-flynn-lucius-malfoy-hbo-harry-potter",
-   "note": "מיחזור: כל אמירות אייזקס בכתבה ישנות, מ-2025; אין אמירה חדשה מאז הבכורה"
-  },
-  {
-   "cluster": "molly-weasley-criticism",
-   "found": "2026-12-27T14:40+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "ביקורת מעריצים חדשה ברשת על דמותה של מולי וויזלי בגילומה של קתרין פארקינסון.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "molly-weasley-criticism",
-    "title": "מעריצים מביעים ביקורת על ליהוק קתרין פרקינסון למולי וויזלי",
-    "sum": "בעקבות עליית סדרת הארי פוטר של HBO, מעריצים ברשתות החברתיות העלו שאלות לגבי בחירתה של קתרין פרקינסון לתפקיד מולי וויזלי במקום ג'ולי וולטרס. הדיון החל לאחר פרק הבכורה של 'הארי פוטר ואבן החכמים' ביום חג המולד, כאשר חלק מהצופים טענו שהדמות חסרה את החמימות המוכרת מהסרטים ותוארה כ-'אמא מיניאליסטית עצבנית'. הביקורת מתמקדת בין היתר בסצנת המפגש של הארי עם מולי בתחנת קינגס קרוס. לפי דיווח ב-Fashion Times UK, הליהוק מעורר שיח ער ברשת על אופייה של אם משפחת וויזלי בסדרה.",
-    "ticker": "ביקורת ברשת על עיצוב דמותה של מולי וויזלי בסדרת הטלוויזיה של HBO",
-    "primary": "https://www.fashiontimes.co.uk/hbo-molly-weasley-katherine-parkinson-fan-reaction-1770476",
-    "check": "לוודא את תאריך שידור הפרק והאם התגובות מבוססות על קטעים רשמיים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Fashion Times UK",
-     "url": "https://www.fashiontimes.co.uk/hbo-molly-weasley-katherine-parkinson-fan-reaction-1770476",
-     "title": "'Molly Is Supposed To Feel Like Home': Harry Potter Fans Question HBO's New Mrs Weasley, Call Her An 'Irritated Millennial Mum'",
-     "published": "2026-12-27T14:12+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Harry Potter fans are struggling to connect with HBO's new Molly Weasley , with some viewers saying the beloved mother of the Wizarding World is missing the warmth that made her such an important character in the original films. Katherine Parkinson, who takes over the role previously played by Julie Walters, has become the subject of online debate following the Christmas Day premiere of Harry Potter and the Philosopher's Stone . While the new adaptation has received considerable praise for its performances and closer attention to the books , Molly's introduction has left some viewers underwhelmed. A discussion circulating on social media has drawn attention to the criticism, with fans questioning whether Parkinson's interpretation captures the nurturing personality they associate with the Weasley family matriarch. Some have even described her as an 'irritated millennial mum,' suggesting that her portrayal feels more impatient than maternal. One of the biggest criticisms concerns Molly's interaction with Harry at King's Cross Station, where the young wizard approaches her for help finding Platform Nine and Three-Quarters. In the original story, Molly's kindness towards Harry is an important early indication that he will eventually find a family in the Weasleys. Her gentle guidance and welcoming nature establish the emotional connection that becomes central to his relationship with the family. Some viewers felt the HBO version lacked that same warmth. In a discussion on Reddit's r/HarryPotterHBO community, one viewer described Molly as 'a bit... Flat. Not very motherly and warm, just very to the point.' Another questioned the chemistry between the character and her children, saying that the portrayal did not immediately give them the maternal connection they expected. A separate viewer admitted being disappointed by the station scene, writing that Molly did not give them the 'maternal vibes' they wanted to see when she helped Harry. The criticism has also extended to "
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "נבדק: מקור דרגה ג בלבד/אין חדש מאומת, לא פורסם"
-  },
-  {
-   "cluster": "screenrant-ron-theory-ended",
-   "found": "2026-12-27T14:40+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "ניתוח חדש מבית ScreenRant על סגירת תיאוריות ישנות סביב רון וויזלי בעקבות פרקי הבכורה.",
-   "spoiler": true,
-   "draft": {
-    "cluster": "screenrant-ron-theory-ended",
-    "title": "HBO פותרת תיאוריות ותיקות סביב דמותו של רון וויזלי בעונה 1",
-    "sum": "הפרקים הראשונים של סדרת הארי 'פוטר' ב-HBO מספקים למעריצים הצצה להרחבות עלילתיות שלא נראו בסרטים המקוריים. שואו-ראנרית הסדרה פראנצ'סקה גרדינר משתמשת במבנה הטלוויזיוני כדי לחקור פרטים קטנים וליצור סצנות חדשות. עבור מעריצים הדבקים בספרי הסדרה, ההרחבה מאפשרת לראות צדדים חדשים בחייו של הארי טרם הגעתו להוגוורטס. לפי דיווח ב-ScreenRant, התוספות בעונה הראשונה משנות את האופן שבו הקהל חווה מחדש את עולם הקוסמים.",
-    "ticker": "סדרת HBO מרחיבה את עולם הקוסמים ומציגה סצנות חדשות שלא נראו בסרטים",
-    "primary": "https://screenrant.com/hbo-harry-potter-ron-dirt-nose-mystery-solved/",
-    "check": "לוודא את מלוא הפרטים על הסצנות הנוספות שצוינו בכתבה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "ScreenRant",
-     "url": "https://screenrant.com/hbo-harry-potter-ron-dirt-nose-mystery-solved/",
-     "title": "HBO's Harry Potter Puts An End To A Long-Running Ron Weasley Theory",
-     "published": "2026-12-27T14:15+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "Warning! Spoilers ahead for Harry Potter season 1, episode 2. When HBO first announced it was readapting all seven Harry Potter books as a lavish, big-budget streaming series, it seemed pointless. The movie adaptations were as close to perfect as you could hope for, and all those resources could’ve been allocated to telling a story that hasn’t already been told. But now that HBO’s Harry Potter show is here , and it’s actually really good, I’m reevaluating my stance on its pointlessness. It’s been 15 years since Daniel Radcliffe last played Potter. There’s a whole generation of kids who aren’t familiar with this character, and an eight-episode season of television has a lot more breathing room than a feature film. Expanding Harry Potter into a TV series has given showrunner Francesca Gardiner a chance to extrapolate little details and write new scenes between the existing scenes and explore corners of the world we’ve never gotten to see. In just the first two episodes, we’ve seen more of the Dursleys, more of Harry’s pre-Hogwarts school life, and more of Dumbledore’s extracurricular duties. It was heartbreaking to see Harry use 10p he found at the zoo to ring the last Potter in the phonebook in the hope of finding anyone else he can call family. It was fascinating to see what it looks like when a muggle is invited to study at Hogwarts. Professor McGonagall comes to visit Hermione’s parents while she’s dictating a letter to her local M.P., and broaches the subject as delicately as you’d expect. In the original book, Harry Potter and the Philosopher’s Stone , when Harry meets Ron Weasley on the Hogwarts Express, there’s a smudge on Ron’s nose . His mother, Molly, tries to clean it off at the station, and Hermione points out that the dirt is still on his nose as the train is pulling into the station. The source of the dirt was never specifically explained in the book, but HBO’s remake has provided an explanation. Over the years, there have been many fan theories about t"
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "נבדק: אין עובדה חדשה או ספוילר/ניחוש, לא פורסם"
-  },
-  {
    "cluster": "ep2-review-sorting",
    "found": "2026-12-27T19:07+00:00",
    "status": "skipped",
@@ -6186,100 +5836,6 @@
    "note": "נקרא בקטע; הנושא כבר באתר (דמבלדור בגרינגוטס, 46.8 מיליון צופים, שינויים מהספר) או מקור ג בלבד"
   },
   {
-   "cluster": "ep1-recap",
-   "found": "2026-12-30T08:40+00:00",
-   "status": "new",
-   "level": "דואר",
-   "scores": {
-    "new": 1,
-    "important": 0,
-    "interesting": 1
-   },
-   "why": "סיכום פרק ראשון בלי מידע חדש או תגלית מיוחדת.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "ep1-recap",
-    "title": "HBO פותחת את סדרת הארי פוטר עם פרק הבכורה \"הילד שנשאר בחיים\"",
-    "sum": "רשת HBO החלה את שידור סדרת הארי פוטר עם פרק הבכורה \"הילד שנשאר בחיים\" שמתחיל בליל 1981 בגודריק'ס האולו. הפרק עוקב אחר ילדותו של הארי אצל הדורסלים ומפגשו הראשון עם עולם הקסמים. ורנון דורסלי (דניאל ריגבי) יוצא לעבודתו ורוى ינשופים באור היום ואנשים לבושים בצורה מוזרה. האירוע חשוב למעריצים משום שהוא מסמן את תחילת העיבוד הטלוויזיוני החדש של HBO לעלילות הספר הראשון. העלילה מתחילה כאשר מכתבים המיועדים להארי מתחילים להגיע לביתו של ורנון ופטוניה דורסלי (בל פאוולי).",
-    "ticker": "פרק הבכורה של סדרת הארי פוטר ב-HBO מציג את תחילת דרכו של הארי בעולם הקסמים",
-    "primary": "https://theviewersperspective.com/2026/12/30/harry-potter-season-1-episode-1-recap/",
-    "check": "לוודא את שמות השחקנים ופרטי עלילת הפרק הראשון לפי הודעת הרשת."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Viewer's Perspective -",
-     "url": "https://theviewersperspective.com/2026/12/30/harry-potter-season-1-episode-1-recap/",
-     "title": "Harry Potter Season 1 Episode 1 Recap: The Boy Who Lived Discovers He’s a Wizard",
-     "published": "2026-12-30T07:33+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "For nearly eleven years, Harry Potter has lived with relatives who have done everything they can to keep him from discovering who he really is. That becomes much harder when letters addressed to Harry start arriving at their home. HBO’s Harry Potter and the Philosopher’s Stone begins with Season 1 Episode 1, “The Boy Who Lived,” taking us back to the night Harry lost his parents before following his childhood with the Dursleys and his first encounter with the wizarding world. It’s Halloween 1981 in Godric’s Hollow. Children are out trick-or-treating when a boy dressed as a skeleton encounters a mysterious man wearing a cloak. Frightened by what he sees beneath the hood, the boy runs away. The man is Lord Voldemort, and he is headed to the home of James and Lily Potter. Green flashes of light come from inside the house before an explosion destroys part of the building. The next day, Vernon Dursley (Daniel Rigby) leaves his wife, Petunia (Bel Powley), and their baby son, Dudley, at home on Privet Drive and heads to work. It’s an unusually strange day, with owls flying around in daylight and groups of oddly dressed people gathering in the streets. Vernon even encounters a stranger who is delighted about something involving Harry Potter. Although Vernon recognizes the name, he hopes the man means someone other than Petunia’s nephew. That evening, Albus Dumbledore (John Lithgow) arrives outside Number Four, Privet Drive, using his Deluminator to put out the streetlights. Professor McGonagall (Janet McTeer), who has spent the day observing the Dursleys in her cat form, is waiting for him. James and Lily are dead, but their son has somehow survived. Voldemort appears to have been defeated, although his followers still pose a danger. Rubeus Hagrid (Nick Frost) arrives on a flying motorbike carrying baby Harry. Despite McGonagall’s reservations about the family, Dumbledore decides to leave Harry with his aunt and uncle, placing him on their doorstep with a letter. While witc"
-    }
-   ],
-   "embeds": []
-  },
-  {
-   "cluster": "rowling-controversy",
-   "found": "2026-12-30T08:40+00:00",
-   "status": "new",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "ביקורת חדשה מצד שחקנית מוכרת על מעריצים שצופים בסדרה ועל רולינג.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "rowling-controversy",
-    "title": "קיט הארינגטון מצטרף לקאסט העונה השנייה בזמן שסדרת HBO שוברת שיאי צפייה",
-    "sum": "שחקן \"משחקי הכס\" קיט הארינגטון יגלם את גילדורוי לוקהרט בעונה השנייה של סדרת הארי פוטר ב-HBO. הפרק הראשון בסדרה צבר 46.8 מיליון צפיות עולמיות בשלושת ימיו הראשונים והפך להצלחה גדולה עבור הרשת. למרות נתוני הצפייה הגבוהים, הסדרה והמחברת ג'יי קיי רולינג ממשיכות לעורר מחלוקת ציבורית סביב סוגיות טרנסג'נדריות. השחקנית אנג'ליקה רוס ביקורתית ברשתות החברתיות כלפי מעריצי הסדרה, וכן התקיימו הפргаות מחוץ להשקת הסדרה בלונדון. המחלוקת כוללת קריאות לחרם על הזיכיון בשל דעותיה של רולינג המשמשת כמפיקה בפועל.",
-    "ticker": "קיט הארינגטון ישחק את לוקהרט בעונה השנייה של הארי פוטר ב-HBO לצד מחלוקת ציבורית",
-    "primary": "https://variety.com/2026/tv/news/angelica-ross-slams-gay-harry-potter-fans-supporting-series-1236985911/",
-    "check": "לוודא את נתוני הצפייה המדויקים ואת עמדות המעורבים בפרויקט."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Variety",
-     "url": "https://variety.com/2026/tv/news/angelica-ross-slams-gay-harry-potter-fans-supporting-series-1236985911/",
-     "title": "‘Pose’ Star Angelica Ross Slams Gay ‘Harry Potter’ Fans Supporting J.K. Rowling: They ‘Proudly Stand on Necks and Shoulders of Trans People’",
-     "published": "2026-12-30T05:45+00:00",
-     "via": "הזנת האתר",
-     "primary": false,
-     "stats": null,
-     "tier": "א",
-     "excerpt": "“Pose” star Angelica Ross took to social media Tuesday to denounce gay “ Harry Potter ” fans who are tuning in to HBO’s recently released series. “The gays watching ‘Harry Potter’ are the same gays whose advocacy ends at marriage equality,” Ross wrote on Threads . “They proudly stand on necks and shoulders of trans people. They dangle a crumple dollar at drag queens to make them ‘WERK!’ Whew … do not get me started.” Related Stories ‘Fish & Hunt,’ a 2027 Genre Title to Savor, Explores Narcissistic Masculinity in a Nightmarish Backwoods Survival Thriller In a follow-up post, Ross wrote : “Bitch you would think I said from the river to the sea Palestine will be free. (Which I’ve said before and will say again.) But all I said is gays who still watch Harry Potter are over grown twinks with childhood wounds they’re trying to heal with magic instead of therapy.” “Harry Potter” author J.K. Rowling’s controversial political views have long been a point of contention between those in support of the franchise and those against it; namely, Rowling’s anti-transgender beliefs have caused a rift within the fandom as she has repeatedly doubled down on her stance that trans activism poses a risk to women’s rights and “to everyone’s freedom of speech and belief.” Ross is openly transgender and the founder of TransTech Social Enterprises, an incubator that works to employ LGBTQ+ talent in the tech space. In an October essay, Rowling wrote that she has faced an “avalanche of death, rape and torture threats” because of her objection to “the current, dominant strain of trans activism, which holds that a man who declares himself a woman is, literally, a woman, and is therefore entitled to be treated as a woman in all contexts.” (Rowling herself has rejected the claim that she is anti-trans.) As a result, a number of actors who are starring in HBO’s reboot have come under fire for their involvement, and in some cases, reluctance to disavow Rowling’s beliefs. Kit Harington , who will appe"
-    },
-    {
-     "name": "NBC News",
-     "url": "https://www.nbcnews.com/video/new-harry-potter-series-breaks-viewership-records-but-faces-backlash-from-trans-advocates-276065349592",
-     "title": "New Harry Potter series breaks viewership records, but faces backlash from trans advocates",
-     "published": "2026-12-30T01:38+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "א",
-     "excerpt": "Tens of millions have watched HBO’s new reboot of the beloved Harry Potter franchise, but the series is facing backlash. Some critics say they won’t support the show because of its creator J.K. Rowling’s outspoken views on trans issues. NBC News' Matt Bradley reports. Dec. 30, 2026"
-    },
-    {
-     "name": "Inside the Magic",
-     "url": "https://insidethemagic.net/2026/12/kit-harington-harry-potter-reboot-star-jk-rowling-cj1/",
-     "title": "'Harry Potter' Reboot Star Kit Harington Becomes Latest Star to Address J.K. Rowling Controversy",
-     "published": "2026-12-29T22:48+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "Kit Harington is the latest member of HBO’s growing Harry Potter cast to weigh in on the controversy surrounding J.K. Rowling. Less than a week after HBO debuted the first two episodes of its new Harry Potter series on Christmas Day, the network’s gamble on revisiting the Wizarding World appears to be paying off. The first episode drew 46.8 million viewers worldwide in its first three days across HBO and HBO Max, surpassing a record set by House of the Dragon in 2022. However, the show’s success has done little to put an end to questions about Rowling’s involvement as an executive producer. The author has been the subject of calls for a boycott of the franchise over her views on transgender issues. Rowling, who has repeatedly denied accusations of transphobia, was also the focus of protests outside the show’s London premiere on December 16. Among the actors yet to make their onscreen debut in HBO’s Harry Potter is Kit Harington. The Game of Thrones star, best known for playing Jon Snow, will appear in the second season as Gilderoy Lockhart, the celebrity wizard recruited to teach Defense Against the Dark Arts in Harry Potter and the Chamber of Secrets . Previously played by Kenneth Branagh in the 2002 film adaptation, Lockhart was originally set to be portrayed by Nicholas Hoult in HBO’s reboot. However, Hoult exited the series in August due to scheduling conflicts. Harington had already voiced Lockhart in Audible’s full-cast audio adaptation of the second Harry Potter novel prior to his casting. During an appearance on Today in September, Harington revealed that he listens to the audiobooks every night and expressed excitement about the opportunity to explore parts of Rowling’s novels omitted from the films. Now, speaking to The Independent , the actor has addressed whether the backlash surrounding Rowling gave him pause before signing on to the HBO series. Harington explained that he had long wanted to appear in the reboot, adding, “I approve of them making the sh"
-    }
-   ],
-   "embeds": []
-  },
-  {
    "cluster": "ollivander-wand",
    "found": "2026-12-30T08:40+00:00",
    "status": "skipped",
@@ -6412,6 +5968,151 @@
    "note": "אותו נתון כבר באתר"
   },
   {
+   "cluster": "snape-rickman-diaries",
+   "found": "2026-12-30T08:40+00:00",
+   "status": "dup",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "פאפה אסידו חושף כיצד השתמש ביומנים האישיים של אלן ריקמן המנוח כהשראה לסנייפ.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "snape-rickman-diaries",
+    "title": "פאפה אסידו שואב השראה מיומניו של אלן ריקמן לעיצוב סוורוס סנייפ",
+    "sum": "השחקן פאפה אסידו סיפר בראיון למגזין Interview כי נעזר ביומניו האישיים של השחקן המנוח אלן ריקמן בזמן שגילם את פרופסור סוורוס סנייפ. המהלך מעניק למעריצי הסדרה הצצה לדרך שבה ממשיך השחקן את דרכו של קודמו בתפקיד בבית הספר הוגוורטס. העיסוק ביומנים, המתעדים את שנותיו של ריקמן בסרטים, התרחש בתקופה שבין צילומי העונות.",
+    "ticker": "פאפה אסידו משתמש ביומני אלן ריקמן כהשראה לסוורוס סנייפ בסדרת HBO",
+    "primary": "https://collider.com/harry-potter-series-snape-paapa-essiedu-diaries/",
+    "check": "לאמת את הפרטים המדויקים מתוך הראיון המלא במגזין Interview ואת תקופת הקריאה של היומנים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Collider",
+     "url": "https://collider.com/harry-potter-series-snape-paapa-essiedu-diaries/",
+     "title": "'Harry Potter’s Alan Rickman Replacement Is Officially Using the Late Actor’s Personal Diaries as Inspiration",
+     "published": "2026-12-29T15:58+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "Given what's about to happen in the second season of HBO's Harry Potter series , you'd think that anybody working at Hogwarts School of Witchcraft and Wizardry would exercise a little caution when it came to picking up an old diary belonging to somebody who used to attend the school. Thankfully, the gentleman whose innermost thoughts Paapa Essiedu has been reading of late is somebody considerably more pleasant than Tom Riddle . Speaking with Isabelle Huppert for Interview Magazine , Essiedu, who made his debut as Professor Severus Snape on Christmas Day, revealed that he'd been spending some of his time away from the set of Harry Potter and the Chamber of Secrets reading Madly, Deeply: The Diaries of Alan Rickman . As it happens, Essiedu couldn't have picked a much better person with whom to discuss his predecessor, with Huppert having counted Alan Rickman among her closest friends. Published in October 2022, more than six years after Rickman's death, the collection of personal diaries covers the entirety of the decade the actor spent playing Snape opposite Daniel Radcliffe , as well as a good deal of his life away from the cameras. And it was the opportunity to get to know the man behind the rather distinctive voice that particularly appealed to Essiedu. “It’s probably even more intimate than meeting the person because you’re hearing his private thoughts.” One particular entry that Essiedu might find interesting comes courtesy of July 27, 2007, six days after the publication of Harry Potter and the Deathly Hallows . Having finally discovered what was to become of his character, Rickman reflected on a conversation he'd had with J.K. Rowling seven years earlier, during which the author had let him in on a secret that millions of readers had only just been made aware of. “One small piece of information from Jo Rowling seven years ago – Snape loved Lily – gave me a cliff edge to hang on to.” Rowling, incidentally, has already seen everything Essiedu has to offer in the"
+    }
+   ],
+   "embeds": [],
+   "opened": "excerpt",
+   "same_as": "אסיידו קורא את היומנים של אלן ריקמן",
+   "note": "קריאת היומנים של ריקמן כבר באתר"
+  },
+  {
+   "cluster": "ep1-recap",
+   "found": "2026-12-30T08:40+00:00",
+   "status": "new",
+   "level": "דואר",
+   "scores": {
+    "new": 1,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "סיכום פרק ראשון בלי מידע חדש או תגלית מיוחדת.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "ep1-recap",
+    "title": "HBO פותחת את סדרת הארי פוטר עם פרק הבכורה \"הילד שנשאר בחיים\"",
+    "sum": "רשת HBO החלה את שידור סדרת הארי פוטר עם פרק הבכורה \"הילד שנשאר בחיים\" שמתחיל בליל 1981 בגודריק'ס האולו. הפרק עוקב אחר ילדותו של הארי אצל הדורסלים ומפגשו הראשון עם עולם הקסמים. ורנון דורסלי (דניאל ריגבי) יוצא לעבודתו ורוى ינשופים באור היום ואנשים לבושים בצורה מוזרה. האירוע חשוב למעריצים משום שהוא מסמן את תחילת העיבוד הטלוויזיוני החדש של HBO לעלילות הספר הראשון. העלילה מתחילה כאשר מכתבים המיועדים להארי מתחילים להגיע לביתו של ורנון ופטוניה דורסלי (בל פאוולי).",
+    "ticker": "פרק הבכורה של סדרת הארי פוטר ב-HBO מציג את תחילת דרכו של הארי בעולם הקסמים",
+    "primary": "https://theviewersperspective.com/2026/12/30/harry-potter-season-1-episode-1-recap/",
+    "check": "לוודא את שמות השחקנים ופרטי עלילת הפרק הראשון לפי הודעת הרשת."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Viewer's Perspective -",
+     "url": "https://theviewersperspective.com/2026/12/30/harry-potter-season-1-episode-1-recap/",
+     "title": "Harry Potter Season 1 Episode 1 Recap: The Boy Who Lived Discovers He’s a Wizard",
+     "published": "2026-12-30T07:33+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "For nearly eleven years, Harry Potter has lived with relatives who have done everything they can to keep him from discovering who he really is. That becomes much harder when letters addressed to Harry start arriving at their home. HBO’s Harry Potter and the Philosopher’s Stone begins with Season 1 Episode 1, “The Boy Who Lived,” taking us back to the night Harry lost his parents before following his childhood with the Dursleys and his first encounter with the wizarding world. It’s Halloween 1981 in Godric’s Hollow. Children are out trick-or-treating when a boy dressed as a skeleton encounters a mysterious man wearing a cloak. Frightened by what he sees beneath the hood, the boy runs away. The man is Lord Voldemort, and he is headed to the home of James and Lily Potter. Green flashes of light come from inside the house before an explosion destroys part of the building. The next day, Vernon Dursley (Daniel Rigby) leaves his wife, Petunia (Bel Powley), and their baby son, Dudley, at home on Privet Drive and heads to work. It’s an unusually strange day, with owls flying around in daylight and groups of oddly dressed people gathering in the streets. Vernon even encounters a stranger who is delighted about something involving Harry Potter. Although Vernon recognizes the name, he hopes the man means someone other than Petunia’s nephew. That evening, Albus Dumbledore (John Lithgow) arrives outside Number Four, Privet Drive, using his Deluminator to put out the streetlights. Professor McGonagall (Janet McTeer), who has spent the day observing the Dursleys in her cat form, is waiting for him. James and Lily are dead, but their son has somehow survived. Voldemort appears to have been defeated, although his followers still pose a danger. Rubeus Hagrid (Nick Frost) arrives on a flying motorbike carrying baby Harry. Despite McGonagall’s reservations about the family, Dumbledore decides to leave Harry with his aunt and uncle, placing him on their doorstep with a letter. While witc"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "rowling-controversy",
+   "found": "2026-12-30T08:40+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ביקורת חדשה מצד שחקנית מוכרת על מעריצים שצופים בסדרה ועל רולינג.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "rowling-controversy",
+    "title": "קיט הארינגטון מצטרף לקאסט העונה השנייה בזמן שסדרת HBO שוברת שיאי צפייה",
+    "sum": "שחקן \"משחקי הכס\" קיט הארינגטון יגלם את גילדורוי לוקהרט בעונה השנייה של סדרת הארי פוטר ב-HBO. הפרק הראשון בסדרה צבר 46.8 מיליון צפיות עולמיות בשלושת ימיו הראשונים והפך להצלחה גדולה עבור הרשת. למרות נתוני הצפייה הגבוהים, הסדרה והמחברת ג'יי קיי רולינג ממשיכות לעורר מחלוקת ציבורית סביב סוגיות טרנסג'נדריות. השחקנית אנג'ליקה רוס ביקורתית ברשתות החברתיות כלפי מעריצי הסדרה, וכן התקיימו הפргаות מחוץ להשקת הסדרה בלונדון. המחלוקת כוללת קריאות לחרם על הזיכיון בשל דעותיה של רולינג המשמשת כמפיקה בפועל.",
+    "ticker": "קיט הארינגטון ישחק את לוקהרט בעונה השנייה של הארי פוטר ב-HBO לצד מחלוקת ציבורית",
+    "primary": "https://variety.com/2026/tv/news/angelica-ross-slams-gay-harry-potter-fans-supporting-series-1236985911/",
+    "check": "לוודא את נתוני הצפייה המדויקים ואת עמדות המעורבים בפרויקט."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Variety",
+     "url": "https://variety.com/2026/tv/news/angelica-ross-slams-gay-harry-potter-fans-supporting-series-1236985911/",
+     "title": "‘Pose’ Star Angelica Ross Slams Gay ‘Harry Potter’ Fans Supporting J.K. Rowling: They ‘Proudly Stand on Necks and Shoulders of Trans People’",
+     "published": "2026-12-30T05:45+00:00",
+     "via": "הזנת האתר",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": "“Pose” star Angelica Ross took to social media Tuesday to denounce gay “ Harry Potter ” fans who are tuning in to HBO’s recently released series. “The gays watching ‘Harry Potter’ are the same gays whose advocacy ends at marriage equality,” Ross wrote on Threads . “They proudly stand on necks and shoulders of trans people. They dangle a crumple dollar at drag queens to make them ‘WERK!’ Whew … do not get me started.” Related Stories ‘Fish & Hunt,’ a 2027 Genre Title to Savor, Explores Narcissistic Masculinity in a Nightmarish Backwoods Survival Thriller In a follow-up post, Ross wrote : “Bitch you would think I said from the river to the sea Palestine will be free. (Which I’ve said before and will say again.) But all I said is gays who still watch Harry Potter are over grown twinks with childhood wounds they’re trying to heal with magic instead of therapy.” “Harry Potter” author J.K. Rowling’s controversial political views have long been a point of contention between those in support of the franchise and those against it; namely, Rowling’s anti-transgender beliefs have caused a rift within the fandom as she has repeatedly doubled down on her stance that trans activism poses a risk to women’s rights and “to everyone’s freedom of speech and belief.” Ross is openly transgender and the founder of TransTech Social Enterprises, an incubator that works to employ LGBTQ+ talent in the tech space. In an October essay, Rowling wrote that she has faced an “avalanche of death, rape and torture threats” because of her objection to “the current, dominant strain of trans activism, which holds that a man who declares himself a woman is, literally, a woman, and is therefore entitled to be treated as a woman in all contexts.” (Rowling herself has rejected the claim that she is anti-trans.) As a result, a number of actors who are starring in HBO’s reboot have come under fire for their involvement, and in some cases, reluctance to disavow Rowling’s beliefs. Kit Harington , who will appe"
+    },
+    {
+     "name": "NBC News",
+     "url": "https://www.nbcnews.com/video/new-harry-potter-series-breaks-viewership-records-but-faces-backlash-from-trans-advocates-276065349592",
+     "title": "New Harry Potter series breaks viewership records, but faces backlash from trans advocates",
+     "published": "2026-12-30T01:38+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": "Tens of millions have watched HBO’s new reboot of the beloved Harry Potter franchise, but the series is facing backlash. Some critics say they won’t support the show because of its creator J.K. Rowling’s outspoken views on trans issues. NBC News' Matt Bradley reports. Dec. 30, 2026"
+    },
+    {
+     "name": "Inside the Magic",
+     "url": "https://insidethemagic.net/2026/12/kit-harington-harry-potter-reboot-star-jk-rowling-cj1/",
+     "title": "'Harry Potter' Reboot Star Kit Harington Becomes Latest Star to Address J.K. Rowling Controversy",
+     "published": "2026-12-29T22:48+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Kit Harington is the latest member of HBO’s growing Harry Potter cast to weigh in on the controversy surrounding J.K. Rowling. Less than a week after HBO debuted the first two episodes of its new Harry Potter series on Christmas Day, the network’s gamble on revisiting the Wizarding World appears to be paying off. The first episode drew 46.8 million viewers worldwide in its first three days across HBO and HBO Max, surpassing a record set by House of the Dragon in 2022. However, the show’s success has done little to put an end to questions about Rowling’s involvement as an executive producer. The author has been the subject of calls for a boycott of the franchise over her views on transgender issues. Rowling, who has repeatedly denied accusations of transphobia, was also the focus of protests outside the show’s London premiere on December 16. Among the actors yet to make their onscreen debut in HBO’s Harry Potter is Kit Harington. The Game of Thrones star, best known for playing Jon Snow, will appear in the second season as Gilderoy Lockhart, the celebrity wizard recruited to teach Defense Against the Dark Arts in Harry Potter and the Chamber of Secrets . Previously played by Kenneth Branagh in the 2002 film adaptation, Lockhart was originally set to be portrayed by Nicholas Hoult in HBO’s reboot. However, Hoult exited the series in August due to scheduling conflicts. Harington had already voiced Lockhart in Audible’s full-cast audio adaptation of the second Harry Potter novel prior to his casting. During an appearance on Today in September, Harington revealed that he listens to the audiobooks every night and expressed excitement about the opportunity to explore parts of Rowling’s novels omitted from the films. Now, speaking to The Independent , the actor has addressed whether the backlash surrounding Rowling gave him pause before signing on to the HBO series. Harington explained that he had long wanted to appear in the reboot, adding, “I approve of them making the sh"
+    },
+    {
+     "name": "Female First",
+     "url": "https://www.femalefirst.co.uk/celebrity/rowling-sparks-fresh-backlash-two-word-response-harry-potter-viewer-who-claimed-died-twice-1455757.html",
+     "title": "JK Rowling sparks fresh backlash with two-word response to Harry Potter viewer who claimed they had 'died twice'",
+     "published": "2026-12-28T19:02+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "JK Rowling has sparked a fresh row over her views on transgender rights after responding “If only” to a social media parody account that claimed to have “died twice” while watching HBO’s new Harry Potter series. JK Rowling has sparked a fresh row over her views on transgender rights after responding “If only” to a social media parody account that claimed to have ‘died twice’ while watching HBO’s new Harry Potter series The author, 61, became embroiled in the controversy on Christmas Day after sharing her family’s enthusiastic reaction to Harry Potter and the Philosopher’s Stone, the television adaptation on which she serves as an executive producer. Her subsequent exchange with an account mocking LGBTQ+ activism prompted criticism from transgender rights supporters, while others defended it as a joke. Writing on X, JK said: “Merry Christmas! Just watched the HBO Harry Potter with the family (I’d already seen it, they hadn’t.) I got 4 10/10 and one 12/10.” The parody account, operating under the name Dr Dame Katy Denise, responded: “I litcherally died twice whilst watching it.” According to Deadline, the account uses a transgender pride flag in its profile and regularly publishes satirical posts about LGBTQ+ activism. One X user wrote: “Remember when people attacked me for saying that JK Rowling wanted us dead?” Another said: “Personally don’t think it matters if it’s an inside joke – that somehow makes it kinda worse that she is intentionally and outwardly saying things like this.” JK defended her remarks, insisting the account was satirical. She wrote: “The fact that none of you can spot that the dame is a parody – ‘litcherally dying of Harry Potter’ – speaks very highly of your intelligence and totally refutes the idea that your movement runs on hyperbole, hysteria and an absence of critical thinking.” According to The Wrap and Entertainment Weekly, JK had repeatedly exchanged jokes with the account in the days leading up to the series’ release. Her representative"
+    }
+   ],
+   "embeds": [],
+   "updated": "2026-12-30T09:50+00:00"
+  },
+  {
    "cluster": "season2-dobby",
    "found": "2026-12-30T08:40+00:00",
    "status": "new",
@@ -6481,9 +6182,21 @@
      "stats": null,
      "tier": "ג",
      "excerpt": "HBO's new Harry Potter television adaptation has already prompted a major casting question, and viewers now have part of the answer. Actor and model Ashley Bagley has disclosed that he performed the mysterious role seen in the opening of the series' first episode. Bagley shared behind-the-scenes photographs on Instagram on Christmas Day, when HBO launched its adaptation of J.K. Rowling's novels. The episode's credits identify his character as Dark Figure, rather than explicitly naming him as Lord Voldemort. Entertainment outlets including Digital Spy and The Independent have subsequently reported on his involvement. The disclosure solves the immediate mystery about the performer involved in that sequence. It does not, however, mean HBO has chosen Bagley to play the adult villain throughout all the planned seasons. Director Mark Mylod has indicated that the production had not yet begun formally approaching actors for that longer-term role before the series' release. For Harry Potter fans who have followed months of speculation about the new Voldemort, that distinction is particularly important. Bagley's social media post offered a personal account of working on the high-profile production. Alongside photographs from the set, he expressed his gratitude toward the creative team and his excitement at participating in a project that he described as a dream opportunity. The photographs also gave audiences a connection to the people behind a part of the premiere that would otherwise have remained largely anonymous. Performers in heavily concealed roles often receive less recognition than actors whose faces and voices are immediately recognizable. Bagley's announcement brings attention to one of those contributions. The production has not disclosed all the details of how it will handle the character's appearances over the course of the adaptation. In particular, there is no confirmation that the limited appearance in the premiere represents a binding decision about the role"
+    },
+    {
+     "name": "cwibc.co.id",
+     "url": "https://cwibc.co.id/en/hbo-voldemort-casting-harry-potter",
+     "title": "HBO Keeps Voldemort Casting Secret as Harry Potter Series Debuts",
+     "published": "2026-12-29T17:01+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "HBO 's new Harry Potter television adaptation has attracted massive international attention following its Christmas Day premiere, while the identity of the actor portraying Lord Voldemort remains undisclosed. The series recorded 46.8 million viewers worldwide during its first three days, establishing a new global audience record for HBO Max. According to HBO, the achievement surpasses the previous platform record of 28.8 million viewers, set by House of the Dragon in 2022. Despite the strong debut, the production team has kept details about the central villain's casting under wraps. Several established actors have emerged in online speculation, including Ralph Fiennes, Cillian Murphy, Robert Pattinson, and Tilda Swinton. However, HBO has not confirmed any of these names for the role. Director Mark Mylod addressed the casting situation during an interview with The Hollywood Reporter in early October. He indicated that discussions about selecting Voldemort had not yet reached the stage of approaching potential performers. \"It's too early for us yet.\" Mark Mylod said. Mylod also explained that conversations with the existing cast focused on the broader seven-book storyline rather than specific arrangements for Voldemort's eventual appearance. \"Of course we have conversations about it. Our talks with our actors … we talk through the seven-book arc with them, but in terms of the specifics of approaching (Voldemort) actors, even on a casual, behind-the-scenes chat, we haven’t done that yet.” Mark Mylod said. The series has already introduced a shadowy version of the character in its opening episode. Ashley Bagley portrayed the cloaked figure appearing in Godric's Hollow during the sequence involving the deaths of Lily and James Potter. Bagley expressed appreciation for being involved in the production through Instagram, praising the people responsible for the project. “I can say this with a whole heart, the team that put this project together are the best in the world.” A"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "updated": "2026-12-30T09:50+00:00"
   },
   {
    "cluster": "sorting-hat-voice",
@@ -6608,9 +6321,21 @@
      "stats": null,
      "tier": "סינדיקציה",
      "excerpt": "Full service entertainment magazine focusing on the best in music, movies, games and television content. Daily news, reviews, features, photos, interviews and editorial coverage covering the best in mainstream and independent entertainment. It would appear that HBO’s Harry Potter debut has gone off without a hitch. Skydance CEO David Ellison (Top Gun: Maverick, Mission Impossible: Rogue Nation) went on to social media to issue an official congratulations to HBO and all those who were involved in the making of this beloved series via Deadline : “Congratulations to the HBO and HBO Max teams on Harry Potter and the Philosopher’s Stone becoming the biggest series premiere in their history!” For those who don’t know, Harry Potter tells a story about a boy who finds out that he is a wizard and is brought into a world of magic. Harry would later be enrolled into Hogwarts where he would learn everything from casting spells, mixing potions, and flying on a broomstick. Harry would also make some longtime friends like Ron Weasely and Hermione Granger. However, there is an evil that is slowly returning and wishes to cause some harm against Harry and his friends. The series premiered with two episodes was able to amass 46.8 million views leaving shows like House of the Dragon in the dust. The series debuted worldwide and caught the attention of the UK. The series was able to gain over 2.7 million views overnight making it the most viewed series since the Game of Thrones finale with a total of 1.4 million views. With these promising numbers in viewership the sky’s the limit when it comes to this series and there is simply no telling what will come next for the upcoming seasons of Harry Potter. The cast consists of Dominic McLaughlin (Gifted, Grow), Arabella Stanton (Harry Potter and the Prisoner of Azkaban: Full-Cast Edition – Book 3, Hatty Potter and the Chamber of Secrets: Full-Cast Edition – Book 2), Alastair Stout (Harry Potter, Making Magic: Behind the scenes of Harry Potter"
+    },
+    {
+     "name": "Yahoo Lifestyle Canada",
+     "url": "https://ca.style.yahoo.com/david-ellison-praises-j-k-150000910.html",
+     "title": "David Ellison praises J.K. Rowling's 'enduring magic' after record-breaking Harry Potter launch",
+     "published": "2026-12-29T15:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "סינדיקציה",
+     "excerpt": "David Ellison has praised the \"enduring magic \" of J.K. Rowling's world after the success of the Harry Potter reboot. The Skydance Chairman and CEO has spoken out after the first two episodes of the new Harry Potter and the Philosopher's Stone adaptation premiered on Christmas Day with the opening episode attracting 46.8 million crossplatform global viewers in the first three days after its launch, which iss a record-breaking high for HBO and HBO Max. In a post on X, Ellison wrote: \"Congratulations to the @hbo and @hbomax teams on Harry Potter and the Philosopher's Stone becoming the biggest series premiere in their history! \"What a testament to @jk_rowling extraordinary imagination and the enduring magic of the world she created. \"Congratulations as well to our colleagues at @warnerbrostv for their contributions to this incredible achievement. Can't wait for you to see the rest of the season.\" His post included a graphic hailing the show as the \"biggest series premiere in HBO and HBO Max history\". The viewing figures were announced on Monday (28.12.26), with the second episode attracting 43.1 million viewers worldwide in its first three days. HBO Max also reported \"unprecedented subscriber acquisition\", setting a new record for sign-ups within a 24-hour period. In a statement, Casey Bloys - co-chair and chief content officer of Skydance Direct-to-Consumer - heaped praise on director Mark Mylod and writer Francesca Gardiner. He said: \"The embrace of this story across the world exceeded even our highest expectations. \"Mark, Francesca and the entire team dove deep into the remarkable work of J.K. Rowling and delivered. We cannot wait for fans to see what's to come.\" Meanwhile, Rowling sparked a fresh row over her views on transgender rights after responding \"If only\" to a social media parody account that claimed to have \"died twice\" while watching HBO's new Potter series. The author, 61, became embroiled in the controversy on Christmas Day after sharing her family's e"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "updated": "2026-12-30T09:50+00:00"
   },
   {
    "cluster": "set-kids-roles",
@@ -6649,45 +6374,6 @@
    "embeds": []
   },
   {
-   "cluster": "snape-rickman-diaries",
-   "found": "2026-12-30T08:40+00:00",
-   "status": "dup",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "פאפה אסידו חושף כיצד השתמש ביומנים האישיים של אלן ריקמן המנוח כהשראה לסנייפ.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "snape-rickman-diaries",
-    "title": "פאפה אסידו שואב השראה מיומניו של אלן ריקמן לעיצוב סוורוס סנייפ",
-    "sum": "השחקן פאפה אסידו סיפר בראיון למגזין Interview כי נעזר ביומניו האישיים של השחקן המנוח אלן ריקמן בזמן שגילם את פרופסור סוורוס סנייפ. המהלך מעניק למעריצי הסדרה הצצה לדרך שבה ממשיך השחקן את דרכו של קודמו בתפקיד בבית הספר הוגוורטס. העיסוק ביומנים, המתעדים את שנותיו של ריקמן בסרטים, התרחש בתקופה שבין צילומי העונות.",
-    "ticker": "פאפה אסידו משתמש ביומני אלן ריקמן כהשראה לסוורוס סנייפ בסדרת HBO",
-    "primary": "https://collider.com/harry-potter-series-snape-paapa-essiedu-diaries/",
-    "check": "לאמת את הפרטים המדויקים מתוך הראיון המלא במגזין Interview ואת תקופת הקריאה של היומנים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Collider",
-     "url": "https://collider.com/harry-potter-series-snape-paapa-essiedu-diaries/",
-     "title": "'Harry Potter’s Alan Rickman Replacement Is Officially Using the Late Actor’s Personal Diaries as Inspiration",
-     "published": "2026-12-29T15:58+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ב",
-     "excerpt": "Given what's about to happen in the second season of HBO's Harry Potter series , you'd think that anybody working at Hogwarts School of Witchcraft and Wizardry would exercise a little caution when it came to picking up an old diary belonging to somebody who used to attend the school. Thankfully, the gentleman whose innermost thoughts Paapa Essiedu has been reading of late is somebody considerably more pleasant than Tom Riddle . Speaking with Isabelle Huppert for Interview Magazine , Essiedu, who made his debut as Professor Severus Snape on Christmas Day, revealed that he'd been spending some of his time away from the set of Harry Potter and the Chamber of Secrets reading Madly, Deeply: The Diaries of Alan Rickman . As it happens, Essiedu couldn't have picked a much better person with whom to discuss his predecessor, with Huppert having counted Alan Rickman among her closest friends. Published in October 2022, more than six years after Rickman's death, the collection of personal diaries covers the entirety of the decade the actor spent playing Snape opposite Daniel Radcliffe , as well as a good deal of his life away from the cameras. And it was the opportunity to get to know the man behind the rather distinctive voice that particularly appealed to Essiedu. “It’s probably even more intimate than meeting the person because you’re hearing his private thoughts.” One particular entry that Essiedu might find interesting comes courtesy of July 27, 2007, six days after the publication of Harry Potter and the Deathly Hallows . Having finally discovered what was to become of his character, Rickman reflected on a conversation he'd had with J.K. Rowling seven years earlier, during which the author had let him in on a secret that millions of readers had only just been made aware of. “One small piece of information from Jo Rowling seven years ago – Snape loved Lily – gave me a cliff edge to hang on to.” Rowling, incidentally, has already seen everything Essiedu has to offer in the"
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "same_as": "אסיידו קורא את היומנים של אלן ריקמן",
-   "note": "קריאת היומנים של ריקמן כבר באתר"
-  },
-  {
    "cluster": "child-stars-salary",
    "found": "2026-12-30T08:40+00:00",
    "status": "new",
@@ -6719,9 +6405,21 @@
      "stats": null,
      "tier": "ג",
      "excerpt": "THE young stars of TV’s Harry Potter reboot are already set to make a fortune – despite being barely into their teens. The first series of Harry Potter and the Philosopher’s Stone has now landed on HBO Max, bringing a fresh generation of famous faces to one of the world’s biggest fantasy franchises. In the three days since its launch on Christmas Day, the show attracted 46.8 million viewers worldwide, setting a new audience record for the broadcaster. Dominic McLaughlin , 12, takes on the role of Harry Potter, made famous by Daniel Radcliffe more than 25 years ago. Arabella Stanton, 11, and Alastair Stout, 12, play his Hogwarts friends Hermione Granger and Ron Weasley. Now, the trio’s eye-watering salaries for the first series have been revealed – with each reportedly set to earn £500,000. Netflix makes major U-turn on show release schedules after becoming 'spooked' Full cast of new Harry Potter series on HBO and how many episodes there are A TV insider previously told The Sun: “This is a whopping payday for three kids who haven’t even hit their teenage years yet — and it’s just the beginning. “They’re being paid £500,000 for the first series. If they keep this up, they’re on track to be multi-millionaires before they turn 18.” The new cast replaces Radcliffe, Rupert Grint and Emma Watson as the faces of JK Rowling’s beloved wizarding stories. The three youngsters beat more than 32,000 children who auditioned for the ambitious seven-series Warner Bros production. The Chase's Mark Labbett remains 'seriously unwell' after being rushed to ICU 00s pop star reveals her two children landed roles in new Harry Potter show How panic is gripping Corrie & Emmerdale as mole reveals why soaps could be AXED Emilia Fox, 52, looks sensational ahead of Silent Witness return 30yrs on They are reportedly earning upwards of £60,000 per episode for the eight-part opening series. The insider added: “It’s a lot of money for young kids to be handed overnight but they’re about to become thr"
+    },
+    {
+     "name": "UNILAD",
+     "url": "https://www.unilad.com/film-and-tv/news/harry-potter-stars-estimated-salaries-hbo-103964-20261229",
+     "title": "HBO's Harry Potter stars' salaries revealed as JK Rowling says 'this time, we did it right'",
+     "published": "2026-12-29T15:41+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Harry Potter is back on our screens, but how much could its elite actors be bringing home each season? Let's be honest, remakes rarely live up to the hype these days, and revisiting a franchise as big as Harry Potter was always going to be a gamble. By all accounts though, HBO's new adaptation has been a hit - and given the eye-watering sums some cast members are reportedly earning, network bosses will be breathing a huge sigh of relief. The first two episodes dropped on Christmas Day and pulled in 46.8 million global viewers in three days, beating House of the Dragon and The Last of Us to become HBO's biggest series premiere ever. With the production carrying an estimated $200 million budget, attention has turned to what the veteran actors playing the Hogwarts staff are making alongside newcomers Dominic McLaughlin, Arabella Stanton, and Alastair Stout While HBO has not disclosed official contracts, entertainment outlet Koimoi has published estimates outlining what four headline cast members could take home across the eight-episode first season. At the lower end of those projections is Oscar nominee Janet McTeer, who portrays transfiguration professor and Gryffindor head Minerva McGonagall in the adaptation. Known for roles in Ozark and The Menu , McTeer enters the show with an estimated $4 million net worth, according to Celebrity Net Worth. Koimoi estimates her fee at $100,000 to $200,000 per episode, putting her projected season-one total between $800,000 and $1.6 million across all eight installments. Stepping into the role of Hogwarts groundskeeper Rubeus Hagrid is Brit actor Nick Frost , whose comedy credits include Shaun of the Dead , Spaced , and Paul . Celebrity Net Worth places Frost's personal fortune at roughly $16 million, built over more than two decades working across film and TV as an actor, writer, and producer. According to Koimoi's figures, Frost could command between $150,000 and $300,000 per episode, bringing his estimated haul for the opening "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "updated": "2026-12-30T09:50+00:00"
   },
   {
    "cluster": "fat-lady-actress",
@@ -6758,144 +6456,333 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "lox-pratt-lucius",
+   "found": "2026-12-30T09:50+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 2
+   },
+   "why": "השחקן שמגלם את דראקו מגן על המראה של ליוציוס בלי קוקו, ידיעה מעניינת מאחורי הקלעים.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "lox-pratt-lucius",
+    "title": "לוקס פראט מגן על המראה החדש של לוציוס מאלפוי בסדרה של HBO",
+    "sum": "לוקס פראט, המגלם את דראקו מאלפוי בסדרה החדשה של HBO, הגן בריאיון על המראה חסר הקוקו של ג'וני פלין בתפקיד אביו לוציוס. בקטע וידאו שפרסם החשבון של Entertainment Tonight בטיקטוק, הסביר פראט כי המטרה הייתה ליצור גרסה שמתאימה למסך ולא סתם לשחזר את העיצוב מהסרטים. עבור המעריצים מדובר בשינוי משמעותי, שכן בסרטי הקולנוע הופיע השחקן ג'ייסון אייזקס עם שיער פלטינה ארוך וחלק. בתמונה ראשונה שפרסמה HBO מתוך רציף תשע ושלושה רבעים, פלין מופיע בשיער קצר בהרבה, במשקפיים ללא מסגרת ובמעיל פסים מחויט.",
+    "ticker": "דראקו מאלפוי החדש, לוקס פראט, מגן על המראה הקצר ונטול הקוקו של אביו לוציוס בסדרה",
+    "primary": "https://www.mcgoo.com.au/harry-potter-fan-theory-lox-pratt-defends-lucius-malfoy-ponytail-free-look/",
+    "check": "לוודא את הציטוטים המדויקים מתוך סרטון הטיקטוק של Entertainment Tonight וכיצד הוצג השינוי בעיצוב הדמות."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "www.mcgoo.com.au",
+     "url": "https://www.mcgoo.com.au/harry-potter-fan-theory-lox-pratt-defends-lucius-malfoy-ponytail-free-look/",
+     "title": "Harry Potter Fan Theory: Lox Pratt Defends Lucius Malfoy Ponytail-Free Look",
+     "published": "2026-12-30T00:49+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Fans are theorizing that HBO’s new Lucius Malfoy is a deliberate break from the films, not a styling accident — after Lox Pratt, the young actor playing Draco Malfoy, publicly stood by Johnny Flynn’s ponytail-free look in Harry Potter and the Philosopher’s Stone. Entertainment Tonight posted the interview clip on TikTok, where it had been watched about 376,000 times by the time of this report, with the caption that Draco approves and Lox Pratt is standing by Lucius Malfoy’s new ponytail-free look. In the clip Pratt, seated in a black leather shirt, explains the reasoning behind the change and how the new version is meant to work on screen, rather than simply copying what came before. That matters to fans because Lucius is one of the most recognisable silhouettes in the film series. Jason Isaacs played him with long, flowing platinum-blond hair — a look Isaacs himself famously improvised after borrowing a cheap silver wig. Johnny Flynn’s version, by contrast, has considerably shorter hair, rimless glasses and a tailored double-breasted pinstriped coat in the first-look image HBO released of Lucius seeing Draco off on Platform Nine and Three-Quarters. One popular fan theory suggests the shorter hair signals a different kind of Lucius: less aristocratic theatre, more cold, controlled respectability, which would make his pressure on Draco feel quieter and harder to escape. Supporters point to the King’s Cross scene, which appears in neither the book nor the 2001 film, where Lucius tells Draco to remember he is a Malfoy and that the name commands respect, while Draco barely listens. A restrained father and a distracted son, the theory goes, sets up Draco’s insecurity from episode one. The counter-evidence is just as real. Flynn has said Isaacs was very sweet about the casting and that his Lucius will simply be a different person with a very different appearance, which is what any recasting after 25 years would produce. Pratt has also said Tom Felton, the original Draco, "
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "lox-pratt-draco",
+   "found": "2026-12-30T09:50+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "דיון מעריצים ברדיט על הגובה והגיל של לוקס פראט בתור דראקו.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "lox-pratt-draco",
+    "title": "מעריצים חוששים: לוקס פראט מבוגר מדי לתפקיד דראקו מאלפוי",
+    "sum": "מעריצים ברשתות החברתיות העלו חשש כי השחקן הבריטי לוקס פראט מבוגר מדי לגילום דראקו מאלפוי בשנה הראשונה בהוגוורטס. פראט בן ה-15 נבחר לגלם את התלמיד מסלית'רין בסדרה שעלתה ב-HBO ביום חג המולד, בעוד יתר השחקנים סביבו נראים כבני 11 בלבד. בדיון באתר Reddit שיבחו צופים את משחקו ואת היהירות שהוא מפגין, אך ציינו כי הוא גבוה בראש שלם מכל שאר הילדים בשנתו. הפער בן שלוש השנים בין גיל השחקן לדמות עורר שאלות בקרב הקהל, אף שהיו שהזכירו כי קיימים הבדלי גובה טבעיים גם בגילאים אלה.",
+    "ticker": "מעריצים מביעים דאגה מגילו של לוקס פראט (15), המגלם את דראקו בשנה הראשונה",
+    "primary": "https://www.unilad.com/film-and-tv/harry-potter-hbo-draco-actor-lox-pratt-514179-20261230",
+    "check": "לוודא את גילו המדויק של לוקס פראט ואת גילאי יתר השחקנים הצעירים שמגלמים את תלמידי השנה הראשונה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "UNILAD",
+     "url": "https://www.unilad.com/film-and-tv/harry-potter-hbo-draco-actor-lox-pratt-514179-20261230",
+     "title": "Harry Potter’s casting of Draco actor could be a big problem for the series, according to fans",
+     "published": "2026-12-30T08:48+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Fans have voiced their concerns on social media Harry Potter fans may have pointed out a potential problem with the casting of Draco in the recently released series. British actor Lox Pratt, 15, was chosen to take on the role of the Slytherin villain in Harry Potter and the Philosopher's Stone , which released on HBO on Christmas Day. Fans have praised Pratt's role as Draco in the new series, though fear he could be too old for a first year at Hogwarts. Taking to Reddit , one Harry Potter fan penned: \"So to begin: Lox is doing a fantastic job as Draco in my opinion. The snideness, the arrogance, and jfc I know the hair isn't lore-accurate but it is a fantastic costume decision. \"But the kid is 15. He is literally a whole head taller than every other kid in his year. I don't remember anything in the books about him being taller or anything though. \"So choosing to cast someone 3 years older than the character, especially when all the other actors seem to be about 11, seems like an odd choice.\" Many flocked to the comments section of the Reddit thread to provide their view, with one social media user penning: \"I also didn’t agree with it, BUT my son is 12 and in his grade some of the kids look 16 and some 8…. sooo it fits.\" A second noted: \"Tom Felton was also older than Draco. You can’t predict a kid’s growth spurt,\" while a third suggested that Pratt was chosen because he 'oozes Draco'. The first two episodes of Harry Potter and the Philosopher's Stone dropped on HBO over Christmas, with a further six to come in the coming weeks. The Harry Potter HBO series sits at an respectable 75 percent Rotten Tomatoes score ahead of the release of episode three on Sunday (January 3). Reviews have been largely positive, with Collider editor-in-chief Steven Weintraub penning on X: \"I've seen the first two episodes of @HBO's @harrypotter series and they're excellent. Just know that if you're a Harry Potter fan, you're going to be very happy.\" Managing Editor of Variety India, Tusha"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "rotten-tomatoes-scores",
+   "found": "2026-12-30T09:50+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ניתוח מפורט של תנודות ציון הקהל ברוטן טומייטוס בימים הראשונים.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "rotten-tomatoes-scores",
+    "title": "ציון הקהל של הסדרה ב-Rotten Tomatoes זינק ליותר מ-80 אחוז",
+    "sum": "ציון הקהל של סדרת הארי פוטר החדשה באתר Rotten Tomatoes הגיע ל-81 אחוזים לאחר פתיחה שנויה במחלוקת ביום חג המולד. לפי דיווח ב-The Hollywood Reporter, הציון ביום הבכורה עמד על 48 אחוזים בלבד, בעוד שבמגזין Forbes דווח כי הציון עמד באותו ערב על 67 אחוזים, לאחר שפתח ב-77 אחוזים. עד יום שני התאושש הדירוג וטיפס ל-82 אחוזים, וביום שלישי התייצב על 81 אחוזים על בסיס יותר מ-2,500 ביקורות. נתוני הרייטינג הרשמיים של HBO מלמדים במקביל כי 46.8 מיליון צופים ברחבי העולם צפו בסדרה בשלושת ימיה הראשונים.",
+    "ticker": "ציון הקהל של הארי פוטר ב-Rotten Tomatoes טיפס ל-81 אחוזים אחרי פתיחה תנודתית",
+    "primary": "https://artvoice.com/hbo-s-harry-potter-hit-big-what-happened-to-its-score",
+    "check": "לבדוק ישירות באתר Rotten Tomatoes את היסטוריית הדירוגים של הקהל ואת הציון המעודכן הנוכחי."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Artvoice",
+     "url": "https://artvoice.com/hbo-s-harry-potter-hit-big-what-happened-to-its-score",
+     "title": "HBO's 'Harry Potter' Hit Big. What Happened to Its Score?",
+     "published": "2026-12-30T07:37+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "HBO says its new \"Harry Potter\" series drew 46.8 million viewers worldwide in three days, the biggest series premiere in its history. How audiences rated the show on its first day depends on which outlet is telling it. The Hollywood Reporter wrote Monday that the show's Rotten Tomatoes audience score was \"just 48 percent on its first day.\" It gave no time of day and no rating count. Forbes, writing on Christmas night, put the score at 67 percent, down from 77 percent. The first two episodes of \"Harry Potter and the Philosopher's Stone\" arrived on HBO and HBO Max at 3 a.m. ET on Christmas Day. At 7:08 p.m. ET, Forbes reported that the score had opened at 77 percent on 100 ratings, then fallen to 67 percent on more than 1,000. Cineplay reported a drop from 78 percent just after the debut to 67 percent. Neither account rules out a dip to 48 percent at another point that day. No archived Rotten Tomatoes page could be retrieved to settle it. PinkNews and Yahoo also published the 48 percent figure, but both cited The Hollywood Reporter. By Monday, the score had reached 82 percent. On Tuesday afternoon, it was 81 percent , based on more than 2,500 ratings. The Hollywood Reporter said the climb raised the possibility of \"review bombing,\" the flooding of a title with low ratings. It cited no direct evidence and named no one. PinkNews wrote that the theory \"hasn't been proven.\" PinkNews listed possible motives, including anger over author J.K. Rowling's views on trans people and over the casting of Paapa Essiedu as Severus Snape. It also noted that those calling for a boycott had asked fans not to engage with the show at all. On IMDb, which uses a weighted system meant to curb manipulation, the show's rating has held at 8.1 out of 10 since the debut, The Hollywood Reporter said. The 46.8 million figure, for the first episode, is HBO's own . It combines Nielsen's measurement of HBO's cable channel with the company's count of HBO Max streams, Variety reported . HBO's announceme"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "rowling-statement-right",
+   "found": "2026-12-30T09:50+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 2,
+    "interesting": 2
+   },
+   "why": "הצהרה ישירה של ג'יי.קיי. רולינג על כך שהפעם 'עשינו את זה נכון' בהשוואה לסרטים.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "rowling-statement-right",
+    "title": "ג'יי קיי רולינג חוגגת את סדרת HBO וטוענת: הפעם עשינו זאת נכון",
+    "sum": "סופרת הארי פוטר ג'יי קיי רולינג שיתפה ביום שישי (25 בדצמבר) פוסט שבו מתחה ביקורת על סרטי הקולנוע המקוריים ושבחה את סדרת הטלוויזיה החדשה של HBO Max. הסדרה, שמבוססת על ספרה של הסופרת ונפתחה בשני פרקים ביום חג המולד, מעוררת דעות חלוקות. לדבריה, היא אמרה למשפחתה לפני הצפייה שהפעם הם עשו זאת כמו שצריך, כשהיא מתייחסת לעיבוד החדש לעומת סרטו של כריס קולומבוס משנת 2001. יחסיה של הסופרת עם סרטי הארי פוטר מורכבים בשל סכסוך ציבורי עם כוכבי הילדות לשעבר סביב דעותיה על זהות מגדרית.",
+    "ticker": "ג'יי קיי רולינג משבחה את סדרת HBO החדשה על חשבון הסרטים המקוריים",
+    "primary": "https://www.independent.co.uk/arts-entertainment/tv/news/jk-rowling-harry-potter-series-original-films-b3109431.html",
+    "check": "לאמת את תאריך הפרסום המדויק של הפוסט ואת הציטוט המדויק שייחסו רולינג למשפחתה לפני הצפייה בסדרה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Independent",
+     "url": "https://www.independent.co.uk/arts-entertainment/tv/news/jk-rowling-harry-potter-series-original-films-b3109431.html",
+     "title": "JK Rowling takes swipe at original Harry Potter films as she celebrates new series",
+     "published": "2026-12-29T08:36+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. JK Rowling has hit out at the Harry Potter film franchise while praising the brand new TV series, declaring: “I said to my family before we pressed play, ‘This time, we did it right.’” The first two episodes of HBO Max ’s adaptation of the author’s bestselling book, Harry Potter and the Philosopher’s Stone, premiered on Christmas Day, and it’s divided opinion – but, according to Rowling, it’s even better than the 2001 film directed by Home Alone ’s Chris Columbus. She shared the post on Friday (25 December). Rowling’s relationship with the Harry Potter movies has become complicated in recent years due to a public fallout with the former child actors who starred in the blockbuster adaptations, with whom she once had a close relationship. The trio called out Rowling’s controversial views on gender identity and the author, who once stated she would rather go to jail than refer to a trans person by their preferred pronouns, previously said she would not forgive Daniel Radcliffe, Emma Watson and Rupert Grint for criticising her opinions, telling them to “save their apologies” . In March 2025, when asked: “What actor/actress instantly ruins a movie for you?” she responded on X/Twitter: “Three guesses. Sorry, but that was irresistible.” The post was widely interpreted as being aimed at the trio. One cast member of the Harry Potter series who has made their stance on Rowling’s views clear is new Severus Snape actor Paapa Essiedu, who was among the hundreds of TV and film professionals who signed an open letter calling for industry action on trans rights just two weeks after the controversial UK Supreme Court ruling that defines a woman based on biological sex – a decision that Rowling had celebrated on social media. The author later addressed his signing of the letter on X , writing: “I don’t have the power to sack an actor from the series and I wouldn’t"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "gringotts-goblins-debate",
+   "found": "2026-12-30T09:50+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "דיון מעמיק על השינוי העיצובי והדמותי של הגובלינים בגרינגוטס לעומת הסרטים והספרים.",
+   "spoiler": true,
+   "draft": {
+    "cluster": "gringotts-goblins-debate",
+    "title": "הגובלינים של גרינגוטס בסדרת HBO מעוררים מחדש את ויכוח המעריצים",
+    "sum": "הפרק השני של סדרת הארי פוטר החדשה ב-HBO Max, ששודר בחג המולד, מציג עיצוב חדש לחלוטין לגובלינים של בנק הקוסמים גרינגוטס. לעומת התיאורים בספרים ובסרטים שכללו מאפיינים מאיימים ומרחיקי לכת, בסדרה החדשה הם מופיעים בלבוש פסים עם אפי סולד ואוזניים מחודדות המזכירים דמויות אגדיות, למעט שיניו החדות של גריפוק. השינוי הוביל לחידוש הדיונים הציבוריים סביב דמותם של הגובלינים המלווים את המותג מזה שנים. חברת HBO טרם מסרה תגובה לפניית כלי התקשורת בנוגע לסיבות שהובילו לבחירת המראה החדש.",
+    "ticker": "הגובלינים של גרינגוטס חוזרים לכותרות בעקבות העיצוב החדש והשונה בסדרת HBO",
+    "primary": "https://forward.com/culture/870975/harry-potter-hbo-goblins-jk-rowling/",
+    "check": "לוודא אם HBO פרסמו תגובה רשמית כלשהי מאז פרסום הידיעה לגבי העיצוב החדש של הגובלינים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Forward",
+     "url": "https://forward.com/culture/870975/harry-potter-hbo-goblins-jk-rowling/",
+     "title": "The great Harry Potter goblin debate is back",
+     "published": "2026-12-29T21:47+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "The goblins at Gringotts in the second episode of the new Harry Potter series. Courtesy of HBOMax The goblins in the new Harry Potter show, the first two episodes of which premiered on HBO Max over Christmas, look awfully different than they used to. The bankers of the wizarding bank Gringotts are described in the books as short and swarthy, with pointed ears and noses and long fingers, and obsessed with gold; in the movies, they have beady black eyes, clawlike nails and hooked noses. In the TV show, they look a lot like little people dressed up as the munchkins from The Wizard of Oz — in pinstriped suits with upturned snub noses, and pointed ears to indicate some mythical, nonhuman quality. The only sense we get that they are perhaps not harmless is the darkened, sharp teeth of Griphook, the goblin that brings Harry to his vault. They’ve lost all their original characterization as foreboding, mercenary, and untrustworthy; if anything, they seem rather cutesy in their red stripes. While HBO did not respond to a request for comment about the reasons behind the fresh look, the new goblins have reignited the Great Goblin Debates, which have surged in the discourse every few years since the movies came out: Plenty of people online are assuming that the change was made because the previous representation of the goblins was perceived as antisemitic so consistently that it became close to accepted fact . Bankers that greedily control all the money in the wizarding world, who in addition to their very specific profession happen to have some of the physical features associated with antisemitic caricatures of Jews — well, it was easy to see why some people took issue with it. (Admittedly, it is also antisemitic to assume that conniving, ugly creatures who run banks are Jewish. But, of course, there is a long history of pointed overlap between caricatures of Jews and drawings of goblins, so it’s hard to argue that seeing Jewish stereotypes in the goblins is pure paranoia.) But"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "mindy-kaling-post",
+   "found": "2026-12-30T09:50+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "מנדי קיילינג הסירה תמונה שבה נראית הסדרה בגלל ביקורת ברשת.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "mindy-kaling-post",
+    "title": "מינדי קיילינג הסירה תמונה של סדרת הארי פוטר מאינסטגרם בעקבות ביקורת",
+    "sum": "מינדי קיילינג הסירה תמונה מתוך סדרת הארי פוטר החדשה של HBO שהופיעה בפוסט סיכום חג המולד שלה באינסטגרם, לאחר שספגה ביקורת מצד מעריצים. הפוסט המקורי כלל 17 תמונות, והתמונה שבה צפתה בסדרה בטלוויזיה הוסרה מרשת זו, אף על פי שנשארה בעמוד הפייסבוק שלה. המעריצים הביעו אכזבה וטענו נגד הקשר שלה עם ג'יי קיי רולינג, המשמשת כמפיקה בפועל בסדרה ומקדמת עמדות המעוררות מחלוקת נגד הכללת טרנסג׳נדרים. מנגד, חלק מהגולשים טענו שמה שצופים בו בבית בחג המולד הוא עניינו האישי של כל אדם.",
+    "ticker": "התמונה של סדרת הארי פוטר הוסרה מהאינסטגרם של מינדי קיילינג בעקבות תגובות המעריצים",
+    "primary": "https://www.thepinknews.com/2026/12/29/mindy-kaling-harry-potter-photo-backlash/",
+    "check": "לוודא אילו תגובות ספציפיות פורסמו ברשתות החברתיות ואם מינדי קיילינג פרסמה הודעה כלשהי בנושא."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/29/mindy-kaling-harry-potter-photo-backlash/",
+     "title": "Mindy Kaling’s Harry Potter photo disappears from Instagram after backlash",
+     "published": "2026-12-29T22:49+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "Mindy Kaling, and Harry in the new HBO series (Photo: Kevin Paul, CC BY 4.0, via Wikimedia Commons; HBO) Mindy Kaling shared 17 photos from her Christmas. One of them has since disappeared, and fans think they know why. It showed HBO’s new Harry Potter series on her TV . The photo is no longer in her Instagram post, though it was still on her Facebook page. Because of JK Rowling, who is an executive producer on the series and has campaigned against trans inclusion. “JK’s hate isn’t past-tense; she’s currently and actively spreading hate as we speak,” one Reddit user wrote. Another fan was more disappointed than angry. “Remember when you had Laverne Cox on your show and it was a beautiful moment of solidarity and support,” they commented. Cox, who is trans, appeared in The Mindy Project. Others felt that what someone watches at home over Christmas is their own business."
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "uk-ratings-analysis",
+   "found": "2026-12-30T09:50+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ניתוח נתוני הצפייה של הסדרה בבריטניה מול שידור נאום המלך בחג המולד.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "uk-ratings-analysis",
+    "title": "בריטניה מקבלת את סדרת הארי פוטר של HBO בנתוני צפייה מעורבים",
+    "sum": "חברת BARB דיווחה כי פרק הבכורה של סדרת הארי פוטר ב-HBO זכה ב-2.7 מיליון צופים בבריטניה ביום חג המולד. הנתון הציב את הסדרה במקום השמיני ברשימת התוכניות הנצפות ביותר בבריטניה באותו יום, והפך אותה לתוכנית הפופולרית ביותר שמשודרת בשירות סטרימינג בלבד. הנתונים מאפשרים למעריצים לבחון את מידת ההצלחה של העיבוד החדש במדינת הבית של ג'יי קיי רולינג, להשוואה מול נתוני צפייה של משדרים מסורתיים. נתוני הרייטינג הבריטיים פורסמו בעקבות דיווח של הרדיו טיימס על עשר התוכניות המובילות בחג המולד.",
+    "ticker": "פרק הבכורה של הארי פוטר בבריטניה הגיע למקום השמיני ברייטינג חג המולד עם 2.7 מיליון צופים",
+    "primary": "https://www.newsbreak.com/comingsoon-1584027/5097527620917-harry-potter-reboot-gets-a-surprising-reality-check-in-the-uk",
+    "check": "לאמת את נתוני BARB מול פרסומים נוספים ולוודא את נתוני הצפייה המדויקים ברשתות הבריטיות."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://www.newsbreak.com/comingsoon-1584027/5097527620917-harry-potter-reboot-gets-a-surprising-reality-check-in-the-uk",
+     "title": "Harry Potter Reboot Gets a Surprising Reality Check in the UK",
+     "published": "2026-12-29T19:37+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "סינדיקציה",
+     "excerpt": "New Movies, Movie Trailers, TV, Digital, Blu-ray & Video Game News! HBO ‘s new Harry Potter show is failing to win over audiences in the United Kingdom. Many news outlets have reported high streaming numbers world-wide for the premiere of the highly anticipated book series’ adaptation. However, a closer look suggests the series many be in trouble in the home nation of author J.K. Rowling . Radio Times reported upon the ten most popular programs airing on Christmas Day in the UK. The Harry Potter reboot’s premiere earned a respectable 2.7 million viewers. This made it the 8th most-viewed program overall. However, it was the most popular program only viewable on a streaming service, like HBO Max. The most popular program overall was King Charles’ annual Christmas speech. According to the ratings-tracking organization BARB , the speech attracted 5.1 million viewers across three networks; BBC, ITV, and Sky. 3.6 million of these views came from the BBC. The Royal Message of the current monarch is as much a part of a British Christmas as panto plays and Christmas Crackers. As such, it is rare for it not to win the day in the ratings wars. However, the rest of the top ten suggest the Harry Potter reboot has failed to find an audience in the UK. One troubling aspect of the BARB data for HBO is how many traditional Christmas broadcasts beyond the King’s Speech outperformed Harry Potter. However, it was also beaten out by several other series. Perhaps most notable is the premiere of Call the Midwife: Sisters in Arms at fourth place with 3.3 million viewers. Set during World War II, the period drama is a prequel to the original Call the Midwife, which is currently on hiatus. Another surprise is long-running soap opera EastEnders topping Harry Potter at seventh place with 2.8 million viewers. 2.7 million is still an impressive premiere for a major holiday. However, it is not quite the record-breaking accomplishment some have claimed. It is true the Harry Potter premiere is the "
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "angelica-ross-comment",
+   "found": "2026-12-30T09:50+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "תגובתה הנוקבת של השחקנית אנג'ליקה רוס נגד מעריצים גייז שצופים בסדרה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "angelica-ross-comment",
+    "title": "אנג'ליקה רוס מבקרת בחריפות את מעריצי הארי פוטר הגאים ב-Threads",
+    "sum": "השחקנית אנג'ליקה רוס פרסמה ביום שלישי (29 בדצמבר) ברשת Threads ביקורת חריפה נגד גברים גאים שצופים בסדרת הארי פוטר החדשה. לדבריה, האקטיביזם של אותם מעריצים מסתיים בשוויון נישואין והם אינם תומכים בקהילה הטרנסג'נדרית. הביקורת מגיעה על רקע תפקידה של ג'יי קיי רולינג כמפיקה בפועל בסדרה של HBO והתבטאויותיה בעבר, וכן על רקע מחאות וקריאות לחרם מצד פעילים. מנגד, HBO ציינה כי שני הפרקים הראשונים זכו ל-46.8 מיליון צופים בתוך שלושה ימים.",
+    "ticker": "כוכבת 'פוז' אנג'ליקה רוס תוקפת את הצופים הגאים של סדרת הארי פוטר החדשה",
+    "primary": "https://www.thepinknews.com/2026/12/29/angelica-ross-gay-harry-potter-fans/",
+    "check": "לוודא את הנוסח המדויק של הפוסט ב-Threads ואת נתוני הצפייה הרשמיים שנמסרו על ידי HBO."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "PinkNews",
+     "url": "https://www.thepinknews.com/2026/12/29/angelica-ross-gay-harry-potter-fans/",
+     "title": "‘Do not get me started’: Pose star Angelica Ross calls out gay Harry Potter fans",
+     "published": "2026-12-29T22:40+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "Angelica Ross played Candy in Pose (Getty Images) Pose star Angelica Ross has something to say to the gay men who are watching the new Harry Potter, and she’s not holding back. “The gays watching ‘Harry Potter’ are the same gays whose advocacy ends at marriage equality,” she wrote on Threads on Tuesday (29 December). “They proudly stand on necks and shoulders of trans people,” she went on. “They dangle a crumple dollar at drag queens to make them ‘WERK!’ Whew… do not get me started.” Ross, who is trans, played Candy in Pose. JK Rowling is an executive producer on the HBO series, and has spent years campaigning against trans inclusion. The author has been mocking her critics this week , after she replied “if only” to a parody trans account that joked it had “died twice” watching the show. Some are. There have been calls for a boycott , and trans rights protesters turned up at the premiere. But plenty of LGBTQ+ fans grew up with the books and are watching anyway, which is what Ross is talking about. Either way, it’s a hit. HBO says the first two episodes had 46.8 million viewers in three days."
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "kit-harington-rowling",
+   "found": "2026-12-30T09:50+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "התייחסותו של קיט הרינגטון (לוקהארט לעתיד) לסוגיית רולינג והשפעתה על מעורבותו בסדרה.",
+   "spoiler": true,
+   "draft": {
+    "cluster": "kit-harington-rowling",
+    "title": "קיט הארינגטון שומר על עמימות בנוגע לדעותיה של ג'יי קיי רולינג",
+    "sum": "השחקן קיט הארינגטון התייחס בראיון ל-The Independent שפורסם בשבת, 26 בדצמבר, למחלוקת סביב עמדותיה של מחברת הספרים ג'יי קיי רולינג. הארינגטון, שמגלם את מורה להתמודדות כנגד אומנויות האופל גילדרוי לוקהרט בעונתה השנייה של הסדרה, אמר כי יש לו רגשות משלו בנושא אך בחר שלא לפרט אותם. דבריו של השחקן מעניקים זווית אישית על המורכבות שבהשתתפות בפרויקט, בזמן שהסדרה עלתה למסכים ב-25 בדצמבר בארצות הברית ובעולם ב-HBO Max. הראיון התקיים במסגרת קידום העונה השנייה של עיבוד הטלוויזיה החדש.",
+    "ticker": "קיט הארינגטון מסרב לפרט את עמדתו על ג'יי קיי רולינג בראיון חדש ל-The Independent",
+    "primary": "https://www.aol.co.uk/articles/kit-harington-j-k-rowling-132128000.html",
+    "check": "לוודא את הציטוט המדויק מתוך הראיון המקורי ב-The Independent."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "AOL.co.uk",
+     "url": "https://www.aol.co.uk/articles/kit-harington-j-k-rowling-132128000.html",
+     "title": "Kit Harington’s J.K. Rowling Comments Leave His Position Unclear",
+     "published": "2026-12-29T13:21+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "סינדיקציה",
+     "excerpt": "Harry Potter star Kit Harington ‘s comments on J.K. Rowling have raised questions about where he stands. Season 2 of the HBO reboot sees him as the vain Defence Against the Dark Arts teacher Gilderoy Lockhart. The Harry Potter television series recently debuted on December 25, with its opening two episodes landing on HBO in the U.S. and HBO Max worldwide. Kit Harington ‘s response on J.K. Rowling has left his views open to interpretation. In The Independent interview released on Saturday, December 26, the “Game of Thrones” star weighed in on the controversy linked to the British author’s stance on transgender people. Rowling, for context, identifies with gender-critical feminism, arguing sex is immutable and should determine access to women-only spaces and legal status. Sharing his opinion, the 40-year-old said, “It’s not something I really want to get into here. I don’t think you and I could get into the level of nuance we need to in this sort of interview format, but I’m obviously not ignorant of it all, and I have my own feelings, but I see them as my own feelings.” However, Harington added that people feel deeply about the issue, making empathy and a nuanced approach essential. He went on to highlight that neither quality has been practised well in recent times. Furthermore, discussing his decision to sign on, the “Jon Snow” portrayer was clear about his support for the adaptation itself. He explained, “I’d always known that I’d wanted to be in it and I approve of them making the show, otherwise I wouldn’t have taken the role.” Kit Harington, who calls himself a massive Potterhead, replaced Nicholas Hoult as Lockhart following Hoult’s scheduling-related departure. He had earlier played the role in Audible’s full-cast audiobooks. Recalling how he landed the opportunity, the “Eternals” actor revealed to the outlet that the offer came by phone and he agreed instantly. Harington further shared that he accepted the role before director Mark Mylod had finished outlini"
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "\"Harry Potter\" Reboot Debuts to 46.8 Million Viewers, Smashing HBO's Record and Driving Historic HBO Max Sign-Ups",
-   "source": "玩具人 TOY PEOPLE",
-   "why": "דיווח נוסף על שיא הצפייה של הסדרה."
-  },
-  {
-   "title": "‘Harry Potter’ TV Series’ Rotten Tomatoes Audience Score Rebounds After Low Start",
-   "source": "Forbes",
-   "why": "ההתאוששות של ציון הקהל ברוטן טומייטוז כבר דווחה ומופיעה בהרחבה באתר."
-  },
-  {
-   "title": "New Lucius Malfoy Actor Johnny Flynn Got ‘Approval’ From Jason Isaacs: ‘There’s Not a Sense of Taking Over… This Is its Own World’",
-   "source": "Variety",
-   "why": "הפרגון והברכה של ג'ייסון אייזקס לג'וני פלין כבר טופלו בדסק."
-  },
-  {
-   "title": "‘Harry Potter’ Series Shatters Ratings Records for HBO Max — but Will Those Numbers Keep Their Magic?",
-   "source": "IndieWire",
-   "why": "נתוני הפתיחה של 46.8 מיליון צופים כבר פורסמו בהרחבה באתר."
-  },
-  {
-   "title": "The witch you want on the case. #HarryPotterHBO",
-   "source": "Harry Potter (יוטיוב)",
-   "why": "פוסט שגרתי של ערוץ הסדרה ברשתות בלי תוכן חדשותי."
-  },
-  {
-   "title": "Meet Professor Quirrell. #HarryPotterHBO",
-   "source": "@harrypotter (אינסטגרם)",
-   "why": "סרטון היכרות שגרתי קצרצר של HBO באינסטגרם ללא ערך חדשותי."
-  },
-  {
-   "title": "A pair of fledglings are ready to leave the nest. #HarryPotterHBO",
-   "source": "@harrypotter (אינסטגרם)",
-   "why": "פוסט שיווקי קצר ללא מידע חדש."
-  },
-  {
-   "title": "Harry Potter HBO series breaks records with 46.8m global premiere viewers",
-   "source": "The Lagos Review",
-   "why": "דיווח ממוחזר על שיא הצפייה של 46.8 מיליון שכבר נמצא באתר."
-  },
-  {
-   "title": "Everyone Was Wrong About HBO’s Harry Potter",
-   "source": "The Daily Wire",
-   "why": "כותרת דעה ללא תוכן נלווה, ואינה מחדשת לקוראים."
-  },
-  {
-   "title": "‘Harry Potter’ Smashes HBO’s All-Time Premiere Record, Outdrawing Both ‘Game of Thrones’ Prequels Combined",
-   "source": "Screen Realm",
-   "why": "הנתון של 46.8 מיליון ושבירת השיא של בית הדרקון כבר פורסם."
-  },
-  {
-   "title": "HBO's Harry Potter Series Breaks House of the Dragon Record",
-   "source": "UrduPoint",
-   "why": "סיקור ממוחזר של שיאי הצפייה שכבר מופיעים באתר."
-  },
-  {
-   "title": "Voldemort Casting Rumors Swirl As ‘Harry Potter’ Series Keeps Actor Secret",
-   "source": "Newsweek",
-   "why": "שמועות וספקולציות על ליהוק וולדמורט הבוגר בלי הודעה רשמית, נושא שכבר טופל."
-  },
-  {
-   "title": "Watch it first 🫪",
-   "source": "Facebook",
-   "why": "פוסט ריק בפייסבוק ללא תוכן או ערך חדשותי."
-  },
-  {
-   "title": "Harry Potter series makes noticeable change to Professor Quirrell for a very specific reason",
-   "source": "UNILAD",
-   "why": "נושא היעדר הטורבן של קווירל וההתאמה לספר הראשון כבר טופל בדסק."
-  },
-  {
-   "title": "HBO’s Harry Potter Cast Ages: How Old Are the Main Trio & More in Real Life",
-   "source": "Netflix Junkie",
-   "why": "הדיון על פערי הגילאים של מקלוקלין והקאסט הצעיר כבר עלה וטופל."
-  },
-  {
-   "title": "Ashley Bagley Reveals His Role in HBO Harry Potter Series",
-   "source": "Demokratis.co.id",
-   "why": "החשיפה של אשלי באגלי על תפקידו בפרק הראשון כבר מופיעה באתר ובדסק."
-  },
-  {
-   "title": "12-29-2026 Daily Edition",
-   "source": "The Hollywood Reporter",
-   "why": "אירוע חדשותי בקובה, לחלוטין לא קשור לעולם הארי פוטר."
-  },
-  {
-   "title": "HBO's New 'Harry Potter' Series Is Huge, Unfortunately",
-   "source": "Pajiba",
-   "why": "פוסט דעה נטול תוכן בגוף הידיעה, אינו מחדש דבר."
-  },
-  {
-   "title": "‘Harry Potter’ has biggest series premiere in HBO history, surpassing ‘House of the Dragon’",
-   "source": "Los Angeles Times",
-   "why": "דיווח על נתוני הצפייה של 46.8 מיליון ושיא הבכורה שכבר כוסה לחלוטין."
-  },
-  {
-   "title": "HBO's Harry Potter series moved from a 2023 announcement to season two",
-   "source": "qz.com",
-   "why": "סקירת ציר זמן של ההפקה והציטוט של קיט הרינגטון שכבר עלו באתר."
-  },
-  {
-   "title": "“Harry Potter and the Philosopher’s Stone” notched 46.8 million viewers in the show’s first three days, marking the biggest series premiere ever for HBO and HBO Max.\n\nIt surpassed “House of the Dragon.”",
-   "source": "Facebook",
-   "why": "פוסט פייסבוק שמצטט את נתוני הצפייה שכבר מופיעים באתר."
-  },
-  {
-   "title": "HBO's Harry Potter Draws 46.8 Million Viewers in Three Days Despite Divided Early Reviews",
-   "source": "NewsBreak: Local News & Alerts",
-   "why": "הנתון על 46.8 מיליון צפים כבר דווח בהרחבה וכבר נמצא באתר."
-  },
-  {
-   "title": "Harry Potter Series Breaks HBO Records With Massive Debut",
-   "source": "LRMonline",
-   "why": "נתוני צפייה שכבר דווחו ומופיעים באתר."
-  },
-  {
-   "title": "Monday Box Office: King, Avengers Doomsday and Dune 3",
-   "source": "UrduPoint",
-   "why": "עוסק בסרטים אחרים בקופות הקולנוע ואינו קשור לסדרת הארי פוטר של HBO."
-  },
-  {
-   "title": "Ben Shapiro. . You're Not Going to Like My Harry Potter Take",
-   "source": "Facebook",
-   "why": "דעתו של בן שפירו ברשתות חברתיות ללא מידע רשמי או חדש."
-  },
-  {
-   "title": "‘Harry Potter’: Why Was Ginny Weasley Recast in Season 2? All About Her New Actress",
-   "source": "TV Insider",
-   "why": "החלפת השחקנית של ג'יני וויזלי כבר דווחה ומופיעה במערכת."
-  },
-  {
-   "title": "HBO’s Harry Potter series breaks viewership records within 72 hours of its debut",
-   "source": "primetimer.com",
-   "why": "עוד דיווח על שיא הצפיות שכבר דווח ופורסם באתר."
-  },
   {
    "title": "Harry Potter series breaks viewership records for HBO",
    "source": "The Washington Post",
@@ -7060,8 +6947,143 @@
    "title": "Police Allow The Wire Cast To Continue Harlem Photoshoot After Neighbor Objects: how 20 outlets framed it",
    "source": "NewsCord",
    "why": "לא קשור לעולם הארי פוטר."
+  },
+  {
+   "title": "Harry Potter series marks biggest premiere in HBO history",
+   "source": "dukagjini.com",
+   "why": "נתוני הצפייה כבר דווחו בהרחבה באתר."
+  },
+  {
+   "title": "New Harry Potter series breaks HBO audience records with 46.8 million viewers",
+   "source": "Plataforma Media",
+   "why": "נתוני הצפייה כבר דווחו בהרחבה באתר."
+  },
+  {
+   "title": "Harry Potter Series Draws 46.8 Million Global Viewers",
+   "source": "cwibc.co.id",
+   "why": "נתוני הצפייה כבר דווחו בהרחבה באתר."
+  },
+  {
+   "title": "Harry Potter Season 2 Already Has Two Cast Replacements: Who Are The New Actors?",
+   "source": "Zoom TV",
+   "why": "החלפות השחקנים לעונה 2 כבר דווחו בדסק."
+  },
+  {
+   "title": "Six Harry Potter Movies Dominate the Charts Amid TV Show’s Success",
+   "source": "NewsBreak: Local News & Alerts",
+   "why": "חזרת הסרטים לעשירייה הראשונה כבר מופיעה באתר."
+  },
+  {
+   "title": "Netflix Canceled 15 Popular Shows in 2026: Find Out Which Ones Won't Return",
+   "source": "AOL.co.uk",
+   "why": "לא קשור להארי פוטר או לעולם הקוסמים."
+  },
+  {
+   "title": "HBO’s ‘Harry Potter’ Sets a Premiere Record as Audience Scores Rebound From a Rocky Start",
+   "source": "The Eastern Herald",
+   "why": "כותרת ריקה בלי תוכן חדש."
+  },
+  {
+   "title": "Trans zealots’ hex on Harry Potter falls flat",
+   "source": "The Times",
+   "why": "כתבת דעה ישנה שמצורפת לסבב בלי חדשות."
+  },
+  {
+   "title": "24 Stars on J.K. Rowling’s Trans-Rights Views, From ‘Harry Potter’ Alumni to HBO-Reboot Holdouts",
+   "source": "dukagjini.com",
+   "why": "סיכום עמדות ישן על רולינג שלא מחדש דבר."
+  },
+  {
+   "title": "Harry Potter smashes records with 46.8M views in 3 days despite JK threats",
+   "source": "The Sun",
+   "why": "נתוני צפייה שכבר פורסמו."
+  },
+  {
+   "title": "Harry Potter is HBO’s biggest premiere ever, with 46.8 million viewers in three days",
+   "source": "PinkNews",
+   "why": "נתוני צפייה שכבר פורסמו."
+  },
+  {
+   "title": "24 Stars Who Have Spoken Out About J.K. Rowling’s Views on Trans Rights, Including Those Who Won’t Work on HBO’s ‘Harry Potter’ Series",
+   "source": "IMDb",
+   "why": "רשימה ישנה ללא תוכן חדש."
+  },
+  {
+   "title": "‘Harry Potter’ sets all-time HBO premiere record",
+   "source": "Qazinform",
+   "why": "נתוני צפייה שכבר פורסמו."
+  },
+  {
+   "title": "Rowling Row Can’t Dim Magic Success of HBO’s New ‘Harry Potter’",
+   "source": "The New York Sun",
+   "why": "סיכום חדשותי שכבר דווח."
+  },
+  {
+   "title": "David Ellison Gives Statement on Harry Potter’s Big Streaming Victory, Includes JK Rowling",
+   "source": "ComingSoon.net",
+   "why": "כפולת תוכן לידיעה 19."
+  },
+  {
+   "title": "‘Harry Potter’ star Kit Harington addresses J.K. Rowling controversy",
+   "source": "Entertainment Weekly",
+   "why": "כותרת ריקה ללא תוכן חדש."
+  },
+  {
+   "title": "New Harry Potter series breaks HBO streaming record",
+   "source": "Free Malaysia Today",
+   "why": "נתוני צפייה שכבר דווחו."
+  },
+  {
+   "title": "Harry Potter’s Kit Harington Addresses J.K. Rowling Controversy, Has His ‘Own Feelings’",
+   "source": "AOL.co.uk",
+   "why": "הרחבה על אותו ראיון של קיט הרינגטון שכבר צוין."
+  },
+  {
+   "title": "‘Harry Potter’ has broken an HBO record",
+   "source": "logos-pres.md",
+   "why": "נתוני צפייה שכבר דווחו."
+  },
+  {
+   "title": "Harry Potter sets HBO record with 46.8 million viewers",
+   "source": "KarloBag.eu",
+   "why": "כותרת ריקה."
+  },
+  {
+   "title": "3 ימים הספיקו להארי פוטר כדי לשבור את השיא של HBO",
+   "source": "מעריב",
+   "why": "סיכום בעברית של נתוני הצפייה שכבר פורסמו באתר."
+  },
+  {
+   "title": "למה אנחנו כל כך אוהבים יתומים על המסך?",
+   "source": "Ynet",
+   "why": "כתבת דעה כללית שאינה ייחודית לסדרה."
+  },
+  {
+   "title": "הארי פוטר של HBO שברה שיא עם 46.8 מיליון צופים",
+   "source": "ביזפורטל",
+   "why": "נתוני צפייה שכבר דווחו."
+  },
+  {
+   "title": "\"הארי פוטר\" קבעה שיא צפייה עולמי חדש ב-HBO Max.",
+   "source": "Vietnam.vn",
+   "why": "נתוני צפייה שכבר דווחו."
+  },
+  {
+   "title": "\"הארי פוטר\" שברה את שיא כל הזמנים של HBO",
+   "source": "mako",
+   "why": "נתוני צפייה שכבר דווחו באתר."
+  },
+  {
+   "title": "אף אחד לא ציפה לזה: ההישג המטורף של הארי פוטר",
+   "source": "סרוגים",
+   "why": "נתוני צפייה שכבר דווחו."
+  },
+  {
+   "title": "כבר מהפרקים הראשונים | הארי פוטר עשה היסטוריה - ושבר שיא חסר תקדים",
+   "source": "C14",
+   "why": "כותרת ריקה בלי תוכן."
   }
  ],
- "updated": "2026-12-30T08:40+00:00",
+ "updated": "2026-12-30T09:50+00:00",
  "raw": []
 }
