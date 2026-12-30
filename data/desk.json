@@ -5675,7 +5675,7 @@
   {
    "cluster": "ep1-recap",
    "found": "2026-12-30T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -5706,12 +5706,14 @@
      "excerpt": "For nearly eleven years, Harry Potter has lived with relatives who have done everything they can to keep him from discovering who he really is. That becomes much harder when letters addressed to Harry start arriving at their home. HBO’s Harry Potter and the Philosopher’s Stone begins with Season 1 Episode 1, “The Boy Who Lived,” taking us back to the night Harry lost his parents before following his childhood with the Dursleys and his first encounter with the wizarding world. It’s Halloween 1981 in Godric’s Hollow. Children are out trick-or-treating when a boy dressed as a skeleton encounters a mysterious man wearing a cloak. Frightened by what he sees beneath the hood, the boy runs away. The man is Lord Voldemort, and he is headed to the home of James and Lily Potter. Green flashes of light come from inside the house before an explosion destroys part of the building. The next day, Vernon Dursley (Daniel Rigby) leaves his wife, Petunia (Bel Powley), and their baby son, Dudley, at home on Privet Drive and heads to work. It’s an unusually strange day, with owls flying around in daylight and groups of oddly dressed people gathering in the streets. Vernon even encounters a stranger who is delighted about something involving Harry Potter. Although Vernon recognizes the name, he hopes the man means someone other than Petunia’s nephew. That evening, Albus Dumbledore (John Lithgow) arrives outside Number Four, Privet Drive, using his Deluminator to put out the streetlights. Professor McGonagall (Janet McTeer), who has spent the day observing the Dursleys in her cat form, is waiting for him. James and Lily are dead, but their son has somehow survived. Voldemort appears to have been defeated, although his followers still pose a danger. Rubeus Hagrid (Nick Frost) arrives on a flying motorbike carrying baby Harry. Despite McGonagall’s reservations about the family, Dumbledore decides to leave Harry with his aunt and uncle, placing him on their doorstep with a letter. While witc"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "סיכום פרק, מקור ג",
+   "opened": "title"
   },
   {
    "cluster": "rowling-controversy",
    "found": "2026-12-30T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5776,12 +5778,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-30T09:50+00:00"
+   "updated": "2026-12-30T09:50+00:00",
+   "note": "לא אושר: אנג'ליקה רוס והארינגטון הוצעו בבוקר ולא פורסמו; הארינגטון כבר באתר",
+   "opened": "excerpt"
   },
   {
    "cluster": "voldemort-casting",
    "found": "2026-12-30T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -5824,12 +5828,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-30T09:50+00:00"
+   "updated": "2026-12-30T09:50+00:00",
+   "note": "נבדק בחיפוש, אין מקור מספיק: מקורות ג בלבד",
+   "opened": "search"
   },
   {
    "cluster": "sorting-hat-voice",
    "found": "2026-12-30T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5860,12 +5866,14 @@
      "excerpt": "CODE OF A KILLER, David Threlfall, (aired in UK in April 2016). photo: ITV Courtesy: Everett Collection ITV Courtesy Everett Collection !ACHTUNG AUFNAHMEDATUM GESCHÃ„TZT! PUBLICATIONXNOTxINxCANxCHNxFRAxITAxJPNxNORxPOLxRUSxES Hogwarts' magic is once again casting its spell on audiences through HBO’s highly anticipated live-action adaptation of Harry Potter. This time, however, a new generation of actors is bringing the iconic characters to life. With Dominic McLaughlin as Harry Potter, Arabella Stanton as Hermione Granger, and Alastair Stout as Ron Weasley, the beloved golden trio has new faces. And so has the character responsible for determining their house at Hogwarts. After the late Leslie Phillips, David Threlfall lends his voice to the character. The actor took on the job of portraying one of the most beloved characters in the franchise. David Threlfall has been cast as the voice of the Sorting Hat in HBO’s Harry Potter series. Threlfall is a well-known actor and director and a familiar face on television. He is best known for playing Frank Gallagher in the hit series Shameless . He also played the role of Leslie Titmuss in the series Paradise Postponed . His performance in the show earned him the British Academy Television Award for Best Actor. He has also appeared in several films, including Conspiracy, Like Minds, and Alien Autopsy. Caption: Finding Harry: The Craft Behind the Magic Before Threlfall, Leslie Phillips voiced the Sorting Hat in three of the Harry Potter films. Phillips was well known for his roles in Carry On and Doctor in the House . The legend passed away on November 7, 2022, at the age of 98. Now, there has been immense chatter surrounding the entire cast of the upcoming series. HBO’s 'Harry Potter' Cast Ages: How Old Are the Main Trio & More in Real Life However, the one question that has particularly intrigued fans is who will play the role of Voldemort. HBO has yet to cast anyone as Voldemort in its new Harry Potter series. The team has d"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "הליהוק כבר הוכרז קודם (Variety), לא חדש",
+   "opened": "search"
   },
   {
    "cluster": "ginny-recast",
    "found": "2026-12-30T08:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -5915,12 +5923,14 @@
      "account": "@DEADLINE",
      "name": "Deadline"
     }
-   ]
+   ],
+   "note": "ליהוק ג'יני כבר באתר",
+   "same_as": "ג'יני לוהקה מחדש לעונה 2"
   },
   {
    "cluster": "hbo-congrats",
    "found": "2026-12-30T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5963,12 +5973,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-30T09:50+00:00"
+   "updated": "2026-12-30T09:50+00:00",
+   "note": "ברכה שגרתית, אין מידע",
+   "opened": "title+excerpt"
   },
   {
    "cluster": "set-kids-roles",
    "found": "2026-12-30T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5999,12 +6011,14 @@
      "excerpt": "Dancing on Ice star Michelle Heaton has shared that her two children have landed roles on the HBO Harry Potter series. The actor and singer announced the news via social media on Christmas Day, saying she \"couldn't be prouder\". \"Calling all Harry Potter fans. A little bit of magic we've been keeping to ourselves…,\" she captioned the Instagram post. \"Both Faith and AJ have been lucky enough to be part of the NEW HBO MAX Harry Potter series.\" She explained that her son AJ Hanley serves as one of two doubles for Ron Weasley, Harry Potter's best friend, and that her daughter Faith Hanley was cast as a Gryffindor student at Hogwarts. \"Such an incredible experience for them both, personally and professionally. We couldn't be prouder, kids xx,\" Heaton added. \"Christmas at Hogwarts has a whole new meaning in our house!\" The star posted an image of her son appearing during the end credits of the show, professionally credited as Aaron Hanley. In another slide, she shared a picture of her daughter alongside a promotional Harry Potter image. Fans shared their congratulations in the comment section, and wished the family a merry Christmas. \"Woohoo, yay, congratulations you both must be sooooo proud - just wonderful,\" wrote one, with another adding: \"Awwwww, amazing!! Bet you are so proud! Happy Christmas to all of you as well.\" Related: HBO's Harry Potter reboot lands a record 46.8m global viewers in just three days The first two episodes of the HBO reboot debuted on 25 December, with Dominic McLaughlin starring in the titular role as Harry Potter. Arabella Stanton and Alastair Stout feature as Harry's best friends Hermione Granger and Ron Weasley, respectively, while Lox Pratt plays Harry's rival Draco Malfoy. The cast also includes Nick Frost (Rubeus Hagrid), John Lithgow (Albus Dumbledore), Janet McTeer (Minerva McGonagall) and Paapa Essiedu (Severus Snape), with Warwick Davis reprising his role as Professor Flitwick from the hugely successful film franchise. The first two ep"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "זניח: ילדי שחקנית כניצבים/כפילים",
+   "opened": "excerpt"
   },
   {
    "cluster": "child-stars-salary",
    "found": "2026-12-30T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6047,12 +6061,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-30T09:50+00:00"
+   "updated": "2026-12-30T09:50+00:00",
+   "note": "מקור ג בלבד (טבלואיד)",
+   "opened": "excerpt"
   },
   {
    "cluster": "fat-lady-actress",
    "found": "2026-12-30T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6083,12 +6099,14 @@
      "excerpt": "A new actress has taken on the role of The Fat Lady Portrait in HBO's Harry Potter (Image: HBO) Harry Potter fans have been left eager to know more about the actress who brings The Fat Lady Portrait to life in the new series. Hogwarts has had a makeover in HBO's reimagining of the famous J.K. Rowling story, which premiered with two episodes on Christmas Day. Season one is based on Harry Potter and The Philosopher's Stone, the first book in Rowling's series, and centres on Harry discovering his wizard abilities. Dominic McLaughlin stars as title character Harry, with Alastair Stout as Ron Weasley and Arabella Stanton as Hermione Granger. Meanwhile, CBBC alum Bel Powley plays Aunt Petunia alongside Daniel Rigby as her husband Vernon. Another notable character that has been revived is The Fat Lady Portrait, who makes a brief appearance in episode two. But who brings the comical woman to life? Laura Smyth is featured in the new Harry Potter series (Image: Getty Images) English comedian Laura Smyth plays The Fat Lady Portrait in Harry Potter. The 45-year-old became widely recognised after winning the Funny Women Stage Award in 2019. She has more credentials than stand-up comedy, though, having starred in Netflix's Baby Reindeer in 2024 and situational comedy PRU. Laura has also been featured on Countdown, The Weakest Link and Celebrity Hunted, among other popular TV shows. The newfound HBO star was an English Teacher in her past life, and left the profession to pursue her comic dream in 2021. But that same year came with a devastating stage 3 breast cancer diagnosis after doctors found four tumours in her left breast. \"What followed was a mastectomy, a second surgery for clearing the lymph nodes, six months of chemo, three weeks of daily radiotherapy and the overwhelming dread that I had left living my dream too late,\" Laura revealed in a candid 2023 article. The TV adaptation of Harry Potter and the Philosopher's Stone is streaming exclusively on HBO Max, which is inclu"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מקור ג בלבד",
+   "opened": "excerpt"
   },
   {
    "cluster": "lox-pratt-lucius",
    "found": "2026-12-30T09:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6119,12 +6137,14 @@
      "excerpt": "Fans are theorizing that HBO’s new Lucius Malfoy is a deliberate break from the films, not a styling accident — after Lox Pratt, the young actor playing Draco Malfoy, publicly stood by Johnny Flynn’s ponytail-free look in Harry Potter and the Philosopher’s Stone. Entertainment Tonight posted the interview clip on TikTok, where it had been watched about 376,000 times by the time of this report, with the caption that Draco approves and Lox Pratt is standing by Lucius Malfoy’s new ponytail-free look. In the clip Pratt, seated in a black leather shirt, explains the reasoning behind the change and how the new version is meant to work on screen, rather than simply copying what came before. That matters to fans because Lucius is one of the most recognisable silhouettes in the film series. Jason Isaacs played him with long, flowing platinum-blond hair — a look Isaacs himself famously improvised after borrowing a cheap silver wig. Johnny Flynn’s version, by contrast, has considerably shorter hair, rimless glasses and a tailored double-breasted pinstriped coat in the first-look image HBO released of Lucius seeing Draco off on Platform Nine and Three-Quarters. One popular fan theory suggests the shorter hair signals a different kind of Lucius: less aristocratic theatre, more cold, controlled respectability, which would make his pressure on Draco feel quieter and harder to escape. Supporters point to the King’s Cross scene, which appears in neither the book nor the 2001 film, where Lucius tells Draco to remember he is a Malfoy and that the name commands respect, while Draco barely listens. A restrained father and a distracted son, the theory goes, sets up Draco’s insecurity from episode one. The counter-evidence is just as real. Flynn has said Isaacs was very sweet about the casting and that his Lucius will simply be a different person with a very different appearance, which is what any recasting after 25 years would produce. Pratt has also said Tom Felton, the original Draco, "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מקור ג; פראט כבר באתר",
+   "opened": "excerpt"
   },
   {
    "cluster": "lox-pratt-draco",
    "found": "2026-12-30T09:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6155,12 +6175,14 @@
      "excerpt": "Fans have voiced their concerns on social media Harry Potter fans may have pointed out a potential problem with the casting of Draco in the recently released series. British actor Lox Pratt, 15, was chosen to take on the role of the Slytherin villain in Harry Potter and the Philosopher's Stone , which released on HBO on Christmas Day. Fans have praised Pratt's role as Draco in the new series, though fear he could be too old for a first year at Hogwarts. Taking to Reddit , one Harry Potter fan penned: \"So to begin: Lox is doing a fantastic job as Draco in my opinion. The snideness, the arrogance, and jfc I know the hair isn't lore-accurate but it is a fantastic costume decision. \"But the kid is 15. He is literally a whole head taller than every other kid in his year. I don't remember anything in the books about him being taller or anything though. \"So choosing to cast someone 3 years older than the character, especially when all the other actors seem to be about 11, seems like an odd choice.\" Many flocked to the comments section of the Reddit thread to provide their view, with one social media user penning: \"I also didn’t agree with it, BUT my son is 12 and in his grade some of the kids look 16 and some 8…. sooo it fits.\" A second noted: \"Tom Felton was also older than Draco. You can’t predict a kid’s growth spurt,\" while a third suggested that Pratt was chosen because he 'oozes Draco'. The first two episodes of Harry Potter and the Philosopher's Stone dropped on HBO over Christmas, with a further six to come in the coming weeks. The Harry Potter HBO series sits at an respectable 75 percent Rotten Tomatoes score ahead of the release of episode three on Sunday (January 3). Reviews have been largely positive, with Collider editor-in-chief Steven Weintraub penning on X: \"I've seen the first two episodes of @HBO's @harrypotter series and they're excellent. Just know that if you're a Harry Potter fan, you're going to be very happy.\" Managing Editor of Variety India, Tusha"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מקור ג; פראט כבר באתר",
+   "opened": "excerpt"
   },
   {
    "cluster": "rotten-tomatoes-scores",
    "found": "2026-12-30T09:50+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6191,7 +6213,9 @@
      "excerpt": "HBO says its new \"Harry Potter\" series drew 46.8 million viewers worldwide in three days, the biggest series premiere in its history. How audiences rated the show on its first day depends on which outlet is telling it. The Hollywood Reporter wrote Monday that the show's Rotten Tomatoes audience score was \"just 48 percent on its first day.\" It gave no time of day and no rating count. Forbes, writing on Christmas night, put the score at 67 percent, down from 77 percent. The first two episodes of \"Harry Potter and the Philosopher's Stone\" arrived on HBO and HBO Max at 3 a.m. ET on Christmas Day. At 7:08 p.m. ET, Forbes reported that the score had opened at 77 percent on 100 ratings, then fallen to 67 percent on more than 1,000. Cineplay reported a drop from 78 percent just after the debut to 67 percent. Neither account rules out a dip to 48 percent at another point that day. No archived Rotten Tomatoes page could be retrieved to settle it. PinkNews and Yahoo also published the 48 percent figure, but both cited The Hollywood Reporter. By Monday, the score had reached 82 percent. On Tuesday afternoon, it was 81 percent , based on more than 2,500 ratings. The Hollywood Reporter said the climb raised the possibility of \"review bombing,\" the flooding of a title with low ratings. It cited no direct evidence and named no one. PinkNews wrote that the theory \"hasn't been proven.\" PinkNews listed possible motives, including anger over author J.K. Rowling's views on trans people and over the casting of Paapa Essiedu as Severus Snape. It also noted that those calling for a boycott had asked fans not to engage with the show at all. On IMDb, which uses a weighted system meant to curb manipulation, the show's rating has held at 8.1 out of 10 since the debut, The Hollywood Reporter said. The 46.8 million figure, for the first episode, is HBO's own . It combines Nielsen's measurement of HBO's cable channel with the company's count of HBO Max streams, Variety reported . HBO's announceme"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ציון הגולשים כבר באתר",
+   "same_as": "ציון הגולשים של הארי פוטר ב-Rotten Tomatoes קפץ מ-48% ל-82%, כמו של הסרט הראשון"
   },
   {
    "cluster": "rowling-statement-right",
@@ -6235,7 +6259,7 @@
   {
    "cluster": "gringotts-goblins-debate",
    "found": "2026-12-30T09:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6266,12 +6290,14 @@
      "excerpt": "The goblins at Gringotts in the second episode of the new Harry Potter series. Courtesy of HBOMax The goblins in the new Harry Potter show, the first two episodes of which premiered on HBO Max over Christmas, look awfully different than they used to. The bankers of the wizarding bank Gringotts are described in the books as short and swarthy, with pointed ears and noses and long fingers, and obsessed with gold; in the movies, they have beady black eyes, clawlike nails and hooked noses. In the TV show, they look a lot like little people dressed up as the munchkins from The Wizard of Oz — in pinstriped suits with upturned snub noses, and pointed ears to indicate some mythical, nonhuman quality. The only sense we get that they are perhaps not harmless is the darkened, sharp teeth of Griphook, the goblin that brings Harry to his vault. They’ve lost all their original characterization as foreboding, mercenary, and untrustworthy; if anything, they seem rather cutesy in their red stripes. While HBO did not respond to a request for comment about the reasons behind the fresh look, the new goblins have reignited the Great Goblin Debates, which have surged in the discourse every few years since the movies came out: Plenty of people online are assuming that the change was made because the previous representation of the goblins was perceived as antisemitic so consistently that it became close to accepted fact . Bankers that greedily control all the money in the wizarding world, who in addition to their very specific profession happen to have some of the physical features associated with antisemitic caricatures of Jews — well, it was easy to see why some people took issue with it. (Admittedly, it is also antisemitic to assume that conniving, ugly creatures who run banks are Jewish. But, of course, there is a long history of pointed overlap between caricatures of Jews and drawings of goblins, so it’s hard to argue that seeing Jewish stereotypes in the goblins is pure paranoia.) But"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מקור ג, ויכוח מעריצים",
+   "opened": "excerpt"
   },
   {
    "cluster": "mindy-kaling-post",
    "found": "2026-12-30T09:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6302,12 +6328,14 @@
      "excerpt": "Mindy Kaling, and Harry in the new HBO series (Photo: Kevin Paul, CC BY 4.0, via Wikimedia Commons; HBO) Mindy Kaling shared 17 photos from her Christmas. One of them has since disappeared, and fans think they know why. It showed HBO’s new Harry Potter series on her TV . The photo is no longer in her Instagram post, though it was still on her Facebook page. Because of JK Rowling, who is an executive producer on the series and has campaigned against trans inclusion. “JK’s hate isn’t past-tense; she’s currently and actively spreading hate as we speak,” one Reddit user wrote. Another fan was more disappointed than angry. “Remember when you had Laverne Cox on your show and it was a beautiful moment of solidarity and support,” they commented. Cox, who is trans, appeared in The Mindy Project. Others felt that what someone watches at home over Christmas is their own business."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מקור יחיד (PinkNews), שמועת רשת על הסרת תמונה",
+   "opened": "excerpt"
   },
   {
    "cluster": "uk-ratings-analysis",
    "found": "2026-12-30T09:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6338,12 +6366,14 @@
      "excerpt": "New Movies, Movie Trailers, TV, Digital, Blu-ray & Video Game News! HBO ‘s new Harry Potter show is failing to win over audiences in the United Kingdom. Many news outlets have reported high streaming numbers world-wide for the premiere of the highly anticipated book series’ adaptation. However, a closer look suggests the series many be in trouble in the home nation of author J.K. Rowling . Radio Times reported upon the ten most popular programs airing on Christmas Day in the UK. The Harry Potter reboot’s premiere earned a respectable 2.7 million viewers. This made it the 8th most-viewed program overall. However, it was the most popular program only viewable on a streaming service, like HBO Max. The most popular program overall was King Charles’ annual Christmas speech. According to the ratings-tracking organization BARB , the speech attracted 5.1 million viewers across three networks; BBC, ITV, and Sky. 3.6 million of these views came from the BBC. The Royal Message of the current monarch is as much a part of a British Christmas as panto plays and Christmas Crackers. As such, it is rare for it not to win the day in the ratings wars. However, the rest of the top ten suggest the Harry Potter reboot has failed to find an audience in the UK. One troubling aspect of the BARB data for HBO is how many traditional Christmas broadcasts beyond the King’s Speech outperformed Harry Potter. However, it was also beaten out by several other series. Perhaps most notable is the premiere of Call the Midwife: Sisters in Arms at fourth place with 3.3 million viewers. Set during World War II, the period drama is a prequel to the original Call the Midwife, which is currently on hiatus. Another surprise is long-running soap opera EastEnders topping Harry Potter at seventh place with 2.8 million viewers. 2.7 million is still an impressive premiere for a major holiday. However, it is not quite the record-breaking accomplishment some have claimed. It is true the Harry Potter premiere is the "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "סינדיקציה, נתוני צפייה כבר באתר",
+   "opened": "excerpt"
   },
   {
    "cluster": "angelica-ross-comment",
    "found": "2026-12-30T09:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6374,12 +6404,14 @@
      "excerpt": "Angelica Ross played Candy in Pose (Getty Images) Pose star Angelica Ross has something to say to the gay men who are watching the new Harry Potter, and she’s not holding back. “The gays watching ‘Harry Potter’ are the same gays whose advocacy ends at marriage equality,” she wrote on Threads on Tuesday (29 December). “They proudly stand on necks and shoulders of trans people,” she went on. “They dangle a crumple dollar at drag queens to make them ‘WERK!’ Whew… do not get me started.” Ross, who is trans, played Candy in Pose. JK Rowling is an executive producer on the HBO series, and has spent years campaigning against trans inclusion. The author has been mocking her critics this week , after she replied “if only” to a parody trans account that joked it had “died twice” watching the show. Some are. There have been calls for a boycott , and trans rights protesters turned up at the premiere. But plenty of LGBTQ+ fans grew up with the books and are watching anyway, which is what Ross is talking about. Either way, it’s a hit. HBO says the first two episodes had 46.8 million viewers in three days."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לא אושר: הוצע בבוקר ולא פורסם",
+   "opened": "excerpt"
   },
   {
    "cluster": "kit-harington-rowling",
    "found": "2026-12-30T09:50+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6410,7 +6442,9 @@
      "excerpt": "Harry Potter star Kit Harington ‘s comments on J.K. Rowling have raised questions about where he stands. Season 2 of the HBO reboot sees him as the vain Defence Against the Dark Arts teacher Gilderoy Lockhart. The Harry Potter television series recently debuted on December 25, with its opening two episodes landing on HBO in the U.S. and HBO Max worldwide. Kit Harington ‘s response on J.K. Rowling has left his views open to interpretation. In The Independent interview released on Saturday, December 26, the “Game of Thrones” star weighed in on the controversy linked to the British author’s stance on transgender people. Rowling, for context, identifies with gender-critical feminism, arguing sex is immutable and should determine access to women-only spaces and legal status. Sharing his opinion, the 40-year-old said, “It’s not something I really want to get into here. I don’t think you and I could get into the level of nuance we need to in this sort of interview format, but I’m obviously not ignorant of it all, and I have my own feelings, but I see them as my own feelings.” However, Harington added that people feel deeply about the issue, making empathy and a nuanced approach essential. He went on to highlight that neither quality has been practised well in recent times. Furthermore, discussing his decision to sign on, the “Jon Snow” portrayer was clear about his support for the adaptation itself. He explained, “I’d always known that I’d wanted to be in it and I approve of them making the show, otherwise I wouldn’t have taken the role.” Kit Harington, who calls himself a massive Potterhead, replaced Nicholas Hoult as Lockhart following Hoult’s scheduling-related departure. He had earlier played the role in Audible’s full-cast audiobooks. Recalling how he landed the opportunity, the “Eternals” actor revealed to the outlet that the offer came by phone and he agreed instantly. Harington further shared that he accepted the role before director Mark Mylod had finished outlini"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "לא אושר: הוצע בבוקר ולא פורסם",
+   "opened": "excerpt"
   },
   {
    "cluster": "ep3-runtime-india",
@@ -6517,7 +6551,7 @@
   {
    "cluster": "hbo-max-israel-january",
    "found": "2026-12-30T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6579,7 +6613,9 @@
      "url": "https://www.youtube-nocookie.com/embed/N2zf9rYWnbw",
      "text": ""
     }
-   ]
+   ],
+   "note": "רשימת כותרים כללית, אין חדש על הסדרה",
+   "opened": "excerpt"
   },
   {
    "cluster": "book-additions",
@@ -6622,7 +6658,7 @@
   {
    "cluster": "israel-media-mclaughlin",
    "found": "2026-12-30T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6653,7 +6689,9 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "אין טקסט שנקרא (עמוד תוכנית רדיו)",
+   "opened": "title"
   }
  ],
  "dropped": [
