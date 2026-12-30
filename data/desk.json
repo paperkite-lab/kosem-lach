@@ -3076,7 +3076,7 @@
      "text": ""
     }
    ],
-   "note": "ממתין לאישור (נשלח 29.12, 06:00): נתון רשמי של HBO אומת באתר Skydance וב-Independent",
+   "note": "פורסם באישור איתמר 30.12, (נשלח 29.12, 06:00): נתון רשמי של HBO אומת באתר Skydance וב-Independent",
    "opened": "https://www.skydance.com/news/hbos-harry-potter-breaks-records-debuts-to-468-million-global-viewers",
    "updated": "2026-12-28T22:56+00:00"
   },
@@ -3115,7 +3115,7 @@
     }
    ],
    "embeds": [],
-   "note": "ממתין לאישור (נשלח 29.12, 06:00)",
+   "note": "פורסם באישור איתמר 30.12, (נשלח 29.12, 06:00)",
    "opened": "excerpt"
   },
   {
@@ -5518,12 +5518,12 @@
     }
    ],
    "embeds": [],
-   "note": "ממתין לאישור (נשלח 30.12, 05:55). באתר: פראט/THR"
+   "note": "פורסם באישור איתמר 30.12, (נשלח 30.12, 05:55). באתר: פראט/THR"
   },
   {
    "cluster": "angelica_ross_boycott",
    "found": "2026-12-29T21:30+00:00",
-   "status": "used",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -5555,7 +5555,8 @@
     }
    ],
    "embeds": [],
-   "note": "ממתין לאישור (נשלח 30.12, 05:55), נבדק בקטע המקור של TheWrap"
+   "note": "לא אושר",
+   "opened": "excerpt"
   },
   {
    "cluster": "dursleys_bts_featurette",
@@ -5598,7 +5599,7 @@
      "text": ""
     }
    ],
-   "note": "ממתין לאישור (נשלח 30.12, 05:55). באתר: דרסלי"
+   "note": "פורסם באישור איתמר 30.12, (נשלח 30.12, 05:55). באתר: דרסלי"
   },
   {
    "cluster": "lithgow_mcteer_promo",
@@ -6619,7 +6620,7 @@
     }
    ],
    "embeds": [],
-   "note": "ממתין לאישור (נשלח 30.12, 05:55). באתר: סרטים"
+   "note": "פורסם באישור איתמר 30.12, (נשלח 30.12, 05:55). באתר: סרטים"
   },
   {
    "cluster": "ollivander_actor_background",
