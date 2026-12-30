@@ -6282,7 +6282,7 @@
   {
    "cluster": "ollivander-wand",
    "found": "2026-12-30T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6313,12 +6313,14 @@
      "excerpt": "In the second episode of the HBO \"Harry Potter\" TV series, Harry's trip to the wand shop is significantly expanded from its depiction in the movies. Garrick Ollivander (played by Anton Lesser) gets far more screen time here. Alongside giving Harry (Dominic McLaughlin) a ton of wands to try out, one of the new scenes in the show gives viewers a glimpse of what his wandmaking looks like behind the scenes. In the episode, \"The Sorting Hat,\" a giant heart is seen sitting on one of Ollivander's tables. What's that about? Whose heart is that, and what does it have to do with wandmaking? The scene itself doesn't elaborate much, but those deeply familiar with \"Harry Potter\" lore know that it belongs to a dragon. Dragon heartstring, a magical material taken directly from a dragon's heart, is often used in wandmaking in \"Harry Potter.\" Ollivander's own wand, for instance, is made of the substance. \"Every Ollivander wand has a core of a powerful magical substance,\" the character explains in the first \"Harry Potter\" book. \"We use unicorn hairs, phoenix tail feathers, and the heartstrings of dragons. No two Ollivander wands are the same, just as no two unicorns, dragons, or phoenixes are quite the same. And of course, you will never get such good results with another wizard's wand.\" Read more: 15 Funniest TV Characters Of All Time, Ranked Dragon heartstring is a fairly common element in a lot of wand cores throughout the world of \"Harry Potter.\" Some of the characters with it in their wands include Hermione Granger (Arabella Stanton) and Professor McGonagall (Janet McTeer). Don't make the mistake of assuming that it correlates to the wand user being a good person, however. Dolores Umbridge and Bellatrix Lestrange also wield wands with a dragon heartstring core. According to a post from author J.K. Rowling on the official \"Harry Potter\" site, Pottermore , owners of wands with dragon heartstring cores often have an easier time learning spells. Their wands tend to bond more closely"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "הסבר של כותב על חפץ רקע בפרק 2, לא דברים של היוצרים; אין עובדה חדשה מההפקה"
   },
   {
    "cluster": "viewing-records-46m",
    "found": "2026-12-30T08:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "קריטי",
    "scores": {
     "new": 1,
@@ -6404,7 +6406,10 @@
      "excerpt": "The premiere on Christmas of the highly anticipated television series about Harry Potter drew 46.8 million viewers worldwide via HBO and HBO Max over three days, the platform announced on Tuesday. The adventures of the wizard's apprentice, based on the books by J.K. Rowling , set new records for the U.S. platform, following House of the Dragon , the prequel to the celebrated series Game of Thrones (28.8 million viewers in three days) and The Last of Us (21.6 million), based on the video game of the same name, according to HBO Max."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "same_as": "HBO הודיעה: 46.8 מיליון צופים בעולם בשלושת הימים הראשונים של הארי פוטר, שיא לבכורה של סדרה בחברה",
+   "note": "אותו נתון כבר באתר"
   },
   {
    "cluster": "season2-dobby",
@@ -6440,7 +6445,9 @@
      "excerpt": "Home / TV / Dobby’s Harry Potter Season 2 Role Teased by HBO TV Show Star: ‘Really Fun’ Dobby is already adding to the excitement of HBO ’s Harry Potter series. Now, Bel Powley has shared a new update about the house-elf’s role in the upcoming second season. The actress, who plays Aunt Petunia Dursley, revealed that she has nearly finished filming her Season 2 scenes. During an interview with TV Insider , she also discussed working with Lenny Rush. When asked whether she had started filming, Powley said, “Yeah, I’ve almost finished! We’ve been shooting stuff with Dobby [Lenny Rush]. And that’s been really fun.” Although she did not share specific details about their scenes, her comments offer an early look at Dobby’s involvement. In the original story, the house-elf visits Harry at Privet Drive before his second year at Hogwarts. Dobby tries to stop Harry from returning because he knows the school faces a serious threat. His warnings eventually lead Harry to uncover a mystery hidden within the Chamber of Secrets. The second season will adapt J.K. Rowling’s Harry Potter and the Chamber of Secrets. The story introduces a series of mysterious attacks that leave Hogwarts students petrified. Harry, Ron and Hermione investigate the incidents and discover a connection to an enchanted diary. The diary belongs to a young Tom Riddle, who plays a major role in the mystery. The new season will also introduce several important characters from the book. Billy Barratt will portray young Tom Riddle, while Bonnie Hill will play Ginny Weasley. Kit Harington joins as Gilderoy Lockhart, the new Defense Against the Dark Arts teacher. His character is a famous wizard whose confidence often exceeds his actual abilities. Other additions include Rafe Spall as Arthur Weasley, Molly Hewitt-Richards as Moaning Myrtle and Jasper Ambrose as Colin Creevey. Meanwhile, Dominic McLaughlin, Arabella Stanton and Alastair Stout will return as Harry, Hermione and Ron. Francesca Gardiner remains the show"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "https://www.yahoo.com/entertainment/tv/articles/bel-powley-explains-petunia-jealousy-170027108.html",
+   "note": "ממתין לאישור (נשלח 30.12, 10:59)"
   },
   {
    "cluster": "voldemort-casting",
@@ -6644,7 +6651,7 @@
   {
    "cluster": "snape-rickman-diaries",
    "found": "2026-12-30T08:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6675,7 +6682,10 @@
      "excerpt": "Given what's about to happen in the second season of HBO's Harry Potter series , you'd think that anybody working at Hogwarts School of Witchcraft and Wizardry would exercise a little caution when it came to picking up an old diary belonging to somebody who used to attend the school. Thankfully, the gentleman whose innermost thoughts Paapa Essiedu has been reading of late is somebody considerably more pleasant than Tom Riddle . Speaking with Isabelle Huppert for Interview Magazine , Essiedu, who made his debut as Professor Severus Snape on Christmas Day, revealed that he'd been spending some of his time away from the set of Harry Potter and the Chamber of Secrets reading Madly, Deeply: The Diaries of Alan Rickman . As it happens, Essiedu couldn't have picked a much better person with whom to discuss his predecessor, with Huppert having counted Alan Rickman among her closest friends. Published in October 2022, more than six years after Rickman's death, the collection of personal diaries covers the entirety of the decade the actor spent playing Snape opposite Daniel Radcliffe , as well as a good deal of his life away from the cameras. And it was the opportunity to get to know the man behind the rather distinctive voice that particularly appealed to Essiedu. “It’s probably even more intimate than meeting the person because you’re hearing his private thoughts.” One particular entry that Essiedu might find interesting comes courtesy of July 27, 2007, six days after the publication of Harry Potter and the Deathly Hallows . Having finally discovered what was to become of his character, Rickman reflected on a conversation he'd had with J.K. Rowling seven years earlier, during which the author had let him in on a secret that millions of readers had only just been made aware of. “One small piece of information from Jo Rowling seven years ago – Snape loved Lily – gave me a cliff edge to hang on to.” Rowling, incidentally, has already seen everything Essiedu has to offer in the"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "same_as": "אסיידו קורא את היומנים של אלן ריקמן",
+   "note": "קריאת היומנים של ריקמן כבר באתר"
   },
   {
    "cluster": "child-stars-salary",
