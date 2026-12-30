@@ -6148,7 +6148,7 @@
   {
    "cluster": "rowling-statement-right",
    "found": "2026-12-30T09:50+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6179,7 +6179,10 @@
      "excerpt": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today. JK Rowling has hit out at the Harry Potter film franchise while praising the brand new TV series, declaring: “I said to my family before we pressed play, ‘This time, we did it right.’” The first two episodes of HBO Max ’s adaptation of the author’s bestselling book, Harry Potter and the Philosopher’s Stone, premiered on Christmas Day, and it’s divided opinion – but, according to Rowling, it’s even better than the 2001 film directed by Home Alone ’s Chris Columbus. She shared the post on Friday (25 December). Rowling’s relationship with the Harry Potter movies has become complicated in recent years due to a public fallout with the former child actors who starred in the blockbuster adaptations, with whom she once had a close relationship. The trio called out Rowling’s controversial views on gender identity and the author, who once stated she would rather go to jail than refer to a trans person by their preferred pronouns, previously said she would not forgive Daniel Radcliffe, Emma Watson and Rupert Grint for criticising her opinions, telling them to “save their apologies” . In March 2025, when asked: “What actor/actress instantly ruins a movie for you?” she responded on X/Twitter: “Three guesses. Sorry, but that was irresistible.” The post was widely interpreted as being aimed at the trio. One cast member of the Harry Potter series who has made their stance on Rowling’s views clear is new Severus Snape actor Paapa Essiedu, who was among the hundreds of TV and film professionals who signed an open letter calling for industry action on trans rights just two weeks after the controversial UK Supreme Court ruling that defines a woman based on biological sex – a decision that Rowling had celebrated on social media. The author later addressed his signing of the letter on X , writing: “I don’t have the power to sack an actor from the series and I wouldn’t"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "same_as": "רולינג צפתה בהארי פוטר עם המשפחה: \"הפעם עשינו את זה נכון\"",
+   "note": "אותו פוסט ואותו ציטוט כבר באתר (26.12)"
   },
   {
    "cluster": "gringotts-goblins-debate",
@@ -6418,7 +6421,7 @@
   {
    "cluster": "hermione-portrayal-debate",
    "found": "2026-12-30T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6457,7 +6460,9 @@
      "account": "@Cold_Crave",
      "name": "SZN"
     }
-   ]
+   ],
+   "opened": "excerpt",
+   "note": "לקט ציוצים מ-The Tab, דרגה ג; נבדק בחיפוש ואין כלי א/ב. הסבר היוצרת על סצנות הרמיוני כבר באתר (26.12)"
   },
   {
    "cluster": "hbo-max-israel-january",
@@ -6529,7 +6534,7 @@
   {
    "cluster": "book-additions",
    "found": "2026-12-30T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 0,
@@ -6560,7 +6565,9 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "https://www.makorrishon.co.il/culture/tv/article/409125",
+   "note": "הכתבה נקראה: טור היכרות כללי, בלי אף עלילה או סצנה ספציפית ובלי ציטוט מהיוצרים"
   },
   {
    "cluster": "israel-media-mclaughlin",
