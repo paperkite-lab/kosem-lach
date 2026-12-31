@@ -6385,7 +6385,7 @@
   {
    "cluster": "crave_ratings",
    "found": "2026-12-30T23:59+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -6416,12 +6416,14 @@
      "excerpt": "“ Harry Potter and the Philosopher’s Stone” premiered to monster numbers globally for HBO/HBO Max, and now numbers are coming in from platforms that carry HBO fare in other territories — starting with Canada’s Crave streamer, which also experienced huge viewership for the new series. Crave reports that the two-episode premiere of the HBO Original series was its biggest series debut on record, and “on track” to be Crave’s biggest series ever. That’s per mParticle data and Crave.ca/app. Related Stories Bisan Owda's Sundance Gaza Doc ‘The Storyteller’ Boarded by Dogwoof (EXCLUSIVE) Tom Brady to Narrate Global Humane Society Documentary 'Escape from Extinction: Regenesis' According to Bell Media (which owns and operates Crave), the first three days of streams for “Harry Potter and the Philosopher’s Stone” also outperformed the series premieres of “The Last of Us” by 66% and “House of the Dragon” by 79%. Episodes 1 and 2 of “Harry Potter” are the two most-streamed videos in their first day of release across all Crave platforms, according to mParticle and Amazon internal data. That matches what HBO has experienced globally: The Christmas Day premiere reached 46.8 million cross-platform global viewers in its first three days of availability — a record for HBO and HBO Max, which also boasted “unprecedented subscriber acquisition, making it a historical moment for HBO.” In Canada, “Harry Potter” will get a linear showing on Bell Media’s English-language network CTV and French-lingo network Noovo on New Year’s Eve. On CTV, it will air right after the 2027 IIHF World Junior Championship (Canada vs. Czechia) on Dec. 31, while Noovo will run it at 6:30 p.m. ET, followed by the doc special “Finding Harry: The Craft Behind the Magic.” CTV has also been running the original “Harry Potter” films as a movie marathon starting Dec. 28, while Noovo has been featuring a “Harry Potter” film on Saturdays at 6:30 p.m. ET. Mirroring HBO and HBO Max’s plans, Crave will stream “Harry Potter an"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "ממתין לאישור (נשלח 31.12, 06:00)"
   },
   {
    "cluster": "phoenix_bar_incident",
    "found": "2026-12-30T23:59+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -6486,12 +6488,14 @@
      "text": "View this post on Instagram A post shared by Phoenix Bar (@phoenixbarnyc)",
      "account": "@phoenixbarnyc"
     }
-   ]
+   ],
+   "opened": "excerpt",
+   "note": "ממתין לאישור (נשלח 31.12, 06:00)"
   },
   {
    "cluster": "producer_kindness",
    "found": "2026-12-30T23:59+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -6528,12 +6532,14 @@
      "url": "https://www.youtube.com/embed/ITRykYe8lhs",
      "text": ""
     }
-   ]
+   ],
+   "opened": "excerpt",
+   "note": "ממתין לאישור (נשלח 31.12, 06:00)"
   },
   {
    "cluster": "mugglenet_quiz",
    "found": "2026-12-30T23:59+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -6564,12 +6570,14 @@
      "excerpt": "For 25 years, many of us have been quoting the Harry Potter movies with the absolute certainty that we’re quoting the books. Some of us have even been known to complain about the movies leaving out scenes that, upon further investigation, we appear to have made up entirely. And now we have a third version of events to contend with. With the arrival of HBO’s Harry Potter and the Philosopher’s Stone , we’re revisiting familiar moments from the books, discovering entirely new ones, and occasionally finding ourselves reaching for a well-worn copy of the first book to settle a disagreement. So naturally, we thought we’d make a game of it! Each week, following the release of a new episode of Harry Potter , we’ll be putting your knowledge of the wizarding world to the test with a new edition of Canon Quiz: Books, Movies, or TV? We’re kicking things off with the first two episodes, “The Boy Who Lived” and “The Sorting Hat,” covering Harry’s life with the Dursleys, his introduction to the wizarding world, and his arrival at Hogwarts. You’ll be presented with 10 quotes, moments, and little details from Harry’s adventures. Your job is to determine where each appeared. There’s a small catch. Any combination of the three could be correct, and you’ll need to select every correct answer to earn a point. After each question, we’ll explain how the moment played out across the different versions of the story. You might even discover a few details you missed the first time around. And a word of advice from those of us who put the quiz together: Pay very close attention to the wording of the Hagrid question. Spoiler warning: This quiz contains spoilers for the first two episodes of HBO’s Harry Potter and the Philosopher’s Stone. Once you've completed the quiz, you'll receive your very own Hogwarts examination grade, ranging from Outstanding to Troll. You can download your results, share them with your friends, and review any questions you missed. We'll be back with a new Canon Quiz fol"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "חידון, לא חדשות"
   },
   {
    "cluster": "noah_schnapp_set_tour",
    "found": "2026-12-30T23:59+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 2,
@@ -6604,12 +6612,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "https://www.comingsoon.net/tv/news/2253609-hbo-harry-potter-stranger-things-noah-schnapp",
+   "note": "נבדק: מקור יחיד באינסטגרם, שנאפ מעריץ שביקר בסט ללא פרטים חדשים על הסדרה"
   },
   {
    "cluster": "official_podcast_petunia",
    "found": "2026-12-30T23:59+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 2,
@@ -6644,7 +6654,9 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "instagram",
+   "note": "פוסט תדמית באינסטגרם בלי מידע חדש; הכתבה על פאולי כבר באתר"
   }
  ],
  "dropped": [
