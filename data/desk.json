@@ -5920,7 +5920,7 @@
   {
    "cluster": "hbo-core-themes-rowling",
    "found": "2026-12-31T07:16+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -5969,7 +5969,9 @@
      "text": ""
     }
    ],
-   "updated": "2026-12-31T08:40+00:00"
+   "updated": "2026-12-31T08:40+00:00",
+   "same_as": "producer_kindness",
+   "note": "אותו ציטוט של גרינוולד, כבר נשלח לאישור בבוקר 31.12"
   },
   {
    "cluster": "jiohotstar-viewership-record",
@@ -6012,12 +6014,13 @@
      "text": "View this post on Instagram A post shared by JioHotstar (@jiohotstar)",
      "account": "@jiohotstar"
     }
-   ]
+   ],
+   "note": "ממתין לאישור (נשלח 31.12, 10:48)"
   },
   {
    "cluster": "paapa-essiedu-snape-presence",
    "found": "2026-12-31T07:16+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6048,12 +6051,14 @@
      "excerpt": "Harry Potter became the must-watch event on Christmas Day 2026, and that's shown in the ratings. It has become HBO Max's biggest debut, confidently surpassing House of the Dragon 's three-day global viewing figures with an impressive 46.8 million cross-platform viewers worldwide. Part of that success would have been due to sheer curiosity, as fans of the movies questioned whether the TV show was needed, and book fans wondered how much detail Harry Potter season 1 would be able to go into. When it came to the arrival at Hogwarts, all eyes were on one particular professor: Severus Snape. Paapa Essiedu's casting had sparked much interest and debate, and that meant his entrance and first words spoken would hold weight for what was to come next. Most viewers will already know how the Harry Potter story plays out, after all, adding a different level of nuance to the character. Sure enough, HBO managed to create intrigue with a decision to depart from the Harry Potter books for Snape's introduction. While most viewers will already know the storyline, younger generations may be new to the franchise, and Snape's delayed entrance is the perfect way to build mystery and introduce a dramatic red herring. Snape makes his appearance toward the end of Harry Potter and the Philosopher's Stone episode 2, as do many of the professors. Out of all those at Hogwarts, it was only Dumbledore, McGonagall, and Hagrid who were introduced early on, then Harry meets Professor Quirrell in Diagon Alley. However, in the book and movie, Snape is already at the feast in the Great Hall, rather than turning up late as he does in the TV series. Harry sees Snape from a distance while in the Great Hall in both the 2001 movie and the original novel. The titular young wizard feels immediate negativity from the potions master, and in the book, he even notes the hooked nose and greasy hair, along with Snape's cold demeanor. In the movie, Alan Rickman brought a more mature and composed character, but there w"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "פרשנות של כותב על עיתוי הכניסה של סנייפ, בלי ציטוט מהיוצרים"
   },
   {
    "cluster": "hans-zimmer-score-debate",
    "found": "2026-12-31T07:16+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6084,12 +6089,14 @@
      "excerpt": "When the new HBO series aired on Christmas Day I gave my instant reaction immediately following the two episode watch, and one of the biggest things I noticed was the music. Granted I was watching 6:00 AM Christmas morning with the volume low as to not wake up my family, so maybe that had an effect on feeling the music. BUT, I stand behind my take that the movies did the music perfectly, so the bar is literally perfection. From the very first scene in the original Harry Potter movie, the music is what sets the tone and makes it believable that you are entering a world of magic. Tough shoes to fill. If anyone could come close to accomplishing the impossible goal, it's Hans Zimmer, the man tasked with making a whole new soundtrack for this generation of Harry Potter fans. Buddha Ben absolutely crushed this video essay breaking down John Williams passing the baton off to Zimmer, and what the new series did right and what it did wrong. This video gave me full faith in Zimmer to set the tone for the rest of the series, even though he may have used Scary Movie 2 as inspiration for the music (I don't know how to keep the english translation in the embedded tweet. Either learn Spanish, or read the translation below) I never thought Hans Zimmer would draw inspiration from 'Scary Movie 2' to create one of the tracks for the soundtrack of HBO's new 'Harry Potter' adaptation 😅 I don't care if Ol' Hans is using scary movie to make the tracks because it's better than whatever this is … Catch more takes from Buddha Ben and the entire cast of the Ministry of Madness podcast on our Youtube channel (or in podcast form wherever you get your podcasts) We will be going live every Sunday night after the 8pm EST airing of the newest episode of Harry Potter (around 9pm)"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "טור דעה, מקור ג, אין עובדה חדשה"
   },
   {
    "cluster": "hbo-runtime-update-jan",
    "found": "2026-12-31T07:16+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6120,12 +6127,14 @@
      "excerpt": "There's a scene towards the end of Harry Potter and the Chamber of Secrets in which Daniel Radcliffe manages to con Jason Isaacs into giving a sock to a house-elf. It comes roughly five hours into Radcliffe's career as Harry Potter , by which point he's seen off two Defense Against the Dark Arts teachers and been involved in the destruction of a perfectly good Ford Anglia. Five hours into Dominic McLaughlin 's career as Harry Potter, he'll still be on his first teacher. And the car's perfectly fine. HBO has now confirmed how long the sixth episode of Harry Potter and the Philosopher's Stone will be when it airs on Sunday, January 24. As spotted by Wizarding Press , the latest addition to the network's January schedule comes in at 66 minutes, bringing the running time for the first six installments of the eight-episode series to six hours and three minutes . Now, between them, the two Harry Potter movies directed by Chris Columbus run for five hours and 13 minutes. In other words, you could watch Radcliffe, Rupert Grint , and Emma Watson get through their first two years at Hogwarts, take 50 minutes off for dinner and still be back in time to watch McLaughlin finish up Episode 6. Given that Francesca Gardiner has been afforded the best part of a working day to adapt the shortest of J.K. Rowling 's seven Harry Potter novels , it's quite amusing that the very first thing she did was help herself to a few pages from the last one . If you happen to have a copy of Harry Potter and the Deathly Hallows handy, turn to Chapter 17, \"Bathilda's Secret,\" and you'll find yourself in the company of Lord Voldemort as he makes his way through Godric's Hollow on Halloween night in 1981. It took Rowling ten years from the publication of her first novel to get around to telling readers exactly what happened inside the Potters' house that evening from the perspective of the man who murdered them. It was the first thing HBO showed anybody on Christmas morning . Harry Potter and the Philo"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "שש שעות של הארי פוטר: נודע אורכם של ששת הפרקים הראשונים",
+   "note": "אותה עובדה כבר באתר (30.12)"
   },
   {
    "cluster": "season-2-release-window",
    "found": "2026-12-31T07:16+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6156,12 +6165,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "https://www.thepinknews.com/2026/12/30/harry-potter-season-2-release-date-hbo/",
+   "note": "הכתבה עצמה בלי טקסט; נבדק בחיפוש: 2028 היא הערכה שמבוססת על Variety, ו-HBO לא אישרה; אין הודעה חדשה"
   },
   {
    "cluster": "season-2-casting-ginny-lockhart",
    "found": "2026-12-31T07:16+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6192,12 +6203,14 @@
      "excerpt": "HBO’s Harry Potter and the Philosopher’s Stone has barely begun airing, but preparations for Harry’s second year at Hogwarts are already well underway. Viewers who watched the two-episode Christmas Day premiere might have noticed Ron’s younger sister, Ginny Weasley, at King’s Cross station. When the series returns for its second season, another actress will take on that role. Ginny is not the only character whose casting has changed ahead of the adaptation of Harry Potter and the Chamber of Secrets . HBO has also found its Gilderoy Lockhart, Dobby and Tom Riddle, among several other familiar names from J.K. Rowling’s second novel. Here’s what we know about the casting changes, the new arrivals and when the second season could reach HBO Max, without spoiling the story for those experiencing it for the first time. Gracie Cochrane plays Ginny Weasley in the first season. Bonnie Hill will replace her beginning in Season 2. The news may have come as a surprise to viewers just discovering Cochrane’s performance, but the decision was made long before the show’s December premiere. On May 19, 2026, Variety reported that Cochrane and her family had decided she would leave the series because of unforeseen circumstances. They expressed appreciation for her time on the production and for casting director Lucy Bevan and the wider team. HBO separately said it supported the family’s decision and thanked Cochrane for her work. No further reason for the departure has been made public. There is no basis for assuming that Cochrane was removed because of her performance. Her work on the first season remains part of the series. Hill’s casting was revealed on September 4, 2026, alongside the actors playing Dobby and Tom Riddle. Her previous credits include The Six Triple Eight and the BBC series Film Club . She inherits a role that becomes substantially more important in the second book, when Ginny begins attending Hogwarts alongside her older brothers. According to the official Wizarding"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "ג'יני לוהקה מחדש לעונה 2",
+   "note": "סיכום של ליהוקים ישנים (מאי וספטמבר 2026); כבר באתר"
   },
   {
    "cluster": "dursleys-portrayal-criticism",
    "found": "2026-12-31T07:16+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6248,12 +6261,14 @@
      "name": "Teeyah"
     }
    ],
-   "updated": "2026-12-31T08:40+00:00"
+   "updated": "2026-12-31T08:40+00:00",
+   "opened": "excerpt",
+   "note": "לקט דעות גולשים; דברי פאולי על פטוניה כבר באתר"
   },
   {
    "cluster": "nyc-bar-hp-screening-apology",
    "found": "2026-12-31T07:16+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6284,7 +6299,9 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "phoenix_bar_incident",
+   "note": "אותו מקרה, כבר נשלח לאישור בבוקר 31.12"
   },
   {
    "cluster": "paapa-essiedu-bts-direction",
@@ -6326,12 +6343,13 @@
      "url": "https://www.youtube.com/embed/f5n3Z7Nhw6k",
      "text": ""
     }
-   ]
+   ],
+   "note": "ממתין לאישור (נשלח 31.12, 10:48)"
   },
   {
    "cluster": "hagrid-burger-error-spotted",
    "found": "2026-12-31T07:16+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6387,12 +6405,14 @@
      "text": ""
     }
    ],
-   "updated": "2026-12-31T08:40+00:00"
+   "updated": "2026-12-31T08:40+00:00",
+   "opened": "https://www.thepinknews.com/2026/12/31/harry-potter-hagrid-burger-blunder/",
+   "note": "תגובות גולשים בטיקטוק על ביס לא אמיתי, בלי תגובה מההפקה"
   },
   {
    "cluster": "hbo-screen-darkness-fix",
    "found": "2026-12-31T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6423,12 +6443,14 @@
      "excerpt": "The new series of Harry Potter dropped on Christmas Day Harry Potter fans have been anxiously awaiting the drop of the new series, which officially launched worldwide on Christmas Day (December 25). Two episodes are now available to watch of the HBO adaption of the beloved book and film franchise, although some fans have been sharing their complaints that the screen is too dark when they sit down to watch it. But fear not, because viewers finding darker scenes difficult to see could have a relatively simple solution sitting within their TV settings. While some of the visual style is an intentional creative choice, streaming platform HBO Max has actually acknowledged that viewers can encounter problems with overly dark pictures and has published its own advice for dealing with them. Its troubleshooting guide, titled ‘Screen too dark?’, suggests making adjustments such as increasing screen brightness or turning off HDR if the picture is not displaying as expected. The Harry Potter series supports 4K HDR10 and Dolby Vision on compatible devices with an HBO Max Premium subscription, meaning viewers with supported equipment can take advantage of the technology . However, HDR doesn’t always produce the same results across different devices. Depending on the display and its settings, darker scenes can sometimes appear difficult to make out. One of the first things viewers could try is temporarily switching HDR off on their TV or streaming device, which will allow the picture to display in standard dynamic range (SDR) instead. This could make certain scenes easier to see depending on the device being used. Another setting worth investigating is Energy Saving or Eco Mode as, although designed to reduce electricity consumption, these features can automatically lower screen brightness, potentially making an already dark picture even harder to watch. Changing the picture mode could also make a difference. Viewers might want to experiment with Standard mode or a brighter cinema "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "מדריך כללי של HBO Max, לא הודעה על הסדרה; מקור ג"
   },
   {
    "cluster": "no-post-credits-scenes",
    "found": "2026-12-31T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6459,12 +6481,14 @@
      "excerpt": "Does the reboot's first season have post-stingers to wait around for? Published: Dec 30, 2026, 10:51 am Updated: Dec 30, 2026, 10:51 am Before you scramble for the remote to fast-forward through the credits, here is everything you need to know about what happens after each episode in HBO's Harry Potter reboot series wraps up, completely spoiler-free. If you are holding out hope for an MCU-style secret teaser showing the shadows of Death Eaters lurking in Knockturn Alley or a mysterious wizard plotting in the dark after the credits roll, you can safely put the remote down. So far, at least in the first two episodes of the Harry Potter reboot, no post-credits scenes or bonus stingers have been introduced. Instead of expanding plot reveals at the end of each aired episode, HBO is leaning into its classic television playbook. Much like Game of Thrones, House of the Dragon, and The Last of Us , the network ends each episode cleanly on its final dramatic beat before rolling straight into the closing credits and companion bonus material. While there is always a tiny chance the season 1 finale could drop a brief visual nod toward The Chamber of Secrets , especially with season 2 already underway, weekly episodes are keeping the story strictly inside the main runtime of The Philosopher's Stone . There are a few major reasons why the creative team, which is led by showrunner Francesca Gardiner and director Mark Mylod, is choosing behind-the-scenes spotlights over extra scripted stingers. Unlike a two-hour movie that has to cut subplots to keep a strict runtime, an eight-episode season gives the writers plenty of breathing room as it is. The show is already weaving book-accurate scenes, such as stepping outside Harry's perspective to spend more time with Dumbledore and Professor McGonagall, directly into the episodes themselves, which negates the need for expansion clips. Not to mention, the overarching plot of the seven books is already beloved and well-known, so post-credits"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "מקור ג, טריוויה בלי ציטוט מההפקה"
   },
   {
    "cluster": "january-2027-releases-schedule",
    "found": "2026-12-31T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6495,12 +6519,14 @@
      "excerpt": "Just two weeks after the new Harry Potter TV series premiered on HBO, it's clear that fans have been eager to return to the Wizarding World. The new HBO series drew in a record 46.8 million global viewers in just three days, surpassing H ouse of the Dragon , the Game of Thrones prequel, to become the biggest season premiere in the streaming platform's history. And now that magical momentum looks set to continue into 2027 . In the new year, the HBO series’ first season will continue, with episodes scheduled to air weekly beginning January 3, 2027, and Harry Potter fans can also expect new LEGO sets to hit shelves. The new releases are perfect for fans of all ages and feature some of the most iconic locations and characters from the Harry Potter series, including Hogwarts Castle and the Hogwarts Express & Platform 9¾ . Six new Harry Potter LEGO sets will be released on​​​​​​​ January 1, 2027, ranging in price from $14.99 to $109.99. Several of the sets draw inspiration from Harry Potter and the Sorcerer's Stone, while others are based on the HBO series or later films. Longtime Harry Potter fans will recognize iconic moments like Harry and his friends boarding the Hogwarts Express at King's Cross Station for the first time, and Harry meeting Dobby the House-Elf in the Dursley family home in Harry Potter and the Chamber of Secrets.​​​​​​​ The first of the new releases is the most expensive. The First Year at Hogwarts Castle, #76483, costs $109.99, contains 773 pieces, and features a Hogwarts Castle playset and seven minifigures, including Hermione, Ron, Severus Snape, and Albus Dumbledore, plus Hedwig and a mountain troll figure. The castle also includes interactive elements, such as a Sorting Hat that can be spun to choose a House color and a staircase that can be turned to reveal the Mirror of Erised.​​​​​​​ The Hogwarts Express & Platform 9¾, #76487, contains 771 pieces and features a \"show-accurate play set\" of King's Cross Station, which includes details such as​​​"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "note": "מועדי הפרקים ונתוני הצפייה כבר באתר; השאר ערכות לגו, מוצר מסחרי"
   },
   {
    "cluster": "hbo-lore-deviation-analysis",
    "found": "2026-12-31T08:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6531,12 +6557,14 @@
      "excerpt": "In the lead up to and the premiere of HBO’s reboot of Harry Potter , there have been massive debates online about whether or not the series is a worthwhile investment. Many have pointed to author J.K. Rowling’s abhorrent online footprint and how the Potter franchise’s funds fuel anti-transgender organizations as a reason to skip the series. Others have pointed out that the Wizarding World might have run its course story-wise, with Warner Bros. already putting out a perfectly good set of movie adaptations and the diminishing returns of other Potter related stories like Harry Potter and the Cursed Child or the Fantastic Beasts trilogy. Even these arguments aside, HBO’s take on the series first book Harry Potter and the Philosopher’s Stone makes a major misstep in its two-part premiere. Those episodes, “The Boy Who Lived” and “The Sorting Hat,” mostly cover the first few chapters of Philosopher’s Stone : Harry learns he’s a wizard, gets his school supplies, and finally steps foot into Hogwarts. It’s during that trip to Diagon Alley and Hogwarts, however, that more than a few familiar faces can be spotted: posters for Dolly Parton and Tim Curry line the walls of Diagon Alley, while the Hogwarts library contains busts of David Bowie, Joan of Arc, and Issac Newton. Season 2 is apparently set to feature a poster with the musician Prince in Diagon Alley as well. And while each artist’s respective estate did grant HBO and Potter showrunner Francesca Gardiner permission to use their likenesses , these cameos go against a key element that Rowling established in her books. Throughout the Harry Potter books, the International Statute of Wizarding Secrecy is often referenced. Essentially, it’s a law that prevents wizards and witches from revealing their magical abilities to regular humans (a.k.a. Muggles). Further material would expand on this, tying wizards’ decision to stay hidden from the world to the persecution during the infamous Salem Witch Trials. The sole exception is wh"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "דיווח: דיוויד בואי, דולי פרטון ופרינס מופיעים בסדרה כקוסמים",
+   "note": "העובדות כבר באתר; השאר דעת הכותב"
   },
   {
    "cluster": "crave-canada-viewership-record",
    "found": "2026-12-31T08:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6567,7 +6595,9 @@
      "excerpt": "HBO's Harry Potter series has been an instant hit, debuting to enormous viewership numbers upon arrival. Amid its success, the series has also set another streaming record outside of HBO Max. Per Variety , Harry Potter and the Philosopher's Stone — the first season of the new TV series — has smashed a streaming record for Canada's Crave platform. Crave is where the new series, along with the previous feature films, is streaming in Canada. The new show set the record as the biggest series debut ever for the streamer, putting it on track to also become the most-watched show ever in Crave's history. Harry Potter and the Philosopher's Stone had stronger viewership numbers on Crave for its first three days than other popular HBO shows. It outperformed The Last of Us by 66%, and House of the Dragon by 79%. Harry Potter 's first two episodes are also the most-streamed videos in their first day across all Crave platforms. And, of course, this is only touching on how well the show is streaming in Canada. Globally, the debut of Harry Potter managed to reach 46.8 million viewers across all platforms within the first three days of its release. That's a new record for HBO and HBO Max, with the latter also reporting unprecedented subscriber growth for the series premiere. It remains to be seen if the numbers will continue to grow in the weeks ahead, but this is undeniably an incredibly successful start for the big-budget series. The reception for the series has been largely positive, giving the new adaptation a Certified Fresh score of 75% on Rotten Tomatoes. It also has an 81% audience score. While the feature films remain beloved by many fans of the franchise, the Harry Potter reboot series is particularly intriguing for readers of the original books. The longer length will allow for more moments from the source material to be properly adapted on-screen. \"With six more episodes to go, Harry Potter and the Philosopher's Stone managed in just two episodes not only to honor the bo"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "crave_ratings",
+   "note": "אותו נתון, כבר נשלח לאישור בבוקר 31.12"
   }
  ],
  "dropped": [
