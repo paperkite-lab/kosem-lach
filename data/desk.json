@@ -5469,7 +5469,7 @@
   {
    "cluster": "hagrid-burger-error",
    "found": "2026-12-31T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5512,12 +5512,14 @@
     }
    ],
    "embeds": [],
-   "updated": "2026-12-31T15:43+00:00"
+   "updated": "2026-12-31T15:43+00:00",
+   "note": "שגיאת עריכה זניחה, לא מידע על הסדרה",
+   "opened": "excerpt"
   },
   {
    "cluster": "noah-schnapp-set-visit",
    "found": "2026-12-31T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5587,12 +5589,14 @@
      "name": "Kevin Killinger"
     }
    ],
-   "updated": "2026-12-31T15:43+00:00"
+   "updated": "2026-12-31T15:43+00:00",
+   "note": "קידום, סינדיקציה, אין מידע חדש",
+   "opened": "excerpt"
   },
   {
    "cluster": "making-magic-youtube",
    "found": "2026-12-31T14:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5623,12 +5627,14 @@
      "excerpt": "HBO’s Making Magic has two official videos on YouTube, and OSN+ now lists the first two documentary episodes in the UAE and Saudi Arabia. If you’ve already watched the first two episodes of HBO’s Harry Potter and the Philosopher’s Stone , there’s more of Hogwarts to explore. On 28 December, the official Harry Potter YouTube channel published two behind-the-scenes videos under the Making Magic banner, taking fans from the casting of the young leads to the sets of Diagon Alley and Hogwarts. HBO Max lists Making Magic as an eight-part documentary about how the new series was made. It started on 28 December in the US, according to Spectrum’s HBO Max programme listing . The first two official YouTube uploads are labelled Episode 1 and Episode 2, but we haven’t confirmed that they’re the full-length HBO episodes, or that they’ll play in the UAE and Saudi Arabia. Found us on Google? Add tbreak as a preferred source to see more of our stories in Top Stories. The first video focuses on Dominic McLaughlin, Arabella Stanton, and Alastair Stout, who play Harry, Hermione, and Ron. The accompanying description says it follows the actors as they develop their characters, alongside the work that went into building the sets for the first episode. The second video takes viewers on set in Diagon Alley and Hogwarts. The three young leads are joined by Nick Frost, who plays Hagrid, and other members of the cast and crew. If you’re curious about some of the production details in the show, we’ve also covered how the series lights Hogwarts and the new Hogwarts staff room . OSN+ now lists the first two episodes of Making Magic in the UAE and Saudi Arabia . Its catalogue shows Episode 1 at 37 minutes and Episode 2 at 34 minutes, rated PG and listed in HD. We haven’t verified playback or dates for the remaining six episodes. OSN+ also has two separate behind-the-scenes titles listed: These two shorter titles are separate from the Making Magic documentary. For the actual drama, see our Harry P"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מקור דרגה ג בלבד, וידאו קידום",
+   "opened": "excerpt"
   },
   {
    "cluster": "phoenix-bar-threats",
    "found": "2026-12-31T14:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5706,12 +5712,15 @@
      "account": "@phoenixbarnyc"
     }
    ],
-   "updated": "2026-12-31T15:43+00:00"
+   "updated": "2026-12-31T15:43+00:00",
+   "same_as": "phoenix_bar_incident",
+   "note": "כבר באתר/בהמתנה",
+   "opened": "excerpt"
   },
   {
    "cluster": "longbottom-bridge-theory",
    "found": "2026-12-31T14:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5742,12 +5751,14 @@
      "excerpt": "Harry Potter fans are theorising that the unnamed witch and wizard on the “bridge of light” in episode 1 are Alice and Frank Longbottom, Neville Longbottom’s parents, but HBO has not confirmed the couple’s identity and the theory remains speculation. Parade reported the discussion on 30 December 2026 at 12:41pm Eastern Time, after episodes 1 and 2 of HBO’s Harry Potter series premiered on 25 December 2026. Episode 1 opened in Godric’s Hollow on the night Lily and James Potter were killed by Voldemort, and it included celebrations after Voldemort disappeared. Among those celebrations, Parade said, were a witch and a wizard running along what has been dubbed the “bridge of light”. Because the pair were focused on but not named, fans have been guessing who they are. Verbatim social-media comments could not be pulled for this article, so no fan comments are quoted directly. That is the biggest fan theory reported by Parade, but it is not confirmed. Parade said the timeline fits because Frank and Alice Longbottom were respected Aurors and members of the original Order of the Phoenix. In the books, they were not attacked on the night Voldemort fell; instead, Bellatrix Lestrange, Barty Crouch Jr. and others later went after them seeking information about where Voldemort had gone. Fans who support the theory see the bridge scene as a brief, bittersweet glimpse of the couple before that attack. The emotional logic is easy to understand. Book readers know Alice and Frank were tortured with the Cruciatus Curse, suffered permanent damage, and lived in the Janus Thickey Ward at St Mungo’s Hospital, while Neville was raised by his grandmother Augusta Longbottom and visited his parents at holidays, as Parade summarised. Showing them alive and celebrating in episode 1 would connect Neville’s family story to Harry’s from the first night, and would reward viewers who know what is coming for them. The main objection reported by Parade is that Alice and Frank were close friends of Lily"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "תיאוריית מעריצים, לא מאושרת",
+   "opened": "excerpt"
   },
   {
    "cluster": "owl-sausage-bts",
    "found": "2026-12-31T14:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5791,12 +5802,14 @@
      "text": "View this post on Instagram A post shared by Harry Potter (@harrypotter)",
      "account": "@harrypotter"
     }
-   ]
+   ],
+   "note": "מקור ג, אנקדוטה ללא תוספת",
+   "opened": "excerpt"
   },
   {
    "cluster": "continuity-errors-episodes",
    "found": "2026-12-31T14:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5847,12 +5860,14 @@
      "name": "Robert Colvile"
     }
    ],
-   "updated": "2026-12-31T15:43+00:00"
+   "updated": "2026-12-31T15:43+00:00",
+   "note": "רשימת שגיאות המשכיות, זניח",
+   "opened": "excerpt"
   },
   {
    "cluster": "rupert-grint-cameo-rumor",
    "found": "2026-12-31T14:41+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5898,12 +5913,14 @@
      "account": "@TheDailyHPotter",
      "name": "Daily Harry Potter"
     }
-   ]
+   ],
+   "note": "שמועה ללא אישור",
+   "opened": "excerpt"
   },
   {
    "cluster": "hbo-premiere-records-46m",
    "found": "2026-12-31T15:43+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -5956,12 +5973,15 @@
      "excerpt": "The franchise looks to be in good health as Harry Potter (HBO) launches with record audiences It made Christmas Day records in the UK and elsewhere Our look at the UK BARB Christmas Day ratings already noted the series came in 7th in the top 10 with an audience of 2.7 million. This is the first time a streamed-only show has made the festive Top 10. Looking wider, we found the Skydance (who own HBO Max) press release . Here we learn: HBO Original Harry Potter and the Philosopher’s Stone made history with the biggest series premiere ever for HBO and HBO Max, drawing a record 46.8 million cross-platform viewers worldwide in its first three days of availability. The two-episode debut decisively surpassed the network’s previous premiere record, held by House of the Dragon (28.8 million viewers) by 18 million viewers and set records for subscriber signups. It launched Christmas Day with the first two episodes. We look forward to seeing how the ratings continue, for now it’s clearly an excellent result. Checking Rotten Tomatoes it scores 75% critics and 80% audience, nice to see a correlation here. The show is available in the UK via Now or a separate subscription to the service. Enjoy!"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "HBO הודיעה: 46.8 מיליון צופים בעולם בשלושת הימים הראשונים של הארי פוטר, שיא לבכורה של סדרה בחברה",
+   "note": "כבר באתר/בהמתנה",
+   "opened": "excerpt"
   },
   {
    "cluster": "tevennec-lighthouse-filming",
    "found": "2026-12-31T15:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5992,12 +6012,14 @@
      "excerpt": "'Cursed' Brittany lighthouse has found an unexpected new role in the wizarding world A remote lighthouse off the coast of Brittany has made an unexpected appearance in the new Harry Potter series. The Tévennec lighthouse, in the Raz de Sein, Finistère, appeared in the first episode of the new Harry Potter adaptation called Harry Potter and the Philosopher's Stone , released on HBO on December 25. It is the setting for the scene where the Dursley family can be seen taking Harry to an isolated building surrounded by rough seas in order to stop him receiving his Hogwarts acceptance letter. “It resembles the island where the Dursley family takes refuge and Hagrid comes to collect Harry Potter in the first book of the series,” Nicolas Charles, founder of Breton aerial filming company 441 Pictures, told national cinema body CNC . A TV crew for the new adaptation of JK Rowling’s books visited the lighthouse last spring to film scenes for the show. Around 30 people travelled to the Île de Sein between May 19 and 24, 2025, to film the lighthouse and its surroundings. The preparations included aerial filming of the lighthouse and its surroundings, as well as storm footage captured from a helicopter. However, the lighthouse’s isolated location meant that none of the actors in the show visited the site. \"Landing on Tévennec, with the rocks and the tides, is an extremely technical exercise,\" Mr Charles said. The team collected between six and seven hours of footage for the scene. \"That's obviously a lot of footage for a single scene. But these were the first images shot for the series, and the director of photography didn't want to take any chances,\" Mr Charles said. The lighthouse’s suitability for the fantasy series is only added to by local Breton legend surrounding the site. It is also known locally as the 'cursed lighthouse', a reputation received reportedly due to unexplained occurrences there over the years. The production was mainly filmed in the UK, with locations acros"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מקור ג בלבד, שוליי",
+   "opened": "excerpt"
   },
   {
    "cluster": "hbo-seasons-gap-18-months",
    "found": "2026-12-31T15:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6028,12 +6050,14 @@
      "excerpt": "HBO has confirmed the new Harry Potter series won’t be returning every year, and we can’t even rely on it being our annual Christmas viewing tradition. The first two episodes of HBO’s much-anticipated Harry Potter adaptation landed on Christmas Day, with the remaining six episodes set to arrive throughout January and early February. But if you’ve already started getting attached to the idea of spending every festive season back at Hogwarts, you might want to manage those expectations. HBO boss Casey Bloys has confirmed that the series will not be releasing new seasons annually, with the broadcaster reportedly targeting a gap of around 18 months between instalments. Speaking to Variety ahead of the show’s premiere, Bloys discussed HBO’s longer-term plans for the adaptation, including how frequently audiences can expect to see the wizarding world return to screens. The 18-month target means there’s potentially a very long road ahead. If HBO sticks to adapting one book per season, the seventh and final instalment would theoretically arrive in 2035. That’s nearly a decade away. I’ll be approaching my mid-thirties, and the cast will presumably have started paying council tax by the time this thing wraps up. And that’s assuming everything goes to plan. Any production delays or difficulties keeping to the proposed schedule could push the finale even further into the future. So much for a quick trip to Hogwarts. Bloys also addressed another big question surrounding the adaptation: how HBO plans to tackle the increasingly chunky later books. While the earlier novels are relatively manageable, the likes of Harry Potter and the Order of the Phoenix are considerably longer, making the idea of squeezing every story into a standard eight-to-10-episode season quite ambitious. However, it sounds like HBO isn’t particularly interested in sticking to a rigid episode count. “It really depends on what the producers feel the book needs,” Bloys says. “I’m leaving that wide open too. If t"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נבדק בחיפוש ובשני דיווחים: ה-18 חודשים אינם ציטוט של בלויס ולא נמצא מקור ראשי; אין מקור מספיק (מקרה מחמיר)",
+   "opened": "excerpt"
   },
   {
    "cluster": "original-trio-cameo-rumor",
    "found": "2026-12-31T15:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6064,12 +6088,14 @@
      "excerpt": "Speculation about a possible reunion of the original Harry Potter cast has gained attention following HBO's new television adaptation, which premiered on December 25, 2026. Fans are discussing whether Daniel Radcliffe , Emma Watson and Rupert Grint could make surprise appearances in future seasons, despite HBO's decision to establish a separate cast and creative direction. The theory gained renewed attention after Entertainment Tonight published a TikTok video revisiting the original film franchise, from Philosopher's Stone through Deathly Hallows. The video celebrated the lasting appeal of the original trio, encouraging nostalgic discussions among viewers. However, the possibility of an appearance remains unconfirmed. Neither HBO nor the three original stars has announced plans for a cameo, according to mcgoo.com.au. One popular fan theory suggests that Radcliffe, Watson or Grint could appear in a later season as older versions of their characters, portrait figures or uncredited background performers. Such appearances would allow the production to acknowledge the original films while maintaining its focus on the new cast. The relationship between the original actors and their successors has also contributed to the speculation. Radcliffe reportedly sent a personal letter to Dominic McLaughlin after his casting as the new Harry Potter, while Grint emailed Alastair Stout, who will portray Ron Weasley. Arabella Stanton, the actress playing Hermione Granger, has also expressed interest in meeting Watson. These interactions have attracted attention from fans, although they do not establish any involvement by the original actors in the HBO production. Radcliffe has previously indicated that the creative team wanted a clear separation between the original films and the television adaptation. He also expressed uncertainty about whether involving the former cast would work creatively. The actor has additionally indicated that he probably will not follow the adaptation becaus"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שמועה ללא אישור",
+   "opened": "excerpt"
   },
   {
    "cluster": "ginny-weasley-recast",
    "found": "2026-12-31T15:43+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -6106,12 +6132,15 @@
      "url": "https://www.instagram.com/p/DhOmYadFoO-",
      "text": ""
     }
-   ]
+   ],
+   "same_as": "ג'יני לוהקה מחדש לעונה 2",
+   "note": "כבר באתר/בהמתנה",
+   "opened": "excerpt"
   },
   {
    "cluster": "season-2-recasting-updates",
    "found": "2026-12-31T15:43+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -6142,12 +6171,15 @@
      "excerpt": "Harry Potter fans have another casting update to look forward to as the HBO series prepares for its second season. Days after Harry Potter and the Philosopher's Stone began streaming in India, reports have emerged of two changes to the show's cast. Gracie Cochrane, who portrayed Ginny Weasley in the first season, will reportedly not return, with Bonnie Hill taking over the role. Meanwhile, Kit Harington has stepped in for Nicholas Hoult as Gilderoy Lockhart after the latter reportedly exited due to scheduling conflicts. Here's everything to know about the recasting and what's planned for Season 2. According to a report by Just Jared, Gracie Cochrane, who played Ginny Weasley in the first season, will not reprise the character in the upcoming instalment. Actress Bonnie Hill has reportedly been cast to take over the role. Gracie's family addressed her departure and shared the reason behind the decision with the publication. \"Due to unforeseen circumstances, Gracie has made the challenging decision to step away from her role as Ginny Weasley in the HBO Harry Potter series after season one. Her time as part of the Harry Potter world has been truly wonderful.\" Her family also expressed gratitude to casting director Lucy Bevan and the production team for giving Gracie an experience she would remember. They added that the young actress was looking forward to exploring new opportunities. ALSO READ | Neetu Kapoor Enjoys Rahat Fateh Ali Khan's Qawwali, Sings Pakistani Drama Song With Humayun Saeed | WATCH Another reported casting change involves the character of Gilderoy Lockhart. Nicholas Hoult, who was initially associated with the role, reportedly exited the project because of scheduling conflicts. According to Variety, Kit Harington has stepped in to take on the character. Harington has also spoken about his association with the Harry Potter universe. In an interview with Variety, he explained why he agreed to voice Gilderoy Lockhart in the Harry Potter audiobooks. \"It wa"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "ג'יני לוהקה מחדש לעונה 2",
+   "note": "כבר באתר/בהמתנה",
+   "opened": "excerpt"
   },
   {
    "cluster": "producer-anti-bullying-values",
    "found": "2026-12-31T15:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -6189,12 +6221,14 @@
      "excerpt": "The Christmas Day premiere attracted 46.8 million viewers worldwide in its first three days The new Harry Potter series appears determined to put kindness and compassion at the heart of its story, with one of its producers suggesting that the message carries particular importance amid the controversy surrounding author J.K. Rowling. Andy Greenwald, a consulting producer on the first two seasons who also co-wrote an episode, discussed his experience working on the HBO adaptation during the December 28 episode of his podcast, The Watch . Reflecting on the opportunity to contribute to the franchise, Greenwald said the creative team wanted to reconnect with the values at the centre of the original story. “It was a great honour to try to engage with that world and engage with those relationships and really bring the story back to what is the core of it, which is magic, wonder, whimsy and kindness and anti-bullying,” he said. He then added that these were important messages to put back into the story “for obvious reasons”. Although Greenwald did not name Rowling, his remarks come amid years of criticism over the author's comments about transgender people. Her views have also prompted public responses from several actors associated with the franchise, while protesters demonstrated against the series at its premiere. The controversy has placed the new adaptation under scrutiny even before its wider run gets underway. However, the response to its debut has been considerable. The two episode Christmas Day launch reportedly attracted 46.8 million viewers globally across its first three days, marking a record premiere for HBO and HBO Max. Skydance chairman and chief executive David Ellison also celebrated the achievement, praising the teams behind the production and crediting Rowling's imagination for the enduring appeal of the wizarding world. Greenwald's comments offer a glimpse into the creative priorities behind the adaptation, particularly its emphasis on the values that h"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "כבר נשלח לאישור בבוקר (31.12, 06:00) תחת ידיעת גרינוולד",
+   "opened": "excerpt"
   },
   {
    "cluster": "original-movies-top-10",
    "found": "2026-12-31T15:43+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -6225,12 +6259,15 @@
      "excerpt": "The first three Harry Potter movies lead HBO Max’s global chart, while the new series streams exclusively on OSN+ in the UAE and Saudi Arabia. 10 of the 13 Harry Potter movies are in HBO Max’s global top 10 after the new HBO series debuted on Christmas Day. The OSN+ Harry Potter page highlights two films, but we have now verified individual public title listings for all eight original Harry Potter films, from Philosopher’s Stone to Deathly Hallows Part 2 , in the UAE and Saudi Arabia . Subscriber playback hasn’t been independently verified. The series streams exclusively on OSN+ in both countries. In its 30 December report, Collider attributes the climb to fans returning to the original films after the series premiere. Collider reports the first three Harry Potter films took the top three spots on HBO Max’s global chart. Those films are Philosopher’s Stone , Harry Potter and the Chamber of Secrets , and Harry Potter and the Prisoner of Azkaban . Goblet of Fire and Harry Potter and the Order of the Phoenix are also in the top 10. The series has certainly evoked nostalgia among fans, who are reminiscing about times when they saw the OG movies for the first time and are returning to them. The series debuted with The Boy Who Lived and The Sorting Hat . Collider reported a 78% critics score and an 82% audience score on Rotten Tomatoes. Found us on Google? Add tbreak as a preferred source to see more of our stories in Top Stories. OSN+ released the first two episodes on Christmas Day . The series isn’t on Netflix or Disney+ in either country. Tbreak’s guide to watching the Harry Potter series in the UAE and Saudi Arabia has the full episode schedule. After the two-episode premiere, the series switches to weekly releases from 4 January to 8 February 2027."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "ששת סרטי הארי פוטר חזרו לעשירייה הפותחת של HBO Max אחרי בכורת הסדרה",
+   "note": "כבר באתר/בהמתנה",
+   "opened": "excerpt"
   },
   {
    "cluster": "potter-grandparents-lore",
    "found": "2026-12-31T15:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6261,12 +6298,14 @@
      "excerpt": "Harry (Dominic McLaughlin) ended up with Aunt Petunia (Bel Powley) (HBO) Harry Potter spent 10 years in a cupboard under the stairs. So where were his grandparents? It’s a question fans have been asking on TikTok as HBO’s new series sends people back to the start of the story. The answer is that all four had died, and JK Rowling has been very frank about why. They were called Fleamont and Euphemia Potter, and they were rich. Fleamont quadrupled the family fortune by inventing Sleekeazy’s Hair Potion. The couple had given up on having children when James came along late in their lives. They saw him marry Lily but never met their grandson: both caught dragon pox and died within days of each other . James was an only child, so there were no aunts or uncles on that side. Less is known about Mr and Mrs Evans, who were Muggles. In the books, Petunia remembers how proud they were to have a witch in the family. Rowling said in a 2005 interview with two fan sites that they had a “normal Muggle death”. Because it made a better story. “As a writer, it was more interesting, plot-wise, if Harry was completely alone,” she said. “So I rather ruthlessly disposed of his entire family apart from Aunt Petunia.” Fans hoping for a secret plot will be disappointed. “There’s nothing serious or sinister about those deaths,” she added. “I just needed them out of the way so I killed them.” It wasn’t only that nobody else was left. When Lily died to save Harry, her sacrifice gave him a magical protection that lived on in her blood. Petunia was her sister, so as long as Harry could call her house home, Voldemort couldn’t hurt him there. Dumbledore explains it all in Harry Potter and the Order of the Phoenix."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "הסבר ישן של רולינג, לא חדש",
+   "opened": "excerpt"
   },
   {
    "cluster": "michelle-heaton-kids-cast",
    "found": "2026-12-31T15:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -6297,12 +6336,14 @@
      "excerpt": "This content is provided by Exco Player and may use cookies or similar technologies. Please click 'Allow and Continue' below to load the content. Michelle Heaton has revealed both of her children appear in the new Harry Potter TV series. HBO ‘s Harry Potter and the Philosopher’s Stone launched on Christmas Day with its first two episodes and has attracted record-breaking ratings. The long-awaited series is based on JK Rowling ’s first novel and aims to provide a faithful adaptation while offering a wider insight into the magical wizarding world beyond that depicted in the hit film franchise, which ran from 2001 to 2011. A staggering 46.8 million viewers worldwide tuned in to the two-episode premiere of the show during the first three days of release. Now, former Liberty X singer Heaton has shared her pride over her two children, son AJ, 12, and daughter Faith, 14, taking part in the successful project. Sharing photos of AJ and Faith on Instagram, she penned: “Calling all Harry Potter fans. A little bit of magic we’ve been keeping to ourselves… “Both Faith and AJ have been lucky enough to be part of the NEW HBO MAX Harry Potter series.” Heaton continued: “AJ as a double for Ron Weasley with his very own credit and Faith as a Gryffindor student at Hogwarts. “Such an incredible experience for them both, personally and professionally. We couldn’t be prouder kids xx.” Heaton shares her two children with husband Hugh Hanley, whom she married in 2010. The new series sees Dominic McLaughlin playing Harry Potter while Arabella Stanton and Alastair Stout portray Hermione Granger and Ron Weasley. It has received a mixed response from critics , with some describing it as a “cash grab” while others have praised it as a thrilling adaptation. Some viewers expressed upset over the casting of actor Paapa Essiedu as Professor Severus Snape , a role originally played by the late Alan Rickman in the film series. Rowling recently defended Essiedu’s casting in a post on X following the s"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "שולי, מקור ג",
+   "opened": "excerpt"
   },
   {
    "cluster": "hagrid-line-nik-frost",
    "found": "2026-12-31T15:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -6333,12 +6374,14 @@
      "excerpt": "Nick Frost tried several ways of delivering Hagrid's famous revelation to Harry Potter before leaving director Mark Mylod to choose the version used in HBO's reboot . The 54-year-old comedian has taken on the role of Rubeus Hagrid for HBO's fresh interpretation of J.K. Rowling's beloved story. The first season takes its name from the debut novel, Harry Potter and the Philosopher's Stone, and follows Harry discovering his wizarding powers. Among the story's most significant moments is Hagrid telling Harry about his true identity as a wizard. The original films featured Robbie Coltrane as the half-giant and his delivery of that particular scene has been referenced for more than two decades. In the 2001 film Harry Potter and the Philosopher's Stone, Coltrane's Hagrid says: \"You're a wizard, Harry.\" However, the 2026 remake returns to Rowling's original wording from the novel, which says: \"Harry, you're a wizard.\" You agree you are 18 or over. We use your sign-up to provide content in ways you've consented to and to improve our understanding of you. This may include adverts from us and third parties based on our knowledge of you. You can unsubscribe at any time. More Info . Frost has acknowledged that Potter enthusiasts cherish Coltrane's interpretation but was determined to inject his own flavour into the character. \"I'm aware that people love what Robbie did, and what Robbie did was Hagrid from J.K. Rowling's book,\" he told Variety . \"I want to honour what Robbie did because it was lovely, funny and brilliant. But I also get a chance to be other things.\" Addressing the iconic line, Frost revealed he experimented with various approaches before allowing director Mylod to make the ultimate decision. He said: \"I specifically didn't want to just keep doing it, and I think Mark realised that you get to a point where it just becomes the sounds of words coming out of your mouth. \"So honestly, I think we probably only did it about five times in the wide and the mid, and then w"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מקור ג, ללא מקור ראשי",
+   "opened": "excerpt"
   },
   {
    "cluster": "rowling-opinion-times",
    "found": "2026-12-31T15:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 0,
@@ -6369,12 +6412,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "טור דעה, התוכן לא נקרא (paywall)",
+   "opened": "excerpt"
   },
   {
    "cluster": "angelica-ross-criticism",
    "found": "2026-12-31T15:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -6449,12 +6494,14 @@
      "excerpt": "Angelica Ross has a message for the gays spending their holidays at Hogwarts, and it isn’t a warm one! The ‘Pose’ alum took to Threads to call out gay fans tuning into HBO’s new ‘Harry Potter’ series, given author J.K. Rowling ‘s views on transgender issues. “The gays watching ‘Harry Potter’ are the same gays whose advocacy ends at marriage equality. They proudly stand on necks and shoulders of trans people. They dangle a crumple dollar at drag queens to make them ‘WERK!’ Whew… do not get me started.” When the post kicked off a debate, Angelica, who is trans, doubled down. By her telling, all she’d said was that gay fans still watching are: “Over grown twinks with childhood wounds they’re trying to heal with magic instead of therapy.” While many in her replies backed the actress, others weren’t having it, arguing that it’s possible to separate the art from the artist. Some LGBTQ+ viewers are boycotting the show altogether. Others grew up on the books and are watching anyway. Plenty of people are, in fact. HBO says the Christmas Day premiere pulled in 46.8 million viewers worldwide in three days, the biggest series launch in the network’s history. Rowling, who is an executive producer on the show, has been at odds with trans advocates for years. She rejects the claim that she’s anti-trans, and has argued that trans activism poses a threat to women’s rights and free speech. In October, she wrote that she’d received an “avalanche of death, rape and torture threats” over her stance. She doesn’t appear to have responded to Angelica. The topic is proving hard for the cast to dodge, too. Kit Harington , who joins in season two, recently said it’s “not something I really want to get into.” Angelica isn’t the first from the ‘Pose’ family to weigh in. Back in 2020, co-stars Michaela Jaé , Indya Moore , and Dominique Jackson all spoke out against the author. Nor is she new to setting timelines ablaze, as anyone who remembers her 2021 DaBaby story can attest. The show has been "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מקור דרגה ג בלבד, ללא אישור ממקור א/ב",
+   "opened": "excerpt"
   },
   {
    "cluster": "rowling-defends-snape",
    "found": "2026-12-31T15:43+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 0,
@@ -6512,7 +6559,9 @@
      "url": "https://www.youtube-nocookie.com/embed/eJwbyHAHJjk",
      "text": ""
     }
-   ]
+   ],
+   "note": "פוסט מ-26.12, לא חדש",
+   "opened": "excerpt"
   }
  ],
  "dropped": [
