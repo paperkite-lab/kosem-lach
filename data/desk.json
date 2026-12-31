@@ -6452,7 +6452,7 @@
   {
    "cluster": "season-2-recasting",
    "found": "2026-12-31T11:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6483,12 +6483,15 @@
      "excerpt": "Kit Harington (left) has replaced Nicholas Hoult as Gilderoy Lockhart (Getty Images) HBO’s Harry Potter is only two episodes old, and it’s already had to replace two of its actors. Season 2 is expected to cover The Chamber of Secrets, and two of that book’s biggest characters are affected: Ginny Weasley and Gilderoy Lockhart. Bonnie Hill. She takes over from Gracie Cochrane, who plays Ginny in season 1. Gracie’s family said that she’d made “the challenging decision to step away” because of “unforeseen circumstances”. They haven’t said what those were. Her time on the show had been “truly wonderful”, they added, and she’s “very excited” about what’s next. It matters more than it would have this year. Ginny hardly features in the first book, but she’s at the centre of the second. We’ve got more on Bonnie Hill and what you might have seen her in . He was, briefly. Hoult was announced as the vain Defence Against the Dark Arts teacher in August, but he had to pull out because of a scheduling clash . Game of Thrones star Kit Harington is doing it instead. Kenneth Branagh played Lockhart in the 2002 film."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "same_as": "ג'יני לוהקה מחדש לעונה 2",
+   "note": "שני הליהוקים מחדש (הרינגטון במקום הולט, היל במקום קוקרן) כבר באתר, כולל הסיבות"
   },
   {
    "cluster": "season-2-casting-dobby-riddle",
    "found": "2026-12-31T11:40+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6519,7 +6522,10 @@
      "excerpt": "Lenny Rush will play Dobby (Getty Images) HBO’s Harry Potter has already found its Dobby and its Tom Riddle, long before either of them turns up on screen. They’ll both be in season 2, which is expected to tell the story of The Chamber of Secrets. Lenny Rush, who is 17. You’ll know him from Am I Being Unreasonable?, the BBC comedy that won him a Bafta, or as Morris in Doctor Who. Dobby is the house elf who tries to stop Harry going back to Hogwarts for his second year. Toby Jones voiced him in the films. Billy Barratt, from the Apple TV series Invasion, TVLine reports . He was 13 when he won an International Emmy for the BBC drama Responsible Child. Christian Coulson played Riddle in the 2002 film. If you don’t know who the charming ex-pupil turns out to be, stop reading here. He’s the young Lord Voldemort. The grown-up version was glimpsed under a hood in episode 1, when he was played by Ashley Bagley . HBO hasn’t said who’ll play him after that."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "opened": "excerpt",
+   "same_as": "וולדמורט הבוגר: עוד לא נבחר שחקן",
+   "note": "באראט ולני ראש כבר באתר (ציר הזמן 4.9.2026 ורשימת השחקנים); אין עובדה חדשה"
   },
   {
    "cluster": "noah-schnapp-set-visit",
