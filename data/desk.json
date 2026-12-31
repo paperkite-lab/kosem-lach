@@ -6328,7 +6328,7 @@
   {
    "cluster": "voldemort-cameo-identity",
    "found": "2026-12-31T14:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6366,7 +6366,10 @@
      "text": "View this post on Instagram A post shared by Ashley Bagley (@ashleycbagley)",
      "account": "@ashleycbagley"
     }
-   ]
+   ],
+   "same_as": "השחקן אשלי באגלי על התפקיד שלו בפרק הראשון של הארי פוטר: \"פרויקט חלום\"",
+   "note": "אותה עובדה (באגלי, הדמות האפלה, תמונות האיפור) כבר באתר מ-26.12",
+   "opened": "excerpt"
   },
   {
    "cluster": "longbottom-bridge-theory",
@@ -6551,7 +6554,7 @@
   {
    "cluster": "daniel-radcliffe-advice",
    "found": "2026-12-31T14:41+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6582,7 +6585,10 @@
      "excerpt": "There is a new face leading Harry Potter , which comes with a lot of pressure. Daniel Radcliffe originated the role of the Boy Who Lived on screen, and it completely changed the course of his life and career. Before stepping into the leading role in the Rowling adaptation, Radcliffe was a relative unknown, having had only two small on-screen roles. The same is true for his 2026 replacement, Dominic McLauglin. The young actor has only two on-screen credits prior to Harry Potter , along with a stage role. McLaughlin joins a cast that also includes Arabella Stanton, Alastair Stout, Nick Frost, and John Lithgow . McLaughlin has revealed (via Variety ), what advice Radcliffe gave him before taking on the role. Early on in the production, McLaughlin wrote a letter to Radcliffe, which the latter actor responded to with some advice. The veteran star of the Wizarding World had pretty simple but poignant advice for the younger star: \" have fun \" and \" be nice to the crew .\" Check out the quote from McLaughlin below: “He just sort of said, enjoy it, have fun, make friends, be nice to the crew because they’re very important people that you’ll be spending a lot of time with, so, yeah\" As one might expect of one of the most notable IPs of all time, McLaughlin's casting in Harry Potter did not come easily. An interview with the BBC earlier this month recently confirmed that McLaughlin ended up winning the role over almost 40,000 other children. His audition was unique, reading the panel a poem about his weekend. Still, through multiple phases of the process and with big shoes to fill, this had to have been a seriously challenging process. As such, it makes sense that relaxing and taking the time to \" enjoy it \" are critical to the recipe for success for Harry Potter . This show has to be among the most anticipated of the season, and with eight movies out there in the world, there are a lot of points of comparison. Radcliffe has reportedly avoided doing any direct coaching of McLau"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "רון של הסרטים כתב לרון של הסדרה: רופרט גרינט שלח מכתב לאליסטר סטאוט",
+   "note": "העצה של רדקליף (להיות נחמד לצוות) כבר באתר מ-25.12; המכתב והפגישה גם הם באתר",
+   "opened": "excerpt"
   }
  ],
  "dropped": [
