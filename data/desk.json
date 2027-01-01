@@ -1,322 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "hbo-rowling-stance",
-   "found": "2026-12-29T08:40+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "מאמר דעה/ניתוח על החלטת HBO לא להיכנע לחרמות ולעבוד לצד רולינג.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "hbo-rowling-stance",
-    "title": "עמדת HBO כלפי ג'יי. קיי. רולינג עומדת במוקד השיח",
-    "sum": "הרשת חזרה ושיתפה את דעותיה סביב הסדרה החדשה בעוד היוצרת הביעה בה תמיכה. המעריצים ברשת מגיבים לגישה של HBO כלפי המחברת ולבחירה להמשיך בשיתוף הפעולה. לפי דיווח ב-Evie Magazine, הסדרה מרוויחה מהתמיכה הזו.",
-    "ticker": "הדיון ברשת סביב שיתוף הפעולה של HBO עם ג'יי. קיי. רולינג",
-    "primary": "https://www.eviemagazine.com/post/hbo-refused-to-cancel-jk-rowling-and-its-new-harry-potter-series-is-better-for-it",
-    "check": "לוודא האם ישנה הודעה רשמית מטעם HBO בנושא זה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Evie Magazine",
-     "url": "https://www.eviemagazine.com/post/hbo-refused-to-cancel-jk-rowling-and-its-new-harry-potter-series-is-better-for-it",
-     "title": "HBO Refused to Cancel J.K. Rowling, and Its New Harry Potter Series Is Better for It",
-     "published": "2026-12-29T05:00+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "The internet is buzzing with opinions about the new Harry Potter series. But when its creator praises it, you need to listen. Here are the top reasons I believe this retelling gets it right."
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "טור דעה, מקור ג"
-  },
-  {
-   "cluster": "china-release-postponed",
-   "found": "2026-12-29T08:40+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 1
-   },
-   "why": "דיווח חדש וחשוב על דחיית שידור הסדרה בסין.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "china-release-postponed",
-    "title": "השקת סדרת הארי פוטר של HBO בסין נדחית",
-    "sum": "העיתון 조선일보 דיווח כי ההשקה של סדרת הארי פוטר של HBO בסין נדחתה. הדחייה משפיעה על לוח השידור המתוכנן של הפרויקט במדינה. מעריצים באזור ייאלצו להמתין ממועד ההפצה המקורי. הפרטים על הסיבות לעיכוב טרם פורסמו במלואם.",
-    "ticker": "חברת HBO דוחה את מועד עליית סדרת הארי פוטר לשידור בסין",
-    "primary": "https://www.chosun.com/english/kpop-culture-en/2026/12/29/35NQVENM7BA45CCLG2BSSXICFU/",
-    "check": "לאמת מול גורמים רשמיים ב-HBO את מועד ההפצה החדש בסין ואת סיבת הדחייה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "조선일보",
-     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/29/35NQVENM7BA45CCLG2BSSXICFU/",
-     "title": "Harry Potter HBO Series Release Postponed in China",
-     "published": "2026-12-29T07:53+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [],
-   "opened": "https://www.khan.co.kr/en/article/202612291347017/",
-   "note": "נבדק בחיפוש, אין מקור מספיק: רק כלים בדרגה ג. הסדרה לא עלתה ב-Tencent Video, אבל אין הודעה רשמית על דחייה והסיבה היא השערה. אם יופיע מקור א/ב, זו ידיעה"
-  },
-  {
-   "cluster": "quirrell-turban-absence",
-   "found": "2026-12-29T11:40+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "הסבר רשמי ראשון או ניתוח מטעם יוצרי הסדרה לשינוי בולט מהספרים (היעדר הטורبان של קווירל).",
-   "spoiler": false,
-   "draft": {
-    "cluster": "quirrell-turban-absence",
-    "title": "היעדר הטורבן של קווירל בסדרה של HBO תואם לספר הראשון",
-    "sum": "שתי הפרקים הראשונים של סדרת הארי פוטר של HBO עלו לאוויר ביום חג המולד. צופים רבים שמו לב שפרופסור קווירנוס קווירל אינו חובש את הטורבן הסגול המפורסם שלו כש הארי פוטר פוגש אותו בסמטת דיאגון. המהלך הזה נובע מהנאמנות של הסדרה לספריה של ג'יי קיי רולינג, שכן בספר החמישי קווירל מופיע בלי טורבן כאשר הוא לוחץ את ידו של הארי. עבור המעריצים מדובר בהוכחה נוספת לכך שהעיבוד החדש מקפיד על הפרטים המקוריים של העלילה הרבה יותר מהסרטים.",
-    "ticker": "הסדרה החדשה של HBO מסבירה מדוע קווירל מופיע בלי הטורבן שלו בסמטת דיאגון",
-    "primary": "https://thetab.com/2026/12/29/why-quirrell-isnt-wearing-his-purple-turban-at-the-start-of-the-harry-potter-hbo-series",
-    "check": "לוודא שאין סתירות בין תיאור המפגש בסמטת דיאגון לבין הפרק הראשון בסדרה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Tab",
-     "url": "https://thetab.com/2026/12/29/why-quirrell-isnt-wearing-his-purple-turban-at-the-start-of-the-harry-potter-hbo-series",
-     "title": "Why Quirrell isn’t wearing his purple turban at the start of the Harry Potter HBO series",
-     "published": "2026-12-29T10:44+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "It’s missing when he meets Harry in Diagon Alley The first two episodes of the Harry Potter HBO series arrived on Christmas Day, and after watching them, many are wondering why Professor Quirrell isn’t wearing his turban when we first meet him in Diagon Alley. HBO has remade the first Harry Potter novel, The Philosopher’s Stone, in a controversial eight-part series that’s supposed to be far more book-accurate than the movies were, with new scenes that have never been seen before. One of these more book-accurate details is the absence of Quirinus Quirrell’s famous purple turban. Remember, you don’t have to watch the series, but if you did, here’s exactly why Quirrell isn’t wearing his turban at the start. In the HBO series, Harry visits Diagon Alley with Hagrid to buy supplies for the start of term at Hogwarts, and bumps into a few familiar faces who will later become huge parts of his story. He briefly chats to Draco Malfoy, and bumps into his Defence Against the Dark Arts teacher, Quirinus Quirrell, who isn’t wearing a turban because he doesn’t have one in the books at that point. In the novels by JK Rowling, Quirrell has no turban when he shakes Harry’s hand in Chapter 5. It isn’t mentioned in the book until the Welcome Feast at Hogwarts. Quirrell wears the turban to hide Voldemort, who has attached himself to the back of his head after he failed to steal the Philosopher’s Stone from Gringotts. In the timeline of the book, and the HBO series, this happens after he meets Harry in Diagon Alley. So, he doesn’t need to wear the turban at that point. However, in the film, we don’t meet Quirrell until Harry gets to Hogwarts, by which time he’s already had the altercation with the Dark Lord, so we never see him without the purple turban. The exact book wording when Harry first meets Quirrell says: “A pale young man made his way forward, very nervously. One of his eyes was twitching. ‘Professor Quirrell!’ said Hagrid. ‘Harry, Professor Quirrell will be one of your teacher"
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "הסבר של כותב לפי הספר, לא של היוצרים (גם SlashFilm בלי ציטוט מההפקה); ספוילר להמשך"
-  },
-  {
-   "cluster": "patil-sisters-casting",
-   "found": "2026-12-29T11:40+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 2
-   },
-   "why": "חשיפת ליהוק חדש ומפורט של האחיות פאוויל (פרוואטי ופדמה) על ידי שחקניות ממוצא אירופאי ובריטי, מעורר דיון ייצוג.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "patil-sisters-casting",
-    "title": "אלסיה לאוני ואנג'ולה מוראלי יגלמו את האחיות פאטיל ב-HBO",
-    "sum": "השחקנית האיטלקית אלסיה לאוני והשחקנית הבריטית אנג'ולה מוראלי נבחרו לגלם את פרבטי פאטיל ופדמה פאטיל בסדרת הארי פוטר של HBO. הליהוק עורר דיונים בקרב צופים הודים בנוגע לייצוג דמויות מדרום אסיה בעקבות הבחירה בשחקניות שלא ממוצא הודי. הסדרה עלתה לאוויר ביום חג המולד ומבוססת על ספריה של ג'.ק. רולינג.",
-    "ticker": "הליהוק של האחיות פאטיל בסדרה מעורר דיונים על ייצוג",
-    "primary": "https://americanbazaaronline.com/2026/12/28/who-are-alessia-leoni-and-anjula-murali-meet-the-patil-sisters-in-hbos-new-harry-potter-adaptation-495548/",
-    "check": "לוודא את פרטי סוכנויות הליהוק של השחקניות לפי הדיווחים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The American Bazaar",
-     "url": "https://americanbazaaronline.com/2026/12/28/who-are-alessia-leoni-and-anjula-murali-meet-the-patil-sisters-in-hbos-new-harry-potter-adaptation-495548/",
-     "title": "Who are Alessia Leoni and Anjula Murali? Meet the Patil Sisters in HBO’s new Harry Potter adaptation",
-     "published": "2026-12-28T21:33+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "“Harry Potter and the Philosopher’s Stone,” the HBO television adaptation of J.K. Rowling’s Harry Potter books, premiered on Christmas Day. Like the original, it features characters of Indian sisters Parvati Patil and Padma Patil. The characters are portrayed by Italian actress Alessia Leoni and British actress Anjula Murali. The casting prompted discussions among some Indian viewers, particularly about the representation of Indian characters and whether actresses of Indian origin should portray the Patil sisters, as they did in the original Harry Potter films. The original films featured Shefali Chawdhury and Afshan Azad as Parvati and Padma. Both actresses had South Asian heritage. Meet Alessia Leoni, who plays Parvati Patil Italian actress Alessia Leoni is represented by the UK children’s talent agency Urban Angels, according to a report by Fandom Wire . Read: Netflix raises prices again: What subscribers need to know ( March 27, 20 26) In a June 2025 report, TIME stated that Leoni “has no previous acting credits and reportedly answered a casting call last fall.” A Harry Potter fan page states the Italian actress answered a casting call in late 2024 and got cast in the series in June 2025. Meet Anjula Murali, who plays Padma Patil The British actress portrays Padma Patil, Parvati’s twin sister. She is represented by the London-based talent agency Williamson & Holmes. Who are Parvati and Padma Patil in Harry Potter? Parvati and Padma Patil are identical twin sisters who belong to different Hogwarts houses. Parvati is sorted into Gryffindor, while Padma joins Ravenclaw. However, both sisters are depicted as Gryffindors in the original films. Why the Patil sisters matter to South Asian representation The Patil sisters remain significant characters in discussions about Indian representation in the Harry Potter franchise. Their casting in the HBO adaptation has renewed conversations about South Asian representation in the wizarding world. Who played the Patil sisters "
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "ליהוק מיוני 2025 ודיון ישן; מקור ג בלבד, נבדק בחיפוש ואין עובדה חדשה בכלי א/ב"
-  },
-  {
-   "cluster": "bonnie-hill-ginny-weasley",
-   "found": "2026-12-29T11:40+00:00",
-   "status": "dup",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 1
-   },
-   "why": "ליהוק רשמי חדש: השחקנית בוני היל תגלם את ג'יני וויזלי בעונה השנייה.",
-   "spoiler": true,
-   "draft": {
-    "cluster": "bonnie-hill-ginny-weasley",
-    "title": "בוני היל תיכנס לנעליה של ג'יני וויזלי בעונתה השנייה של HBO",
-    "sum": "השחקנית הבריטית בוני היל לוהקה לתפקיד ג'יני וויזלי לקראת העונה השנייה של סדרת הארי פוטר בהפקת HBO. היא תחליף את גרייסי קוקרן שתגלם את הדמות בעונה הראשונה. הדמות של ג'יני צפויה להתפתח באופן משמעותי ככל שעלילת הסדרה תתקדם.",
-    "ticker": "השחקנית בוני היל תגלם את ג'יני וויזלי בעונה השנייה",
-    "primary": "https://www.thestatesman.com/entertainment/who-is-bonnie-hill-meet-the-new-ginny-weasley-in-hbos-harry-potter-series-1503679798.html",
-    "check": "לאמת את חילופי השחקניות בין העונה הראשונה לשנייה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Statesman",
-     "url": "https://www.thestatesman.com/entertainment/who-is-bonnie-hill-meet-the-new-ginny-weasley-in-hbos-harry-potter-series-1503679798.html",
-     "title": "Who is Bonnie Hill? Meet the new Ginny Weasley in HBO’s Harry Potter series?",
-     "published": "2026-12-29T03:01+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "As we know there is a new face preparing to enter the magical corridors of Hogwarts, and she is taking on a character whose importance will grow considerably as the Harry Potter story unfolds. British actress Bonnie Hill has been cast as Ginny Weasley in the second season of HBO’s Harry Potter television adaptation, replacing Gracie Cochrane, who will portray the character in the first season. While taking over an established character in a globally loved franchise is never easy, Hill has an interesting opportunity ahead of her. Ginny is not simply Ron Weasley’s younger sister. Her journey eventually becomes closely connected to Harry Potter’s, making her one of the significant characters in the larger story. Bonnie Hill is a young actress from Northern England who has already begun building her screen and theatre experience. Although she may be a relatively unfamiliar name to many Harry Potter fans, she has appeared in several productions. Her screen credits include Netflix’s 2024 film The Six Triple Eight and the BBC series Film Club (2025), in which she played a younger version of Aimee Lou Wood’s character, Evie. She also appeared in the 2026 CBBC production Girl Troop versus Aliens, where she played a character named Ginny. Interestingly, her casting as Ginny Weasley means she will be returning to a character with the same name, although in an entirely different fictional universe. Hill also has a background in theatre, with appearances in productions including Les Misérables and White Christmas. This experience gives her an opportunity to bring both screen and stage skills to her new role. There is another interesting coincidence surrounding Hill’s casting. The original Harry Potter film franchise introduced audiences to Ginny Weasley through actress Bonnie Wright, who portrayed the character across all eight films. Now, another Bonnie is preparing to take on the role. However, Hill will have a different journey from Wright. The television adaptation has the o"
-    }
-   ],
-   "embeds": [],
-   "same_as": "ג'יני לוהקה מחדש לעונה 2",
-   "note": "ההחלפה והשמות כבר באתר"
-  },
-  {
-   "cluster": "ep2-recap",
-   "found": "2026-12-29T04:55+00:00",
-   "status": "skipped",
-   "level": "דואר",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "סיכום פרק 2 בלי מידע חדש מהותי.",
-   "spoiler": true,
-   "draft": {
-    "cluster": "ep2-recap",
-    "title": "הוגוורטס הופך לבית האמיתי של הארי בפרק השני",
-    "sum": "הפרק השני של סדרת הטלוויזיה החדשה מלווה את כניסתו של הארי בשערי הוגוורטס, לפי תקציר שפורסם באתר primetimer.com. מעריצים עוקבים מקרוב אחרי נקודת הזמן הזו שבה הטירה הופכת עבור הגיבור לביתו האמיתי הראשון. מדובר בפרק הממשיך ישירות את אירועי הפתיחה של העונה הראשונה.",
-    "ticker": "פרק 2 בסדרה מציג את הוגוורטס כביתו האמיתי של הארי, לפי primetimer.com.",
-    "primary": "",
-    "check": "לוודא את תוכן הפרק השני וההתרחשויות המוצגות בו מול השידור הרשמי."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "primetimer.com",
-     "url": "https://www.primetimer.com/features/harry-potter-season-1-episode-2-recap-hogwarts-becomes-harry-s-first-real-home",
-     "title": "Harry Potter Season 1 Episode 2 recap: Hogwarts becomes Harry’s first real home",
-     "published": "2026-12-29T02:54+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "סיכום פרק ממקור דרגה ג, ספוילרים, בלי חדש"
-  },
-  {
-   "cluster": "ep1-recap",
-   "found": "2026-12-29T04:55+00:00",
-   "status": "skipped",
-   "level": "דואר",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "סיכום פרק 1 בלי מידע חדש מהותי.",
-   "spoiler": true,
-   "draft": {
-    "cluster": "ep1-recap",
-    "title": "חייו הבודדים של הארי משתנים בפרק הבכורה",
-    "sum": "פרק הבכורה של הסדרה מתמקד בשינוי הגורלי שחל בחייו הבודדים של הארי לצד משפחת דרסלי, לפי פרסום באתר primetimer.com. פתיחת הסדרה מסמנת עבור הצופים את תחילת העיבוד הטלוויזיוני החדש לספר 'הארי פוטר ואבן החכמים'. הפרק מתאר את המעבר מהשגרה השקטה והנוקשה של הפרברים אל גילוי העולם המכושף.",
-    "ticker": "הפרק הראשון מציג את המפנה בחייו הבודדים של הארי, לפי primetimer.com.",
-    "primary": "",
-    "check": "לוודא את פרטי עלילת פרק הבכורה ומבנהו מול לוח השידורים של HBO."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "primetimer.com",
-     "url": "https://www.primetimer.com/features/harry-potter-season-1-episode-1-recap-harry-s-lonely-life-takes-a-magical-turn",
-     "title": "Harry Potter Season 1 Episode 1 recap: Harry’s lonely life takes a magical turn",
-     "published": "2026-12-29T00:54+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "סיכום פרק ממקור דרגה ג, ספוילרים, בלי חדש"
-  },
-  {
-   "cluster": "opening-scene-release",
-   "found": "2026-12-29T04:55+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 0
-   },
-   "why": "פרסום רשמי של סצנת הפתיחה ופרטי צוות השחקנים המלאים.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "opening-scene-release",
-    "title": "HBO חשפה את הסצנה הראשונה מסדרת הארי פוטר",
-    "sum": "חברת HBO שחררה את סצנת הפתיחה מתוך סדרת הארי פוטר המבוססת על הספר הראשון. בסדרה מככבים דומיניק מקלאפלין כהארי, ערבלה סטנטון כהרמיוני גריינג'ר ואלסטאר סטאוט כרון וויזלי. לצידם משחקים ג'ון ליטג'ו כדמבלדור, פאפה אסידו כסניפ, ג'נט מקטיר כמקגונגל וניק פרוסט האגריד. העונה הראשונה כוללת שמונה פרקים ופתוחה כבר לעונה שנייה.",
-    "ticker": "חברת HBO פרסמה את קטע הפתיחה של עיבוד הטלוויזיה לספר הראשון",
-    "primary": "https://www.newsbreak.com/broadwayworld-417742930/5092797392436-harry-potter-and-the-philosopher-s-stone-opening-scene",
-    "check": "לוודא את כל שמות השחקנים המלאים באנגלית ובעברית ואת תאריכי השידור המדויקים של הפרקים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "NewsBreak: Local News & Alerts",
-     "url": "https://www.newsbreak.com/broadwayworld-417742930/5092797392436-harry-potter-and-the-philosopher-s-stone-opening-scene",
-     "title": "HARRY POTTER AND THE PHILOSOPHER'S STONE Opening Scene",
-     "published": "2026-12-27T09:51+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "סינדיקציה",
-     "excerpt": "BroadwayWorld is the largest theatre site on the Internet covering Broadway, the West End and beyond to 100 US cities, 45 countries and in 20 languages worldwide. HBO Max has released the opening scene from HARRY POTTER AND THE PHILOSOPHER'S STONE, the HBO Original Series adapting the first book in J.K. Rowling 's series. The clip is billed as a return to the beginning. Dominic McLaughlin plays Harry, with Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley. John Lithgow plays Dumbledore, Paapa Essiedu is Snape, Janet McTeer is McGonagall and Nick Frost is Hagrid. Francesca Gardiner is showrunner, and Mark Mylod of Succession directs. The eight-episode first season opened with a two-episode premiere on Christmas morning on HBO and HBO Max. The remaining six episodes air Sundays at 8 p.m. ET through February 7. HBO has also renewed the series for a second season based on Chamber of Secrets. HBO Max also put out an ambient video tour of the series' world . HBO's Harry Potter premiered two episodes on Christmas to split reviews; behind-the-scenes series Making Magic starts Dec. 28, weekly episodes run Jan. 3 to Feb. 7, and season two renewed. Behind-the-scenes series 'Making Magic' starts Monday, Dec. 28, ahead of episode 3 on Jan. 3 Sat, Dec 26, 2026 · 3:41 PM · This article HBO Max releases the premiere's opening scene as a clip, billed as a return to the beginning No episode Dec. 27; from Jan. 3, episodes air Sundays at 8 p.m. ET HBO Max releases ambient video tour; series renewed for second season based on Chamber of Secrets HBO Max has released an ambient video for HARRY POTTER AND THE PHILOSOPHER'S STONE, a scenic tour of the magical world of the HBO Original Series. It follows a Hogwarts yule log clip the platform released ahead of the series premiere. The series adapts the first book in J.K. Rowling 's series. Dominic McLaughlin plays Harry, with Arabella Stanton as Hermione Granger and Alastair Stout as Ron Weasley. John Lithgow plays Dumble"
-    },
-    {
-     "name": "NewsBreak: Local News & Alerts",
-     "url": "https://www.newsbreak.com/cupofsoulshow-co-412728458/5092649924269-voldemort-s-harry-potter-series-opening-why-the-director-moved-a-book-7-murder-to-scene-1",
-     "title": "Voldemort's 'Harry Potter' series opening: Why the director moved a Book 7 murder to Scene 1",
-     "published": "2026-12-27T10:05+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "סינדיקציה",
-     "excerpt": "Independent entertainment platform delivering sharp film reviews, cultural commentary, television insights, and exclusive reporting on the arts. A little boy chases a soccer ball on Halloween night and looks up at the wrong stranger. That's how the new \"Harry Potter\" says hello. Before there is an owl, a letter or a cupboard under the stairs, \"Harry Potter and the Philosopher's Stone\" gives us Lord Voldemort. He walks through Godric's Hollow in 1981, steps inside James and Lily Potter's home, and green light flashes behind the windows. We never see his face. We don't need to. J.K. Rowling didn't start there. Neither did the 2001 movie. Director Mark Mylod did it on purpose, and his reasons say a lot about where this series is headed. Mylod gave TVLine three reasons. The murders set Harry's whole life in motion. They start the show with a jolt. And they let him bring in some of the darkness that takes over the later books, so the first season doesn't feel like it belongs to a different story. That last one is the most interesting. The first book is the gentlest of the seven. Its hero is 11, and its world is full of candy and chocolate frogs. By the end, children are fighting a war. The movies made that turn over a decade, with four directors. Mylod wants you to know from the first minute that it's coming. There was a fourth reason, too. He called the scene \"a signal to our book-loving audience that we've got this.\" Yes, but not in the first one. Rowling opens \"Harry Potter and the Philosopher's Stone\" with Vernon Dursley having a strange day at work. The Potters are already dead, and readers learn about it through whispers. The full account waits until the seventh book, \"Harry Potter and the Deathly Hallows,\" when Harry finally sees that night through Voldemort's own memory. The frightened child on the street comes from that chapter. So the series didn't invent its opening. It moved it up by six books. The 2001 film split the difference. It began on Privet Drive and "
-    }
-   ],
-   "embeds": [],
-   "updated": "2026-12-29T08:40+00:00",
-   "opened": "excerpt",
-   "note": "סצנת הפתיחה פורסמה ב-HBO Max ב-27.12; התקציר רק חוזר על פרטי הליהוק הידועים"
-  },
-  {
    "cluster": "snape-fan-art",
    "found": "2026-12-29T04:55+00:00",
    "status": "skipped",
@@ -6130,20 +5814,15 @@
    },
    "why": "ביקורת נוספת על פרק הבכורה, תורמת לסיקור הכללי של גל הביקורות.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "ep1-reviews",
-    "level": "ידיעה",
-    "sources": [
-     {
-      "source": "Howl.Link",
-      "link": "https://t.co/RzfJXfh1I4",
-      "title": "Harry Potter Episode 1 Review – Was It Worth the Wait?",
-      "text": "",
-      "embeds": []
-     }
-    ]
+    "title": "ביקורות ראשונות על פרק הפתיחה של הארי פוטר",
+    "sum": "אתר Howl.Link פרסם ביקורת על פרק הבכורה של סדרת הארי פוטר. הכתבה דנה בשאלה האם הפרק עמד בציפיות של הצופים והמעריצים. פרטים אלו חשובים לקהל המצפה לדעת כיצד התקבלה תחילת הסדרה. המידע מבוסס על דיווח באתר Howl.Link.",
+    "ticker": "האם פרק הפתיחה של סדרת הארי פוטר היה שווה את ההמתנה לפי ביקורת חדשה?",
+    "primary": "https://t.co/RzfJXfh1I4",
+    "check": "לאמת את תוכן הביקורת המלא ואת ציון הפרק המופיע באתר Howl.Link."
    },
+   "_material": null,
    "sources": [
     {
      "name": "Howl.Link",
@@ -6191,9 +5870,109 @@
      "stats": null,
      "tier": "ג",
      "excerpt": "There's a rotten review up right now for HBO's \"Harry Potter and the Philosopher's Stone\" from Jessie Gender, a YouTuber and Tomatometer-approved critic . She hasn't seen the show. She admitted as much on Bluesky this week, writing \"I did not nor ever plan to watch the show,\" and as of this writing the review is still being counted. Matt Jarbo tweeted that Rotten Tomatoes should take the review down immediately and revoke Gender's credentials. I don't see how you can argue the other side. Their own code of conduct tells critics not to file on anything they haven't seen, and breaking that can cost you your RT approved status. Now, before I go on, let’s take a moment and appreciate that the critic at the center of this fight over J.K. Rowling and gender is named, yes, Gender. Gender's issue is with J.K. Rowling, which, fine. She wants people to boycott the show and made a whole video explaining why. She's also said the Bluesky post is being taken out of context, and that people are angrier about a rotten score than about what Rowling has done to trans people. She can make that case all day long, but then she's on the Tomatometer calling the series a \"vapid simulacrum.” I've sat through some truly miserable movies at festivals because I knew I'd have to write about them. Most critics have. You stay until the credits, and then you get to be as mean or angry as you want. That's pretty much the only rule this job has. The score itself will be fine. Last I checked ‘Harry Potter’ was at 75% with 44 reviews in, and one rotten more or less won't change anything. Gender added hers as a form of protest. Then again, I've loved plenty of movies made by despicable people. A critic should be able to sit with it, watch the movie, and then write honestly about what's on the screen. If you can't do that with a particular artist, then you pass on the review and let somebody else take it. Plain and simple."
+    },
+    {
+     "name": "Variety",
+     "url": "https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/",
+     "title": "Critic Removes Negative ‘Harry Potter’ Review From Rotten Tomatoes After Being Slammed for Not Watching the Show",
+     "published": "2026-12-31T23:49+00:00",
+     "via": "הזנת האתר",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": "YouTuber and critic Jessie Earl, known as Jessie Gender on X and YouTube, has removed her negative review of HBO’s new “ Harry Potter ” series from Rotten Tomatoes after social media users complained that she admitted she had not watched the show. “I have personally pulled down my review from RT. While I stand by my point (& still view it as legitimate, given my belief that a binary rating is not analysis but a guide to consumer engagement, and HP’s context is part of that), I took it down out of respect for RT,” she wrote on X . Related Stories Quentin Tarantino, Sacha Baron Cohen Pose for Company Portrait in 'The Popinjay Cavalier' Rehearsal Footage (EXCLUSIVE) 'The Further Mis-Adventures of Cliff Booth' Location Guide: Why It Couldn't Film at Quentin Tarantino's New Beverly Cinema and Restoring Lucy's El Adobe Earl, a Tomato-meter approved critic, submitted a “Rotten” rating for the new HBO series about the boy wizard after posting a video calling for a boycott of the franchise due to author J.K. Rowling ‘s anti-trans positions. In an email to Variety , Earl further explained her reasoning, writing that in the video, “I argued that evaluating whether a work deserves an audience’s time and money extends to the circumstances of its creation, and that discussing that context constitutes a review if reviews are understood as a way to determine if a piece of art is worth your time, especially when a review is viewed through a numerical or binary rating system such as the Tomatometer, rather than, say, a longer-form critical analysis.” She continued, “I should have rechecked the Code of Conduct before posting my review to ensure my post, having not fully watched the series, didn’t violate the Code, and to recognize that distinction before submitting it; I take responsibility for that error.” Among the people slamming her for submitting a review though she didn’t watch the show was Matt Jarbo, host of the “Hollywood After Dark” podcast, who wrote “Rotten Tomatoes should"
+    },
+    {
+     "name": "The Hollywood Reporter",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/critic-pulls-harry-potter-rotten-tomatoes-review-jk-rowling-1236788378/",
+     "title": "Critic Pulls ‘Harry Potter’ Rotten Tomatoes Review Following Backlash for Not Watching Show",
+     "published": "2027-01-01T01:50+00:00",
+     "via": "הזנת האתר",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": "YouTuber and critic Jessie Earl, who is known as Jessie Gender on X and YouTube, has removed her viral Rotten Tomatoes review of HBO’s Harry Potter television series after facing backlash for admitting she has not watched the show. “I have personally pulled down my review from RT. While I stand by my point (& still view it as legitimate, given my belief that a binary rating is not analysis but a guide to consumer engagement, and HP’s context is part of that), I took it down out of respect for RT,” Earl wrote on X Thursday. Related Stories TV NYC Gay Bar Profusely Apologizes for Playing HBO's 'Harry Potter' During Happy Hour TV Lox Pratt Puts His Own Spin on Draco Malfoy: \"He's Not Who He Wants to Be\" Earl has been vocal against the series due to author J.K. Rowling ‘s anti-transgender views. Before removing her Rotten Tomatoes review and as the post began to gain traction online, Earl wrote on BlueSky , “It’s telling that people are more upset by a trans person posting a rotten score of a series on Rotten Tomatoes than by JK Rowling’s actual harm to the trans community. (Also, they’re intentionally taking my post, where I say I didn’t watch it, out of context to make it seem like I’m boasting).” According to screenshots in the BlueSky post made by the critic, Earl wrote of HBO’s Harry Potter , “Should not be watched, not only for being a vapid simulacrum that lacks a reason for existing outside the financial, but for the real-life harm that it is complicit in enabling.” In response to people re-sharing screenshots of the review, Earl commented back, “I didn’t watch the show, that’s the point haha :).” Before she deleted the review, Matt Jarbo, host of the Hollywood After Dark podcast, called for Rotten Tomatoes to “immediately remove Jessie Gender’s review of HARRY POTTER and revoke her credentials as an approved Tomatometer critic.” “I hate that she’s putting me in a position where I have to defend the integrity of Rotten Tomatoes, but here we are. She gave HARRY P"
+    },
+    {
+     "name": "Parade Magazine",
+     "url": "https://parade.com/entertainment/youtuber-removes-hbo-harry-potter-negative-rotten-tomatoes-review-after-facing-backlash-for-not-watching-the-show",
+     "title": "YouTuber Removes 'Harry Potter' Negative Rotten Tomatoes Review After Facing Backlash For Not Watching The Show",
+     "published": "2027-01-01T01:26+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": ""
+    },
+    {
+     "name": "Yahoo",
+     "url": "https://www.yahoo.com/entertainment/tv/articles/youtube-critic-removes-harry-potter-022527758.html",
+     "title": "YouTube critic removes 'Harry Potter' review from Rotten Tomatoes, admits not watching",
+     "published": "2027-01-01T02:25+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "סינדיקציה",
+     "excerpt": "YouTube critic Jessie Earl removed her review of HBO's \" Harry Potter \" series from Rotten Tomatoes following backlash after admitting she did not watch it. Earl, who goes by Jessie Gender on her YouTube Channel , announced her decision on X Dec. 31, writing that she has \"personally pulled\" the review from the review-aggregation website. \"While I stand by my point (& still view it as legitimate, given my belief that a binary rating is not analysis but a guide to consumer engagement, and [Harry Potter's] context is part of that), I took it down out of respect for RT,\" Earl wrote. In the now-removed review, Earl said she refused to watch the reboot over \"Harry Potter\" author JK Rowling 's involvement as an executive producer. Many fans of the franchise have decided to boycott the series due to Rowling's longstanding views on transgender rights, including her belief that sex is a matter of biology and that transgender rights conflict with women's rights. USA TODAY reached out to Rotten Tomatoes for comment. The content creator shared her review of the series on her channel Dec. 25 , where she shared that she didn't watch the series. The video delves into the Rowling controversy, how the entertainment industry has responded to it and how the show's presence in pop culture has impacted the queer community. As a Tomato-meter approved critic, Earl submitted a \"Rotten\" rating over the series, which dropped on Dec. 25. The show has a 77% score on Rotten Tomatoes as of Dec. 31. The review prompted criticism over Rotten Tomatoes' meter score. Matt Jarbo, YouTuber and host of the \" Hollywood After Dark \" podcast, called for the site to remove Earl's review of \"Harry Potter\" and to \"revoke her credentials as an approved Tomatometer critic.\" He condemned Earl for giving the show a negative rating despite admitting she had no intention to watch it and accused Rotten Tomatoes of failing to enforce its own standards. \"She's perfectly entitled to dislike J.K. Rowling and advocate for"
+    },
+    {
+     "name": "Dark Horizons",
+     "url": "https://www.darkhorizons.com/harry-potter-series-critic-withdraws-review/",
+     "title": "\"Harry Potter\" Series Critic Withdraws Review",
+     "published": "2027-01-01T01:59+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Following a wave of criticism, YouTuber and critic Jessie Earl (aka Jessie Gender) has removed her negative review of HBO’s new “Harry Potter” series from Rotten Tomatoes. The reason for the criticism? She reportedly admitted she had not watched the show despite writing the review. The Tomato-meter-approved critic says in a statement on X : “I have personally pulled down my review from RT. While I stand by my point (& still view it as legitimate, given my belief that a binary rating is not analysis but a guide to consumer engagement, and HP’s context is part of that), I took it down out of respect for RT.” Earl submitted a ‘rotten’ rating for the new series about the boy wizard, calling for a boycott of the franchise due to author J.K. Rowling’s political activism. According to Variety , a screenshot of the now-deleted review states up front she didn’t watch the show. That it was added and counted at Rotten Tomatoes is where the issue lies, as critics agree to not add a review for a movie, TV season, or TV episode they have not seen. The show itself has drawn major eyeballs but also has become a lightning rod for controversy over Rowling’s views, even as most of the reviews for the series on its own merits have been quite good."
+    },
+    {
+     "name": "A.V. Club",
+     "url": "https://www.avclub.com/harry-potter-rotten-tomatoes-review-pulled-jessie-earl",
+     "title": "\"Integrity of Rotten Tomatoes\" protected after critic pulls Harry Potter review",
+     "published": "2027-01-01T03:02+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Tonight, in People Being Normal About It News: YouTuber and critic Jessie Earl, also known as Jessie Gender, announced on Thursday that she was removing her review of HBO’s new Harry Potter show from review aggregator Rotten Tomatoes. Per THR , the review had become a viral flashpoint in the week since the show’s Christmas Day debut, on account of Earl (a transgender critic and creator) straight-up admitting, as part of the text of the video, that she had not watched the new series ahead of penning the officially negative review. (Which was, instead, a conversation of the context surrounding the show, author J.K. Rowling’s attitudes toward trans people and the way it colors everything she touches and profits from, and how the whole thing has turned into an inescapable cultural firestorm.) This led, in turn to a whole bunch of people getting so mad that they unironically used the phrase “the integrity of Rotten Tomatoes” in polite society, which is, admittedly, probably the point where you have to admit that you’ve set a certain portion of the population’s brains to “deep fry.” As such, Earl (an official RT critic) announced on social media on Thursday that she was pulling the review from the grand and powerful Tomatometer, writing, “I have personally pulled down my review from RT. While I stand by my point (& still view it as legitimate, given my belief that a binary rating is not analysis but a guide to consumer engagement, and HP’s context is part of that), I took it down out of respect for RT.” (Also, to our minds, a fairly neuron-killing phrase, but we understand not wanting to tick the Great Tomato off.) Because, admittedly, the Versant and Skydance-owned review aggregator has been pretty clear that it doesn’t believe reviews of the cultural context around a work, sans engagement with the actual media, should count for its numbers, and says so in its policies. (“Do not add a review for a movie, TV season, or TV episode you have not seen,” it states under its “m"
+    },
+    {
+     "name": "Periskopi",
+     "url": "https://periskopi.com/en/2027/1/jessie-earl-removes-harry-potter-review-from-rotten-tomatoes-after-backlash",
+     "title": "Jessie Earl Removes ‘Harry Potter’ Review From Rotten Tomatoes After Backlash",
+     "published": "2027-01-01T00:02+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Jessie Earl removed her negative review of HBO’s new “Harry Potter” series after social media users criticized her for saying she had not watched it. YouTuber and critic Jessie Earl, known as Jessie Gender on X and YouTube, removed her negative review of HBO’s new “Harry Potter” series from Rotten Tomatoes after social media users criticized her for acknowledging she had not watched it. Variety reported the removal and said it had reached out to Rotten Tomatoes and HBO for comment, reports Periskopi . Earl was a Tomato-meter-approved critic and had submitted a “Rotten” rating for the series. She had also posted a video calling for a boycott of the franchise because of author J.K. Rowling’s anti-trans positions. In the video, Earl addressed viewers who might wonder how a trans person would review the series, then discussed Rowling’s history of anti-trans statements. Earl said in the video, “I actually didn’t watch it. I don’t recommend it. It kind of looks pointless – a faint echo of something we used to love.” Matt Jarbo, host of the “Hollywood After Dark” podcast, was among those criticizing her. He called on Rotten Tomatoes to remove Earl’s review and revoke her credentials as an approved Tomatometer critic. Jarbo said she had given the series a negative review despite openly admitting she had not watched it and had no intention of doing so. In a post on X, Earl said she stood by her point and still considered it legitimate. She wrote, “I have personally pulled down my review from RT. While I stand by my point (& still view it as legitimate, given my belief that a binary rating is not analysis but a guide to consumer engagement, and HP’s context is part of that), I took it down out of respect for RT.” Earl’s explanation was that she viewed a binary rating as a guide to consumer engagement, rather than analysis, and that the context around “HP” was part of that judgment. A screenshot of the now-deleted review showed a summary that read: “Should not be watched, not "
+    },
+    {
+     "name": "PinkNews",
+     "url": "https://www.thepinknews.com/2027/01/01/jessie-gender-harry-potter-review-rotten-tomatoes-removed/",
+     "title": "Trans critic pulls Harry Potter review after admitting she hadn’t watched it: ‘That’s the point’",
+     "published": "2027-01-01T01:36+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "Jessie Gender’s video about the Harry Potter series isn’t quite what the title says (YouTube/Jessie Gender) A trans critic has taken down her review of HBO’s Harry Potter series from Rotten Tomatoes after telling everyone she hadn’t watched it. Jessie Earl, better known online as Jessie Gender, rated the show “Rotten”. Her summary said it “should not be watched” and blamed it for “real-life harm”. She then added: “I didn’t watch the show, that’s the point haha :).” She’d also made a YouTube video called A Trans Woman Reviews HBO’s Harry Potter & The Philosopher’s Stone. It isn’t really a review. It’s about JK Rowling’s views on trans people , and why Earl thinks you should give the show a miss. “I actually didn’t watch it. I don’t recommend it,” she says in it. Rotten Tomatoes has a rule about this. Its code of conduct tells critics not to review anything “you have not seen”, Variety reports . Matt Jarbo, who hosts the podcast Hollywood After Dark, was among those who said the site should stop counting her as an approved critic. He complained that she’d left him having to “defend the integrity of Rotten Tomatoes”. On Thursday (31 December), Earl said she’d removed it herself. She hasn’t changed her mind, though. Earl sees a fresh or rotten rating as advice on whether something deserves your time and money, and she thinks Rowling is part of that. Earl says she’s since had some of the most anti-trans abuse she’s ever received. “Many care more about a Rotten Tomatoes score than trans people’s lives, and it shows,” she wrote. It’s not the first row over the show’s ratings. Its audience score jumped from 48 per cent to 82 per cent after its first weekend, which led to suspicions that people had been leaving bad reviews to make a point."
     }
    ],
-   "embeds": []
+   "embeds": [
+    {
+     "platform": "יוטיוב",
+     "url": "https://www.youtube.com/embed/L6zz0IRX7IM",
+     "text": ""
+    },
+    {
+     "platform": "יוטיוב",
+     "url": "https://www.youtube.com/embed/vOD8SLBew9Y",
+     "text": ""
+    }
+   ],
+   "updated": "2027-01-01T03:11+00:00"
   },
   {
    "cluster": "nick-frost-podcast",
@@ -6474,20 +6253,15 @@
    },
    "why": "סקירה של השינויים והאירועים הצפויים בעולם הארי פוטר במהלך שנת 2027.",
    "spoiler": false,
-   "draft": {},
-   "_material": {
+   "draft": {
     "cluster": "2027-hp-changes",
-    "level": "ידיעה",
-    "sources": [
-     {
-      "source": "SlashFilm",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SdmhhZlNPZ0hsSnVRZVpqSlE4Zzk4M3EzbGtvS1hxZFhta1hTNFhtSEROUzdZWFdtWDFVcmI3MXRjTWM5T3pDcDV0cHBJcEJacm44X1F6YnBNSnlxUGJQTHVrNlJMZ01RUEFvNldqQWo5STJnaWpsZ093?oc=5",
-      "title": "Big Changes Are Coming To Harry Potter In 2027",
-      "text": "",
-      "embeds": []
-     }
-    ]
+    "title": "שינויים גדולים צפויים בעולם הארי פוטר בשנת 2027",
+    "sum": "אתר SlashFilm דיווח כי שינויים משמעותיים יגיעו לזיכיון הארי פוטר בשנת 2027. הידיעה חשובה למעריצים שעוקבים אחר ההתפתחויות והחידושים בסדרה. הפרטים מבוססים על דיווח שפורסם באתר SlashFilm.",
+    "ticker": "דיווח חדש חושף ששינויים גדולים בדרך לעולם הארי פוטר בשנת 2027",
+    "primary": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1SdmhhZlNPZ0hsSnVRZVpqSlE4Zzk4M3EzbGtvS1hxZFhta1hTNFhtSEROUzdZWFdtWDFVcmI3MXRjTWM5T3pDcDV0cHBJcEJacm44X1F6YnBNSnlxUGJQTHVrNlJMZ01RUEFvNldqQWo5STJnaWpsZ093?oc=5",
+    "check": "לאמת מהם בדיוק השינויים הצפויים לדעת אתר SlashFilm לשנת 2027."
    },
+   "_material": null,
    "sources": [
     {
      "name": "SlashFilm",
@@ -6538,129 +6312,297 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "hagrid-eating-flub",
+   "found": "2027-01-01T03:11+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "אנטרטיינמנט ויקלי מדווחים על טעות אכילה לכאורה של האגריד ששמנו לב אליה ברשת.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "hagrid-eating-flub",
+    "title": "מעריצים ברשתות מתלוננים על פספוס בסצנת אכילה של האגריד בסדרה",
+    "sum": "מעריצי הארי פוטר מציפים את הרשתות החברתיות בתלונות על קטע שבו נראה האגריד \"מזייף אכילה\" בעיבוד החדש של HBO, לפי דיווח ב-Entertainment Weekly. צופי הסדרה בוחנים כל פריים בעין ביקורתית, ותקלה טכנית מסוג זה מעוררת מיד דיונים ערים בקרב הקהילה. בשלב זה לא נמסרו פרטים נוספים על מהות הפספוס או תגובה רשמית מצד צוות ההפקה.",
+    "ticker": "מעריצים ברשתות החברתיות זיהו פספוס באכילה מזויפת של האגריד בסדרה החדשה של HBO",
+    "primary": "",
+    "check": "לאתר את הפוסטים והסרטונים המקוריים שבהם המעריצים הצביעו על הפספוס של האגריד"
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Entertainment Weekly",
+     "url": "https://ew.com/harry-potter-fans-call-out-hagrid-fake-eating-flub-hbo-reboot-12435307",
+     "title": "‘Harry Potter’ fans took to social media to call out Hagrid’s fake eating flub in TV reboot",
+     "published": "2026-12-31T23:58+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": ""
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "hidden-details-ep1-2",
+   "found": "2027-01-01T03:11+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "סקרין רנט מציגים פרטים נסתרים בפרקים 1 ו-2 המכינים את הקרקע לעונות הבאות.",
+   "spoiler": true,
+   "draft": {
+    "cluster": "hidden-details-ep1-2",
+    "title": "הסדרה של HBO כבר שותלת רמזים מוקדמים שמכינים את העונות הבאות",
+    "sum": "שני הפרקים הראשונים של \"הארי פוטר ואבן החכמים\" ב-HBO כוללים פרטים נסתרים המכינים את הקרקע לעלילות עתידיות בעולם הקוסמים, לפי דיווח ב-ScreenRant. השואוראנרית פרנצ'סקה גרדינר נהנית מיתרון מובהק לעומת העיבודים הקודמים, שכן סדרת הספרים כולה כבר שלמה וידועה מראש, מה שמאפשר לבנות המשכיות עלילתית הדוקה ומחושבת. כך למשל, הפרק הראשון נפתח במתקפה של הלורד וולדמורט במכתש גודריק, ובדרכו לשם הוא פוגש ילד מחופש שמחמיא למראהו ורק אז נבהל. רמזים אלה מאפשרים לצופים לחבר קצוות עלילה שכבר בעונות הבאות יקבלו משמעות עמוקה בהרבה.",
+    "ticker": "הפרקים הראשונים בסדרת הארי פוטר כוללים פרטים נסתרים המכינים עונות עתידיות",
+    "primary": "",
+    "check": "לאמת את קיומה המדויק של סצנת הילד המחופש במכתש גודריק בצפייה בפרק הראשון"
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "ScreenRant",
+     "url": "https://screenrant.com/hbo-harry-potter-episodes-1-2-hidden-details-setup-later-seasons/",
+     "title": "12 Hidden Details in Harry Potter Episodes 1 & 2 That Already Set Up Future Seasons",
+     "published": "2026-12-31T23:30+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "HBO's Harry Potter TV show has a significant benefit over the movies and even the books themselves. The story has been concluded for decades, which means showrunner Francesca Gardiner is working with the complete picture. Said and done, this should allow the new Harry Potter series to have a more cohesive continuity than its predecessors. Add in that longer TV format, and there is plenty of room for this version of the Wizarding World to pay close attention to the details and link key features across all seven installments. After watching the first two episodes of Harry Potter and the Philosopher's Stone , it's clear HBO isn't wasting all that potential. Several hidden details connect directly to features of the Wizarding World and its wider story that wouldn't otherwise be revealed for years. As future seasons of Harry Potter roll out, it should be easy to look back and connect the dots within a seamlessly cohesive adventure. The first episode of HBO's Harry Potter begins with Lord Voldemort's attack on the Potters at Godric's Hollow. Before arriving at the house, the Dark Lord is approached by a young trick-or-treater who at first compliments his costume, then catches a glimpse of his face and runs off in terror. This is a brand-new scene in Harry Potter and the Philosopher's Stone , but not in the Harry Potter series as a whole. In the Deathly Hallows book, Harry witnesses all of this through Voldemort's own mind, just as he is sure to do in the final season of Harry Potter . He saw the small boy’s smile falter as he ran near enough to see beneath the hood of the cloak, saw the fear cloud his painted face: Then the child turned and ran away. ... Beneath the robe he fingered the handle of his wand. ... One simple movement and the child would never reach his mother . . . but unnecessary, quite unnecessary. . . . Among the significant features of Godric's Hollow at the start of Harry Potter season 1 is the war memorial in the town square. It looks perfectly ordinary"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "filming-locations-bradford",
+   "found": "2027-01-01T03:11+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "חשיפת אתרי צילום נוספים של הסדרה באזור ברדפורד וסקִּיפְּטוֹן.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "filming-locations-bradford",
+    "title": "הפקת הארי פוטר צילמה סצנות בסקיפטון לקראת המשך העונה הראשונה",
+    "sum": "צוותי הצילום של סדרת \"הארי פוטר\" של HBO פעלו בעיירה סקיפטון ובאזור מלהאם לצורך צילומי סצנות לעונה הראשונה, לפי דיווח ב-Telegraph and Argus. הצילומים התקיימו באוקטובר 2025 ברחוב וסטמורלנד, אזור סמוך לאתרים שבהם צולמו בעבר סרטי הקולנוע של המותג. העונה הראשונה של העיבוד החדש מונה שמונה פרקים ומשודרת מדי יום ראשון, כאשר המעריצים עוקבים באדיקות כדי לזהות את הלוקיישנים החדשים שיופיעו על המסך.",
+    "ticker": "הפקת הארי פוטר של HBO צילמה סצנות באזור סקיפטון, לפי דיווח ב-Telegraph and Argus",
+    "primary": "",
+    "check": "לאמת את לוח שידורי ששת הפרקים הנותרים ואת פרטי הלוקיישנים המדויקים מול ההפקה"
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Telegraph and Argus",
+     "url": "https://www.thetelegraphandargus.co.uk/news/26855227.hit-harry-potter-tv-series-filmed-scenes-skipton-hbo/",
+     "title": "Harry Potter HBO series filmed near the Bradford district - here's where",
+     "published": "2026-12-30T15:50+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Fans of the new Harry Potter television series will be watching with interest to see scenes filmed near the Bradford district. Just two episodes of HBO's Harry Potter and the Philosopher's Stone have been released so far. The remaining six of the eight-episode first series will be aired weekly on Sundays on HBO Max, with the next on Sunday, January 3. And so far, viewers have not caught a glimpse of familiar Skipton scenes in what is turning out to be a great success for HBO, best known for The Sopranos, Game of Thrones and Succession. Film crews spent a few days in Skipton in October 2025, filming in and around Westmoreland Street, before moving on to Malham, where scenes from Harry Potter and the Deathly Hallows were filmed in 2009. Drone shots of Harry Potter filming in Westmoreland Street, Skipton, in October 2025 (Image: James Lee Ekland) Parking in a section of Coach Street car park was suspended to the public while filming was taking place for production vehicles. At the time, the filming was welcomed by North Yorkshire Council's head of tourism. Tony Watson said: “We are delighted that our county continues to inspire the film and TV industry, and that the HBO series of Harry Potter is using some of our great locations as its backdrop.” Just two episodes in, the television series, featuring John Lithgow, Nick Frost and Dominic McLaughlin as Harry Potter, has reached 46.8 million global viewers, says HBO owner Skydance. The show, which HBO says will run to seven series, was the UK's eighth most-watched programme on Christmas Day, with 2.7m streams, making it the first stream-only show in the festive top 10, led by The King's Speech with 5.1m viewers. The new show is based on Harry Potter and the Philosopher's Stone, the first of JK Rowling's seven hugely successful novels. Its success may well encourage more visitors to Craven."
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "bar-threats-incident",
+   "found": "2027-01-01T03:11+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "כתבה נוספת המנתחת את תקרית הבר במנהטן וההקשרים התרבותיים סביבה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "bar-threats-incident",
+    "title": "בר גייז בניו יורק התנצל לאחר שהקרין את סדרת הארי פוטר של HBO",
+    "sum": "בר הגייז \"פיניקס\" (Phoenix) השוכן באיסט וילג' במנהטן התנצל בפני לקוחותיו לאחר שהקרין את סדרת \"הארי פוטר\" החדשה של HBO במהלך שעות ה\"הפי אוור\", לפי דיווחים ב-The Hollywood Reporter וב-The Free Press. ההקרנה עוררה תרעומת בקרב חלק מהנוכחים על רקע עמדותיה של מחברת הספרים ג'יי קיי רולינג בנושאי הקהילה הטרנסג'נדרית. התקרית משקפת את הרגישות החברתית שעדיין מלווה את המותג ואת העיבוד הטלוויזיוני החדש במוקדים שונים בקהילה הגאה.",
+    "ticker": "בר גייז במנהטן התנצל לאחר שהקרין את סדרת הארי פוטר החדשה, לפי דיווחים בארה\"ב",
+    "primary": "",
+    "check": "לוודא את נוסח ההתנצלות הרשמי של הבר ואת פרטי האירוע מול הודעות המקום"
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "The Free Press",
+     "url": "https://www.thefp.com/p/harry-potter-gay-bar-phoenix-new-york",
+     "title": "Harry Potter and the Ordeal at the Phoenix",
+     "published": "2026-12-31T23:51+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "A few months ago, I walked into a bar in Manhattan’s East Village and found myself staring into the dead fabric eyes of a grown man dressed like a fox. My friends and I had not realized it was furry night at Phoenix, and I was wearing a polo. The menu for the night included a lot of specialty cocktails named after the sort of furry-based sex acts that were presumably taking place in the dark room a few steps away. None of us were prudes, but none of us were furries either, so we didn’t stay long. Also, it smelled bad, but then again, it always does. Phoenix is kinky, raucous, and kind of gross, and the clientele is overwhelmingly male. It’s not, in other words, like Last Ditch, the Covid-conscious lesbian bar in Massachusetts that was infamously canceled by an online mob for easing its masking policy in 2026—that is, the kind of place that would attract absurd Woke 1.0–style accusations and immediately cave. Gay bars, as opposed to lesbian or “queer” bars, typically avoid these sorts of petty, puritanical controversies, because they’re full of drunk and horny men. Or at least that’s what I’d have told you a week ago. But then, on Sunday night, a bartender at Phoenix—upon the request of a patron—put on HBO’s new Harry Potter series. And all hell broke loose. Not in the bar itself, though. Apart from the patron who wanted to watch Harry Potter , it was “otherwise empty,” as Phoenix later explained online. But the bartender made the critical mistake of posting a picture of the bar’s TV on his Instagram story. “Watching the new Harry Potter @phoenixbarnyc !” he wrote on his personal account. “Last Sunday funday of the year! Come make it count.”"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "unherd-review-rowling",
+   "found": "2027-01-01T03:11+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ניתוח ב-UnHerd על האופן שבו הסדרה מחזירה את הקסם של הספרים והתפיסה של רולינג.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "unherd-review-rowling",
+    "title": "סדרת הארי פוטר של HBO מחזירה את הקסם לשנות התשעים",
+    "sum": "סדרת הארי פוטר החדשה של HBO מעוצבת באופן מודע כיצירה תקופתית המתרחשת בשנות התשעים, כך עולה מביקורת שפורסמה באתר UnHerd. לפי המאמר, העיבוד הטלוויזיוני משמר חלק ניכר מהקסם של הספרים המקוריים של ג'יי. קיי. רולינג ונשען על מסורות עתיקות לצד חידושים שהפכו לחלק בלתי נפרד מעולם הקוסמים. הכותב מציין כי אלמנטים כמו ינשופי דואר נתפסים כיום כמובנים מאליהם, אף שהיו פיתוח מקורי של רולינג.",
+    "ticker": "סדרת הארי פוטר החדשה של HBO מתרחשת בשנות התשעים, לפי סקירה באתר UnHerd",
+    "primary": "https://unherd.com/2027/01/harry-potter-has-re-enchanted-britain/",
+    "check": "לוודא שהטקסט אכן מתייחס לסדרה כהפקה שמתרחשת במודע בשנות התשעים ולא מדובר רק בפרשנות של המבקר."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "UnHerd",
+     "url": "https://unherd.com/2027/01/harry-potter-has-re-enchanted-britain/",
+     "title": "Harry Potter has re-enchanted Britain Rowling perceives what modernity has lost",
+     "published": "2027-01-01T00:05+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "The new “Harry Potter” adaptation retains much of what is charming about the books. (Harry Potter/HBO) HBO’s new Harry Potter series is self-consciously a Nineties period piece. But immersing myself again in J. K. Rowling’s world, I was reminded of how timeless it is. Her stories draw on ancient traditions and play with familiar archetypes. Even her innovations feel as though they’ve been with us forever. Ask me to describe a witch or wizard, for example, and I should say to you the following. They wear crooked black hats. They fly on broomsticks. They do magic by waving wands and uttering incantations, or else by cooking up potions in a cauldron. They cackle. They might have a cat, even a “familiar”, or they might be able to disguise themselves as one. And, oh yes, they might have an owl too, for the purpose of sending letters. So ingrained are these courier-owls in the imagination that one seldom thinks of them as something that J. K. Rowling invented, any more than she invented wands and broomsticks and cauldrons. But she did. Owls had long possessed magical associations. In the Fasti of Ovid and the Golden Ass of Apuleius we read of witches transforming themselves into owls and flying off into the night. And owls are objects of superstition, whether as symbols of the goddess Minerva or signs of bad fortune. One of the omens in Julius Caesar is that “the bird of night did sit/ Even at noon-day upon the market-place/ Hooting and shrieking”. Owls flying around in daylight, crashing into his window at work and slipping letters down the chimney, sounds a similarly ominous note for Vernon Dursley in the first episode of the new TV series. The birds also figure prominently in the mythology of our island. In the Mabinogion , the magician Gwydion turns Blodeuwedd into an owl, as punishment for betraying her husband. Rowling’s brilliance was in picking up these ideas about owls and magic from disparate sources, combining them with homing pigeons, and thereby making a genu"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "mindy-kaling-instagram",
+   "found": "2027-01-01T03:11+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "מינדי קיילינג הסירה תמונה משפחתית צופה בסדרה בעקבות תגובות קשות ברשת.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "mindy-kaling-instagram",
+    "title": "מינדי קלינג מחקה תמונה שבה צפתה בהארי פוטר",
+    "sum": "השחקנית מינדי קלינג הסירה מחשבון האינסטגרם שלה תמונה שבה נראתה משפחתה צופה בסדרה החדשה של הארי פוטר מבית HBO, לפי דיווח באתר dukagjini.com. התמונה פורסמה במסגרת חגיגות חג המולד וגררה תגובות ביקורתיות מצד גולשים, שהזכירו בין היתר את תמיכתה בעבר בקהילה הטרנסית. אף שהתמונה נמחקה מאינסטגרם, התמונה והתגובות הכועסות נותרו זמינות בעמוד הפייסבוק שלה.",
+    "ticker": "לפי דיווח, מינדי קלינג מחקה מאינסטגרם תמונה של משפחתה צופה בהארי פוטר של HBO",
+    "primary": "",
+    "check": "לאמת האם התמונה אכן הוסרה מאינסטגרם והאם הפוסט בפייסבוק עדיין קיים."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "dukagjini.com",
+     "url": "https://www.dukagjini.com/en/2026/12/mindy-kalings-christmas-harry-potter-photo-draws-backlash/",
+     "title": "Mindy Kaling's Christmas Harry Potter photo draws backlash",
+     "published": "2026-12-31T16:15+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Mindy Kaling appeared to delete an Instagram photo of her family watching HBO’s Harry Potter series after commenters criticized the Christmas image. Fox News Digital reported that Mindy Kaling appeared to remove a Christmas photo of her family watching HBO’s Harry Potter series from Instagram after it prompted critical comments. The image was still available on her Facebook account, where the post also featured angry comments, reports Dukagjini . On Friday, Kaling posted several photos of herself and her family celebrating the holiday across social media. One showed the fantasy series playing on a large television. The image drew backlash in the comments, and Kaling later appeared to delete it from her Instagram post. One commenter referred to Kaling’s past decision to have Laverne Cox on her show, writing: “Remember when you had Laverne Cox on your show and it was a beautiful moment of solidarity and support for all women to love themselves and each other more? Remember that?” Another post shared an image that read, “Trans lives are more important than Harry Potter.” The report said this was not the first time Kaling had faced backlash for indirectly supporting Harry Potter or its author, J.K. Rowling. In 2022, Kaling liked a post from Rowling after the author responded to a social media user who asked, “How do you sleep at night knowing you've lost a whole audience from buying your books?” Rowling wrote: “I read my most recent royalty cheques and find the pain goes away pretty quickly.” For years, Rowling has faced criticism from transgender activists for defending women-only spaces and criticizing transgender ideology, the report said. It also said it had reached out to representatives for Kaling and Rowling for comment. HBO’s Harry Potter and the Philosopher’s Stone attracted 46.8 million viewers worldwide across HBO and HBO Max in its first three days, setting the network’s premiere record, according to the report. Entertainment and media commentator Christian "
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "noah-schnapp-promo",
+   "found": "2027-01-01T03:11+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "נח שנאפ מופיע בקידום של HBO ומבקש תפקיד, מה שמעורר תגובות ברשת.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "noah-schnapp-promo",
+    "title": "נח שנאפ ביקר בסט של הארי פוטר ומבקש תפקיד מ-HBO",
+    "sum": "השחקן נח שנאפ הופיע בסרטון קידום חדש של HBO שבו סייר בסט הצילומים של סדרת הארי פוטר, כך פורסם ב-30 בדצמבר באתר AOL.com. במהלך הביקור לבש שנאפ סווטשרט קווידיץ' של בית גריפינדור ופנה ישירות לרשת בהצעה לבחון אותו לתפקיד בסדרה החדשה. השתתפותו של שנאפ בסרטון עוררה ביקורת חריפה מצד גולשים ברשתות החברתיות.",
+    "ticker": "נח שנאפ ביקר בסט סדרת הארי פוטר וביקש מ-HBO אודישן, כך לפי AOL.com",
+    "primary": "https://www.aol.com/articles/noah-schnapp-asks-hbo-job-191540000.html",
+    "check": "לוודא את פרטי הסרטון שפורסם ב-HBO ואת הציטוט המדויק של שנאפ מתוך הפרומו."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "AOL.com",
+     "url": "https://www.aol.com/articles/noah-schnapp-asks-hbo-job-191540000.html",
+     "title": "Noah Schnapp asks HBO for a job after Harry Potter collaboration as he's blasted by fans",
+     "published": "2026-12-31T20:37+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "סינדיקציה",
+     "excerpt": "Actor Noah Schnapp was dragged online after promoting the new Harry Potter series. On December 30, Schnapp , 22, appeared in a new HBO promo highlighting the latest adaptation of the Harry Potter series. In the promo, the former Stranger Things actor visited the Harry Potter set and wore a Quidditch sweatshirt for Gryffindor, one of the four houses at Hogwarts School of Witchcraft and Wizardry. While visiting the set, Schnapp appeared to be asking HBO for a gig and to appear on their new drama. About a year ago, on December 31, 2025, Stranger Things officially ended with the fifth season, with the series finale streaming on Netflix and hitting limited theaters. It comes as Harry Potter fans fuming over 'offensive' goblin portrayal in new HBO series . • Ginny Weasley actress will be recast in HBO Harry Potter series' second season • Warwick Davis defends Harry Potter return as fans argue other actors should have been given chance During the set tour, Schnapp said, “I’m obsessed with Harry Potter. \"So getting to see the new Hogwarts in person was such an honor. \"And HBO, if you ever need me to audition for a role, hit me up!\" he finished. Viewers took to social media to slam Schnapp's collaboration, sharing their disappointment that the LGBTQ+ actor was supporting HBO's Harry Potter series due to creator J.K. Rowling's controversial history of comments about transgender people. One person said, \"Noah Schnapp visited the set of it despite claiming to support trans rights! BLOCK MEEE!\" Another person added, \"Cannot unsee Noah Schnapp as somebody who is boycotting Harry Potter due to J.K. Rowling’s transphobia.\" A third wrote, \"What the h--- is the matter with you, Noah Schnapp? Can't you read the room?\" Despite the criticism, Schnapp did have one supporter who shared, \"I need this Stranger Things/Harry Potter crossover!\" The Hubie Halloween actor isn't the only person who has received heavy backlash. On December 31, Phoenix Bar, a popular LGBTQ+ venue in Manhattan's Eas"
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "ethical-consumption-essay",
+   "found": "2027-01-01T03:11+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "מאמר דעה ב-Fangirlish על הדילמה המוסרית בצפייה בסדרה לאור דעותיה של רולינג.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "ethical-consumption-essay",
+    "title": "מאמר ב-Fangirlish תוקף את הצפייה בסדרה של HBO",
+    "sum": "סדרת הארי פוטר החדשה של HBO עלתה לשידור בחג המולד כתוכן חגיגי לכל המשפחה, אך המהלך מעורר דיון נוקב בקרב מעריצים, לפי מאמר דעה שפורסם באתר Fangirlish. המאמר טוען כי הצופים מתחלקים לתומכים ברולינג, מחרימים ואלו שמנסים להצדיק צפייה מתוך נוסטלגיה או סקרנות. לפי הכותב, בלתי אפשרי לבצע הפרדה בין היצירה לבין המחברת ועמדותיה.",
+    "ticker": "מאמר באתר Fangirlish מנתח את הדילמה המוסרית סביב הצפייה בסדרת הארי פוטר החדשה",
+    "primary": "https://fangirlish.com/2026/12/30/no-ethical-consumption-hbo-harry-potter/",
+    "check": "לוודא שמדובר במאמר דעה של האתר Fangirlish ולא בדיווח חדשותי רשמי."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Fangirlish",
+     "url": "https://fangirlish.com/2026/12/30/no-ethical-consumption-hbo-harry-potter/",
+     "title": "There Is No 'Ethical Consumption' at Hogwarts Anymore: Why We Need to Be Honest About Watching HBO’s 'Harry Potter'",
+     "published": "2026-12-30T17:37+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "Home » There Is No ‘Ethical Consumption’ at Hogwarts Anymore: Why We Need to Be Honest About Watching HBO’s ‘Harry Potter’ It has been more than a little surreal to watch HBO’s new Harry Potter series drop episodes on Christmas Day and try to brand itself as cozy, family-friendly holiday programming. Not just because, nostalgia-tinged glasses off, it’s easy to recognize the issues with the writing. No, the biggest problem is, of course, the kind of person its author, J.K. Rowling, has proven to be over the last few years. The reaction to the new series can probably be divided into three distinct camps: the people who either agree with Rowling or don’t care about her views; the people who are boycotting; and the people who are trying to rationalize consuming the content. I have no interest in engaging with the first crowd, and I think the second group doesn’t need me to point out the obvious. But I do have things to say to that third group. If you’re trying to tell yourself it’s just curiosity, nostalgia, or “hate-watching”—or that watching is, in the grand scheme of things, harmless because you’re “separating the art from the artist”—the truth is this: you cannot separate the art from the artist when the artist is alive, cashing the checks, and using that money to harm trans people. It’s as simple as that. And if you’re going to watch the show anyway, you need to be honest about what doing so actually means. The idea of separating art from the artist can be traced back to 20th-century literary and art theory. Authors like T.S. Eliot argued that a work of art is autonomous and that texts should be analyzed by what they are, not what the author intended them to be. Later, Roland Barthes wrote in a 1967 essay titled “The Death of the Author” ( La mort de l’auteur ) that a text’s meaning comes from the reader’s interpretation, not the author’s biography or intentions. It all sounds fine and good when it comes to authors who are no longer alive and benefiting from the wo"
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "‘Harry Potter’ has large HBO premiere",
-   "source": "Antelope Valley Press",
-   "why": "נתוני הצפייה כבר פורסמו וטופלו."
-  },
-  {
-   "title": "‘Harry Potter’ viewers call out major ‘issue’ in debut episode of HBO show",
-   "source": "Page Six",
-   "why": "כבר מופיע ברשימת הסיפורים הממתינים בדסק."
-  },
-  {
-   "title": "When is the next episode of Harry Potter? Full release schedule, cast, how to watch",
-   "source": "The Scotsman",
-   "why": "סיכום מידע שכבר ידוע ופורסם."
-  },
-  {
-   "title": "Harry Potter series: viewers question Draco Malfoy's makeover and the young cast's ages",
-   "source": "Around Prague",
-   "why": "ביקורת על מראה דראקו שכבר טופלה."
-  },
-  {
-   "title": "Harry Potter and the Cursed Production: Set bullying, reshoots and two actors who’ve already quit",
-   "source": "The Tab",
-   "why": "דיווחים על בעיות מאחורי הקלעים שכבר דווחו."
-  },
-  {
-   "title": "Who Plays Ginny Weasley in HBO’s Harry Potter? Both Actors",
-   "source": "Digital Boom",
-   "why": "החלפת שחקנית ג'יני כבר דווחה בהרחבה."
-  },
-  {
-   "title": "Harry Potter TV season 2: no release date yet, and Billy Barratt plays Tom Riddle",
-   "source": "Nacionale",
-   "why": "כבר טופל ברשימות קודמות."
-  },
-  {
-   "title": "Harry Potter Season 2 Recasts Ginny Weasley and Gilderoy Lockhart",
-   "source": "dukagjini.com",
-   "why": "ליהוקי עונה 2 כבר פורסמו."
-  },
-  {
-   "title": "Paapa Essiedu belongs at Hogwarts. Now HBO’s writing has to do right by his Snape.",
-   "source": "The Fulcrum",
-   "why": "טור דעה על סנייפ שכבר דווח."
-  },
-  {
-   "title": "Jason Isaacs gave new Lucius Malfoy actor Johnny Flynn ‘approval’ to play Harry Potter character",
-   "source": "Entertainment Weekly",
-   "why": "פרט ששייך לעונה 2 שכבר דווח."
-  },
-  {
-   "title": "Harry Potter TV series Season 2: Who is Bonnie Hill, and why did she replace Gracie Cochrane as Ginny Weas",
-   "source": "The Economic Times",
-   "why": "כבר דווח."
-  },
-  {
-   "title": "WW_Direct shares what it calls a new trailer for HBO's Harry Potter series",
-   "source": "Digg",
-   "why": "דיון על טריילרים ישנים."
-  },
-  {
-   "title": "“Harry Potter By Balenciaga”: HBO Series Mercilessly Mocked Over Odd Details, And One Could Turn Into A Real Problem",
-   "source": "Bored Panda",
-   "why": "בדיחות ורשתות חברתיות שכבר טופלו."
-  },
-  {
-   "title": "J.K. Rowling Speaks Out on the New Harry Potter Series and Defends Controversial Casting",
-   "source": "EarlyGame",
-   "why": "תגובת רולינג על הליהוק כבר דווחה."
-  },
-  {
-   "title": "Katherine Parkinson Cast as Molly Weasley in New 'Harry Potter' Series: Here's What to Know",
-   "source": "AOL.com",
-   "why": "ליהוק מולי ויזלי כבר פורסם."
-  },
-  {
-   "title": "Bonnie Hill takes over as Ginny Weasley in Harry Potter",
-   "source": "KarloBag.eu",
-   "why": "כבר דווח."
-  },
-  {
-   "title": "Harry Potter’s New Professor McGonagall Reveals Why Her Role Is So Different Than Maggie Smith’s",
-   "source": "AOL.com",
-   "why": "דבריה של ג'נט מקטיר כבר פורסמו באתר."
-  },
-  {
-   "title": "‘Harry Potter’: Why Was Ginny Weasley Recast in Season 2?",
-   "source": "AOL.ca",
-   "why": "כבר דווח."
-  },
-  {
-   "title": "All we know about new Ginny Weasley actor as star is recast in Harry Potter season 2",
-   "source": "Irish Star",
-   "why": "כבר דווח."
-  },
-  {
-   "title": "Ginny Weasley actress' statement in full as she's set to be recast in HBO's Harry Potter",
-   "source": "Irish Star",
-   "why": "כבר דווח."
-  },
-  {
-   "title": "BBC Dominates List Of 50 Most-Watched Shows On British TV In 2026 After Bruising Funding Debate",
-   "source": "Deadline",
-   "why": "לא קשור לסדרת HBO או לעולם הארי פוטר בישראל."
-  },
-  {
-   "title": "HBO's Harry Potter season 2 production is well underway, reveals Aunt Petunia actor Bel Powley",
-   "source": "primetimer.com",
-   "why": "מידע שכבר קיים באתר ללא חידוש."
-  },
-  {
-   "title": "Harry Potter Series New Trio Gives Fresh Identity To JK Rowling's Iconic Cast - How Dominic, Arabella, Alastai",
-   "source": "Times Now",
-   "why": "ניתוח משחק שכבר טופל ומופיע באתר."
-  },
-  {
-   "title": "\"Nice to have that kind of approval\": Johnny Flynn opens up about his interaction with Jason Isaacs while playing Lucius Malfoy in HBO's Harry Potter",
-   "source": "primetimer.com",
-   "why": "מידע שכבר מופיע באתר."
-  },
   {
    "title": "Who is this show for? | HBO 'Harry Potter' Show Black Severus Snape Casting",
    "source": "Know Your Meme",
@@ -6840,8 +6782,128 @@
    "title": "“Harry Potter”’s“ ”golden trio reveal which movie actors they’d want to see make a cameo in TV series",
    "source": "AOL.co.uk",
    "why": "ראיון השלישייה על הופעות אורח כבר פורסם וטופל."
+  },
+  {
+   "title": "New Harry Potter TV show shatters records despite mixed reviews: \"Exceeded even our highest expectations\"",
+   "source": "NewsBreak: Local News & Alerts",
+   "why": "נתוני הצפייה והשיאים כבר דווחו בהרחבה באתר וטופלו בדסק."
+  },
+  {
+   "title": "Harry Potter series two release date: what HBO has confirmed, the 2028 estimate and who has been recast",
+   "source": "Around Prague",
+   "why": "הערכות על מועד יציאת עונה 2 כבר פורסמו בעבר."
+  },
+  {
+   "title": "‘Harry Potter’ Episode 3 Release Time: Here’s When The Next Episode Comes Out On HBO Max",
+   "source": "Forbes",
+   "why": "מועד שידור פרק 3 כבר ידוע וטופל."
+  },
+  {
+   "title": "HBO's Harry Potter Show Features A New Hermione & McGonagall Scene That’s Absent From the Movies and Book Series (And It Perfectly Sets Up Hermione's 'Goblet of Fire’ Story)",
+   "source": "The Direct",
+   "why": "התוספות והסצנות החדשות בפרק הראשון כבר דווחו בדסק."
+  },
+  {
+   "title": "All 8 Harry Potter Movies Ranked From Worst To Best",
+   "source": "Geek Vibes Nation",
+   "why": "דירוג סרטי המקור אינו קשור לסדרת ה-HBO החדשה."
+  },
+  {
+   "title": "Taylor Swift's Music Helped Keep 350 Kids Engaged on HBO's Harry Potter Set",
+   "source": "AOL.ca",
+   "why": "הסיפור על השמעת טיילור סוויפט לילדים על הסט כבר מופיע באתר."
+  },
+  {
+   "title": "Harry Potter series' Draco Malfoy actor Lox Pratt teases more vulnerable side to character",
+   "source": "Cinema Express",
+   "why": "הראיון של לוקס פראט על דמותו של דראקו כבר מופיע באתר."
+  },
+  {
+   "title": "Harry Potter JioHotstar opening draws 1.2 crore Indians in three days",
+   "source": "MediaBrief",
+   "why": "נתוני הצפייה בהודו כבר קיימים ברשימת הסיורים והממתינים."
+  },
+  {
+   "title": "‘Harry Potter’ Producer Praises HBO Show’s Anti-Bullying Stance Amid J.K. Rowling Backlash",
+   "source": "Collider",
+   "why": "דברי המפיק על מסרי האנטי-בריונות כבר דווחו בהרחבה."
+  },
+  {
+   "title": "“They Ruined The Girl’s Career”: Ginny Weasley Actress’ Parents Slammed As HBO’s Harry Potter Recasts Her Role",
+   "source": "Bored Panda",
+   "why": "החלפת השחקנית של ג'יני ויזלי כבר טופלה בהרחבה בדסק."
+  },
+  {
+   "title": "Harry Potter’s New Snape Leads One of the Most Overlooked Sci-Fi Series of the Decade",
+   "source": "Collider",
+   "why": "המלצות על סדרות אחרות של השחקנים אינן רלוונטיות ישירות לסדרה."
+  },
+  {
+   "title": "HBO Confirms Harry Potter Is Its Biggest Series Premiere Ever, 46.8 Million Viewers in 3 Days",
+   "source": "IMDb",
+   "why": "נתוני הצפייה של HBO כבר פורסמו וטופלו."
+  },
+  {
+   "title": "3 Best HBO Max Series To Binge-Watch This Weekend (Jan 1–3, 2027)",
+   "source": "ScreenRant",
+   "why": "מדריכי צפייה כלליים לסוף השבוע אינם מהווים חדשה מרכזית."
+  },
+  {
+   "title": "HBO’s Harry Potter Series Cast And Characters Guide",
+   "source": "Film Fugitives",
+   "why": "מדריכי ליהוק כלליים על השחקן הראשי כבר קיימים."
+  },
+  {
+   "title": "Where you know new Ginny Weasley actress from after original star shockingly quits after 2 episodes",
+   "source": "Irish Star",
+   "why": "הפרטים על הצטרפותה של בوني היל במקום גרייסי קוקרן כבר פורסמו."
+  },
+  {
+   "title": "HBO Recasts Ginny Weasley for Harry Potter Season 2 After Gracie Cochrane’s Exit",
+   "source": "SSBCrack",
+   "why": "דיווח נוסף על החלפת השחקנית של ג'יני ויזלי לעונה 2."
+  },
+  {
+   "title": "NYC Gay Bar Says Staff Got Death Threats Over 'Harry Potter' Airing: 'Deeply and Regretfully Sorry'",
+   "source": "Complex",
+   "why": "התנצלות הבר במנהטן על איומי המוות כבר דווחה בהרחבה."
+  },
+  {
+   "title": "‘American Horror Story’ Star Angelica Ross Slams ‘Gays’ Watching Controversial ‘Harry Potter’ Show",
+   "source": "Us Weekly",
+   "why": "הביקורת של אנג'ליקה רוס על צופי הסדרה כבר טופלה בדסק."
+  },
+  {
+   "title": "‘Hyperbole, hysteria and an absence of critical thinking’: J.K. Rowling sparks outrage with reply to trans parody account",
+   "source": "Yahoo",
+   "why": "תגובתה של רולינג לחשבון הפרודיה כבר דווחה וטופלה."
+  },
+  {
+   "title": "Bartender Receives Death Threats for Playing 'Harry Potter' at Bar, Sparking Backlash Linked to J.K. Rowling",
+   "source": "news.sbs.co.kr",
+   "why": "כפילות דיווח על איומי המוות לבר (בתוספת טקסט זר)."
+  },
+  {
+   "title": "Trans Actress Blasts Gay Fans Watching HBO's \"Harry Potter\": \"They Proudly Stand on the Necks and Shoulders of Trans People\"",
+   "source": "玩具人 TOY PEOPLE",
+   "why": "עוד סיכום של הביקורת של אנג'ליקה רוס שכבר דווחה."
+  },
+  {
+   "title": "NYC gay bar gets death threats after showing the new Harry Potter series",
+   "source": "LGBTQ Nation",
+   "why": "עוד סיקור של תקרית הבר במנהטן שכבר טופלה."
+  },
+  {
+   "title": "‘Harry Potter’ Producer Wants ‘Kindness’ Back Amid J.K. Rowling Backlash",
+   "source": "NewsBreak: Local News & Alerts",
+   "why": "דברי המפיק אנדי גרינוולד כבר פורסמו וטופלו."
+  },
+  {
+   "title": "Angelica Ross Challenges Gay ‘Harry Potter’ Fans Watching HBO Reboot",
+   "source": "dukagjini.com",
+   "why": "עוד אזכור לביקורת של אנג'ליקה רוס שכבר נמצאת בטיפול הדסק."
   }
  ],
- "updated": "2026-12-31T22:10+00:00",
+ "updated": "2027-01-01T03:11+00:00",
  "raw": []
 }
