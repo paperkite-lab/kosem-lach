@@ -1,157 +1,6 @@
 {
  "stories": [
   {
-   "cluster": "israel-honors-noya-dan",
-   "found": "2026-12-29T11:40+00:00",
-   "status": "used",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 2
-   },
-   "why": "זווית ישראלית מרגשת: תל אביב מכבדת את נויה דן ז\"ל בבכורת הסדרה.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "israel-honors-noya-dan",
-    "title": "תל אביב חולקת כבוד לנויה דן בפרמיירת הארי פוטר של HBO",
-    "sum": "עיריית תל אביב כיבדה את זכרן של נויה דן בת ה-12 בפרמיירת סדרת הארי פוטר של HBO. האירוע המחווה מרגש את קהילת המעריצים המקומית המחוברת לעולם הקסמים. הצעד מחבר בין הקהילה בישראל לשידור הבינלאומי של העיבוד החדש.",
-    "ticker": "אירוע השקת הסדרה בתל אביב כלל מחווה מרגשת לנויה דן",
-    "primary": "https://www.israelhayom.com/2026/12/29/noya-dan-harry-potter-premiere/",
-    "check": "לוודא את פרטי המחווה המדויקים שהוצגו בפרמיירה בתל אביב."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Israel Hayom",
-     "url": "https://www.israelhayom.com/2026/12/29/noya-dan-harry-potter-premiere/",
-     "title": "Tel Aviv honors Noya Dan, 12, at HBO Harry Potter premiere",
-     "published": "2026-12-29T10:34+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [],
-   "note": "אושר ופורסם 29.12"
-  },
-  {
-   "cluster": "paul-whitehouse-filch",
-   "found": "2026-12-29T11:40+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 2,
-    "interesting": 1
-   },
-   "why": "ליהוק מעניין: פול ווייטهاوس, כוכב קומדיה בריטי שפוספס מהסרט הישן, מגלם את פילץ' (או נבחן לתפקיד).",
-   "spoiler": false,
-   "draft": {
-    "cluster": "paul-whitehouse-filch",
-    "title": "פול ווייטهاוס מגלם את ארגוס פילץ' בסדרת הארי פוטר של HBO",
-    "sum": "כוכב הקצפה הבריטי פול ווייטهاוס נבחר לגלם את שרת הוגוורטס ארגוס פילץ' בסדרת הטלוויזיה החדשה של HBO. הליהוק מעניין במיוחד מאחר שווייטهاוס השתתף בעבר בסרטים המקוריים אך סצנותיו נחתכו מהם. הדמות המוכרת תשוב למסך בעיבוד החדש לעולם הקסמים.",
-    "ticker": "קומיקאי הבריטי פול ווייטهاוס יגלם את פילץ' בהוגוורטס",
-    "primary": "https://www.nacionale.com/en/articles/who-plays-filch-hbo-harry-potter-series-paul-whitehouse-fast-show",
-    "check": "לאמת את הרקע על הסצנות שמהן נחתך ווייטهاוס בסרטים המקוריים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Nacionale",
-     "url": "https://www.nacionale.com/en/articles/who-plays-filch-hbo-harry-potter-series-paul-whitehouse-fast-show",
-     "title": "Who plays Filch in HBO's Harry Potter? Paul Whitehouse, a British comedy star cut from an old Potter film",
-     "published": "2026-12-28T14:42+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [],
-   "opened": "https://press.wbd.com/us/media-release/hbo-0/hbo-original-harry-potter-series-casts-john-lithgow-janet-mcteer-paapa-essiedu-nick",
-   "note": "ליהוק ישן: הוכרז רשמית ב-WBD ב-2025; לא חדש"
-  },
-  {
-   "cluster": "cast-ages-gap",
-   "found": "2026-12-29T13:55+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "דיון חדש ברשת על פער הגילים בין השחקנים הצעירים לדמויות.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "cast-ages-gap",
-    "title": "פערים בליהוק: מעריצים מודאגים מהגילאים של שחקני סדרת HBO",
-    "sum": "לאחר עליית שני הפרקים הראשונים של סדרת הארי פוטר ב-HBO ביום חג המולד, התעוררו חששות בקרב צופים בנוגע לפערים בין גילאי השחקנים לדמויות בספר הראשון. לפי אישור של The Times, השחקן שמגלם את הארי פוטר הוא בן 14 במציאות, בעוד שהדמות מתחילה את שנתה הראשונה בהוגוורטס בגיל 11. בנוסף, נטען כי השחקן המגדיר את דראקו מאלפוי הוא בן 15, בעוד השחקנים של רון וזלי והרמיוני גריינג'ר בגילאי 12. הנושא מעורר דיונים ברשת לגבי האפשרות שהשחקנים יתבגר בקצב מהיר מדי לאורך העונות.",
-    "ticker": "מעריצים חוששים מהפערים בין גילאי השחקנים לדמויות בסדרת הארי פוטר של HBO",
-    "primary": "https://thetab.com/2026/12/29/the-ages-of-the-harry-potter-hbo-cast-vs-their-characters-as-people-spot-glaring-gaps",
-    "check": "לוודא את הגילאים המדויקים של אלסטייר סאוט ושל שאר השחקנים לפי מקורות רשמיים נוספים."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Tab",
-     "url": "https://thetab.com/2026/12/29/the-ages-of-the-harry-potter-hbo-cast-vs-their-characters-as-people-spot-glaring-gaps",
-     "title": "The ages of the Harry Potter HBO cast vs their characters, as people spot glaring gaps",
-     "published": "2026-12-29T11:32+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "After the first two episodes of the HBO Harry Potter series dropped on Christmas Day, here’s a rundown of the ages of the cast compared to the characters they play, because people have already spotted huge issues with Harry Potter and Draco Malfoy. The Times has confirmed that Dominic McLaughlin is actually 14 in real life, while his character Harry Potter is just 11. He turned 11 on 31st July, shortly before starting his first year at Hogwarts. People are very concerned he will age too quickly in the series. Alistair Stout’s age hasn’t been confirmed, but he is believed to be 12. His character Ron Weasley is 11, and turns 12 in March 1992, towards the end of the first Hogwarts school year. HBO’s Hermione Granger actress, Arabella Stanton, is also 12 years old. The character she plays is 11 too, so there’s not much of an age difference. People are predicting another huge age issue when it comes to Draco Malfoy. His actor, Lox Pratt, is already 15 in real life, while his character is only 11 in the first book. Neville Longbottom is 11 in the first Harry Potter book too, while his actor Rory Wilmot is also 11. He’s the only actor whose age is spot on. Johnny Flynn, who plays Draco’s father, Lucius Malfoy, is 43 years old. His character is only 36 or 37 in The Philosopher’s Stone, so that’s quite a big jump. Paapa Essiedu is 36 years old in real life, while Severus Snape is 31. People keep wrongly thinking he looks too young, probably because Alan Rickman looked a bit older, but it’s actually a good book match. Professor Minerva McGonagall is 55 or 56 years old in Harry Potter and the Philosopher’s Stone, while her HBO actress Janet McTeer is 65. 54-year-old Nick Frost plays the iconic role of Hagrid in the HBO series. In the Harry Potter books, he’s supposed to be around 62 or 63. For more like this, like The Tab on Facebook . Featured image credit: David Fisher/Shutterstock and HBO We want to raise awareness of how sexual assault impacts university students Comments "
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "הגיל מצוטט מ-The Times דרך The Tab (דרגה ג); המקור המקורי לא נמצא בחיפוש; אין חדש חשוב"
-  },
-  {
-   "cluster": "hagrid-easter-egg-removed",
-   "found": "2026-12-29T13:55+00:00",
-   "status": "skipped",
-   "level": "ידיעה",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "דיווח על ביקורת מעריצים בנוגע לביטול אסטר-אג בסצנת האגריד.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "hagrid-easter-egg-removed",
-    "title": "מעריצים מופתעים: סדרת HBO השמיטה רמז נסתר מסצנת המפתח של האגריד",
-    "sum": "מעריצי סדרת הארי פוטר של HBO שמו לב כי רמז נסתר שהופיע במקור בסצנה המרכזית של האגריד הוסר בגרסה החדשה. השינוי עורר תדהמה ותהיות רבות בקרב הצופים ברשתות החברתיות. מדובר בפרט שצופי הסדרה המקורית ציפו לראות על המסך.",
-    "ticker": "הסרת רמז נסתר מסצנה מרכזית של האגריד בסדרת HBO מבלבלת את המעריצים",
-    "primary": "https://news.google.gg/rss/articles/CBMingFBVV95cUxPVHoyWTlwSldCUmw1M2R5cThPZ3FOSm5uMTdxbDdBTXUzZVB4a3RkYldwNTlRcktPMWpFQWxxLVBVVTc1MnRycklwdWt4bFVsLUdlQ0RqNzVoN3JLcnpKMFFXR0NXNWtaMHQ3UzN4MXRBVnU0VkFkRXlKV0ppSm05eDVTd0dvQ2pQcGhucGhLYnVNRmNyX3J5ZG1hZXVPdw?oc=5",
-    "check": "לאמת איזה רמז בדיוק הוסר מסצנת האגריד ומה הסיבה הרשמית לכך מטעם ההפקה."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "The Sun",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHoyWTlwSldCUmw1M2R5cThPZ3FOSm5uMTdxbDdBTXUzZVB4a3RkYldwNTlRcktPMWpFQWxxLVBVVTc1MnRycklwdWt4bFVsLUdlQ0RqNzVoN3JLcnpKMFFXR0NXNWtaMHQ3UzN4MXRBVnU0VkFkRXlKV0ppSm05eDVTd0dvQ2pQcGhucGhLYnVNRmNyX3J5ZG1hZXVPdw?oc=5",
-     "title": "Harry Potter fans baffled as new HBO series ‘removes Easter egg’ from key Hagrid scene - did you notice?",
-     "published": "2026-12-29T13:30+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": ""
-    }
-   ],
-   "embeds": [],
-   "opened": "excerpt",
-   "note": "טענת מעריצים ממקור דרגה ג, בלי עובדה מההפקה"
-  },
-  {
    "cluster": "zoo-scene-explanation",
    "found": "2026-12-29T13:55+00:00",
    "status": "skipped",
@@ -6353,6 +6202,44 @@
    "opened": "excerpt"
   },
   {
+   "cluster": "rowling-new-pocket-books-2027",
+   "found": "2027-01-01T08:40+00:00",
+   "status": "skipped",
+   "level": "כותרת",
+   "scores": {
+    "new": 1,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "הכרזה רשמית על שני ספרי כיס מאוירים חדשים מאת רולינג שיוצאים בפברואר 2027.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "rowling-new-pocket-books-2027",
+    "title": "ספרים חדשים בעולם הקסמים: בלומסברי תפרסם כרכים נוספים ב-2027",
+    "sum": "הוצאת בלומסברי לילדים הודיעה על פרסומם של שני ספרי הארי פוטר מאוירים חדשים ב-23 בפברואר 2027. הספרים, הנקראים \"קדרי כיס: פרופסור מקגונגל\" ו\"קדרי כיס: פרד וג'ורג' וויזלי\", הם כרכים 8 ו-9 בסדרת פוקט פוטרס. כל ספר כולל 32 עמודים בכריכה קשה ומתמקד בדמויות הבולטות מהסדרה. ג'יי קיי רולינג אישרה את הוצאתם לאור של שני הספרים החדשים.",
+    "ticker": "ספרים חדשים על פרופסור מקגונגל והתאומים וויזלי יצאו לאור ב-2027",
+    "primary": "",
+    "check": "לאמת את תאריך ההוצאה המדויק ואת שמות הספרים בעברית בהתאם להודעת הוצאת בלומסברי."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Vietnam.vn",
+     "url": "https://www.vietnam.vn/he/harry-potter-cua-hbo-qua-hot-j-k-rowling-lien-tung-2-cuon-sach-moi",
+     "title": "\"הארי פוטר\" של HBO הוא להיט כזה, שג'יי קיי רולינג הוציאה שני ספרים חדשים.",
+     "published": "2026-12-31T12:51+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ג",
+     "excerpt": "לפני שההייפ סביב סדרת הטלוויזיה של הארי פוטר הספיק לשקוע, ג'יי קיי רולינג סיפקה חדשות טובות נוספות למעריצים כשאישרה ששני ספרים חדשים ייצאו לאור בשנת 2027. הגרסה של HBO להארי פוטר יוצרת סנסציה על המסך הקטן - צילום: HBO על פי CBR , הוצאת הספרים בלומסברי לילדים הודיעה כי שני ספרי הארי פוטר חדשים ייצאו לאור ב-23 בפברואר 2027. פרסומים מאוירים אלה מציגים דמויות מוכרות מעולמה הקוסמים של ג'יי קיי רולינג, בהמשך לשבעת הספרים שפורסמו בעבר. שני הפרסומים החדשים נקראים \"קדרי כיס: פרופסור מקגונגל\" ו\"קדרי כיס: פרד וג'ורג' וויזלי\". קדרי כיס: פרופסור מקגונגל סובבת סביב פרופסור מינרווה מקגונגל וסיפורים בולטים עליה. אלה כוללים את יכולתה להפוך לחתולה ואת החלטתה לקנות להארי פוטר את המטאטא הראשון שלו. פרופסור מינרווה מקגונגל, בגילומה של מגי סמית' בסדרת סרטי הארי פוטר - צילום: IMDb בינתיים, \"קדרי כיס: פרד וג'ורג' וויזלי\" מתמקד בתאומים, המפורסמים בתעלוליהם השובבים, בהמצאותיהם הקסומות ובידע יוצא הדופן על המעברים הסודיים בהוגוורטס. לפי קוליידר , שני הספרים יוצאים לאור בכריכה קשה, כל אחד מכיל 32 עמודים. אלו הם כרכים 8 ו-9 בסדרת פוקט פוטרס , בהתאמה. דמויות שהופיעו בפרסומים קודמים כוללות את הארי פוטר, רון וויזלי, הרמיוני גריינג'ר, פרופסור אלבוס דמבלדור, לונה לאבגוד, רובאוס האגריד ודובי. ג'יי קיי רולינג ממשיכה את תפקידה כמחברת שני ספרים חדשים. ראוי לציין כי אלה אינם רומנים חדשים לחלוטין של הארי פוטר , אלא מהדורות מאוירות משלימות החוקרות סיפורים ודמויות קיימים בעולם הקוסמים. סדרת ספרים זו פותחה על ידי בלומסברי כדי להציג דמויות מוכרות יותר לקוראים צעירים. שני הספרים החדשים, \"פוד קדרים: פרופסור מקגונגל\" ו\"פוד קדרים: פרד וג'ורג' וויזלי\" - צילום: סיפוריה של ג'יי קיי רולינג מלבד שני ספרי \"פוקט פוטרס\" , מספר פרסומים נוספים הקשורים למותג הארי פוטר מתוכננים לצאת לאור בשנת 2027. המהדורה המתוקנת של \"אמנות הארי פוטר\" מתוכננת לצאת ב-5 בינואר, בעוד שסט הספרים והסיכות הזעירים של Insight Editions צפויים להופיע בפברואר. נכון לעכשיו, סדרת הטלוויזיה \"הארי פוטר\" גם היא זוכה לתהודה לאחר יציאת שני הפרקים הראשונים שלה. פרק 1 משך 46.8 מיליון צפיות ברחבי העולם תוך 3 ימים. הישג זה הופך את הופעת הבכורה של הסדרה עם מספר הצו"
+    }
+   ],
+   "embeds": [],
+   "opened": "https://collider.com/harry-potter-new-books-mcgonagall-fred-george-weasley-february-2027/",
+   "note": "נקרא. לא חדש: ההוצאה הודיעה על ספרי הכיס כבר באוקטובר-נובמבר 2026. חוברות של 32 עמודים לילדים, לא סיפור חדש ולא קשור לסדרה."
+  },
+  {
    "cluster": "jiohotstar-viewership-record",
    "found": "2026-12-31T07:16+00:00",
    "status": "new",
@@ -6513,44 +6400,6 @@
    "embeds": []
   },
   {
-   "cluster": "rowling-new-pocket-books-2027",
-   "found": "2027-01-01T08:40+00:00",
-   "status": "skipped",
-   "level": "כותרת",
-   "scores": {
-    "new": 1,
-    "important": 1,
-    "interesting": 1
-   },
-   "why": "הכרזה רשמית על שני ספרי כיס מאוירים חדשים מאת רולינג שיוצאים בפברואר 2027.",
-   "spoiler": false,
-   "draft": {
-    "cluster": "rowling-new-pocket-books-2027",
-    "title": "ספרים חדשים בעולם הקסמים: בלומסברי תפרסם כרכים נוספים ב-2027",
-    "sum": "הוצאת בלומסברי לילדים הודיעה על פרסומם של שני ספרי הארי פוטר מאוירים חדשים ב-23 בפברואר 2027. הספרים, הנקראים \"קדרי כיס: פרופסור מקגונגל\" ו\"קדרי כיס: פרד וג'ורג' וויזלי\", הם כרכים 8 ו-9 בסדרת פוקט פוטרס. כל ספר כולל 32 עמודים בכריכה קשה ומתמקד בדמויות הבולטות מהסדרה. ג'יי קיי רולינג אישרה את הוצאתם לאור של שני הספרים החדשים.",
-    "ticker": "ספרים חדשים על פרופסור מקגונגל והתאומים וויזלי יצאו לאור ב-2027",
-    "primary": "",
-    "check": "לאמת את תאריך ההוצאה המדויק ואת שמות הספרים בעברית בהתאם להודעת הוצאת בלומסברי."
-   },
-   "_material": null,
-   "sources": [
-    {
-     "name": "Vietnam.vn",
-     "url": "https://www.vietnam.vn/he/harry-potter-cua-hbo-qua-hot-j-k-rowling-lien-tung-2-cuon-sach-moi",
-     "title": "\"הארי פוטר\" של HBO הוא להיט כזה, שג'יי קיי רולינג הוציאה שני ספרים חדשים.",
-     "published": "2026-12-31T12:51+00:00",
-     "via": "גוגל חדשות",
-     "primary": false,
-     "stats": null,
-     "tier": "ג",
-     "excerpt": "לפני שההייפ סביב סדרת הטלוויזיה של הארי פוטר הספיק לשקוע, ג'יי קיי רולינג סיפקה חדשות טובות נוספות למעריצים כשאישרה ששני ספרים חדשים ייצאו לאור בשנת 2027. הגרסה של HBO להארי פוטר יוצרת סנסציה על המסך הקטן - צילום: HBO על פי CBR , הוצאת הספרים בלומסברי לילדים הודיעה כי שני ספרי הארי פוטר חדשים ייצאו לאור ב-23 בפברואר 2027. פרסומים מאוירים אלה מציגים דמויות מוכרות מעולמה הקוסמים של ג'יי קיי רולינג, בהמשך לשבעת הספרים שפורסמו בעבר. שני הפרסומים החדשים נקראים \"קדרי כיס: פרופסור מקגונגל\" ו\"קדרי כיס: פרד וג'ורג' וויזלי\". קדרי כיס: פרופסור מקגונגל סובבת סביב פרופסור מינרווה מקגונגל וסיפורים בולטים עליה. אלה כוללים את יכולתה להפוך לחתולה ואת החלטתה לקנות להארי פוטר את המטאטא הראשון שלו. פרופסור מינרווה מקגונגל, בגילומה של מגי סמית' בסדרת סרטי הארי פוטר - צילום: IMDb בינתיים, \"קדרי כיס: פרד וג'ורג' וויזלי\" מתמקד בתאומים, המפורסמים בתעלוליהם השובבים, בהמצאותיהם הקסומות ובידע יוצא הדופן על המעברים הסודיים בהוגוורטס. לפי קוליידר , שני הספרים יוצאים לאור בכריכה קשה, כל אחד מכיל 32 עמודים. אלו הם כרכים 8 ו-9 בסדרת פוקט פוטרס , בהתאמה. דמויות שהופיעו בפרסומים קודמים כוללות את הארי פוטר, רון וויזלי, הרמיוני גריינג'ר, פרופסור אלבוס דמבלדור, לונה לאבגוד, רובאוס האגריד ודובי. ג'יי קיי רולינג ממשיכה את תפקידה כמחברת שני ספרים חדשים. ראוי לציין כי אלה אינם רומנים חדשים לחלוטין של הארי פוטר , אלא מהדורות מאוירות משלימות החוקרות סיפורים ודמויות קיימים בעולם הקוסמים. סדרת ספרים זו פותחה על ידי בלומסברי כדי להציג דמויות מוכרות יותר לקוראים צעירים. שני הספרים החדשים, \"פוד קדרים: פרופסור מקגונגל\" ו\"פוד קדרים: פרד וג'ורג' וויזלי\" - צילום: סיפוריה של ג'יי קיי רולינג מלבד שני ספרי \"פוקט פוטרס\" , מספר פרסומים נוספים הקשורים למותג הארי פוטר מתוכננים לצאת לאור בשנת 2027. המהדורה המתוקנת של \"אמנות הארי פוטר\" מתוכננת לצאת ב-5 בינואר, בעוד שסט הספרים והסיכות הזעירים של Insight Editions צפויים להופיע בפברואר. נכון לעכשיו, סדרת הטלוויזיה \"הארי פוטר\" גם היא זוכה לתהודה לאחר יציאת שני הפרקים הראשונים שלה. פרק 1 משך 46.8 מיליון צפיות ברחבי העולם תוך 3 ימים. הישג זה הופך את הופעת הבכורה של הסדרה עם מספר הצו"
-    }
-   ],
-   "embeds": [],
-   "opened": "https://collider.com/harry-potter-new-books-mcgonagall-fred-george-weasley-february-2027/",
-   "note": "נקרא. לא חדש: ההוצאה הודיעה על ספרי הכיס כבר באוקטובר-נובמבר 2026. חוברות של 32 עמודים לילדים, לא סיפור חדש ולא קשור לסדרה."
-  },
-  {
    "cluster": "nick-frost-israeli-connection",
    "found": "2027-01-01T08:40+00:00",
    "status": "new",
@@ -6621,64 +6470,159 @@
     }
    ],
    "embeds": []
+  },
+  {
+   "cluster": "npr-laura-miller-review",
+   "found": "2027-01-01T11:40+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "ראיון רדיו חדש ב-NPR עם מבקרת הספרות והתרבות לורה מילר על הסדרה.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "npr-laura-miller-review",
+    "title": "לורה מילר מנתחת את סדרת הארי פוטר החדשה של HBO ב-NPR",
+    "sum": "תוכנית הרדיו של NPR אירחה את מבקרת התרבות לורה מילר לשיחה על סדרת הארי פוטר החדשה של HBO. הריאיון התקיים במסגרת סיקור העיבוד הטלוויזיוני החדש. מילר שוחחה עם המנחה אי מרטינז על ההפקות. השיחה שודרה ללא מימון או תשלום מצד הרשת.",
+    "ticker": "מבקרת התרבות לורה מילר דנה בעיבוד החדש של HBO בראיון ל-NPR",
+    "primary": "https://www.npr.org/2027/01/01/nx-s1-6097393/review-of-new-harry-potter-series",
+    "check": "לאמת את הפרטים המלאים שעלו בריאיון עצמו לגבי הסדרה."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "NPR",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6097393/review-of-new-harry-potter-series",
+     "title": "Review of new Harry Potter series",
+     "published": "2027-01-01T09:12+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "א",
+     "excerpt": "NPR's A Martinez speaks with Laura Miller, books and culture columnist for Slate, about HBO's new Harry Potter series. NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR."
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "collider-reading-guide-ep3",
+   "found": "2027-01-01T11:40+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "מדריך קריאה לקראת פרק 3 שממליץ איזה פרקים בספר לחזור לקרוא.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "collider-reading-guide-ep3",
+    "title": "קולידר מפרסם מדריך קריאה לקראת הפרק השלישי של הארי פוטר ב-HBO",
+    "sum": "אתר קולידר פרסם מדריך לקריאת פרקי הספר לקראת המשך סדרת הארי פוטר ב-HBO. הבכורה של הסדרה שודרה ביום חג המולד והציגה את שלושת השחקנים החדשים שנכנסו לנעליהם של דניאל רדקליף, רופרט גרינט ואמה ווטסון. המדריך נועד לעזור למעריצים להתכונן לפרקים הבאים של בית הספר לכשפות ולקוסמות. בכך נמשך גל הסיקור הרחב לקראת עלית הפרקים החדשים",
+    "ticker": "מדריך חדש באתר קולידר מסמן אילו פרקים לקרוא לפני הפרק השלישי של HBO",
+    "primary": "https://collider.com/harry-potter-episode-3-book-chapters-read-hbo/",
+    "check": "לוודא אילו פרקים בדיוק הומלצו במדריך של קולידר."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "Collider",
+     "url": "https://collider.com/harry-potter-episode-3-book-chapters-read-hbo/",
+     "title": "‘Harry Potter’ Readers Only Need to Revisit 2 Chapters Before HBO’s Next Episode",
+     "published": "2027-01-01T10:00+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream , Evil Dead , Halloween , Marvel's Spider-Man , Star Wars , and Five Nights at Freddy's , alongside projects such as Curry Barker’s Obsession and Senua's Saga: Hellblade II . Hannah’s background also extends beyond journalism into the tabletop gaming industry, giving her firsthand knowledge of the business behind what she covers. Nearly 30 years after readers first received their Hogwarts acceptance letters, a new generation of aspiring witches and wizards has officially arrived at the School of Witchcraft and Wizardry. Christmas Day brought with it the highly anticipated premiere of HBO's Harry Potter and the Philosopher's Stone , introducing audiences to the three young stars tasked with succeeding Daniel Radcliffe , Rupert Grint , and Emma Watson . For longtime readers of J.K. Rowling 's fantasy series, the occasion also provided an excellent excuse to dig out their copies of the original seven books . While the first installment of the Harry Potter franchise is easily the shortest of the bunch, HBO has already made considerable progress through its source material. The two-episode Christmas premiere covered everything from Harry's arrival on the Dursleys' doorstep to his introduction to the Sorting Hat. Fortunately, anyone hoping to stay just ahead of the television adaptation has a considerably smaller reading assignment this weekend . Readers should revisit Chapters 8 and 9 of Harry Potter and the Sorcerer's Stone , titled \"The Potions Master\" and \"The Midnight Duel,\" ahead of Episode 3. The second episode concluded where the seventh chapter, \"The Sorting "
+    }
+   ],
+   "embeds": []
+  },
+  {
+   "cluster": "hbo-episode-3-title-midnight-duel",
+   "found": "2027-01-01T11:40+00:00",
+   "status": "new",
+   "level": "כותרת",
+   "scores": {
+    "new": 0,
+    "important": 0,
+    "interesting": 1
+   },
+   "why": "רשת ביטחון: תוספת או שינוי לעומת הספר. שם פרק 3 ותאוריו כבר פורסמו באתר.",
+   "spoiler": true,
+   "draft": {
+    "cluster": "hbo-episode-3-title-midnight-duel",
+    "title": "החשבון הרשמי של HBO חשף את שם הפרק השלישי בסדרה",
+    "sum": "החשבון הרשמי של HBO חשף בערב השנה החדשה כי הפרק השלישי בסדרת הארי פוטר ייקרא \"דו-קרב חצות\". העמוד פרסם סרטון שבו נראים תלמידים יוצאים דרך הדיוקן של האישה השמנה לצד הכיתה. פרק שני הסתיים בנקודה שבה מסתיים הפרק השבע בספר, בלילה הראשון של הארי בהוגוורטס. הבמאי מרק מיילוד אישר כי בפרק השלישי יופיע לראשונה סנייפ בכיתתו, אותו מגלם פאפה אסידו. בספר, סנייפ שואל את הארי שאלות קשות והרמיוני יודעת את התשובות, ובהמשך נופל נוויל ממטאטאו.",
+    "ticker": "הפרק השלישי של הארי פוטר ב-HBO ייקרא \"דו-קרב חצות\"",
+    "primary": "https://www.thepinknews.com/2027/01/01/harry-potter-episode-3-plot-midnight-duel/",
+    "check": "לוודא את פרטי העלילה המדויקים מתוך הספר הראשון ואת הודעות הבמאי מרק מיילוד."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "PinkNews",
+     "url": "https://www.thepinknews.com/2027/01/01/harry-potter-episode-3-plot-midnight-duel/",
+     "title": "What happens in Harry Potter episode 3? The title gives a lot away",
+     "published": "2027-01-01T10:55+00:00",
+     "via": "גוגל חדשות",
+     "primary": true,
+     "stats": null,
+     "tier": "ב",
+     "excerpt": "Arabella Stanton as Hermione Granger in HBO’s Harry Potter (HBO) Harry Potter episode three is called The Midnight Duel. If you’ve read the first book, you’ll have a good idea of what’s coming. If you haven’t, there are book spoilers ahead. The show’s official account revealed the title on New Year’s Eve. “You’ll want to sneak out of bed for this one,” it said, over a video of students climbing out through the Fat Lady’s portrait. Episode two stopped where chapter seven of the book does , on Harry’s first night at Hogwarts. The Midnight Duel is the name of chapter nine. So our bet is that episode three covers chapters eight and nine. Here’s what that would mean. This one’s confirmed. Director Mark Mylod has said episode three is where we first see Paapa Essiedu’s Snape in his classroom, and that “he commands that room”. In the book, Snape picks on Harry straight away and asks him three questions he can’t possibly answer. Hermione knows all three. Essiedu says he isn’t trying to live up to Alan Rickman . This is the scene people will judge him on. In chapter nine, Neville falls off his broom and breaks his wrist. Draco Malfoy grabs the Remembrall he’s dropped, Harry flies after it, and Professor McGonagall sees the whole thing. Harry thinks he’s about to be expelled. Instead, he ends up on the Quidditch team. Malfoy challenges Harry to a wizard’s duel at midnight, then doesn’t turn up. It’s a trap to get him caught out of bed. Running from the caretaker, Harry, Ron, Hermione and Neville end up in the forbidden third-floor corridor, face to face with a giant three-headed dog. Both the duel challenge and the dog are in HBO’s trailer for the rest of the series , though it hasn’t said which episodes they’re in. It might not. Episode three is only 54 minutes long, and the series has been adding scenes that aren’t in the book. Dumbledore is looking into the Gringotts break-in, and a bank worker called Inga has gone missing . She isn’t in the book, so nobody knows where tha"
+    }
+   ],
+   "embeds": [
+    {
+     "platform": "אינסטגרם",
+     "url": "https://www.instagram.com/reel/DhoW5csKDH9",
+     "text": ""
+    }
+   ]
+  },
+  {
+   "cluster": "angelica-ross-boycott-backlash",
+   "found": "2027-01-01T11:40+00:00",
+   "status": "new",
+   "level": "ידיעה",
+   "scores": {
+    "new": 2,
+    "important": 1,
+    "interesting": 1
+   },
+   "why": "השחקנית אנג'ליקה רוס יוצאת נגד מעריצים להט\"בים שצופים בסדרה ומעוררת שיח ברשת.",
+   "spoiler": false,
+   "draft": {
+    "cluster": "angelica-ross-boycott-backlash",
+    "title": "אנג'ליקה רוס מבקרת את מעריצי הארי פוטר שצופים בסדרה של HBO",
+    "sum": "השחקנית אנג'ליקה רוס פרסמה ברשתות החברתיות ביקורת חריפה נגד מעריצים גאים שבוחרים לצפות בסדרת הארי פוטר החדשה של HBO. בפוסט שפרסמה ברשת Threads, טענה רוס כי תמיכתם של חלק מהמעריצים מתעלמת מעמדותיה של מחברת הספרים ג'יי. קיי. רולינג, המשמשת כמפיקה בפועל בסדרה, ושנויה במחלוקת סביב קהילת הטרנס. רולינג עצמה הגנה בעבר על עמדותיה ודחתה את ההאשמות נגדה. בעקבות הפוסט, ציינה רוס כי תגובותיה ברשת אינסטגרם הוצפו בתגובות רבות.",
+    "ticker": "השחקנית אנג'ליקה רוס יוצאת נגד מעריצים שצפים בסדרת הפריקוול וההמשך של HBO",
+    "primary": "https://www.newsbreak.com/just-jared-291401107/5099256182137-pose-star-angelica-ross-speaks-out-against-gay-harry-potter-fans-watching-hbo-reboot-later-responds-to-those-in-her-comments",
+    "check": "לוודא את הנוסח המדויק של הפוסט שפורסם ב-Threads ושל התגובות הנוספות של אנג'ליקה רוס."
+   },
+   "_material": null,
+   "sources": [
+    {
+     "name": "NewsBreak: Local News & Alerts",
+     "url": "https://www.newsbreak.com/just-jared-291401107/5099256182137-pose-star-angelica-ross-speaks-out-against-gay-harry-potter-fans-watching-hbo-reboot-later-responds-to-those-in-her-comments",
+     "title": "‘Pose’ Star Angelica Ross Speaks Out Against Gay ‘Harry Potter’ Fans Watching HBO Reboot, Later Responds to Those in Her Comments",
+     "published": "2026-12-30T22:44+00:00",
+     "via": "גוגל חדשות",
+     "primary": false,
+     "stats": null,
+     "tier": "סינדיקציה",
+     "excerpt": "Just Jared is a premier entertainment news brand keeping readers on the pulse of pop culture & breaking headlines. For over 20 years, the brand has grown rapidly due to the fresh perspective it brings to the often harsh world of celebrity news. Angelica Ross has issued several statements about HBO’s new Harry Potter television show. If you are not aware, J.K. Rowling , the book series’ author who also serves as an executive producer on the show, has faced repeated backlash for her comments about the transgender community . She has defended her views and denied accusations of transphobia . However, that has not stopped many from calling out her views as transphobic, including several members of the original Harry Potter cast. Angelica wrote on Threads , “The gays watching Harry Potter are the same gays whose advocacy ends at marriage equality. They proudly stand on necks and shoulders of trans people. They dangle a crumple dollar at drag queens to make them ‘WERK!’ Whew…do not get me started.” She added later, “I’ve spoken out on so many things, but it is HARRY POTTER that has my IG comments in SHAMBLES! People running to the comments to tell on themselves…The reason folks are REALLY upset: I am exposing their harmless good guy narrative from the BOTTOM of society’s totem pole. Their attention and allyship are easily purchased for the expressed purpose to cause harm. We’re now at the stage of them going from embarrassment to boastful pride & ignorance. I’ll be gone soon enough. Like Pray that claim to have loved Candy. And I won’t be around to ‘speak the truth’ to power.” “You can say trans folks are dramatic and ignore the signs all around you. They’re coming for us. They’re coming for you too boo. What I won’t do is let you continue to play in my face just to find out I was right. The only thing that can save us is community. The accountable kind. Shared identity doesn’t equate to community. Its an agreement. And WE don’t have to agree or be in community if you don"
+    }
+   ],
+   "embeds": []
   }
  ],
  "dropped": [
-  {
-   "title": "‘Harry Potter’ golden trio reveal which movie actors they’d want to see make a cameo in TV series",
-   "source": "Entertainment Weekly",
-   "why": "רצונות השלישייה לקקאו של שחקני הסרטים כבר דווחו."
-  },
-  {
-   "title": "HBO’s HARRY POTTER Obliterates Viewership Records With 46.8 Million Global Viewers in Three Days",
-   "source": "GeekTyrant",
-   "why": "דיווח נוסף על נתוני הצפייה הגבוהים בבכורה."
-  },
-  {
-   "title": "HBO recasts Ginny Weasley for ‘Harry Potter’ Season 2 in shocking move: Why is Gracie Cochrane leaving?",
-   "source": "AOL.com",
-   "why": "עוד ידיעה ממוחזרת על החלפת השחקנית של ג'יני."
-  },
-  {
-   "title": "‘Harry Potter’ HBO Premiere Can’t Shake J.K. Rowling’s Anti-Trans Shadow",
-   "source": "Pride Source",
-   "why": "דיון חוזר על המחלוקת סביב דעותיה של רולינג סביב הבכורה."
-  },
-  {
-   "title": "“Harry Potter”’s“ ”golden trio reveal which movie actors they’d want to see make a cameo in TV series",
-   "source": "AOL.co.uk",
-   "why": "ראיון השלישייה על הופעות אורח כבר פורסם וטופל."
-  },
-  {
-   "title": "New Harry Potter TV show shatters records despite mixed reviews: \"Exceeded even our highest expectations\"",
-   "source": "NewsBreak: Local News & Alerts",
-   "why": "נתוני הצפייה והשיאים כבר דווחו בהרחבה באתר וטופלו בדסק."
-  },
-  {
-   "title": "Harry Potter series two release date: what HBO has confirmed, the 2028 estimate and who has been recast",
-   "source": "Around Prague",
-   "why": "הערכות על מועד יציאת עונה 2 כבר פורסמו בעבר."
-  },
-  {
-   "title": "‘Harry Potter’ Episode 3 Release Time: Here’s When The Next Episode Comes Out On HBO Max",
-   "source": "Forbes",
-   "why": "מועד שידור פרק 3 כבר ידוע וטופל."
-  },
-  {
-   "title": "HBO's Harry Potter Show Features A New Hermione & McGonagall Scene That’s Absent From the Movies and Book Series (And It Perfectly Sets Up Hermione's 'Goblet of Fire’ Story)",
-   "source": "The Direct",
-   "why": "התוספות והסצנות החדשות בפרק הראשון כבר דווחו בדסק."
-  },
-  {
-   "title": "All 8 Harry Potter Movies Ranked From Worst To Best",
-   "source": "Geek Vibes Nation",
-   "why": "דירוג סרטי המקור אינו קשור לסדרת ה-HBO החדשה."
-  },
-  {
-   "title": "Taylor Swift's Music Helped Keep 350 Kids Engaged on HBO's Harry Potter Set",
-   "source": "AOL.ca",
-   "why": "הסיפור על השמעת טיילור סוויפט לילדים על הסט כבר מופיע באתר."
-  },
   {
    "title": "Harry Potter series' Draco Malfoy actor Lox Pratt teases more vulnerable side to character",
    "source": "Cinema Express",
@@ -6923,8 +6867,63 @@
    "title": "בדקנו אם להיט הטיקטוק הזה באמת שווה את המאמץ",
    "source": "היום",
    "why": "לא קשור להארי פוטר."
+  },
+  {
+   "title": "Who is Jessie Earl? The critic who pulled her Harry Potter Rotten Tomatoes review unwatched",
+   "source": "Nacionale",
+   "why": "אותה ידיעה על הסרת הביקורת של ג'סי ארל כבר מופיעה באתר."
+  },
+  {
+   "title": "Can Rotten Tomatoes remove a critic? What its rules say after Jessie Earl's Harry Potter review",
+   "source": "Nacionale",
+   "why": "דיון חוזר על חוקי רוטן טומייטוס בהקשר של ביקורת שלא נצפתה, כבר דווח."
+  },
+  {
+   "title": "Review: ‘Carrie’ Season 1, Episode 8 “AP PHYSICS ” [SPOILER]",
+   "source": "NewsBreak: Local News & Alerts",
+   "why": "כתבה העוסקת בסדרה אחרת ('קארי'), אינה קשורה להארי פוטר של HBO."
+  },
+  {
+   "title": "Review: ‘The Good Daughter’ Season 1, Episode 5 “What Really Happened to Charlie”",
+   "source": "NewsBreak: Local News & Alerts",
+   "why": "סקירת פרק לסדרה אחרת לגמרי ('The Good Daughter')."
+  },
+  {
+   "title": "Precious \"integrity of Rotten Tomatoes\" protected after critic pulls Harry Potter review",
+   "source": "Yahoo",
+   "why": "סיכום נוסף של פרשת הסרת הביקורת של ג'סי ארל שכבר דווחה בהרחבה באתר."
+  },
+  {
+   "title": "Harry Potter Season 1 release schedule: Check dates for all 8 episodes, finale and streaming details",
+   "source": "Business Upturn",
+   "why": "לוח שידורים מלא של עונה 1 שכבר פורסם ומוכר לקוראים."
+  },
+  {
+   "title": "Harry Potter fans mock Hagrid’s fake burger bite in new HBO series",
+   "source": "Daily Times",
+   "why": "פדיחת העריכה של האגריד ואכילת ההמבורגר כבר פורסמה וטופלה בדסק."
+  },
+  {
+   "title": "Opinion | J.K. Rowling, Her Books and Her Beliefs",
+   "source": "The New York Times",
+   "why": "מאמר דעה כללי בניו יורק טיימס על ג'יי קיי רולינג ודעותיה, ללא מידע חדש על הסדרה."
+  },
+  {
+   "title": "Janet McTeer Says She 'Can't Out-Maggie' Maggie Smith in Harry Potter",
+   "source": "Variety",
+   "why": "הראיון של ג'נט מקטיר על דמותה של מקגונגל כבר דווח בהרחבה."
+  },
+  {
+   "title": "Harry Potter series breaks HBO record with 46.8 million viewers in three days.",
+   "source": "Turkville",
+   "why": "נתוני הצפייה של 46.8 מיליון צופים כבר פורסמו ודווחו באתר."
+  },
+  {
+   "title": "The Harry Potter Boycott Flopped and 46.8 Million People Proved It",
+   "source": "The Hip Hop Democrat",
+   "why": "ניתוח נוסף על כישלוןחרם הצופים מול נתוני השיא שכבר פורסמו."
   }
  ],
- "updated": "2027-01-01T08:40+00:00",
+ "updated": "2027-01-01T11:40+00:00",
  "raw": []
 }
