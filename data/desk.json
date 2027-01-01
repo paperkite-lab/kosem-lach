@@ -5799,13 +5799,13 @@
      "account": "@jiohotstar"
     }
    ],
-   "note": "ממתין לאישור (נשלח 31.12, 16:48): לבקשת איתמר ידיעה אחת משותפת להודו ולקנדה, במקום ידיעה נפרדת",
+   "note": "ממתין לאישור (נשלח 31.12, 16:48): לבקשת איתמר ידיעה אחת משותפת להודו ולקנדה. 1.1: נתון הודו נמצא רק במקורות דרגה ג; עוד לא אומת, אז הידיעה המשותפת מוחזקת.",
    "updated": "2026-12-31T15:43+00:00"
   },
   {
    "cluster": "ep1-reviews",
    "found": "2026-12-31T22:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5836,12 +5836,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "קישור t.co לאתר לא ידוע, דרגה ג; אין מקור",
+   "opened": "נבדק בחיפוש"
   },
   {
    "cluster": "rt-controversy-critic",
    "found": "2026-12-31T22:10+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -5972,12 +5974,13 @@
      "text": ""
     }
    ],
-   "updated": "2027-01-01T03:11+00:00"
+   "updated": "2027-01-01T03:11+00:00",
+   "note": "ממתין לאישור (נשלח 1.1, 06:00); אומת ב-Variety וב-THR (excerpt)"
   },
   {
    "cluster": "nick-frost-podcast",
    "found": "2026-12-31T22:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 0,
@@ -6012,12 +6015,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "פוסט אינסטגרם ללא טקסט, לא נקרא; קטן",
+   "opened": "נבדק בחיפוש"
   },
   {
    "cluster": "ep3-schedule",
    "found": "2026-12-31T22:10+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "כותרת",
    "scores": {
     "new": 1,
@@ -6059,12 +6064,14 @@
      "excerpt": "It’s been a week since fans set off on their magical journeys back to Hogwarts thanks to HBO’s Harry Potter series. Which means the show must be back on New Year’s Day, right? Well, things are a bit complicated for this show despite it being an HBO series. While most fans are used to HBO’s weekly release schedule . Harry Potter is starting off in its own unique way as fans tune in to see the story re-adapted for TV. So when will Harry Potter return for episode three? And does this affect the rest of the season at all? Since the first two episodes of HBO’s Harry Potter TV series aired on Christmas Day, many fans believed that a new episode would drop a week later on New Year’s Day. In fact, things are shifting a bit when it comes to episode 3 and it does involve a bit of a wait. Unfortunately for viewers, they are going to have to wait a bit longer to see what happens next to Harry as he starts off his first year at Hogwarts. Harry Potter episode three isn’t scheduled to air until January 3 as the show shifts to its official Sunday night time slot. While the first two episodes did premiere together, HBO is switching to one episode a week starting with episode 3. That means episode 4 won’t air until a week later on January 10th. Since it’s officially taking over a time slot, this also means that fans will have to wait until 8 p.m. ET/5 p.m. PT for it to stream on HBO Max. Fans who are subscribed to the cable channel will be able to tune in at 8 p.m. ET/PT on HBO. Why Did Ginny Drop Out Of HBO’s ‘Harry Potter’ S2? Who Plays Dumbledore On HBO’s New ‘Harry Potter’? ‘Harry Potter’ Release Schedule, Explained Kit Joins ‘HP’ Show as Nicholas Hoult Leaves Role Twitter Is Calling J. K. Rowling Transphobic RN Why Camille Didn’t Return for ‘Emily in Paris’ S6 An ‘XO, Kitty’ Star Speaks Out on Cancellation Is Fouchet From ‘Emily in Paris’ a Real Brand?"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "EVENTS: פרק 3, 4.1.2027 03:00",
+   "note": "פרק 3 כבר בלוח ובכרטיס הפרקים"
   },
   {
    "cluster": "fan-opinion-non-reader",
    "found": "2026-12-31T22:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6095,12 +6102,14 @@
      "excerpt": "I’ve never shied away from the fact that I haven’t read the books. I can watch moving media all day long, but I can’t concentrate on a book long enough for the story to sink in. I can barely even manage audiobooks. I tried listening to one whilst driving and ended up focusing entirely on the road ahead rather than taking in any of the story. It’s terrible, really. This is where the new Harry Potter series comes in for me. I’m a huge fan of the movies, and when the series was announced, I made some of the same comments you may have made. Yet, in spectacular fashion, I’ve been proved wrong. Obviously, we’re only two episodes in, so there’s plenty of room for things to go either way, but I’ve come away from just two episodes feeling incredibly impressed. People seem to be in this mindset that there constantly needs to be a comparison between the movies and the series. I’ve been guilty of doing it myself. However, I’ve quickly come to realise that both can coexist, and that’s absolutely fine. Even if the series eventually surpasses the movies in every way, it doesn’t take anything away from their legacy. Those movies are special to me. My wife and I watch them every Halloween, and I can’t see that tradition ever changing. The first film, The Philosopher’s Stone, is actually one of the weaker films in the eight-film series for me. The series adds a lot more detail that I didn’t realise was in the books. Things like Vernon and Petunia’s lives before Harry arrived, Hagrid explaining Harry’s history and Voldemort to him, Harry and Malfoy’s interaction in the tailor’s shop, and so much more. For someone like me, this series offers perhaps the closest experience I’ll ever get to reading the books. I’m discovering new things about a universe I’ve loved for years, and that’s quite exciting in itself. I feel like they’ve got some of the casting choices absolutely spot on. The trio of Dominic McLaughlin as Harry Potter, Arabella Stanton as Hermione Granger and Alastair Stout as R"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רשימה/דעה/קטן או מקור דרגה ג בלבד; אין חדש לקורא",
+   "opened": "excerpt"
   },
   {
    "cluster": "vernon-bts",
    "found": "2026-12-31T22:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6131,12 +6140,14 @@
      "excerpt": "I don't know that I'd say that there was any one particular show-stealer in the first episode of the new Harry Potter series, but that certainly wouldn't be for lack of effort on the part of the actors, because wow. So many of the stars in the new book-to-screen adaptation had at least one stand-out moment. Daniel Rigby, who plays Harry's Uncle Vernon in the series, had several in the first episode alone, and the director of it revealed how they pulled off one of his funniest scenes. As upsetting as it is to see how the Dursleys treat Harry at the start of this story, the series premiere generously gifts us more than a few opportunities to laugh at their expense. A big part of that is watching Vernon Dursley (Daniel Rigby) unravel as the Hogwarts letters begin to arrive (more and more aggressively with each attempt). When it came to the scene where Vernon desperately attempts to stop the Hogwarts letters from flying through the slot in the front door, it sounds like two things were required to make that stunt work as well as it did: A machine to send in the letters, and Rigby's willingness to be pelted in the face by them. Here's what director Mark Mylod said on the Harry Potter: The Official Series Podcast for Episode 1: Our special effects department had created this extraordinary machine to fire these letters, whether out of the fireplace or through the letter box in this case. And Daniel's so fearless that he will do anything for the gag. He'll put himself, knowing that if he looks towards that letterbox, he's gonna get it right in the eye. He's gonna get a face full of letters, and he still did it, and I love him for that. Let's hear it for the special effects team and Daniel Rigby for making that sequence work so well that I'm still laughing about it. I don't think I was at all prepared for just how funny some of these scenes would be in the first episode. Let's talk about the one Mylod is referencing. It begins upstairs with Vernon on the toilet (\"The World W"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "בדרגה ב, הפרט הטכני קטן ולא חדש מספיק; לא פורסם",
+   "opened": "excerpt"
   },
   {
    "cluster": "book-moments-list",
    "found": "2026-12-31T22:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6167,12 +6178,14 @@
      "excerpt": "HBO’s Harry Potter series began on Christmas Day 2026, and its opening episodes put back some of what the original films left out, including Harry’s first meeting with Draco Malfoy in a Diagon Alley robe shop. Plenty more is still missing. Here are 27 book moments that never made it into the theatrical films and could yet find a place on screen. These are our picks, not confirmed scenes. The original films cut the mischievous Hogwarts poltergeist altogether, but Peter Serafinowicz plays him in HBO’s adaptation. His best moment comes much later in the books, when Fred and George leave school and Peeves, who rarely takes orders from anybody, gives them a salute and takes up their cause. In Order of the Phoenix , Harry meets Neville’s parents at St Mungo’s Hospital. Neville’s mother Alice hands him a sweet wrapper, and despite his grandmother suggesting he throw it away, he quietly treasures it. The film explains his parents’ fate but omits this devastating encounter . The fourth film introduces the World Cup but never shows the actual match. In the book, Bulgaria’s Viktor Krum catches the Snitch despite his team trailing Ireland by so much that they still lose 170–160 . Prisoner of Azkaban never really explains how the Map came about. James Potter, Sirius Black and Peter Pettigrew became Animagi as teenagers to keep their friend Remus Lupin company during his transformations. Their friendship and nicknames gave rise to the Map itself. In the first book, Hermione faces a challenge that relies on reasoning rather than magical ability. She solves Snape’s riddle, allowing Harry to continue while she goes back for help. The theatrical film includes wizard chess but cuts the potion puzzle . It’s the only scene on this list from Philosopher’s Stone , the book HBO’s first season adapts. How does celebrity journalist Rita Skeeter always know everyone’s private business? In Goblet of Fire , Hermione discovers that Rita secretly transforms into a beetle, then catches her and use"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רשימה/דעה/קטן או מקור דרגה ג בלבד; אין חדש לקורא",
+   "opened": "excerpt"
   },
   {
    "cluster": "kids-reactions",
    "found": "2026-12-31T22:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6203,12 +6216,14 @@
      "excerpt": "The new Harry Potter series had just started when my 11-year-old daughter, Gigi, gave her first review. \"Oh, same fingernails. Good job.\" A hooded Voldemort, with his creepy, claw-like hands, was onscreen. She went on to cheer when Harry launched himself onto Uncle Vernon's back to get his letter from Hogwarts and wondered whether the bad haircut Aunt Petunia gave Harry might \"trend.\" My husband is the original Potter fan in our household. He read the books before we were a thought in his mind and introduced them to our daughter, who's read most of them and watched all the movies. Together, they've loved how much more of the book HBO's Harry Potter and the Philosopher's Stone series squeezes in (so far!), even pausing to discuss the seals on the letters. (They're purple in the show/book and red in the first movie.) I've listened to the first three full-cast Harry Potter audiobooks, but I'm more the parent who's up for trips to Universal and tickets to Cursed Child . HBO picked a spell of a time to invite viewers back to Hogwarts. The first two episodes dropped on Christmas Day, when kids are off from school. The premiere drew a record audience for HBO and HBO Max. I talked to other parents who are watching the series with their kids. The adults had scenes they'd waited years to see onscreen. The kids had notes of their own on everything from Aunt Petunia's hair and Professor McGonagall's age to author J.K. Rowling. Book fans appreciated details like the purple wax seal on Harry's Hogwarts letter, just as it's described in the book. Chrissy and daughter Nora, 11. Nora is on book six, has seen all the movies and was picked to have a wand choose her at Universal's Ollivanders. Chrissy knows Potter from the movies. Patricia and son Teddy, 10. A self-described Potterhead, Patricia started reading the books at age 9. Teddy just finished book five. Armena and daughter Seda, 17. They both loved the books. Armena stopped after the first film because she wanted to keep the pi"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רשימה/דעה/קטן או מקור דרגה ג בלבד; אין חדש לקורא",
+   "opened": "excerpt"
   },
   {
    "cluster": "fandom-culture-shift",
    "found": "2026-12-31T22:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 0,
@@ -6239,12 +6254,14 @@
      "excerpt": "Being a Harry Potter fan used to be a part of my personality. As a Millennial, it was ingrained in us from a young age. You used your Hogwarts house like your zodiac and judged those who wanted to be part of Slytherin. But as time and fandoms went on, it is something that I, like many other members of my generation, had to learn to grow out of. Now there’s a brand-new adaptation of the Harry Potter series on our TV screens and the show is surrounded by new controversies that weren’t known when the original books and films came out. Nearly all of them being the show’s connection to author J.K. Rowling. It means though that fans of the series are now confronted with the reality that they can’t just keep watching the movies and pretend like Rowling’s Twitter account isn’t a problem. And it’s proof that we need to leave the maroon and gold scarfs back in the early ’00s. It was (and still is) easy to show your love for Harry Potter through merch of your Hogwarts House. For someone like me, it was all that I had as a fan of the lesser-represented Marauders (which include James Potter, Sirius Black, Remus Lupin, and Peter Pettigrew). So wearing my Gryffindor scarf and proudly saying that Gryffindors are brave was a huge part of who I was during my peak HP phase. Meanwhile, Hufflepuffs were always your friend you could count on and the Ravenclaws probably went to Harvard. But the Gryffindors and the Slytherins, those are the ones so overly dedicated to their house that it is the last aspect of the Harry Potter universe they can’t quite let go. It would be foolish to think that fans have grown out of the franchise, especially considering how many people still proudly display their Hogwarts House on their bio as a personality trait. Maybe it’s time to retire that desire. No one cares that you still think you’re smart enough to be in Ravenclaw. They do care about what you think about trans lives. J.K. Rowling has hard pivoted into spending her money (that she used to donate to"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רשימה/דעה/קטן או מקור דרגה ג בלבד; אין חדש לקורא",
+   "opened": "excerpt"
   },
   {
    "cluster": "2027-hp-changes",
    "found": "2026-12-31T22:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6275,12 +6292,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רשימה/דעה/קטן או מקור דרגה ג בלבד; אין חדש לקורא",
+   "opened": "excerpt"
   },
   {
    "cluster": "ginny-name-coincidence",
    "found": "2026-12-31T22:10+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6311,12 +6330,14 @@
      "excerpt": "There's a cute connection between the Ginny Weasley actors in the Harry Potter movies and series. The new HBO series has only aired its opening two episodes, but it has already seen its first recasting, as Gracie Cochrane has stepped away from Harry Potter and handed her role as the youngest red-haired Weasley sibling to a new actress. HBO executives confirmed the change on Instagram , announcing Bonnie Hill as the new star. So, that means that the new Ginny Weasley shares a name with her predecessor, Bonnie Wright, who played the beloved character in all eight of the films in the original Harry Potter franchise and was just nine years old when she filmed Harry Potter and the Sorcerer's Stone in 2001. Wright has been vocal about her time as Ginny. On an August 2023 episode of Michael Rosenbaum's Inside of You podcast (via Insider ), she admitted that Ginny's lack of screen time in the Warner Bros. film franchise was \"a little bit disappointing.\" \"I definitely feel there was anxiety toward performing and doing the best thing as my character built, for instance,\" Wright said. \"Like, 'Oh gosh, will I do justice to this character that people love?' So that was always hard to do, especially when, inevitably, a lot of the scenes of every character were chopped down from the book to the film. So you didn't really have as much to show in the film.\" \"Sometimes that was a little disappointing because there were parts of the character that just didn’t get to come through because there weren’t the scenes to do that,\" she continued. \"That made me feel a bit anxious or just frustrated, I guess.\" Wright never complained to the producers about Ginny's scenes being cut because \"there was no room for much change in those scripts.\" She added, \"There were a million executives going through them all. \"I think what I maybe took, which I don't take so much to heart now, is I kind of felt that maybe my anxiety was about, 'Oh, I'm going to be seen as badly portraying this character,' rather"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רשימה/דעה/קטן או מקור דרגה ג בלבד; אין חדש לקורא",
+   "opened": "excerpt"
   },
   {
    "cluster": "hagrid-eating-flub",
    "found": "2027-01-01T03:11+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6347,12 +6368,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נבדק בחיפוש, EW לא נפתח וללא טקסט; אין מקור מספיק",
+   "opened": "נבדק בחיפוש"
   },
   {
    "cluster": "hidden-details-ep1-2",
    "found": "2027-01-01T03:11+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6383,12 +6406,14 @@
      "excerpt": "HBO's Harry Potter TV show has a significant benefit over the movies and even the books themselves. The story has been concluded for decades, which means showrunner Francesca Gardiner is working with the complete picture. Said and done, this should allow the new Harry Potter series to have a more cohesive continuity than its predecessors. Add in that longer TV format, and there is plenty of room for this version of the Wizarding World to pay close attention to the details and link key features across all seven installments. After watching the first two episodes of Harry Potter and the Philosopher's Stone , it's clear HBO isn't wasting all that potential. Several hidden details connect directly to features of the Wizarding World and its wider story that wouldn't otherwise be revealed for years. As future seasons of Harry Potter roll out, it should be easy to look back and connect the dots within a seamlessly cohesive adventure. The first episode of HBO's Harry Potter begins with Lord Voldemort's attack on the Potters at Godric's Hollow. Before arriving at the house, the Dark Lord is approached by a young trick-or-treater who at first compliments his costume, then catches a glimpse of his face and runs off in terror. This is a brand-new scene in Harry Potter and the Philosopher's Stone , but not in the Harry Potter series as a whole. In the Deathly Hallows book, Harry witnesses all of this through Voldemort's own mind, just as he is sure to do in the final season of Harry Potter . He saw the small boy’s smile falter as he ran near enough to see beneath the hood of the cloak, saw the fear cloud his painted face: Then the child turned and ran away. ... Beneath the robe he fingered the handle of his wand. ... One simple movement and the child would never reach his mother . . . but unnecessary, quite unnecessary. . . . Among the significant features of Godric's Hollow at the start of Harry Potter season 1 is the war memorial in the town square. It looks perfectly ordinary"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רשימה/דעה/קטן או מקור דרגה ג בלבד; אין חדש לקורא",
+   "opened": "excerpt"
   },
   {
    "cluster": "filming-locations-bradford",
    "found": "2027-01-01T03:11+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6419,12 +6444,14 @@
      "excerpt": "Fans of the new Harry Potter television series will be watching with interest to see scenes filmed near the Bradford district. Just two episodes of HBO's Harry Potter and the Philosopher's Stone have been released so far. The remaining six of the eight-episode first series will be aired weekly on Sundays on HBO Max, with the next on Sunday, January 3. And so far, viewers have not caught a glimpse of familiar Skipton scenes in what is turning out to be a great success for HBO, best known for The Sopranos, Game of Thrones and Succession. Film crews spent a few days in Skipton in October 2025, filming in and around Westmoreland Street, before moving on to Malham, where scenes from Harry Potter and the Deathly Hallows were filmed in 2009. Drone shots of Harry Potter filming in Westmoreland Street, Skipton, in October 2025 (Image: James Lee Ekland) Parking in a section of Coach Street car park was suspended to the public while filming was taking place for production vehicles. At the time, the filming was welcomed by North Yorkshire Council's head of tourism. Tony Watson said: “We are delighted that our county continues to inspire the film and TV industry, and that the HBO series of Harry Potter is using some of our great locations as its backdrop.” Just two episodes in, the television series, featuring John Lithgow, Nick Frost and Dominic McLaughlin as Harry Potter, has reached 46.8 million global viewers, says HBO owner Skydance. The show, which HBO says will run to seven series, was the UK's eighth most-watched programme on Christmas Day, with 2.7m streams, making it the first stream-only show in the festive top 10, led by The King's Speech with 5.1m viewers. The new show is based on Harry Potter and the Philosopher's Stone, the first of JK Rowling's seven hugely successful novels. Its success may well encourage more visitors to Craven."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רשימה/דעה/קטן או מקור דרגה ג בלבד; אין חדש לקורא",
+   "opened": "excerpt"
   },
   {
    "cluster": "bar-threats-incident",
    "found": "2027-01-01T03:11+00:00",
-   "status": "new",
+   "status": "dup",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6455,12 +6482,14 @@
      "excerpt": "A few months ago, I walked into a bar in Manhattan’s East Village and found myself staring into the dead fabric eyes of a grown man dressed like a fox. My friends and I had not realized it was furry night at Phoenix, and I was wearing a polo. The menu for the night included a lot of specialty cocktails named after the sort of furry-based sex acts that were presumably taking place in the dark room a few steps away. None of us were prudes, but none of us were furries either, so we didn’t stay long. Also, it smelled bad, but then again, it always does. Phoenix is kinky, raucous, and kind of gross, and the clientele is overwhelmingly male. It’s not, in other words, like Last Ditch, the Covid-conscious lesbian bar in Massachusetts that was infamously canceled by an online mob for easing its masking policy in 2026—that is, the kind of place that would attract absurd Woke 1.0–style accusations and immediately cave. Gay bars, as opposed to lesbian or “queer” bars, typically avoid these sorts of petty, puritanical controversies, because they’re full of drunk and horny men. Or at least that’s what I’d have told you a week ago. But then, on Sunday night, a bartender at Phoenix—upon the request of a patron—put on HBO’s new Harry Potter series. And all hell broke loose. Not in the bar itself, though. Apart from the patron who wanted to watch Harry Potter , it was “otherwise empty,” as Phoenix later explained online. But the bartender made the critical mistake of posting a picture of the bar’s TV on his Instagram story. “Watching the new Harry Potter @phoenixbarnyc !” he wrote on his personal account. “Last Sunday funday of the year! Come make it count.”"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "same_as": "בר הומואים בניו יורק התנצל על שהקרין את הארי פוטר, אחרי שקיבל איומי רצח",
+   "note": "אותה ידיעה, ממתינה לאישור בענף pending"
   },
   {
    "cluster": "unherd-review-rowling",
    "found": "2027-01-01T03:11+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6491,12 +6520,14 @@
      "excerpt": "The new “Harry Potter” adaptation retains much of what is charming about the books. (Harry Potter/HBO) HBO’s new Harry Potter series is self-consciously a Nineties period piece. But immersing myself again in J. K. Rowling’s world, I was reminded of how timeless it is. Her stories draw on ancient traditions and play with familiar archetypes. Even her innovations feel as though they’ve been with us forever. Ask me to describe a witch or wizard, for example, and I should say to you the following. They wear crooked black hats. They fly on broomsticks. They do magic by waving wands and uttering incantations, or else by cooking up potions in a cauldron. They cackle. They might have a cat, even a “familiar”, or they might be able to disguise themselves as one. And, oh yes, they might have an owl too, for the purpose of sending letters. So ingrained are these courier-owls in the imagination that one seldom thinks of them as something that J. K. Rowling invented, any more than she invented wands and broomsticks and cauldrons. But she did. Owls had long possessed magical associations. In the Fasti of Ovid and the Golden Ass of Apuleius we read of witches transforming themselves into owls and flying off into the night. And owls are objects of superstition, whether as symbols of the goddess Minerva or signs of bad fortune. One of the omens in Julius Caesar is that “the bird of night did sit/ Even at noon-day upon the market-place/ Hooting and shrieking”. Owls flying around in daylight, crashing into his window at work and slipping letters down the chimney, sounds a similarly ominous note for Vernon Dursley in the first episode of the new TV series. The birds also figure prominently in the mythology of our island. In the Mabinogion , the magician Gwydion turns Blodeuwedd into an owl, as punishment for betraying her husband. Rowling’s brilliance was in picking up these ideas about owls and magic from disparate sources, combining them with homing pigeons, and thereby making a genu"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רשימה/דעה/קטן או מקור דרגה ג בלבד; אין חדש לקורא",
+   "opened": "excerpt"
   },
   {
    "cluster": "mindy-kaling-instagram",
    "found": "2027-01-01T03:11+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6527,12 +6558,14 @@
      "excerpt": "Mindy Kaling appeared to delete an Instagram photo of her family watching HBO’s Harry Potter series after commenters criticized the Christmas image. Fox News Digital reported that Mindy Kaling appeared to remove a Christmas photo of her family watching HBO’s Harry Potter series from Instagram after it prompted critical comments. The image was still available on her Facebook account, where the post also featured angry comments, reports Dukagjini . On Friday, Kaling posted several photos of herself and her family celebrating the holiday across social media. One showed the fantasy series playing on a large television. The image drew backlash in the comments, and Kaling later appeared to delete it from her Instagram post. One commenter referred to Kaling’s past decision to have Laverne Cox on her show, writing: “Remember when you had Laverne Cox on your show and it was a beautiful moment of solidarity and support for all women to love themselves and each other more? Remember that?” Another post shared an image that read, “Trans lives are more important than Harry Potter.” The report said this was not the first time Kaling had faced backlash for indirectly supporting Harry Potter or its author, J.K. Rowling. In 2022, Kaling liked a post from Rowling after the author responded to a social media user who asked, “How do you sleep at night knowing you've lost a whole audience from buying your books?” Rowling wrote: “I read my most recent royalty cheques and find the pain goes away pretty quickly.” For years, Rowling has faced criticism from transgender activists for defending women-only spaces and criticizing transgender ideology, the report said. It also said it had reached out to representatives for Kaling and Rowling for comment. HBO’s Harry Potter and the Philosopher’s Stone attracted 46.8 million viewers worldwide across HBO and HBO Max in its first three days, setting the network’s premiere record, according to the report. Entertainment and media commentator Christian "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רשימה/דעה/קטן או מקור דרגה ג בלבד; אין חדש לקורא",
+   "opened": "excerpt"
   },
   {
    "cluster": "noah-schnapp-promo",
    "found": "2027-01-01T03:11+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6563,12 +6596,14 @@
      "excerpt": "Actor Noah Schnapp was dragged online after promoting the new Harry Potter series. On December 30, Schnapp , 22, appeared in a new HBO promo highlighting the latest adaptation of the Harry Potter series. In the promo, the former Stranger Things actor visited the Harry Potter set and wore a Quidditch sweatshirt for Gryffindor, one of the four houses at Hogwarts School of Witchcraft and Wizardry. While visiting the set, Schnapp appeared to be asking HBO for a gig and to appear on their new drama. About a year ago, on December 31, 2025, Stranger Things officially ended with the fifth season, with the series finale streaming on Netflix and hitting limited theaters. It comes as Harry Potter fans fuming over 'offensive' goblin portrayal in new HBO series . • Ginny Weasley actress will be recast in HBO Harry Potter series' second season • Warwick Davis defends Harry Potter return as fans argue other actors should have been given chance During the set tour, Schnapp said, “I’m obsessed with Harry Potter. \"So getting to see the new Hogwarts in person was such an honor. \"And HBO, if you ever need me to audition for a role, hit me up!\" he finished. Viewers took to social media to slam Schnapp's collaboration, sharing their disappointment that the LGBTQ+ actor was supporting HBO's Harry Potter series due to creator J.K. Rowling's controversial history of comments about transgender people. One person said, \"Noah Schnapp visited the set of it despite claiming to support trans rights! BLOCK MEEE!\" Another person added, \"Cannot unsee Noah Schnapp as somebody who is boycotting Harry Potter due to J.K. Rowling’s transphobia.\" A third wrote, \"What the h--- is the matter with you, Noah Schnapp? Can't you read the room?\" Despite the criticism, Schnapp did have one supporter who shared, \"I need this Stranger Things/Harry Potter crossover!\" The Hubie Halloween actor isn't the only person who has received heavy backlash. On December 31, Phoenix Bar, a popular LGBTQ+ venue in Manhattan's Eas"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רשימה/דעה/קטן או מקור דרגה ג בלבד; אין חדש לקורא",
+   "opened": "excerpt"
   },
   {
    "cluster": "ethical-consumption-essay",
    "found": "2027-01-01T03:11+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6599,7 +6634,9 @@
      "excerpt": "Home » There Is No ‘Ethical Consumption’ at Hogwarts Anymore: Why We Need to Be Honest About Watching HBO’s ‘Harry Potter’ It has been more than a little surreal to watch HBO’s new Harry Potter series drop episodes on Christmas Day and try to brand itself as cozy, family-friendly holiday programming. Not just because, nostalgia-tinged glasses off, it’s easy to recognize the issues with the writing. No, the biggest problem is, of course, the kind of person its author, J.K. Rowling, has proven to be over the last few years. The reaction to the new series can probably be divided into three distinct camps: the people who either agree with Rowling or don’t care about her views; the people who are boycotting; and the people who are trying to rationalize consuming the content. I have no interest in engaging with the first crowd, and I think the second group doesn’t need me to point out the obvious. But I do have things to say to that third group. If you’re trying to tell yourself it’s just curiosity, nostalgia, or “hate-watching”—or that watching is, in the grand scheme of things, harmless because you’re “separating the art from the artist”—the truth is this: you cannot separate the art from the artist when the artist is alive, cashing the checks, and using that money to harm trans people. It’s as simple as that. And if you’re going to watch the show anyway, you need to be honest about what doing so actually means. The idea of separating art from the artist can be traced back to 20th-century literary and art theory. Authors like T.S. Eliot argued that a work of art is autonomous and that texts should be analyzed by what they are, not what the author intended them to be. Later, Roland Barthes wrote in a 1967 essay titled “The Death of the Author” ( La mort de l’auteur ) that a text’s meaning comes from the reader’s interpretation, not the author’s biography or intentions. It all sounds fine and good when it comes to authors who are no longer alive and benefiting from the wo"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "רשימה/דעה/קטן או מקור דרגה ג בלבד; אין חדש לקורא",
+   "opened": "excerpt"
   }
  ],
  "dropped": [
