@@ -6546,7 +6546,7 @@
   {
    "cluster": "hbo-episode-3-title-midnight-duel",
    "found": "2027-01-01T11:40+00:00",
-   "status": "new",
+   "status": "used",
    "level": "כותרת",
    "scores": {
     "new": 0,
@@ -6585,7 +6585,7 @@
     }
    ],
    "opened": "excerpt",
-   "note": "ממתין לאישור (נשלח 1.1, 13:49): שם הפרק כבר באתר; העובדה החדשה היא דברי מיילוד ל-THR (22.12) על סנייפ במעבדת השיקויים בפרק 3."
+   "note": "פורסם 2.1 באישור איתמר: דברי מיילוד ל-THR על סנייפ במעבדת השיקויים בפרק 3."
   },
   {
    "cluster": "angelica-ross-boycott-backlash",
