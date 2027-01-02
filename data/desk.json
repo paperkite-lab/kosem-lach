@@ -6326,7 +6326,7 @@
   {
    "cluster": "copacabana-nye",
    "found": "2027-01-01T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6361,12 +6361,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "הוכרז ב-HBO Max, אבל לא נמצא דיווח שהמופע התקיים בפועל; רק כתבות לפני האירוע",
+   "opened": "https://www.band.com.br/entretenimento/harry-potter-invade-o-reveillon-de-copacabana-saiba-o-que-esperar"
   },
   {
    "cluster": "ralph-fiennes-voldemort-suggestion",
    "found": "2027-01-01T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6397,12 +6399,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נבדק בחיפוש: ההצעה של פיינס (טילדה סווינטון) פורסמה באפריל 2026, ידיעה ישנה",
+   "opened": "חיפוש"
   },
   {
    "cluster": "nick-frost-israeli-connection",
    "found": "2027-01-01T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 1,
@@ -6433,12 +6437,14 @@
      "excerpt": ""
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נבדק בחיפוש, אין מקור מספיק: רק C14 (דרגה ג), אין כלי דרגה א/ב שמאשר",
+   "opened": "חיפוש"
   },
   {
    "cluster": "guy-pines-netanyahu-joke",
    "found": "2027-01-01T08:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "דואר",
    "scores": {
     "new": 1,
@@ -6469,12 +6475,14 @@
      "excerpt": "מס הרכישה ביוון קופץ פי חמישה: מה זה אומר למשקיעים ישראלים? הטרנד ההזוי של טיקטוק יוצא משליטה: מאות מתחרים מי חתיך יותר קריפטו יומי: מגמה שלילית בשוק, הביטקוין יורד מתחת לרף ה-50 אלף דולר ג'וליה רוברטס זרקה פחיות צבע מהגג: \"היצירה\" נמכרה ב-80 אלף דולר פתיחה שלילית ל-2027 במדד ת\"א 35; ישראל קנדה מזנקת 3.6%"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "הקטע של ice לא נפתח כראוי והקטע שנשלף לא קשור; בדיחה ללא תוכן על הסדרה, אין מקור מספיק",
+   "opened": "excerpt"
   },
   {
    "cluster": "npr-laura-miller-review",
    "found": "2027-01-01T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -6505,12 +6513,14 @@
      "excerpt": "NPR's A Martinez speaks with Laura Miller, books and culture columnist for Slate, about HBO's new Harry Potter series. NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR."
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "ראיון רדיו עם מבקרת Slate על הסדרה; הביקורת שלה פורסמה כבר בדצמבר ואין עובדה חדשה",
+   "opened": "excerpt"
   },
   {
    "cluster": "collider-reading-guide-ep3",
    "found": "2027-01-01T11:40+00:00",
-   "status": "new",
+   "status": "skipped",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -6541,7 +6551,9 @@
      "excerpt": "Hannah Hunt is an entertainment journalist and critic at Collider with over five years of experience covering film, television, video games, comics, and tabletop gaming. She specializes in horror, science fiction, and gaming, contributing reviews, exclusive interviews, breaking news, original features, and on-location reporting. Her criticism spans some of entertainment’s biggest franchises, including Scream , Evil Dead , Halloween , Marvel's Spider-Man , Star Wars , and Five Nights at Freddy's , alongside projects such as Curry Barker’s Obsession and Senua's Saga: Hellblade II . Hannah’s background also extends beyond journalism into the tabletop gaming industry, giving her firsthand knowledge of the business behind what she covers. Nearly 30 years after readers first received their Hogwarts acceptance letters, a new generation of aspiring witches and wizards has officially arrived at the School of Witchcraft and Wizardry. Christmas Day brought with it the highly anticipated premiere of HBO's Harry Potter and the Philosopher's Stone , introducing audiences to the three young stars tasked with succeeding Daniel Radcliffe , Rupert Grint , and Emma Watson . For longtime readers of J.K. Rowling 's fantasy series, the occasion also provided an excellent excuse to dig out their copies of the original seven books . While the first installment of the Harry Potter franchise is easily the shortest of the bunch, HBO has already made considerable progress through its source material. The two-episode Christmas premiere covered everything from Harry's arrival on the Dursleys' doorstep to his introduction to the Sorting Hat. Fortunately, anyone hoping to stay just ahead of the television adaptation has a considerably smaller reading assignment this weekend . Readers should revisit Chapters 8 and 9 of Harry Potter and the Sorcerer's Stone , titled \"The Potions Master\" and \"The Midnight Duel,\" ahead of Episode 3. The second episode concluded where the seventh chapter, \"The Sorting "
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "מדריך קריאה (מדריך הסבר), אין בו מידע חדש על הסדרה",
+   "opened": "excerpt"
   },
   {
    "cluster": "hbo-episode-3-title-midnight-duel",
@@ -6590,7 +6602,7 @@
   {
    "cluster": "angelica-ross-boycott-backlash",
    "found": "2027-01-01T11:40+00:00",
-   "status": "new",
+   "status": "used",
    "level": "ידיעה",
    "scores": {
     "new": 2,
@@ -6621,7 +6633,9 @@
      "excerpt": "Just Jared is a premier entertainment news brand keeping readers on the pulse of pop culture & breaking headlines. For over 20 years, the brand has grown rapidly due to the fresh perspective it brings to the often harsh world of celebrity news. Angelica Ross has issued several statements about HBO’s new Harry Potter television show. If you are not aware, J.K. Rowling , the book series’ author who also serves as an executive producer on the show, has faced repeated backlash for her comments about the transgender community . She has defended her views and denied accusations of transphobia . However, that has not stopped many from calling out her views as transphobic, including several members of the original Harry Potter cast. Angelica wrote on Threads , “The gays watching Harry Potter are the same gays whose advocacy ends at marriage equality. They proudly stand on necks and shoulders of trans people. They dangle a crumple dollar at drag queens to make them ‘WERK!’ Whew…do not get me started.” She added later, “I’ve spoken out on so many things, but it is HARRY POTTER that has my IG comments in SHAMBLES! People running to the comments to tell on themselves…The reason folks are REALLY upset: I am exposing their harmless good guy narrative from the BOTTOM of society’s totem pole. Their attention and allyship are easily purchased for the expressed purpose to cause harm. We’re now at the stage of them going from embarrassment to boastful pride & ignorance. I’ll be gone soon enough. Like Pray that claim to have loved Candy. And I won’t be around to ‘speak the truth’ to power.” “You can say trans folks are dramatic and ignore the signs all around you. They’re coming for us. They’re coming for you too boo. What I won’t do is let you continue to play in my face just to find out I was right. The only thing that can save us is community. The accountable kind. Shared identity doesn’t equate to community. Its an agreement. And WE don’t have to agree or be in community if you don"
     }
    ],
-   "embeds": []
+   "embeds": [],
+   "note": "נבדק ב-Variety וב-TheWrap; ממתין לאישור (נשלח 2.1, 19:50)",
+   "opened": "https://variety.com/2026/tv/news/angelica-ross-slams-gay-harry-potter-fans-supporting-series-1236985911/"
   }
  ],
  "dropped": [
